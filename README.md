@@ -68,9 +68,10 @@ npm run check
 
 Способ входа без своих настроек просто не показывается.
 
+Деплой автоматический: Cloudflare Workers Builds на каждый пуш в `main` запускает `npm run check` и `npx wrangler deploy`. Миграции базы применяются вручную, до пуша кода, которому они нужны:
+
 ```
 npx wrangler d1 migrations apply drills --remote
-npx wrangler deploy
 ```
 
 ## Обратный прокси

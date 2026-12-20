@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тренажёр</title>
+<meta name="color-scheme" content="light dark">
+<meta name="darkreader-lock">
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a href="/" data-link class="brand">Тренажёр</a>
+  <div class="right">
+    <span id="mode-box"></span>
+    <div class="theme-toggle" role="group" aria-label="Тема оформления">
+      <button type="button" data-theme-choice="auto">Авто</button>
+      <button type="button" data-theme-choice="light">Светлая</button>
+      <button type="button" data-theme-choice="dark">Тёмная</button>
+    </div>
+  </div>
+</header>
+<main id="app">
+  <div id="notice" class="notice" hidden></div>
+
+  <section id="screen-home" hidden></section>
+  <section id="screen-topics" hidden></section>
+  <section id="screen-setup" hidden></section>
+
+  <section id="screen-quiz" hidden>
+    <div class="bar"><span id="q-count"></span><span id="q-score"></span></div>
+    <div class="progress"><div id="q-progress"></div></div>
+    <p class="sub-label" id="q-sub"></p>
+    <p class="question" id="q-text"></p>
+    <p class="hint" id="q-ru"></p>
+    <div id="q-opts" class="opts"></div>
+    <form id="q-form" autocomplete="off">
+      <input id="q-input" type="text" spellcheck="false" autocapitalize="off" placeholder="Ответ">
+      <div class="accents" id="q-accents"></div>
+      <button type="submit" class="btn">Проверить</button>
+    </form>
+    <div id="q-feedback" class="feedback" hidden></div>
+    <div class="row">
+      <button id="q-next" class="btn" hidden>Дальше →</button>
+      <button id="q-speak" class="ghost" hidden>🔊 Прослушать</button>
+      <button id="q-quit" class="ghost">Закончить</button>
+    </div>
+  </section>
+
+  <section id="screen-result" hidden></section>
+</main>
+
+<footer>
+  Тренажёр · <a href="/privacy">Конфиденциальность</a> · <a href="mailto:support+drills@f-y.name">Написать</a>
+</footer>
+
+<dialog id="dlg">
+  <form method="dialog" id="dlg-form">
+    <h2 id="dlg-title"></h2>
+    <div id="dlg-body"></div>
+    <div class="row" id="dlg-buttons"></div>
+  </form>
+</dialog>
+<script src="/app.js"></script>
+</body>
+</html>

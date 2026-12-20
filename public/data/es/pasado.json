@@ -1,0 +1,507 @@
+{
+ "id": "pasado",
+ "title": "Прошедшие времена",
+ "blurb": "Indefinido, Imperfecto или Perfecto, и неправильные формы.",
+ "ref": {
+  "label": "Раздел 6",
+  "url": "https://spanish.f-y.name/06.html#выбор-форм"
+ },
+ "subs": [
+  {
+   "id": "indef-imperf",
+   "label": "Indefinido или Imperfecto"
+  },
+  {
+   "id": "perf-indef",
+   "label": "Perfecto или Indefinido"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "indef-imperf-001",
+   "sub": "indef-imperf",
+   "q": "Ayer ___ al dentista.",
+   "opts": [
+    "fui",
+    "iba"
+   ],
+   "a": [
+    "fui"
+   ],
+   "ru": "Вчера я ходил к стоматологу.",
+   "why": "Законченное событие в названный момент (ayer) — Indefinido."
+  },
+  {
+   "id": "indef-imperf-002",
+   "sub": "indef-imperf",
+   "q": "De niño ___ al pueblo cada verano.",
+   "opts": [
+    "fui",
+    "iba"
+   ],
+   "a": [
+    "iba"
+   ],
+   "ru": "В детстве я каждое лето ездил в деревню.",
+   "why": "Повторявшееся в прошлом (cada verano, de niño) — Imperfecto."
+  },
+  {
+   "id": "indef-imperf-003",
+   "sub": "indef-imperf",
+   "q": "Mientras ___ la cena, sonó el teléfono.",
+   "opts": [
+    "preparé",
+    "preparaba"
+   ],
+   "a": [
+    "preparaba"
+   ],
+   "ru": "Пока я готовил ужин, зазвонил телефон.",
+   "why": "Фон, на котором случилось другое событие, — Imperfecto."
+  },
+  {
+   "id": "indef-imperf-004",
+   "sub": "indef-imperf",
+   "q": "Cuando llegué a casa, todos ___.",
+   "opts": [
+    "durmieron",
+    "dormían"
+   ],
+   "a": [
+    "dormían"
+   ],
+   "ru": "Когда я пришёл домой, все спали.",
+   "why": "Что происходило в тот момент — Imperfecto."
+  },
+  {
+   "id": "indef-imperf-005",
+   "sub": "indef-imperf",
+   "q": "En 2019 ___ a trabajar en esta empresa.",
+   "opts": [
+    "empecé",
+    "empezaba"
+   ],
+   "a": [
+    "empecé"
+   ],
+   "ru": "В 2019 году я начал работать в этой компании.",
+   "why": "Однократное событие с датой — Indefinido."
+  },
+  {
+   "id": "indef-imperf-006",
+   "sub": "indef-imperf",
+   "q": "La casa de mis abuelos ___ un jardín enorme.",
+   "opts": [
+    "tuvo",
+    "tenía"
+   ],
+   "a": [
+    "tenía"
+   ],
+   "ru": "У дома моих бабушки и дедушки был огромный сад.",
+   "why": "Описание в прошлом — Imperfecto."
+  },
+  {
+   "id": "indef-imperf-007",
+   "sub": "indef-imperf",
+   "q": "De repente ___ a llover.",
+   "opts": [
+    "empezó",
+    "empezaba"
+   ],
+   "a": [
+    "empezó"
+   ],
+   "ru": "Вдруг пошёл дождь.",
+   "why": "De repente — новое событие, Indefinido."
+  },
+  {
+   "id": "indef-imperf-008",
+   "sub": "indef-imperf",
+   "q": "___ tres horas esperando el autobús.",
+   "opts": [
+    "Estuve",
+    "Estaba"
+   ],
+   "a": [
+    "Estuve"
+   ],
+   "ru": "Я три часа ждал автобус.",
+   "why": "Отрезок с названной длительностью, увиденный целиком, — Indefinido."
+  },
+  {
+   "id": "indef-imperf-009",
+   "sub": "indef-imperf",
+   "q": "Antes ___ en un piso pequeño; ahora vivimos en una casa.",
+   "opts": [
+    "vivimos",
+    "vivíamos"
+   ],
+   "a": [
+    "vivíamos"
+   ],
+   "ru": "Раньше мы жили в маленькой квартире, теперь живём в доме.",
+   "why": "Antes — как было раньше, — Imperfecto."
+  },
+  {
+   "id": "indef-imperf-010",
+   "sub": "indef-imperf",
+   "q": "Anoche no ___ bien.",
+   "opts": [
+    "dormí",
+    "dormía"
+   ],
+   "a": [
+    "dormí"
+   ],
+   "ru": "Ночью я плохо спал.",
+   "why": "Одна конкретная ночь, подводим итог — Indefinido."
+  },
+  {
+   "id": "indef-imperf-011",
+   "sub": "indef-imperf",
+   "q": "___ las diez cuando por fin llegó el taxi.",
+   "opts": [
+    "Fueron",
+    "Eran"
+   ],
+   "a": [
+    "Eran"
+   ],
+   "ru": "Было десять, когда наконец приехало такси.",
+   "why": "Время как фон — Imperfecto (eran las diez)."
+  },
+  {
+   "id": "indef-imperf-012",
+   "sub": "indef-imperf",
+   "q": "Cuando ___ joven, mi madre tocaba el piano.",
+   "opts": [
+    "fue",
+    "era"
+   ],
+   "a": [
+    "era"
+   ],
+   "ru": "Когда мама была молодой, она играла на пианино.",
+   "why": "Период жизни как фон — Imperfecto."
+  },
+  {
+   "id": "perf-indef-001",
+   "sub": "perf-indef",
+   "q": "Esta mañana ___ un café con Lucía.",
+   "opts": [
+    "he tomado",
+    "tomé"
+   ],
+   "a": [
+    "he tomado"
+   ],
+   "ru": "Сегодня утром я пил кофе с Люсией.",
+   "why": "В Испании для сегодняшнего дня обычно Perfecto. В Латинской Америке чаще tomé."
+  },
+  {
+   "id": "perf-indef-002",
+   "sub": "perf-indef",
+   "q": "El año pasado ___ en Chile.",
+   "opts": [
+    "viví",
+    "he vivido"
+   ],
+   "a": [
+    "viví"
+   ],
+   "ru": "В прошлом году я жил в Чили.",
+   "why": "Закончившийся период (el año pasado) — Indefinido."
+  },
+  {
+   "id": "perf-indef-003",
+   "sub": "perf-indef",
+   "q": "¿___ alguna vez en Japón?",
+   "opts": [
+    "Has estado",
+    "Estuviste"
+   ],
+   "a": [
+    "Has estado"
+   ],
+   "ru": "Ты когда-нибудь был в Японии?",
+   "why": "Опыт за всю жизнь до сих пор (alguna vez) — Perfecto."
+  },
+  {
+   "id": "perf-indef-004",
+   "sub": "perf-indef",
+   "q": "Todavía no ___ el informe.",
+   "opts": [
+    "he terminado",
+    "terminé"
+   ],
+   "a": [
+    "he terminado"
+   ],
+   "ru": "Я ещё не закончил отчёт.",
+   "why": "Todavía no — результат на сейчас, Perfecto."
+  },
+  {
+   "id": "perf-indef-005",
+   "sub": "perf-indef",
+   "q": "Este año ___ dos veces a Italia.",
+   "opts": [
+    "hemos ido",
+    "fuimos"
+   ],
+   "a": [
+    "hemos ido"
+   ],
+   "ru": "В этом году мы два раза ездили в Италию.",
+   "why": "Период ещё не закончился (este año) — Perfecto."
+  },
+  {
+   "id": "perf-indef-006",
+   "sub": "perf-indef",
+   "q": "Hoy ___ temprano porque tenía una reunión.",
+   "opts": [
+    "me he levantado",
+    "me levanté"
+   ],
+   "a": [
+    "me he levantado"
+   ],
+   "ru": "Сегодня я встал рано, потому что у меня была встреча.",
+   "why": "Hoy в Испании — обычно Perfecto."
+  },
+  {
+   "id": "perf-indef-007",
+   "sub": "perf-indef",
+   "q": "Ayer ___ dos horas en el gimnasio.",
+   "opts": [
+    "he pasado",
+    "pasé"
+   ],
+   "a": [
+    "pasé"
+   ],
+   "ru": "Вчера я провёл два часа в спортзале.",
+   "why": "Ayer — закончившийся день, Indefinido."
+  },
+  {
+   "id": "perf-indef-008",
+   "sub": "perf-indef",
+   "q": "Ya ___ esa película, no quiero verla otra vez.",
+   "opts": [
+    "he visto",
+    "vi"
+   ],
+   "a": [
+    "he visto"
+   ],
+   "ru": "Я уже видел этот фильм, не хочу смотреть ещё раз.",
+   "why": "Ya и результат, важный сейчас, — Perfecto."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Ayer yo ___ (hacer) la compra.",
+   "a": [
+    "hice"
+   ],
+   "ru": "Вчера я сделал покупки.",
+   "why": "Hacer в Indefinido: hice, hiciste, hizo…"
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Ellos ___ (venir) a la fiesta el sábado.",
+   "a": [
+    "vinieron"
+   ],
+   "ru": "Они пришли на праздник в субботу.",
+   "why": "Venir в Indefinido: vine, viniste, vino, vinimos, vinisteis, vinieron."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "¿Qué ___ (decir, tú) ayer en la reunión?",
+   "a": [
+    "dijiste"
+   ],
+   "ru": "Что ты вчера сказал на собрании?",
+   "why": "Decir в Indefinido: dije, dijiste, dijo, dijimos, dijisteis, dijeron."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Al final nosotros ___ (poder) terminar a tiempo.",
+   "a": [
+    "pudimos"
+   ],
+   "ru": "В итоге мы смогли закончить вовремя.",
+   "why": "Poder в Indefinido: pude, pudiste, pudo, pudimos…"
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Mi hermano ___ (tener) un accidente la semana pasada.",
+   "a": [
+    "tuvo"
+   ],
+   "ru": "На прошлой неделе мой брат попал в аварию.",
+   "why": "Tener в Indefinido: tuve, tuviste, tuvo…"
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Cuando era niña, ___ (ver, yo) dibujos cada mañana.",
+   "a": [
+    "veía"
+   ],
+   "ru": "Когда я была маленькой, я каждое утро смотрела мультфильмы.",
+   "why": "Ver в Imperfecto сохраняет e: veía, veías, veía…"
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "De pequeños, ellos ___ (ir) juntos a clase.",
+   "a": [
+    "iban"
+   ],
+   "ru": "В детстве они ходили в школу вместе.",
+   "why": "Ir в Imperfecto: iba, ibas, iba, íbamos, ibais, iban."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Esta semana no le ___ (escribir, yo) a nadie.",
+   "a": [
+    "he escrito"
+   ],
+   "ru": "На этой неделе я никому не писал.",
+   "why": "Escribir → escrito (неправильное причастие)."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "El niño ___ (romper) el jarrón esta mañana.",
+   "a": [
+    "ha roto"
+   ],
+   "ru": "Сегодня утром ребёнок разбил вазу.",
+   "why": "Romper → roto (неправильное причастие)."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "Ayer Elena ___ (traer) un pastel.",
+   "a": [
+    "trajo"
+   ],
+   "ru": "Вчера Елена принесла торт.",
+   "why": "Traer в Indefinido: traje, trajiste, trajo… (без i в trajeron)."
+  },
+  {
+   "id": "form-011",
+   "sub": "form",
+   "q": "El año pasado ___ (conducir, yo) por todo el país.",
+   "a": [
+    "conduje"
+   ],
+   "ru": "В прошлом году я объездил на машине всю страну.",
+   "why": "Глаголы на -ducir: conduje, condujiste, condujo…"
+  },
+  {
+   "id": "form-012",
+   "sub": "form",
+   "q": "Antes nosotros ___ (salir) mucho los viernes.",
+   "a": [
+    "salíamos"
+   ],
+   "ru": "Раньше мы часто выходили куда-нибудь по пятницам.",
+   "why": "Привычка в прошлом — Imperfecto: salíamos."
+  },
+  {
+   "id": "form-013",
+   "sub": "form",
+   "q": "¿___ (dormir, ustedes) bien anoche?",
+   "a": [
+    "Durmieron"
+   ],
+   "ru": "Вы хорошо спали этой ночью?",
+   "why": "Dormir в 3-м лице Indefinido меняет o на u: durmió, durmieron."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Вчера я работал до восьми.",
+   "a": [
+    "Ayer trabajé hasta las ocho.",
+    "Ayer estuve trabajando hasta las ocho."
+   ],
+   "why": "Закончившийся день и названный предел — Indefinido."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "В детстве я жил у моря.",
+   "a": [
+    "De niño vivía cerca del mar.",
+    "De niña vivía cerca del mar.",
+    "De pequeño vivía cerca del mar.",
+    "De pequeña vivía cerca del mar.",
+    "De niño vivía junto al mar.",
+    "De niña vivía junto al mar.",
+    "De pequeño vivía junto al mar.",
+    "De pequeña vivía junto al mar.",
+    "Cuando era niño, vivía cerca del mar.",
+    "Cuando era niña, vivía cerca del mar.",
+    "Cuando era pequeño, vivía cerca del mar.",
+    "Cuando era pequeña, vivía cerca del mar."
+   ],
+   "why": "Период жизни как фон — Imperfecto."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Я уже поел.",
+   "a": [
+    "Ya he comido.",
+    "Ya comí."
+   ],
+   "why": "В Испании — Perfecto (ya he comido); в Латинской Америке чаще ya comí."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Когда он позвонил, я спал.",
+   "a": [
+    "Cuando llamó, estaba durmiendo.",
+    "Cuando llamó, dormía.",
+    "Cuando me llamó, estaba durmiendo.",
+    "Cuando me llamó, dormía.",
+    "Estaba durmiendo cuando llamó.",
+    "Estaba durmiendo cuando me llamó.",
+    "Dormía cuando llamó.",
+    "Dormía cuando me llamó."
+   ],
+   "why": "Звонок — событие (Indefinido), сон — фон (Imperfecto)."
+  },
+  {
+   "id": "translate-005",
+   "sub": "translate",
+   "q": "Ты когда-нибудь был в Мексике?",
+   "a": [
+    "¿Has estado alguna vez en México?",
+    "¿Alguna vez has estado en México?",
+    "¿Has estado en México alguna vez?",
+    "¿Has estado en México?"
+   ],
+   "why": "Опыт до сих пор — Perfecto."
+  }
+ ]
+}

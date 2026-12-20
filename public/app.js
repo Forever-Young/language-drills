@@ -1,0 +1,748 @@
+"use strict";
+
+// ---------- small helpers ----------
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const MODE_KEY = "drills:mode"; // "guest" | "account"; unset until the person chooses
+const ACCENTS = { es: ["á", "é", "í", "ó", "ú", "ñ", "ü", "¿", "¡"] };
+const SPEECH = { es: "es-ES" };
+
+async function getJSON(url, opts) {
+  const res = await fetch(url, { credentials: "same-origin", ...opts });
+  if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { status: res.status });
+  return res.json();
+}
+
+// ---------- progress storage ----------
+// Guest progress lives in localStorage, one key per language. Account progress
+// lives on the server; this keeps an in-memory copy and sends changes in batches.
+// The two never mix unless the person explicitly imports guest progress.
+
+const Guest = {
+  key: (lang) => `drills:progress:${lang}`,
+  load(lang) {
+    if (lang === "es" && !localStorage.getItem(this.key(lang))) this.migrateLegacy();
+    try { return JSON.parse(localStorage.getItem(this.key(lang))) || {}; } catch { return {}; }
+  },
+  save(lang, data) { localStorage.setItem(this.key(lang), JSON.stringify(data)); },
+  dayKey: (lang) => `drills:activity:${lang}`,
+  loadDays(lang) { try { return JSON.parse(localStorage.getItem(this.dayKey(lang))) || {}; } catch { return {}; } },
+  saveDays(lang, days) { localStorage.setItem(this.dayKey(lang), JSON.stringify(days)); },
+  count(lang) { return Object.keys(this.load(lang)).length; },
+  langsWithData() {
+    return Object.keys(localStorage).filter((k) => k.startsWith("drills:progress:")).map((k) => k.slice(16))
+      .filter((l) => this.count(l) > 0);
+  },
+  migrateLegacy() {
+    // The first local prototype stored ids as "topic/index"; those cannot be mapped reliably, so drop them.
+    localStorage.removeItem("spanish-drills:v1");
+  },
+};
+
+const Store = {
+  lang: null, mode: "guest", data: {}, days: {}, pending: {}, pendingDays: {}, timer: null,
+  async open(lang, mode) {
+    await this.flush();
+    this.lang = lang; this.mode = mode; this.pending = {}; this.pendingDays = {};
+    if (mode === "account") {
+      const res = await getJSON(`/api/progress?lang=${lang}`);
+      this.data = res.items; this.days = res.days || {};
+    } else {
+      this.data = Guest.load(lang); this.days = Guest.loadDays(lang);
+    }
+  },
+  stats(id) { return this.data[id]; },
+  record(id, correct) {
+    const s = { ...(this.data[id] || { seen: 0, wrong: 0, streak: 0, last: 0 }) };
+    s.seen++; s.last = Date.now();
+    if (correct) s.streak++; else { s.wrong++; s.streak = 0; }
+    this.data[id] = s;
+    const day = today();
+    const d = (this.days[day] = this.days[day] || { n: 0, ok: 0 });
+    d.n++; if (correct) d.ok++;
+    if (this.mode === "account") {
+      const p = (this.pendingDays[day] = this.pendingDays[day] || { n: 0, ok: 0 });
+      p.n++; if (correct) p.ok++;
+      this.pending[id] = s;
+      clearTimeout(this.timer);
+      this.timer = setTimeout(() => this.flush(), 1500);
+    } else {
+      Guest.save(this.lang, this.data);
+      Guest.saveDays(this.lang, this.days);
+    }
+  },
+  async flush(keepalive = false) {
+    clearTimeout(this.timer);
+    if (this.mode !== "account" || !Object.keys(this.pending).length) return;
+    const items = this.pending; this.pending = {};
+    const days = this.pendingDays; this.pendingDays = {};
+    try {
+      await fetch(`/api/progress?lang=${this.lang}`, {
+        method: "POST", credentials: "same-origin", keepalive,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ mode: "put", items, days }),
+      }).then((r) => { if (!r.ok) throw new Error(r.status); });
+    } catch {
+      Object.assign(this.pending, items, this.pending);
+      for (const [k, d] of Object.entries(days)) {
+        const p = (this.pendingDays[k] = this.pendingDays[k] || { n: 0, ok: 0 });
+        p.n += d.n; p.ok += d.ok;
+      }
+      notice("Не удалось сохранить прогресс на сервере. Повторю при следующем ответе.");
+    }
+  },
+};
+addEventListener("pagehide", () => Store.flush(true));
+
+// ---------- learning state ----------
+// Spaced repetition on top of the stored counters: each correct answer in a row
+// moves an exercise further out (1, 3, 7, 21, 60 days); a mistake brings it back.
+
+const DAY = 864e5;
+const INTERVALS = [0, 1, 3, 7, 21, 60];
+const MASTERED_STREAK = 3;
+
+function today(t = Date.now()) {
+  const d = new Date(t);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+const dueAt = (s) => s.last + INTERVALS[Math.min(s.streak, INTERVALS.length - 1)] * DAY;
+const isHard = (s) => Boolean(s) && s.wrong > 0 && s.streak < 2;
+const isDue = (s, now = Date.now()) => Boolean(s) && now >= dueAt(s);
+const isMastered = (s) => Boolean(s) && s.streak >= MASTERED_STREAK;
+
+// Counts for one topic straight from stored progress; total comes from the index.
+function topicStats(topicId, total, now = Date.now()) {
+  const st = { total, seen: 0, mastered: 0, hard: 0, due: 0, answers: 0, wrong: 0 };
+  const prefix = `${topicId}/`;
+  for (const [key, s] of Object.entries(Store.data)) {
+    if (!key.startsWith(prefix)) continue;
+    st.seen++; st.answers += s.seen; st.wrong += s.wrong;
+    if (isMastered(s)) st.mastered++;
+    if (isHard(s)) st.hard++;
+    if (isDue(s, now)) st.due++;
+  }
+  st.fresh = Math.max(total - st.seen, 0);
+  st.learning = Math.max(st.seen - st.mastered - st.hard, 0);
+  return st;
+}
+
+function progressBar(st) {
+  const pct = (n) => (st.total ? (n / st.total) * 100 : 0);
+  return `<span class="pbar" aria-hidden="true"><span class="p-m" style="width:${pct(st.mastered)}%"></span><span class="p-l" style="width:${pct(st.learning)}%"></span><span class="p-h" style="width:${pct(st.hard)}%"></span></span>`;
+}
+
+function progressLine(st) {
+  if (!st.seen) return "ещё не начинали";
+  const parts = [`освоено ${st.mastered} из ${st.total}`];
+  if (st.hard) parts.push(`трудных ${st.hard}`);
+  if (st.due) parts.push(`к повторению ${st.due}`);
+  if (st.fresh) parts.push(`новых ${st.fresh}`);
+  return parts.join(" · ");
+}
+
+// ---------- account state ----------
+
+const Account = {
+  user: null, auth: { google: false, apple: false, email: false, dev: false }, lastEmail: "",
+  get canSignIn() { return this.auth.google || this.auth.apple || this.auth.email || this.auth.dev; },
+  get mode() { return localStorage.getItem(MODE_KEY); },
+  set mode(m) { localStorage.setItem(MODE_KEY, m); },
+  effectiveMode() { return this.mode === "account" && this.user ? "account" : "guest"; },
+  async refresh() {
+    try {
+      const me = await getJSON("/api/me");
+      this.user = me.user; this.auth = me.auth;
+    } catch {
+      this.user = null; // static hosting or offline: guest only
+    }
+  },
+  async signIn() {
+    localStorage.setItem("drills:return", location.pathname);
+    const a = this.auth;
+    const buttons = [];
+    if (a.email) buttons.push({ value: "email", label: "Прислать ссылку", primary: true });
+    if (a.google) buttons.push({ value: "google", label: "Войти через Google", primary: !a.email });
+    if (a.apple) buttons.push({ value: "apple", label: "Войти через Apple" });
+    if (a.dev) buttons.push({ value: "dev", label: "Тестовый вход" });
+    buttons.push({ value: "cancel", label: "Отмена" });
+    const choice = await dialog(
+      "Вход",
+      a.email
+        ? `<p>Введите e-mail — пришлём ссылку для входа. Пароль не нужен.</p>
+           <p><input id="dlg-email" type="email" autocomplete="email" placeholder="you@example.com" class="field"></p>`
+        : "<p>Выберите способ входа.</p>",
+      buttons
+    );
+    const next = encodeURIComponent(location.pathname);
+    if (choice === "google") location.href = `/api/auth/google/start?next=${next}`;
+    if (choice === "apple") location.href = `/api/auth/apple/start?next=${next}`;
+    if (choice === "dev") { await fetch("/api/auth/dev", { method: "POST" }); location.href = `${location.pathname}?auth=signed_in`; }
+    if (choice === "email") await this.sendLink(this.lastEmail);
+  },
+  async sendLink(email) {
+    const res = await fetch("/api/auth/email/start", {
+      method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ email, next: location.pathname }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (res.ok) {
+      await dialog("Письмо отправлено",
+        `<p>Мы отправили ссылку для входа на <b>${esc(email)}</b>. Она действует 15 минут.</p>
+         <p class="muted">Откройте её в этом же браузере. Если письма нет, проверьте папку «Спам».</p>
+         ${data.devLink ? `<p><a href="${esc(data.devLink)}">Тестовая ссылка</a></p>` : ""}`,
+        [{ value: "ok", label: "Понятно", primary: true }]);
+    } else {
+      const why = { bad_email: "Проверьте адрес e-mail.", too_many: "Слишком много запросов. Попробуйте через 15 минут." }[data.error]
+        || "Не удалось отправить письмо. Попробуйте позже.";
+      notice(why);
+    }
+  },
+  async signOut() {
+    await Store.flush();
+    await fetch("/api/auth/logout", { method: "POST", credentials: "same-origin" });
+    this.user = null; this.mode = "guest";
+    await reopenStore();
+    renderModeBox();
+    notice("Вы вышли. Прогресс снова хранится в этом браузере.");
+  },
+};
+
+function renderModeBox() {
+  const box = $("mode-box");
+  if (Account.effectiveMode() === "account") {
+    const who = Account.user.name || Account.user.email || "аккаунт";
+    box.innerHTML = `☁️ ${esc(who)} · <button class="link" id="mb-menu">Аккаунт</button>`;
+    $("mb-menu").onclick = accountMenu;
+  } else {
+    box.innerHTML = `💾 В этом браузере · <button class="link" id="mb-choose">Изменить</button>`;
+    $("mb-choose").onclick = chooseMode;
+  }
+}
+
+function dialog(title, bodyHtml, buttons) {
+  return new Promise((resolve) => {
+    $("dlg-title").textContent = title;
+    $("dlg-body").innerHTML = bodyHtml;
+    const box = $("dlg-buttons");
+    box.innerHTML = "";
+    for (const b of buttons) {
+      const el = document.createElement("button");
+      el.value = b.value; el.textContent = b.label; el.className = b.primary ? "btn" : "ghost";
+      if (b.disabled) el.disabled = true;
+      box.appendChild(el);
+    }
+    const dlg = $("dlg");
+    dlg.onclose = () => {
+      const field = $("dlg-email");
+      if (field) Account.lastEmail = field.value.trim();
+      resolve(dlg.returnValue || "cancel");
+    };
+    dlg.returnValue = "";
+    dlg.showModal();
+  });
+}
+
+async function chooseMode() {
+  const canSign = Account.canSignIn;
+  const choice = await dialog(
+    "Где хранить прогресс?",
+    `<p><b>В этом браузере</b> — без входа и без сервера. Прогресс виден только на этом устройстве и пропадёт, если очистить данные браузера.</p>
+     <p><b>В аккаунте</b> — нужен вход. Прогресс хранится на сервере и доступен на любом устройстве. Прогресс из браузера можно будет перенести.</p>
+     ${canSign ? "" : `<p class="muted">Вход пока не настроен, доступен только режим браузера.</p>`}`,
+    [
+      { value: "guest", label: "В этом браузере", primary: !canSign },
+      { value: "account", label: Account.user ? "В аккаунте" : "Войти и хранить в аккаунте", primary: canSign, disabled: !canSign },
+    ]
+  );
+  if (choice === "guest") {
+    Account.mode = "guest";
+    await reopenStore(); renderModeBox();
+  } else if (choice === "account") {
+    Account.mode = "account";
+    if (Account.user) { await offerImport(); await reopenStore(); renderModeBox(); }
+    else Account.signIn();
+  }
+}
+
+async function accountMenu() {
+  const choice = await dialog(
+    "Аккаунт",
+    `<p>Вы вошли как <b>${esc(Account.user.name || "")}</b> ${esc(Account.user.email || "")}. Прогресс хранится в аккаунте.</p>
+     <p class="muted">Прогресс этого браузера хранится отдельно и не меняется, пока вы его не перенесёте.</p>`,
+    [
+      { value: "import", label: "Перенести прогресс из браузера" },
+      { value: "guest", label: "Работать без аккаунта" },
+      { value: "logout", label: "Выйти" },
+      { value: "delete", label: "Удалить аккаунт" },
+      { value: "cancel", label: "Закрыть", primary: true },
+    ]
+  );
+  if (choice === "import") { await offerImport(true); await reopenStore(); }
+  if (choice === "guest") { Account.mode = "guest"; await reopenStore(); renderModeBox(); }
+  if (choice === "logout") await Account.signOut();
+  if (choice === "delete") {
+    const sure = await dialog("Удалить аккаунт?", "<p>Аккаунт и весь прогресс в нём будут удалены с сервера. Прогресс в этом браузере останется.</p>",
+      [{ value: "no", label: "Отмена", primary: true }, { value: "yes", label: "Удалить" }]);
+    if (sure === "yes") {
+      await fetch("/api/account", { method: "DELETE", credentials: "same-origin" });
+      Account.user = null; Account.mode = "guest"; await reopenStore(); renderModeBox();
+      notice("Аккаунт удалён.");
+    }
+  }
+}
+
+// After sign-in, or on request: ask what to do with guest progress.
+async function offerImport(force = false) {
+  const langs = Guest.langsWithData();
+  if (!langs.length) { if (force) notice("В этом браузере нет сохранённого прогресса."); return; }
+  const seenKey = `drills:import-asked:${Account.user.email || Account.user.name}`;
+  if (!force && localStorage.getItem(seenKey)) return;
+  const total = langs.reduce((n, l) => n + Guest.count(l), 0);
+  const choice = await dialog(
+    "Перенести прогресс из браузера?",
+    `<p>В этом браузере есть прогресс по ${total} упражнениям. Его можно добавить к аккаунту: счётчики ответов сложатся.</p>
+     <p class="muted">Прогресс браузера при этом не удаляется.</p>`,
+    [{ value: "skip", label: "Не переносить" }, { value: "merge", label: "Перенести", primary: true }]
+  );
+  localStorage.setItem(seenKey, "1");
+  if (choice !== "merge") return;
+  for (const lang of langs) {
+    await fetch(`/api/progress?lang=${lang}`, {
+      method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ mode: "merge", items: Guest.load(lang), days: Guest.loadDays(lang) }),
+    });
+  }
+  notice("Прогресс перенесён в аккаунт.");
+}
+
+async function reopenStore() {
+  if (State.lang) {
+    try { await Store.open(State.lang, Account.effectiveMode()); }
+    catch { await Store.open(State.lang, "guest"); notice("Сервер недоступен, работаю с прогрессом браузера."); }
+  }
+}
+
+function notice(text) {
+  const n = $("notice");
+  n.textContent = text; n.hidden = false;
+  clearTimeout(notice.t); notice.t = setTimeout(() => { n.hidden = true; }, 6000);
+}
+
+// ---------- quiz logic ----------
+
+function norm(s) {
+  return s.normalize("NFC").toLowerCase().replace(/[¿?¡!.,;:«»"()]/g, " ").replace(/\s+/g, " ").trim();
+}
+function stripAccents(s) {
+  return s.replace(/ñ/g, "\u0001").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\u0001/g, "ñ");
+}
+function check(item, answer) {
+  const a = norm(answer);
+  if (!a) return null;
+  for (const right of item.a) if (norm(right) === a) return { ok: true, exact: true };
+  for (const right of item.a) if (stripAccents(norm(right)) === stripAccents(a)) return { ok: true, exact: false, right };
+  return { ok: false };
+}
+
+function pickItems(items, n) {
+  const now = Date.now();
+  const scored = items.map((it) => {
+    const s = Store.stats(it.key);
+    let w = Math.random();
+    if (!s) w += 1;
+    else {
+      w += Math.min(s.wrong, 5) * 0.3;
+      if (isHard(s)) w += 0.8;
+      // Due exercises come before new ones; the longer overdue, the sooner.
+      if (isDue(s, now)) w += 1.3 + Math.min((now - dueAt(s)) / DAY / 7, 1) * 0.3;
+      else w -= 1.5;
+    }
+    return { it, w };
+  });
+  scored.sort((x, y) => y.w - x.w);
+  const chosen = scored.slice(0, n).map((x) => x.it);
+  for (let i = chosen.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [chosen[i], chosen[j]] = [chosen[j], chosen[i]];
+  }
+  return chosen;
+}
+
+const sentenceWith = (item, answer) => item.q.replace(/___(\s*\([^)]*\))?/, answer);
+const fullAnswer = (item) => (item.sub === "translate" ? item.a[0] : sentenceWith(item, item.a[0]));
+
+// ---------- screens and routing ----------
+
+const State = { lang: null, langInfo: null, topics: null, session: null };
+
+function show(screen) {
+  for (const s of ["home", "topics", "setup", "quiz", "result"]) $(`screen-${s}`).hidden = s !== screen;
+  scrollTo(0, 0);
+}
+
+function go(path) { history.pushState(null, "", path); route(); }
+
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("a[data-link]");
+  if (a && !e.metaKey && !e.ctrlKey) { e.preventDefault(); go(a.getAttribute("href")); }
+});
+addEventListener("popstate", route);
+
+async function route() {
+  const [lang, topicId] = location.pathname.split("/").filter(Boolean);
+  if (!lang) return renderHome();
+  const langs = (await getJSON("/data/languages.json")).languages;
+  const info = langs.find((l) => l.code === lang);
+  if (!info) return renderHome();
+  if (State.lang !== lang) {
+    State.lang = lang; State.langInfo = info;
+    State.topics = await getJSON(`/data/${lang}/index.json`);
+    await reopenStore();
+  }
+  if (!topicId) return renderTopics();
+  if (topicId === "stats") return renderStats();
+  const meta = State.topics.topics.find((t) => t.slug === topicId) || State.topics.topics.find((t) => t.id === topicId);
+  if (!meta) return renderTopics();
+  if (meta.slug !== topicId) history.replaceState(null, "", `/${lang}/${meta.slug}`); // old long address
+  const topic = await getJSON(`/data/${lang}/${meta.id}.json`);
+  topic.items.forEach((it) => { it.key = `${topic.id}/${it.id}`; });
+  renderSetup(topic);
+}
+
+async function renderHome() {
+  const langs = (await getJSON("/data/languages.json")).languages;
+  $("screen-home").innerHTML = `
+    <h1>Тренажёр</h1>
+    <p class="lead">Короткие упражнения к языковым справочникам. Ответ проверяется сразу, ошибки возвращаются чаще.</p>
+    <h2>Язык</h2>
+    <div class="cards">${langs.map((l) => `<a class="card" data-link href="/${l.code}/"><b>${esc(l.name)}</b><small>${esc(l.native)}</small></a>`).join("")}</div>`;
+  document.title = "Тренажёр";
+  show("home");
+}
+
+function renderTopics() {
+  const t = State.topics;
+  $("screen-topics").innerHTML = `
+    <p><a data-link href="/">← Языки</a></p>
+    <h1>${esc(State.langInfo.name)}</h1>
+    <p class="lead">Правила — в <a href="${esc(t.reference)}" target="_blank" rel="noopener">справочнике</a>.</p>
+    <div class="cards">${t.topics.map((tp) => {
+      const st = topicStats(tp.id, tp.count);
+      return `
+      <a class="card" data-link href="/${State.lang}/${tp.slug}"><b>${esc(tp.title)}</b>${esc(tp.blurb)}<br>
+      <small>${tp.count} упражнений · ${esc(tp.ref.label)}</small>
+      ${progressBar(st)}<small class="pline">${esc(progressLine(st))}</small></a>`;
+    }).join("")}</div>
+    <p class="center"><a data-link href="/${State.lang}/stats">Статистика →</a></p>`;
+  document.title = `${State.langInfo.name} · Тренажёр`;
+  show("topics");
+}
+
+async function renderStats() {
+  const t = State.topics;
+  const now = Date.now();
+  const topics = await Promise.all(t.topics.map((m) => getJSON(`/data/${State.lang}/${m.id}.json`).then((d) => ({ meta: m, data: d }))));
+  const pct = (a, b) => (b ? `${Math.round((a / b) * 100)}%` : "—");
+
+  const rows = topics.map(({ meta }) => {
+    const st = topicStats(meta.id, meta.count, now);
+    return `<tr><td><a data-link href="/${State.lang}/${meta.slug}">${esc(meta.title)}</a>${progressBar(st)}</td>
+      <td>${st.mastered}/${st.total}</td><td>${st.hard}</td><td>${st.due}</td><td>${st.fresh}</td><td>${pct(st.answers - st.wrong, st.answers)}</td></tr>`;
+  }).join("");
+
+  // Mistakes by task type, across topics.
+  const bySub = new Map();
+  for (const { data } of topics) {
+    for (const it of data.items) {
+      const s = Store.stats(`${data.id}/${it.id}`);
+      if (!s) continue;
+      const label = data.subs.find((x) => x.id === it.sub).label;
+      const k = `${data.title} — ${label}`;
+      const v = bySub.get(k) || { answers: 0, wrong: 0 };
+      v.answers += s.seen; v.wrong += s.wrong; bySub.set(k, v);
+    }
+  }
+  const subRows = [...bySub.entries()].sort((a, b) => b[1].wrong / b[1].answers - a[1].wrong / a[1].answers)
+    .map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v.answers}</td><td>${v.wrong}</td><td>${pct(v.answers - v.wrong, v.answers)}</td></tr>`).join("");
+
+  // Last 5 weeks of practice, one cell per day.
+  const days = Store.days;
+  const cells = [];
+  let active30 = 0, answers30 = 0;
+  for (let i = 34; i >= 0; i--) {
+    const key = today(now - i * DAY);
+    const d = days[key];
+    if (i < 30 && d) { active30++; answers30 += d.n; }
+    const level = !d ? 0 : d.n < 10 ? 1 : d.n < 30 ? 2 : 3;
+    cells.push(`<span class="day l${level}" title="${key}: ${d ? `${d.n} ответов, верно ${d.ok}` : "нет занятий"}"></span>`);
+  }
+  let streak = 0;
+  for (let i = days[today(now)] ? 0 : 1; days[today(now - i * DAY)]; i++) streak++;
+
+  $("screen-setup").innerHTML = `
+    <p><a data-link href="/${State.lang}/">← Все темы</a></p>
+    <h1>Статистика</h1>
+    <p class="lead">${esc(State.langInfo.name)} · ${Account.effectiveMode() === "account" ? "прогресс аккаунта" : "прогресс этого браузера"}</p>
+    <h2>Занятия</h2>
+    <div class="days">${cells.join("")}</div>
+    <p class="muted">За 30 дней: дней с занятиями ${active30}, ответов ${answers30}. Дней подряд: ${streak}.</p>
+    <h2>Темы</h2>
+    <div class="table-wrap"><table class="stats">
+      <thead><tr><th>Тема</th><th>Освоено</th><th>Трудных</th><th>К повторению</th><th>Новых</th><th>Верно</th></tr></thead>
+      <tbody>${rows}</tbody></table></div>
+    <h2>Типы заданий</h2>
+    ${subRows ? `<div class="table-wrap"><table class="stats">
+      <thead><tr><th>Задание</th><th>Ответов</th><th>Ошибок</th><th>Верно</th></tr></thead>
+      <tbody>${subRows}</tbody></table></div>` : `<p class="muted">Пока нет ответов.</p>`}
+    <p class="muted small">Освоено — 3 верных ответа подряд. Трудные — были ошибки, и ещё нет двух верных ответов подряд.
+    К повторению — подошёл срок: после каждого верного ответа подряд упражнение возвращается позже (через 1, 3, 7, 21, 60 дней), после ошибки — сразу.</p>`;
+  document.title = `Статистика · ${State.langInfo.name} · Тренажёр`;
+  show("setup");
+}
+
+function renderSetup(topic) {
+  const subs = topic.subs.map((s) => {
+    const n = topic.items.filter((i) => i.sub === s.id).length;
+    return `<label class="check"><input type="checkbox" name="sub" value="${s.id}" checked> ${esc(s.label)} <span class="muted">(${n})</span></label>`;
+  }).join("");
+  const st = topicStats(topic.id, topic.items.length);
+  const modes = [
+    { id: "mix", label: "Вперемешку", hint: "сначала то, что пора повторить, и ошибки", n: topic.items.length },
+    { id: "due", label: "К повторению", n: st.due },
+    { id: "hard", label: "Трудные", n: st.hard },
+    { id: "new", label: "Новые", n: st.fresh },
+  ];
+  $("screen-setup").innerHTML = `
+    <p><a data-link href="/${State.lang}/">← Все темы</a></p>
+    <h1>${esc(topic.title)}</h1>
+    <p class="muted">${esc(topic.blurb)} Правило: <a href="${esc(topic.ref.url)}" target="_blank" rel="noopener">${esc(topic.ref.label)} справочника</a>.</p>
+    <div class="topic-progress">${progressBar(st)}<small class="pline">${esc(progressLine(st))}</small></div>
+    <form id="setup-form">
+      <fieldset><legend>Какие упражнения</legend><div class="seg">
+        ${modes.map((m, i) => `<label title="${esc(m.hint || "")}"><input type="radio" name="mode" value="${m.id}" ${i === 0 ? "checked" : ""} ${m.n ? "" : "disabled"}><span>${m.label}${m.id === "mix" ? "" : ` (${m.n})`}</span></label>`).join("")}
+      </div></fieldset>
+      <fieldset><legend>Что тренировать</legend>${subs}</fieldset>
+      <fieldset><legend>Сколько вопросов</legend><div class="seg">
+        ${[10, 20, 40].map((n, i) => `<label><input type="radio" name="n" value="${n}" ${i === 0 ? "checked" : ""}><span>${n}</span></label>`).join("")}
+      </div></fieldset>
+      <button class="btn" type="submit">Начать →</button>
+    </form>`;
+  $("setup-form").onsubmit = (e) => {
+    e.preventDefault();
+    const chosen = [...e.target.querySelectorAll("input[name=sub]:checked")].map((x) => x.value);
+    if (!chosen.length) return;
+    const n = Number(e.target.querySelector("input[name=n]:checked").value);
+    const mode = e.target.querySelector("input[name=mode]:checked").value;
+    const now = Date.now();
+    const keep = {
+      mix: () => true,
+      due: (s) => isDue(s, now),
+      hard: (s) => isHard(s),
+      new: (s) => !s,
+    }[mode];
+    const pool = topic.items.filter((i) => chosen.includes(i.sub) && keep(Store.stats(i.key)));
+    if (!pool.length) { notice("В этом режиме для выбранных заданий упражнений нет."); return; }
+    start(topic, pool, Math.min(n, pool.length));
+  };
+  document.title = `${topic.title} · Тренажёр`;
+  show("setup");
+}
+
+function start(topic, pool, n) {
+  State.session = { topic, items: pickItems(pool, n), i: 0, right: 0, count: 0, mistakes: [], answered: false };
+  const acc = $("q-accents");
+  acc.innerHTML = "";
+  for (const ch of ACCENTS[State.lang] || []) {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = ch;
+    b.onclick = () => insertAtCursor($("q-input"), ch);
+    acc.appendChild(b);
+  }
+  $("q-input").lang = State.lang;
+  show("quiz");
+  renderQuestion();
+}
+
+function renderQuestion() {
+  const S = State.session;
+  const item = S.items[S.i];
+  S.answered = false;
+  $("q-count").textContent = `${S.i + 1} / ${S.items.length}`;
+  $("q-score").textContent = `Верно: ${S.right}`;
+  $("q-progress").style.width = `${(S.i / S.items.length) * 100}%`;
+  $("q-sub").textContent = S.topic.subs.find((s) => s.id === item.sub).label;
+  const isTr = item.sub === "translate";
+  $("q-text").innerHTML = isTr ? esc(item.q) : esc(item.q).replace("___", '<span class="gap">&nbsp;</span>');
+  $("q-ru").textContent = isTr ? "Переведите." : (item.ru || "");
+  $("q-feedback").hidden = true;
+  $("q-next").hidden = true;
+  $("q-speak").hidden = true;
+  const opts = $("q-opts");
+  opts.innerHTML = "";
+  if (item.opts) {
+    $("q-form").hidden = true;
+    for (const o of item.opts) {
+      const b = document.createElement("button");
+      b.type = "button"; b.textContent = o;
+      b.onclick = () => answer(o, b);
+      opts.appendChild(b);
+    }
+  } else {
+    $("q-form").hidden = false;
+    $("q-input").value = "";
+    $("q-input").disabled = false;
+    $("q-form").querySelector("button[type=submit]").disabled = false;
+    $("q-input").focus();
+  }
+}
+
+function answer(value, button) {
+  const S = State.session;
+  if (S.answered) return;
+  const item = S.items[S.i];
+  const res = check(item, value);
+  if (!res) return;
+  S.answered = true; S.count++;
+  Store.record(item.key, res.ok);
+  if (res.ok) S.right++; else S.mistakes.push({ item, given: value });
+
+  if (item.opts) {
+    for (const b of $("q-opts").children) {
+      b.disabled = true;
+      if (item.a.includes(b.textContent)) b.classList.add("right");
+      else if (b === button) b.classList.add("wrong");
+    }
+  } else {
+    $("q-input").disabled = true;
+    $("q-form").querySelector("button[type=submit]").disabled = true;
+  }
+  const main = fullAnswer(item);
+  let html;
+  if (res.ok && res.exact) html = `<p><b>Верно.</b> ${esc(main)}</p>`;
+  else if (res.ok) html = `<p><b>Верно, но проверьте ударение:</b> ${esc(res.right)}</p>`;
+  else html = `<p><b>Правильно:</b> ${esc(main)}</p>`;
+  if (item.a.length > 1) {
+    const rest = item.sub === "translate" ? item.a.slice(1, 4).join(" · ") : item.a.slice(1).join(", ");
+    html += `<p class="muted">${item.sub === "translate" ? "Другие варианты" : "Также подходит"}: ${esc(rest)}</p>`;
+  }
+  html += `<p>${esc(item.why)} <a href="${esc(S.topic.ref.url)}" target="_blank" rel="noopener">Правило →</a></p>`;
+  const fb = $("q-feedback");
+  fb.innerHTML = html;
+  fb.className = `feedback ${res.ok ? "ok" : "bad"}`;
+  fb.hidden = false;
+  $("q-next").hidden = false;
+  $("q-speak").hidden = !("speechSynthesis" in window);
+  $("q-score").textContent = `Верно: ${S.right}`;
+  $("q-next").focus();
+}
+
+function speak() {
+  const S = State.session;
+  const u = new SpeechSynthesisUtterance(fullAnswer(S.items[S.i]));
+  const tag = SPEECH[State.lang] || State.lang;
+  u.lang = tag;
+  const voices = speechSynthesis.getVoices();
+  const voice = voices.find((v) => v.lang === tag) || voices.find((v) => v.lang.startsWith(State.lang));
+  if (voice) u.voice = voice;
+  u.rate = 0.95;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(u);
+}
+
+function next() {
+  const S = State.session;
+  S.i++;
+  if (S.i >= S.items.length) renderResult(); else renderQuestion();
+}
+
+function renderResult() {
+  const S = State.session;
+  if (!S.count) { renderSetup(S.topic); return; }
+  Store.flush();
+  const list = S.mistakes.map(({ item, given }) => {
+    const main = item.sub === "translate" ? `${item.q} → ${item.a[0]}` : fullAnswer(item);
+    return `<li><b>${esc(main)}</b><br><span class="muted">Ваш ответ: ${esc(given)}</span><br>${esc(item.why)}</li>`;
+  }).join("");
+  $("screen-result").innerHTML = `
+    <p class="score">${S.right} / ${S.count}</p>
+    <p class="lead">${S.right === S.count ? "Без ошибок." : `Ошибок: ${S.mistakes.length}. Они вернутся чаще в следующих подходах.`}</p>
+    ${list ? `<h2>Разбор ошибок</h2><ol class="mistakes">${list}</ol>` : ""}
+    <div class="row">
+      ${S.mistakes.length ? `<button class="btn" id="r-retry">Повторить ошибки</button>` : ""}
+      <button class="ghost" id="r-again">Ещё подход</button>
+      <a class="ghost" data-link href="/${State.lang}/">Все темы</a>
+    </div>`;
+  if (S.mistakes.length) $("r-retry").onclick = () => start(S.topic, S.mistakes.map((m) => m.item), S.mistakes.length);
+  $("r-again").onclick = () => renderSetup(S.topic);
+  show("result");
+}
+
+function insertAtCursor(input, ch) {
+  const { selectionStart: s, selectionEnd: e, value } = input;
+  input.value = value.slice(0, s) + ch + value.slice(e);
+  input.setSelectionRange(s + 1, s + 1);
+  input.focus();
+}
+
+// ---------- theme ----------
+
+function initTheme() {
+  const root = document.documentElement;
+  const buttons = document.querySelectorAll("[data-theme-choice]");
+  const current = () => root.getAttribute("data-theme") || "auto";
+  const mark = () => buttons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.themeChoice === current())));
+  buttons.forEach((b) => b.addEventListener("click", () => {
+    const c = b.dataset.themeChoice;
+    if (c === "auto") root.removeAttribute("data-theme"); else root.setAttribute("data-theme", c);
+    try { if (c === "auto") localStorage.removeItem("theme"); else localStorage.setItem("theme", c); } catch {}
+    mark();
+  }));
+  mark();
+}
+
+// ---------- start ----------
+
+async function init() {
+  initTheme();
+  $("q-form").onsubmit = (e) => { e.preventDefault(); answer($("q-input").value); };
+  $("q-next").onclick = next;
+  $("q-speak").onclick = speak;
+  $("q-quit").onclick = renderResult;
+  document.addEventListener("keydown", (e) => {
+    const S = State.session;
+    if ($("screen-quiz").hidden || !S || $("dlg").open) return;
+    if (e.key === "Enter" && S.answered && e.target.tagName !== "BUTTON") { e.preventDefault(); next(); }
+    const item = S.items[S.i];
+    if (!S.answered && item && item.opts && /^[1-9]$/.test(e.key)) {
+      const b = $("q-opts").children[Number(e.key) - 1];
+      if (b) b.click();
+    }
+  });
+
+  await Account.refresh();
+  const params = new URLSearchParams(location.search);
+  const authStatus = params.get("auth");
+  if (authStatus) {
+    // The server sends the person back to the page they signed in from; the
+    // stored path is only a fallback for links that end on the home page.
+    const stored = localStorage.getItem("drills:return");
+    const back = location.pathname === "/" && stored ? stored : location.pathname;
+    localStorage.removeItem("drills:return");
+    history.replaceState(null, "", back);
+  }
+  if (authStatus === "signed_in" && Account.user) {
+    Account.mode = "account";
+    await offerImport();
+  } else if (authStatus === "link_expired") {
+    notice("Ссылка для входа устарела или уже использована. Запросите новую.");
+  } else if (authStatus === "login_failed") {
+    notice("Войти не удалось. Можно продолжать без аккаунта.");
+  }
+  renderModeBox();
+  await route();
+  if (!Account.mode) await chooseMode();
+}
+
+init();

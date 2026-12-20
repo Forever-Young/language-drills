@@ -1,0 +1,14 @@
+{
+  "name": "language-drills",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "db:local": "wrangler d1 migrations apply drills --local",
+    "check": "node --check src/worker.js && node --check src/mail.js && node --check src/apple.js && node --check public/app.js && node scripts/check-data.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.0"
+  }
+}

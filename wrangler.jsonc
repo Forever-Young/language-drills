@@ -1,0 +1,40 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "language-drills",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-20",
+  // Reached through a reverse proxy (see README) that calls the workers.dev
+  // address, so it must stay enabled.
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "drills",
+      "database_id": "672432b8-1c90-472d-9a6f-6bd17fe7548e",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    // Google sign-in is on only when GOOGLE_CLIENT_ID and the
+    // GOOGLE_CLIENT_SECRET secret are set. DEV_LOGIN is for local tests only.
+    "GOOGLE_CLIENT_ID": "100538356471-nklipn8t18ta3v7vnogtgn597e6996eu.apps.googleusercontent.com",
+    // E-mail links: MAIL_SENDER "gmail" plus MAIL_FROM, GMAIL_SA_EMAIL and the
+    // GMAIL_SA_KEY secret (the service account's private key).
+    "MAIL_SENDER": "gmail",
+    "MAIL_FROM": "bot@f-y.name",
+    "GMAIL_SA_EMAIL": "drills-mailer@language-drills.iam.gserviceaccount.com",
+    "APPLE_SERVICES_ID": "name.f-y.drills.web",
+    "APPLE_TEAM_ID": "VZL367HYP8",
+    "APPLE_KEY_ID": "V9BW22YP49",
+    "PUBLIC_ORIGIN": "https://drills.f-y.name",
+    "DEV_LOGIN": ""
+  }
+  // No custom domain: drills.f-y.name points at the reverse proxy, which
+  // forwards to the workers.dev address.
+}

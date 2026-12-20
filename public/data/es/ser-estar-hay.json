@@ -1,0 +1,570 @@
+{
+ "id": "ser-estar-hay",
+ "title": "Ser, estar или hay",
+ "blurb": "Кто или что это, где и в каком состоянии, есть ли вообще.",
+ "ref": {
+  "label": "Раздел 14",
+  "url": "https://spanish.f-y.name/14.html#ser-estar-практика"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать глагол"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Mi hermana ___ médica.",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "es"
+   ],
+   "ru": "Моя сестра — врач.",
+   "why": "Профессия — то, кем человек является: ser."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "La farmacia ___ al lado del banco.",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "está"
+   ],
+   "ru": "Аптека рядом с банком.",
+   "why": "Где находится конкретный, уже известный предмет: estar."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "¿___ una farmacia por aquí?",
+   "opts": [
+    "Es",
+    "Está",
+    "Hay"
+   ],
+   "a": [
+    "Hay"
+   ],
+   "ru": "Здесь поблизости есть аптека?",
+   "why": "Есть ли вообще какая-нибудь аптека (с un / una): hay."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "La sopa ___ fría, caliéntala.",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "está"
+   ],
+   "ru": "Суп холодный, разогрей его.",
+   "why": "Состояние сейчас, а не свойство супа: estar."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "El concierto ___ en el parque.",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "es"
+   ],
+   "ru": "Концерт проходит в парке.",
+   "why": "Где проходит событие (концерт, свадьба, встреча): ser, а не estar."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "En verano ___ muchos turistas.",
+   "opts": [
+    "son",
+    "están",
+    "hay"
+   ],
+   "a": [
+    "hay"
+   ],
+   "ru": "Летом много туристов.",
+   "why": "Сколько чего-то есть, без артикля el / la: hay. Hay не меняется по числу."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Pablo ___ muy alto.",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "es"
+   ],
+   "ru": "Пабло очень высокий.",
+   "why": "Постоянная характеристика человека: ser."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Hoy ___ cansada, me voy a dormir.",
+   "opts": [
+    "soy",
+    "estoy",
+    "hay"
+   ],
+   "a": [
+    "estoy"
+   ],
+   "ru": "Сегодня я устала, пойду спать.",
+   "why": "Временное состояние: estar."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "¿Dónde ___ las llaves?",
+   "opts": [
+    "son",
+    "están",
+    "hay"
+   ],
+   "a": [
+    "están"
+   ],
+   "ru": "Где ключи?",
+   "why": "Местоположение конкретных ключей (с артиклем las): estar."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "En la nevera ___ dos yogures.",
+   "opts": [
+    "son",
+    "están",
+    "hay"
+   ],
+   "a": [
+    "hay"
+   ],
+   "ru": "В холодильнике два йогурта.",
+   "why": "Сообщаем, что и сколько есть: hay + число."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Los yogures ___ en la nevera.",
+   "opts": [
+    "son",
+    "están",
+    "hay"
+   ],
+   "a": [
+    "están"
+   ],
+   "ru": "Йогурты в холодильнике.",
+   "why": "Те самые йогурты (los) и где они: estar."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Este vestido ___ de algodón.",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "es"
+   ],
+   "ru": "Это платье из хлопка.",
+   "why": "Материал: ser de."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "___ las cinco y media.",
+   "opts": [
+    "Son",
+    "Están",
+    "Hay"
+   ],
+   "a": [
+    "Son"
+   ],
+   "ru": "Половина шестого.",
+   "why": "Время на часах: ser (es la una, son las cinco)."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Mis padres ___ de Sevilla.",
+   "opts": [
+    "son",
+    "están",
+    "hay"
+   ],
+   "a": [
+    "son"
+   ],
+   "ru": "Мои родители из Севильи.",
+   "why": "Происхождение: ser de."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "La puerta ___ abierta.",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "está"
+   ],
+   "ru": "Дверь открыта.",
+   "why": "Состояние как результат действия: estar + причастие."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Ana ya ___ lista para salir.",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "está"
+   ],
+   "ru": "Ана уже готова выходить.",
+   "why": "Estar listo — быть готовым. Ser listo — быть умным."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Mi primo ___ muy listo, siempre saca buenas notas.",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "es"
+   ],
+   "ru": "Мой двоюродный брат очень умный, всегда получает хорошие оценки.",
+   "why": "Ser listo — быть умным (свойство). Estar listo — быть готовым."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "¡Qué rico ___ el pescado hoy!",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "está"
+   ],
+   "ru": "Какая сегодня вкусная рыба!",
+   "why": "Вкус конкретного блюда, которое пробуем сейчас: estar rico."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "___ un problema con la reserva.",
+   "opts": [
+    "Es",
+    "Está",
+    "Hay"
+   ],
+   "a": [
+    "Hay"
+   ],
+   "ru": "С бронью есть проблема.",
+   "why": "Сообщаем о наличии чего-то нового (un problema): hay."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "La reunión ___ a las diez.",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "es"
+   ],
+   "ru": "Встреча в десять.",
+   "why": "Когда проходит событие: ser."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Aquí ___ prohibido fumar.",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "está"
+   ],
+   "ru": "Здесь запрещено курить.",
+   "why": "Estar prohibido — устойчивое сочетание: запрет как действующее состояние."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Mi abuelo ya ___ jubilado.",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "está"
+   ],
+   "ru": "Мой дедушка уже на пенсии.",
+   "why": "Estar jubilado — положение, в котором человек сейчас находится."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "El problema ___ que no tenemos tiempo.",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "es"
+   ],
+   "ru": "Проблема в том, что у нас нет времени.",
+   "why": "Определяем, в чём состоит проблема: ser que…"
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "No ___ nadie en la oficina.",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "hay"
+   ],
+   "ru": "В офисе никого нет.",
+   "why": "С nadie, nada, alguien, algo — hay."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "Marta ___ de vacaciones en Lisboa.",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "está"
+   ],
+   "ru": "Марта в отпуске в Лиссабоне.",
+   "why": "Estar de vacaciones / de viaje / de baja — временное положение."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "Los niños ___ en el colegio.",
+   "opts": [
+    "son",
+    "están",
+    "hay"
+   ],
+   "a": [
+    "están"
+   ],
+   "ru": "Дети в школе.",
+   "why": "Где находятся конкретные люди: estar."
+  },
+  {
+   "id": "choose-027",
+   "sub": "choose",
+   "q": "¿Qué día ___ hoy?",
+   "opts": [
+    "es",
+    "está",
+    "hay"
+   ],
+   "a": [
+    "es"
+   ],
+   "ru": "Какой сегодня день?",
+   "why": "Дата и день недели: ser (hoy es lunes). Разговорный вариант: ¿A qué día estamos?"
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Ahora nosotros ___ (estar) en casa.",
+   "a": [
+    "estamos"
+   ],
+   "ru": "Сейчас мы дома.",
+   "why": "Estar в настоящем: estoy, estás, está, estamos, estáis, están."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Vosotros ___ (ser) muy simpáticos.",
+   "a": [
+    "sois"
+   ],
+   "ru": "Вы очень милые.",
+   "why": "Ser в настоящем: soy, eres, es, somos, sois, son."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ayer no ___ (haber) clase.",
+   "a": [
+    "hubo",
+    "había"
+   ],
+   "ru": "Вчера не было занятия.",
+   "why": "Haber в значении «есть» в прошедшем: hubo (событие) или había (описание). В единственном числе в любом случае."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Cuando era pequeño, ___ (ser, yo) muy tímido.",
+   "a": [
+    "era"
+   ],
+   "ru": "Когда я был маленьким, я был очень застенчивым.",
+   "why": "Описание в прошлом — Imperfecto: era."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "¿Dónde ___ (estar, tú) ayer a las ocho?",
+   "a": [
+    "estuviste",
+    "estabas"
+   ],
+   "ru": "Где ты был вчера в восемь?",
+   "why": "Estuviste — где ты провёл это время; estabas — где ты находился в тот момент. Подходят оба."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Yo ___ (ser) de Kazán.",
+   "a": [
+    "soy"
+   ],
+   "ru": "Я из Казани.",
+   "why": "Ser de — происхождение. Yo soy."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Anoche ___ (haber) mucha gente en la fiesta.",
+   "a": [
+    "había",
+    "hubo"
+   ],
+   "ru": "Вчера вечером на вечеринке было много народу.",
+   "why": "Había — описание обстановки, hubo — подводим итог. Haber не согласуется с gente."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Las tiendas ___ (estar) cerradas los domingos.",
+   "a": [
+    "están"
+   ],
+   "ru": "По воскресеньям магазины закрыты.",
+   "why": "Состояние закрытости — estar; согласуется с las tiendas: están."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Где вокзал?",
+   "a": [
+    "¿Dónde está la estación?",
+    "¿Dónde está la estación de tren?",
+    "¿Dónde está la estación de trenes?"
+   ],
+   "why": "Известный, конкретный вокзал — estar."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Здесь есть банкомат?",
+   "a": [
+    "¿Hay un cajero aquí?",
+    "¿Hay un cajero por aquí?",
+    "¿Hay cajero aquí?",
+    "¿Hay cajero por aquí?",
+    "¿Aquí hay un cajero?",
+    "¿Hay un cajero automático por aquí?",
+    "¿Hay un cajero automático aquí?"
+   ],
+   "why": "Есть ли вообще какой-нибудь банкомат — hay. В Испании банкомат — el cajero (automático)."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Мы устали.",
+   "a": [
+    "Estamos cansados.",
+    "Estamos cansadas.",
+    "Nosotros estamos cansados.",
+    "Nosotras estamos cansadas."
+   ],
+   "why": "Временное состояние — estar."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Мой брат — инженер.",
+   "a": [
+    "Mi hermano es ingeniero."
+   ],
+   "why": "Профессия — ser, обычно без артикля."
+  },
+  {
+   "id": "translate-005",
+   "sub": "translate",
+   "q": "Кофе холодный.",
+   "a": [
+    "El café está frío.",
+    "El café está helado."
+   ],
+   "why": "Состояние этого кофе сейчас — estar."
+  }
+ ]
+}

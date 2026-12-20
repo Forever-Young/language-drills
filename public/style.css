@@ -92,8 +92,16 @@ footer a { color: var(--muted); }
 .center { text-align: center; }
 .small { font-size: .85rem; }
 .seg input:disabled + span { opacity: .45; cursor: default; }
-.days { display: grid; grid-template-columns: repeat(7, 1.1rem); gap: 4px; }
-.day { width: 1.1rem; height: 1.1rem; border-radius: 3px; background: var(--soft); border: 1px solid var(--line); box-sizing: border-box; }
+.cal { display: grid; grid-template-columns: auto repeat(7, 2rem); gap: 4px; align-items: center; justify-content: start; }
+.cal .dow { font-size: .75rem; color: var(--muted); text-align: center; }
+.cal .wk { font-size: .75rem; color: var(--muted); padding-right: .4rem; white-space: nowrap; }
+.cal .day { width: 2rem; height: 2rem; font-size: .7rem; display: flex; align-items: center; justify-content: center; color: var(--muted); }
+.cal .day.l2 { color: #fff; }
+.cal .day.l3 { color: var(--bg); font-weight: 700; }
+.cal .day.today { outline: 2px solid var(--accent); outline-offset: 1px; }
+.cal .day.future { visibility: hidden; }
+.legend .day { display: inline-block; width: .9rem; height: .9rem; vertical-align: -2px; margin-left: .3rem; }
+.day { border-radius: 3px; background: var(--soft); border: 1px solid var(--line); box-sizing: border-box; }
 .day.l1 { background: color-mix(in srgb, var(--ok) 35%, var(--bg)); }
 .day.l2 { background: color-mix(in srgb, var(--ok) 65%, var(--bg)); }
 .day.l3 { background: var(--ok); }
@@ -103,3 +111,8 @@ table.stats th, table.stats td { padding: .4rem .5rem; border-bottom: 1px solid 
 table.stats th:first-child, table.stats td:first-child { text-align: left; }
 table.stats th { color: var(--muted); font-weight: 600; }
 table.stats td .pbar { max-width: 12rem; }
+@media (max-width: 30rem) {
+  table.stats { font-size: .8rem; }
+  table.stats th, table.stats td { padding: .35rem .3rem; }
+  table.stats th { white-space: nowrap; }
+}

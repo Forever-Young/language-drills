@@ -272,25 +272,69 @@ async function accountMenu() {
     `<p>Вы вошли как <b>${esc(Account.user.name || "")}</b> ${esc(Account.user.email || "")}. Прогресс хранится в аккаунте.</p>
      <p class="muted">Прогресс этого браузера хранится отдельно и не меняется, пока вы его не перенесёте.</p>`,
     [
+      { value: "stats", label: "Статистика" },
       { value: "import", label: "Перенести прогресс из браузера" },
+      { value: "export", label: "Перенести прогресс в браузер" },
       { value: "guest", label: "Работать без аккаунта" },
       { value: "logout", label: "Выйти" },
       { value: "delete", label: "Удалить аккаунт" },
       { value: "cancel", label: "Закрыть", primary: true },
     ]
   );
+  if (choice === "stats") go(`/${State.lang || (await getJSON("/data/languages.json")).languages[0].code}/stats`);
   if (choice === "import") { await offerImport(true); await reopenStore(); }
+  if (choice === "export") await exportToBrowser();
   if (choice === "guest") { Account.mode = "guest"; await reopenStore(); renderModeBox(); }
   if (choice === "logout") await Account.signOut();
-  if (choice === "delete") {
-    const sure = await dialog("Удалить аккаунт?", "<p>Аккаунт и весь прогресс в нём будут удалены с сервера. Прогресс в этом браузере останется.</p>",
-      [{ value: "no", label: "Отмена", primary: true }, { value: "yes", label: "Удалить" }]);
-    if (sure === "yes") {
-      await fetch("/api/account", { method: "DELETE", credentials: "same-origin" });
-      Account.user = null; Account.mode = "guest"; await reopenStore(); renderModeBox();
-      notice("Аккаунт удалён.");
+  if (choice === "delete") await deleteAccount();
+}
+
+async function deleteAccount() {
+  const sure = await dialog("Удалить аккаунт?", "<p>Аккаунт и весь прогресс в нём будут удалены с сервера. Прогресс в этом браузере останется.</p>",
+    [{ value: "no", label: "Отмена", primary: true }, { value: "yes", label: "Удалить" }]);
+  if (sure !== "yes") return;
+  await fetch("/api/account", { method: "DELETE", credentials: "same-origin" });
+  Account.user = null; Account.mode = "guest"; await reopenStore(); renderModeBox();
+  notice("Аккаунт удалён.");
+}
+
+// Copies account progress into this browser and switches to browser mode.
+// For an exercise known to both, the more recent record wins; for a day,
+// the larger count, so progress imported earlier from here is not doubled.
+async function exportToBrowser() {
+  const go_on = await dialog(
+    "Перенести прогресс в браузер?",
+    `<p>Прогресс аккаунта будет скопирован в этот браузер, и тренажёр перейдёт в режим «В этом браузере».</p>
+     <p class="muted">Если упражнение уже есть в браузере, останется более свежая запись. Аккаунт при этом не меняется.</p>`,
+    [{ value: "no", label: "Отмена" }, { value: "yes", label: "Перенести", primary: true }]
+  );
+  if (go_on !== "yes") return;
+  await Store.flush();
+  let total = 0;
+  try {
+    for (const { code } of (await getJSON("/data/languages.json")).languages) {
+      const res = await getJSON(`/api/progress?lang=${code}`);
+      const items = res.items || {}, days = res.days || {};
+      const g = Guest.load(code);
+      for (const [k, s] of Object.entries(items)) if (!g[k] || s.last >= g[k].last) g[k] = s;
+      Guest.save(code, g);
+      const gd = Guest.loadDays(code);
+      for (const [d, v] of Object.entries(days)) if (!gd[d] || v.n > gd[d].n) gd[d] = v;
+      Guest.saveDays(code, gd);
+      total += Object.keys(items).length;
     }
+  } catch {
+    notice("Не удалось получить прогресс с сервера. Ничего не изменилось.");
+    return;
   }
+  Account.mode = "guest"; await reopenStore(); renderModeBox(); await route();
+  const next = await dialog(
+    "Прогресс в браузере",
+    `<p>Скопировано упражнений: ${total}. Теперь прогресс хранится в этом браузере.</p>
+     <p>Аккаунт больше не нужен? Его можно удалить вместе с данными на сервере.</p>`,
+    [{ value: "keep", label: "Оставить аккаунт", primary: true }, { value: "delete", label: "Удалить аккаунт" }]
+  );
+  if (next === "delete") await deleteAccount();
 }
 
 // After sign-in, or on request: ask what to do with guest progress.
@@ -467,37 +511,57 @@ async function renderStats() {
   const subRows = [...bySub.entries()].sort((a, b) => b[1].wrong / b[1].answers - a[1].wrong / a[1].answers)
     .map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v.answers}</td><td>${v.wrong}</td><td>${pct(v.answers - v.wrong, v.answers)}</td></tr>`).join("");
 
-  // Last 5 weeks of practice, one cell per day.
+  // Last 5 weeks of practice: one row per week (Mon–Sun), one cell per day.
   const days = Store.days;
-  const cells = [];
-  let active30 = 0, answers30 = 0;
-  for (let i = 34; i >= 0; i--) {
-    const key = today(now - i * DAY);
-    const d = days[key];
-    if (i < 30 && d) { active30++; answers30 += d.n; }
-    const level = !d ? 0 : d.n < 10 ? 1 : d.n < 30 ? 2 : 3;
-    cells.push(`<span class="day l${level}" title="${key}: ${d ? `${d.n} ответов, верно ${d.ok}` : "нет занятий"}"></span>`);
+  const MONTHS = ["янв", "фев", "мар", "апр", "мая", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"];
+  const level = (d) => (!d ? 0 : d.n < 10 ? 1 : d.n < 30 ? 2 : 3);
+  const nowDate = new Date(now);
+  const monday = new Date(nowDate.getFullYear(), nowDate.getMonth(), nowDate.getDate() - ((nowDate.getDay() + 6) % 7) - 28);
+  const weeks = [];
+  for (let w = 0; w < 5; w++) {
+    const start = new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + w * 7);
+    const cells = [];
+    for (let i = 0; i < 7; i++) {
+      const date = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i);
+      const key = today(date.getTime());
+      const d = days[key];
+      const future = date.getTime() > now;
+      const label = `${date.getDate()} ${MONTHS[date.getMonth()]}: ${d ? `${d.n} ответов, верно ${d.ok}` : "нет занятий"}`;
+      cells.push(future
+        ? `<span class="day future"></span>`
+        : `<span class="day l${level(d)}${key === today(now) ? " today" : ""}" title="${label}" aria-label="${label}">${date.getDate()}</span>`);
+    }
+    weeks.push(`<span class="wk">${start.getDate()} ${MONTHS[start.getMonth()]}</span>${cells.join("")}`);
   }
+  let active30 = 0, answers30 = 0;
+  for (let i = 0; i < 30; i++) { const d = days[today(now - i * DAY)]; if (d) { active30++; answers30 += d.n; } }
   let streak = 0;
   for (let i = days[today(now)] ? 0 : 1; days[today(now - i * DAY)]; i++) streak++;
+  const calendar = `
+    <div class="cal">
+      <span></span>${["пн", "вт", "ср", "чт", "пт", "сб", "вс"].map((d) => `<span class="dow">${d}</span>`).join("")}
+      ${weeks.join("")}
+    </div>
+    <p class="legend muted small">Клетка — день, число — дата, рамка — сегодня. Цвет — сколько ответов:
+      <span class="day l0"></span> нет <span class="day l1"></span> 1–9 <span class="day l2"></span> 10–29 <span class="day l3"></span> 30 и больше</p>`;
 
   $("screen-setup").innerHTML = `
     <p><a data-link href="/${State.lang}/">← Все темы</a></p>
     <h1>Статистика</h1>
     <p class="lead">${esc(State.langInfo.name)} · ${Account.effectiveMode() === "account" ? "прогресс аккаунта" : "прогресс этого браузера"}</p>
-    <h2>Занятия</h2>
-    <div class="days">${cells.join("")}</div>
+    <h2>Занятия за 5 недель</h2>
+    ${calendar}
     <p class="muted">За 30 дней: дней с занятиями ${active30}, ответов ${answers30}. Дней подряд: ${streak}.</p>
     <h2>Темы</h2>
     <div class="table-wrap"><table class="stats">
-      <thead><tr><th>Тема</th><th>Освоено</th><th>Трудных</th><th>К повторению</th><th>Новых</th><th>Верно</th></tr></thead>
+      <thead><tr><th>Тема</th><th>Освоено</th><th>Трудные</th><th>Повтор</th><th>Новые</th><th>Верно</th></tr></thead>
       <tbody>${rows}</tbody></table></div>
     <h2>Типы заданий</h2>
     ${subRows ? `<div class="table-wrap"><table class="stats">
       <thead><tr><th>Задание</th><th>Ответов</th><th>Ошибок</th><th>Верно</th></tr></thead>
       <tbody>${subRows}</tbody></table></div>` : `<p class="muted">Пока нет ответов.</p>`}
     <p class="muted small">Освоено — 3 верных ответа подряд. Трудные — были ошибки, и ещё нет двух верных ответов подряд.
-    К повторению — подошёл срок: после каждого верного ответа подряд упражнение возвращается позже (через 1, 3, 7, 21, 60 дней), после ошибки — сразу.</p>`;
+    Повтор — подошёл срок повторить: после каждого верного ответа подряд упражнение возвращается позже (через 1, 3, 7, 21, 60 дней), после ошибки — сразу.</p>`;
   document.title = `Статистика · ${State.langInfo.name} · Тренажёр`;
   show("setup");
 }

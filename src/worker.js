@@ -49,7 +49,9 @@ export default {
     try {
       return await api(request, env, url);
     } catch (err) {
-      console.error(err);
+      console.error(url.pathname, err);
+      // Sign-in callbacks are page navigations: send the person back to the site, not to raw JSON.
+      if (/^\/api\/auth\/[a-z]+\/(callback|verify)$/.test(url.pathname)) return redirectHome(url, "login_failed");
       return json({ error: "server_error" }, 500);
     }
   },
@@ -78,7 +80,10 @@ async function api(request, env, url) {
   if (path === "/api/auth/apple/callback" && method === "POST") {
     if (!appleEnabled(env)) return json({ error: "apple_disabled" }, 404);
     const who = await appleCallback(request, env, siteOrigin(url), getCookie, decodeJwt);
-    if (!who) return redirectHome(url, "login_failed", readNext(request));
+    if (who.failed) {
+      const status = who.failed === "cancelled" ? "login_cancelled" : who.failed === "no_cookie" ? "login_other_browser" : "login_failed";
+      return redirectHome(url, status, readNext(request));
+    }
     const user = await upsertUser(env, "apple", who.sub, who.email, who.name, who.emailVerified);
     const response = redirectHome(url, "signed_in", readNext(request));
     response.headers.append("Set-Cookie", clearAppleState);

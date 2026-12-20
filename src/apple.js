@@ -30,12 +30,21 @@ export function appleStart(env, origin, randomToken) {
   });
 }
 
-// Returns { sub, email, emailVerified, name } or null.
+// Returns { sub, email, emailVerified, name }, or { failed: reason }.
 export async function appleCallback(request, env, origin, getCookie, decodeJwt) {
   const form = await request.formData();
   const code = form.get("code");
+  // Apple reports a cancelled sign-in as error=user_cancelled_authorize.
+  if (form.get("error")) {
+    console.warn("apple sign-in error", form.get("error"));
+    return { failed: form.get("error") === "user_cancelled_authorize" ? "cancelled" : "apple_error" };
+  }
   const [state, nonce] = (getCookie(request, STATE_COOKIE) || "").split(".");
-  if (!code || !state || form.get("state") !== state) return null;
+  if (!code || !state || form.get("state") !== state) {
+    // No cookie usually means the sign-in started in another browser or app.
+    console.warn("apple state mismatch", { code: Boolean(code), cookie: Boolean(state), formState: Boolean(form.get("state")) });
+    return { failed: state ? "state" : "no_cookie" };
+  }
 
   const res = await fetch("https://appleid.apple.com/auth/token", {
     method: "POST",
@@ -50,12 +59,15 @@ export async function appleCallback(request, env, origin, getCookie, decodeJwt) 
   });
   if (!res.ok) {
     console.error("apple token failed", res.status, await res.text());
-    return null;
+    return { failed: "token" };
   }
   // Read straight from Apple's token endpoint over TLS, so no signature check.
   const claims = decodeJwt((await res.json()).id_token);
-  if (!claims || claims.iss !== "https://appleid.apple.com" || claims.aud !== env.APPLE_SERVICES_ID) return null;
-  if (!claims.sub || claims.exp * 1000 < Date.now() || claims.nonce !== nonce) return null;
+  if (!claims || claims.iss !== "https://appleid.apple.com" || claims.aud !== env.APPLE_SERVICES_ID ||
+      !claims.sub || claims.exp * 1000 < Date.now() || claims.nonce !== nonce) {
+    console.warn("apple token rejected", { iss: claims?.iss, aud: claims?.aud === env.APPLE_SERVICES_ID, nonce: claims?.nonce === nonce });
+    return { failed: "claims" };
+  }
 
   // Apple sends the name only on the very first sign-in, outside the token.
   let name = null;

@@ -6,6 +6,8 @@
   // Reached through a reverse proxy (see README) that calls the workers.dev
   // address, so it must stay enabled.
   "workers_dev": true,
+  // Keep request logs and console output, to see why a sign-in failed.
+  "observability": { "enabled": true, "head_sampling_rate": 1 },
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",

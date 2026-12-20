@@ -805,7 +805,11 @@ async function init() {
   } else if (authStatus === "link_expired") {
     notice("Ссылка для входа устарела или уже использована. Запросите новую.");
   } else if (authStatus === "login_failed") {
-    notice("Войти не удалось. Можно продолжать без аккаунта.");
+    notice("Войти не удалось. Попробуйте ещё раз или выберите другой способ входа; можно продолжать и без аккаунта.");
+  } else if (authStatus === "login_cancelled") {
+    notice("Вход отменён. Можно продолжать без аккаунта.");
+  } else if (authStatus === "login_other_browser") {
+    notice("Вход не завершился: похоже, он начался в другом браузере или приложении. Откройте drills.f-y.name в Safari или Chrome и войдите ещё раз.");
   }
   renderModeBox();
   await route();

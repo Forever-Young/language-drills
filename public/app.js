@@ -472,7 +472,7 @@ async function renderHome() {
 function renderTopics() {
   const t = State.topics;
   $("screen-topics").innerHTML = `
-    <p><a data-link href="/">← Языки</a></p>
+    <p><a data-link href="/">←&nbsp;Языки</a></p>
     <h1>${esc(State.langInfo.name)}</h1>
     <p class="lead">Правила — в <a href="${esc(t.reference)}" target="_blank" rel="noopener">справочнике</a>.</p>
     <div class="cards">${t.topics.map((tp) => {
@@ -482,7 +482,7 @@ function renderTopics() {
       <small>${tp.count} упражнений · ${esc(tp.ref.label)}</small>
       ${progressBar(st)}<small class="pline">${esc(progressLine(st))}</small></a>`;
     }).join("")}</div>
-    <p class="center"><a data-link href="/${State.lang}/stats">Статистика →</a></p>`;
+    <p class="center"><a data-link href="/${State.lang}/stats">Статистика&nbsp;→</a></p>`;
   document.title = `${State.langInfo.name} · Тренажёр`;
   show("topics");
 }
@@ -549,7 +549,7 @@ async function renderStats() {
       <span class="day l0"></span> нет <span class="day l1"></span> 1–9 <span class="day l2"></span> 10–29 <span class="day l3"></span> 30 и больше</p>`;
 
   $("screen-setup").innerHTML = `
-    <p><a data-link href="/${State.lang}/">← Все темы</a></p>
+    <p><a data-link href="/${State.lang}/">←&nbsp;Все темы</a></p>
     <h1>Статистика</h1>
     <p class="lead">${esc(State.langInfo.name)} · ${Account.effectiveMode() === "account" ? "прогресс аккаунта" : "прогресс этого браузера"}</p>
     <h2>Занятия за 5 недель</h2>
@@ -582,7 +582,7 @@ function renderSetup(topic) {
     { id: "new", label: "Новые", n: st.fresh },
   ];
   $("screen-setup").innerHTML = `
-    <p><a data-link href="/${State.lang}/">← Все темы</a></p>
+    <p><a data-link href="/${State.lang}/">←&nbsp;Все темы</a></p>
     <h1>${esc(topic.title)}</h1>
     <p class="muted">${esc(topic.blurb)} Правило: <a href="${esc(topic.ref.url)}" target="_blank" rel="noopener">${esc(topic.ref.label)} справочника</a>.</p>
     <div class="topic-progress">${progressBar(st)}<small class="pline">${esc(progressLine(st))}</small></div>
@@ -594,7 +594,7 @@ function renderSetup(topic) {
       <fieldset><legend>Сколько вопросов</legend><div class="seg">
         ${[10, 20, 40].map((n, i) => `<label><input type="radio" name="n" value="${n}" ${i === 0 ? "checked" : ""}><span>${n}</span></label>`).join("")}
       </div></fieldset>
-      <button class="btn" type="submit">Начать →</button>
+      <button class="btn" type="submit">Начать&nbsp;→</button>
     </form>`;
   $("setup-form").onsubmit = (e) => {
     e.preventDefault();
@@ -694,7 +694,7 @@ function answer(value, button) {
     const rest = item.sub === "translate" ? item.a.slice(1, 4).join(" · ") : item.a.slice(1).join(", ");
     html += `<p class="muted">${item.sub === "translate" ? "Другие варианты" : "Также подходит"}: ${esc(rest)}</p>`;
   }
-  html += `<p>${esc(item.why)} <a href="${esc(S.topic.ref.url)}" target="_blank" rel="noopener">Правило →</a></p>`;
+  html += `<p>${esc(item.why)} <a href="${esc(S.topic.ref.url)}" target="_blank" rel="noopener">Правило&nbsp;→</a></p>`;
   const fb = $("q-feedback");
   fb.innerHTML = html;
   fb.className = `feedback ${res.ok ? "ok" : "bad"}`;

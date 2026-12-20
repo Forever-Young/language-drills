@@ -1,0 +1,405 @@
+{
+ "id": "falsos-amigos",
+ "title": "Ложные друзья переводчика",
+ "blurb": "Слова, похожие на русские или английские, но значащие другое: embarazada, constipado, éxito, carpeta.",
+ "ref": {
+  "label": "Раздел 36",
+  "url": "https://spanish.f-y.name/36.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Estoy ___: tengo mocos y me duele la garganta.",
+   "opts": [
+    "constipado",
+    "estreñido",
+    "embarazado"
+   ],
+   "a": [
+    "constipado"
+   ],
+   "ru": "Я простужен: у меня насморк и болит горло.",
+   "why": "Constipado — «простуженный», а не «страдающий запором» (это estreñido)."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Mi mujer está ___: el bebé nace en junio.",
+   "opts": [
+    "embarazada",
+    "avergonzada",
+    "molesta"
+   ],
+   "a": [
+    "embarazada"
+   ],
+   "ru": "Моя жена беременна: ребёнок родится в июне.",
+   "why": "Embarazada — «беременная». «Смущённая» — avergonzada."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Me dio mucha ___ hablar en público.",
+   "opts": [
+    "vergüenza",
+    "embarazada",
+    "éxito"
+   ],
+   "a": [
+    "vergüenza"
+   ],
+   "ru": "Мне было очень неловко выступать перед публикой.",
+   "why": "Неловко, стыдно — dar vergüenza."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "La obra tuvo mucho ___.",
+   "opts": [
+    "éxito",
+    "salida",
+    "suceso"
+   ],
+   "a": [
+    "éxito"
+   ],
+   "ru": "Спектакль имел большой успех.",
+   "why": "Éxito — «успех». «Выход» — salida."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Por favor, sigue las señales de ___.",
+   "opts": [
+    "salida",
+    "éxito",
+    "suceso"
+   ],
+   "a": [
+    "salida"
+   ],
+   "ru": "Пожалуйста, следуйте указателям выхода.",
+   "why": "Выход — salida."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Guarda los documentos en esta ___.",
+   "opts": [
+    "carpeta",
+    "alfombra",
+    "carta"
+   ],
+   "a": [
+    "carpeta"
+   ],
+   "ru": "Положи документы в эту папку.",
+   "why": "Carpeta — «папка». Ковёр — alfombra."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "En el salón hay una ___ persa.",
+   "opts": [
+    "alfombra",
+    "carpeta",
+    "manta"
+   ],
+   "a": [
+    "alfombra"
+   ],
+   "ru": "В гостиной лежит персидский ковёр.",
+   "why": "Ковёр — alfombra."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Mi hijo va a la ___ y estudia Medicina.",
+   "opts": [
+    "facultad",
+    "colegio",
+    "guardería"
+   ],
+   "a": [
+    "facultad"
+   ],
+   "ru": "Мой сын учится в университете на медицинском.",
+   "why": "Facultad — факультет вуза. Colegio — школа."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Los niños van al ___ a las nueve.",
+   "opts": [
+    "colegio",
+    "universidad",
+    "facultad"
+   ],
+   "a": [
+    "colegio"
+   ],
+   "ru": "Дети идут в школу к девяти.",
+   "why": "Colegio — школа, а не колледж."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Esta ___ es muy cómoda para leer.",
+   "opts": [
+    "butaca",
+    "banco",
+    "cama"
+   ],
+   "a": [
+    "butaca"
+   ],
+   "ru": "В этом кресле очень удобно читать.",
+   "why": "Кресло — butaca или sillón."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Te espero en el ___ del parque.",
+   "opts": [
+    "banco",
+    "banca",
+    "butaca"
+   ],
+   "a": [
+    "banco"
+   ],
+   "ru": "Жду тебя на скамейке в парке.",
+   "why": "Banco — и «банк», и «скамейка»."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Necesito ___ el coche antes del viaje.",
+   "opts": [
+    "revisar",
+    "controlar",
+    "repasar"
+   ],
+   "a": [
+    "revisar"
+   ],
+   "ru": "Мне надо проверить машину перед поездкой.",
+   "why": "Проверить, осмотреть — revisar."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Esta tarde voy a ___ el vocabulario.",
+   "opts": [
+    "repasar",
+    "revisar",
+    "pasar"
+   ],
+   "a": [
+    "repasar"
+   ],
+   "ru": "Сегодня вечером я повторю слова.",
+   "why": "Повторять материал — repasar."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Juan es muy ___: siempre ayuda a todos.",
+   "opts": [
+    "simpático",
+    "guapo",
+    "sensible"
+   ],
+   "a": [
+    "simpático"
+   ],
+   "ru": "Хуан очень славный: всегда всем помогает.",
+   "why": "Simpático — приятный в общении, а не «симпатичный внешне» (guapo)."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Es un chico muy ___: llora con cualquier película.",
+   "opts": [
+    "sensible",
+    "sensato",
+    "razonable"
+   ],
+   "a": [
+    "sensible"
+   ],
+   "ru": "Он очень чувствительный парень: плачет над любым фильмом.",
+   "why": "Sensible — «чувствительный», а не «разумный» (sensato)."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Fue una decisión muy ___.",
+   "opts": [
+    "sensata",
+    "sensible",
+    "simpática"
+   ],
+   "a": [
+    "sensata"
+   ],
+   "ru": "Это было очень разумное решение.",
+   "why": "Разумный — sensato."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Hoy hay ___ de verduras en el mercado.",
+   "opts": [
+    "oferta",
+    "propuesta",
+    "regalo"
+   ],
+   "a": [
+    "oferta"
+   ],
+   "ru": "Сегодня на рынке скидки на овощи.",
+   "why": "Oferta — «предложение, скидка»."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "La ___ de mi casa está en la calle Mayor.",
+   "opts": [
+    "dirección",
+    "calle",
+    "señas de"
+   ],
+   "a": [
+    "dirección"
+   ],
+   "ru": "Мой адрес — улица Майор.",
+   "why": "Адрес — dirección. То же слово значит и «направление», и «руководство»."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "___ trabajo en una tienda.",
+   "opts": [
+    "Actualmente",
+    "Actual",
+    "Realmente"
+   ],
+   "a": [
+    "Actualmente"
+   ],
+   "ru": "Сейчас я работаю в магазине.",
+   "why": "Actualmente — «в настоящее время», а не «актуально»."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Me han dado una ___ para estudiar en Salamanca.",
+   "opts": [
+    "beca",
+    "propina",
+    "paga"
+   ],
+   "a": [
+    "beca"
+   ],
+   "ru": "Мне дали стипендию для учёбы в Саламанке.",
+   "why": "Стипендия — beca."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "He leído una ___ interesante sobre el cambio climático.",
+   "opts": [
+    "noticia",
+    "novela",
+    "nota"
+   ],
+   "a": [
+    "noticia"
+   ],
+   "ru": "Я прочитал интересную новость об изменении климата.",
+   "why": "Noticia — новость; novela — роман (не «новелла»)."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Me encanta esta ___ de García Márquez.",
+   "opts": [
+    "novela",
+    "noticia",
+    "nota"
+   ],
+   "a": [
+    "novela"
+   ],
+   "ru": "Обожаю этот роман Гарсиа Маркеса.",
+   "why": "Novela — роман."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Este coche ___ poca gasolina.",
+   "opts": [
+    "gasta",
+    "pierde",
+    "echa"
+   ],
+   "a": [
+    "gasta"
+   ],
+   "ru": "Эта машина расходует мало бензина.",
+   "why": "Gastar — тратить, расходовать."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я простудился.",
+   "a": [
+    "Estoy constipado.",
+    "Estoy resfriado.",
+    "Me he resfriado.",
+    "Me he constipado.",
+    "Estoy constipada.",
+    "Estoy resfriada."
+   ],
+   "why": "Constipado или resfriado."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мне стыдно.",
+   "a": [
+    "Me da vergüenza.",
+    "Tengo vergüenza.",
+    "Estoy avergonzado.",
+    "Estoy avergonzada."
+   ],
+   "why": "Dar vergüenza."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Удачи! (Желаю успеха!)",
+   "a": [
+    "¡Mucha suerte!",
+    "¡Suerte!",
+    "¡Mucho éxito!",
+    "¡Que tengas suerte!",
+    "¡Que tengas mucho éxito!"
+   ],
+   "why": "Удача — suerte; успех — éxito."
+  }
+ ]
+}

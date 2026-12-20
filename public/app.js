@@ -386,7 +386,7 @@ function check(item, answer) {
   const a = norm(answer);
   if (!a) return null;
   for (const right of item.a) if (norm(right) === a) return { ok: true, exact: true };
-  for (const right of item.a) if (stripAccents(norm(right)) === stripAccents(a)) return { ok: true, exact: false, right };
+  if (!item.strict) for (const right of item.a) if (stripAccents(norm(right)) === stripAccents(a)) return { ok: true, exact: false, right };
   return { ok: false };
 }
 
@@ -414,7 +414,10 @@ function pickItems(items, n) {
   return chosen;
 }
 
-const sentenceWith = (item, answer) => item.q.replace(/___(\s*\([^)]*\))?/, answer);
+// "—" as an answer means "nothing goes here" (e.g. no article): drop the gap.
+const sentenceWith = (item, answer) => answer === "—"
+  ? item.q.replace(/\s*___(\s*\([^)]*\))?/, "").replace(/^\s+/, "").replace(/^\p{Ll}/u, (c) => c.toUpperCase())
+  : item.q.replace(/___(\s*\([^)]*\))?/, answer);
 const fullAnswer = (item) => (item.sub === "translate" ? item.a[0] : sentenceWith(item, item.a[0]));
 
 // ---------- screens and routing ----------
@@ -451,7 +454,7 @@ async function route() {
   if (!meta) return renderTopics();
   if (meta.slug !== topicId) history.replaceState(null, "", `/${lang}/${meta.slug}`); // old long address
   const topic = await getJSON(`/data/${lang}/${meta.id}.json`);
-  topic.items.forEach((it) => { it.key = `${topic.id}/${it.id}`; });
+  topic.items.forEach((it) => { it.key = `${topic.id}/${it.id}`; it.strict = Boolean(topic.strict); });
   renderSetup(topic);
 }
 

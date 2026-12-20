@@ -1,0 +1,414 @@
+{
+ "id": "por-para",
+ "title": "Por или para",
+ "blurb": "Причина или цель, путь или направление, срок, цена, адресат.",
+ "ref": {
+  "label": "Раздел 29",
+  "url": "https://spanish.f-y.name/29.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Este regalo es ___ ti.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "para"
+   ],
+   "ru": "Этот подарок для тебя.",
+   "why": "Адресат, получатель — para."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Gracias ___ tu ayuda.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Спасибо за помощь.",
+   "why": "Благодарность за что-то — por."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Estudio español ___ trabajar en Madrid.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "para"
+   ],
+   "ru": "Я учу испанский, чтобы работать в Мадриде.",
+   "why": "Цель («чтобы») — para."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "No fui a clase ___ la lluvia.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Я не пошёл на занятия из-за дождя.",
+   "why": "Причина («из-за») — por."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Salimos mañana ___ Barcelona.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "para"
+   ],
+   "ru": "Мы завтра уезжаем в Барселону.",
+   "why": "Направление, пункт назначения — para."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Me gusta pasear ___ el parque.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Я люблю гулять по парку.",
+   "why": "Движение «по», «через» — por."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Necesito el informe ___ el lunes.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "para"
+   ],
+   "ru": "Мне нужен отчёт к понедельнику.",
+   "why": "Срок, крайняя дата («к») — para."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Te llamo ___ la tarde.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Я позвоню тебе вечером (во второй половине дня).",
+   "why": "Часть суток без точного времени — por la mañana / tarde / noche."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Compré la bici ___ cien euros.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Я купил велосипед за сто евро.",
+   "why": "Цена, обмен («за») — por."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Te lo mando ___ correo.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Отправлю тебе по почте.",
+   "why": "Способ, средство связи — por: por correo, por teléfono."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ mí, está bien.",
+   "opts": [
+    "Por",
+    "Para"
+   ],
+   "a": [
+    "Por"
+   ],
+   "ru": "Что касается меня, всё нормально.",
+   "why": "Por mí — «с моей стороны, я не против»."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ mí, es la mejor película del año.",
+   "opts": [
+    "Por",
+    "Para"
+   ],
+   "a": [
+    "Para"
+   ],
+   "ru": "По-моему, это лучший фильм года.",
+   "why": "Para mí — «по моему мнению»."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Lo hago ___ ti, porque te quiero.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Я делаю это ради тебя, потому что люблю тебя.",
+   "why": "Ради кого-то, из-за любви к нему — por. Para ti — «для тебя, тебе в подарок»."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Trabaja ___ una empresa alemana.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "para"
+   ],
+   "ru": "Он работает на немецкую компанию.",
+   "why": "Работать на кого-то — para."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Estuve en Lima ___ dos semanas.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Я был в Лиме две недели (примерно).",
+   "why": "Продолжительность — por (чаще вообще без предлога: estuve dos semanas)."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "El libro fue escrito ___ una periodista.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Книга написана журналисткой.",
+   "why": "Деятель в пассиве («кем») — por."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Es muy alto ___ su edad.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "para"
+   ],
+   "ru": "Он очень высокий для своего возраста.",
+   "why": "Сравнение с нормой («для») — para."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Voy al súper ___ leche.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Я схожу в магазин за молоком.",
+   "why": "Сходить за чем-то — ir por (в Испании ещё a por)."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Dos ___ tres son seis.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Дважды три — шесть.",
+   "why": "Умножение — por."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Hay que terminarlo ___ mañana.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "para"
+   ],
+   "ru": "Это нужно закончить к завтрашнему дню.",
+   "why": "Срок — para."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Cambié mi reloj ___ el suyo.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Я поменял свои часы на его.",
+   "why": "Обмен — por."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Una mesa ___ cuatro, por favor.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "para"
+   ],
+   "ru": "Столик на четверых, пожалуйста.",
+   "why": "Для кого, на сколько человек — para."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Muchas gracias ___ venir.",
+   "opts": [
+    "por",
+    "para"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Большое спасибо, что пришли.",
+   "why": "Gracias por + инфинитив."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "¿___ qué estudias medicina? — Para ayudar a la gente.",
+   "opts": [
+    "Por",
+    "Para"
+   ],
+   "a": [
+    "Para"
+   ],
+   "ru": "— Зачем ты учишься на врача? — Чтобы помогать людям.",
+   "why": "¿Para qué? — «зачем, с какой целью»."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "¿___ qué no viniste? — Porque estaba enfermo.",
+   "opts": [
+    "Por",
+    "Para"
+   ],
+   "a": [
+    "Por"
+   ],
+   "ru": "— Почему ты не пришёл? — Потому что болел.",
+   "why": "¿Por qué? — «почему, по какой причине»."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Это для тебя.",
+   "a": [
+    "Es para ti.",
+    "Esto es para ti."
+   ],
+   "why": "Для кого — para."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Спасибо за всё.",
+   "a": [
+    "Gracias por todo.",
+    "Muchas gracias por todo."
+   ],
+   "why": "Gracias por."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Я учу испанский, чтобы путешествовать.",
+   "a": [
+    "Estudio español para viajar.",
+    "Aprendo español para viajar.",
+    "Estoy aprendiendo español para viajar."
+   ],
+   "why": "Цель — para."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Мы гуляли по центру.",
+   "a": [
+    "Paseamos por el centro.",
+    "Caminamos por el centro.",
+    "Dimos un paseo por el centro.",
+    "Paseábamos por el centro."
+   ],
+   "why": "Движение по — por."
+  }
+ ]
+}

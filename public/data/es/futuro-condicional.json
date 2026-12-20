@@ -1,0 +1,356 @@
+{
+ "id": "futuro-condicional",
+ "title": "Futuro и Condicional: формы",
+ "blurb": "Будущее время и условное наклонение: неправильные основы (tendr-, har-, podr-…) и вежливые формы.",
+ "ref": {
+  "label": "Раздел 2",
+  "url": "https://spanish.f-y.name/02.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Mañana ___ (tener, yo) más tiempo.",
+   "a": [
+    "tendré"
+   ],
+   "ru": "Завтра у меня будет больше времени.",
+   "why": "Tener в Futuro — основа tendr-: tendré, tendrás, tendrá…"
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "¿Qué ___ (hacer, tú) el sábado?",
+   "a": [
+    "harás"
+   ],
+   "ru": "Что ты будешь делать в субботу?",
+   "why": "Hacer — основа har-: haré, harás, hará…"
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Nosotros ___ (salir) a las nueve.",
+   "a": [
+    "saldremos"
+   ],
+   "ru": "Мы выйдем в девять.",
+   "why": "Salir — основа saldr-: saldré, saldremos…"
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Ellos no ___ (poder) venir.",
+   "a": [
+    "podrán"
+   ],
+   "ru": "Они не смогут прийти.",
+   "why": "Poder — основа podr-: podré, podrán…"
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Te lo ___ (decir, yo) luego.",
+   "a": [
+    "diré"
+   ],
+   "ru": "Я тебе скажу потом.",
+   "why": "Decir — основа dir-: diré, dirás, dirá…"
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "¿Dónde ___ (poner, nosotros) el sofá?",
+   "a": [
+    "pondremos"
+   ],
+   "ru": "Куда мы поставим диван?",
+   "why": "Poner — основа pondr-: pondré, pondremos…"
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Seguro que ___ (haber) mucha gente.",
+   "a": [
+    "habrá"
+   ],
+   "ru": "Наверняка там будет много народу.",
+   "why": "Hay в будущем — habrá, в единственном числе даже при множественном «gente/personas»."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Vosotros ___ (venir) conmigo.",
+   "a": [
+    "vendréis"
+   ],
+   "ru": "Вы поедете со мной.",
+   "why": "Venir — основа vendr-: vendré, vendréis…"
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "Mañana ___ (saber, yo) los resultados.",
+   "a": [
+    "sabré"
+   ],
+   "ru": "Завтра я узнаю результаты.",
+   "why": "Saber — основа sabr-: sabré, sabrás…"
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "Según el pronóstico, mañana ___ (llover).",
+   "a": [
+    "lloverá"
+   ],
+   "ru": "По прогнозу, завтра будет дождь.",
+   "why": "Правильный глагол: инфинитив + -á."
+  },
+  {
+   "id": "form-011",
+   "sub": "form",
+   "q": "Yo en tu lugar no lo ___ (hacer).",
+   "a": [
+    "haría"
+   ],
+   "ru": "Я бы на твоём месте этого не делал.",
+   "why": "Condicional: та же основа, что в Futuro (har-), + окончания -ía, -ías…"
+  },
+  {
+   "id": "form-012",
+   "sub": "form",
+   "q": "¿___ (poder, tú) cerrar la ventana, por favor?",
+   "a": [
+    "podrías"
+   ],
+   "ru": "Не мог бы ты закрыть окно?",
+   "why": "Вежливая просьба — Condicional: podrías."
+  },
+  {
+   "id": "form-013",
+   "sub": "form",
+   "q": "Me ___ (gustar) vivir en el campo.",
+   "a": [
+    "gustaría"
+   ],
+   "ru": "Мне бы хотелось жить за городом.",
+   "why": "Желание «хотелось бы» — me gustaría."
+  },
+  {
+   "id": "form-014",
+   "sub": "form",
+   "q": "Nosotros ___ (querer) una mesa para dos.",
+   "a": [
+    "querríamos"
+   ],
+   "ru": "Мы бы хотели столик на двоих.",
+   "why": "Querer — основа querr- (два r): querría, querríamos."
+  },
+  {
+   "id": "form-015",
+   "sub": "form",
+   "q": "Dijo que ___ (venir, él) a las ocho.",
+   "a": [
+    "vendría"
+   ],
+   "ru": "Он сказал, что придёт в восемь.",
+   "why": "Будущее с точки зрения прошлого — Condicional: dijo que vendría."
+  },
+  {
+   "id": "form-016",
+   "sub": "form",
+   "q": "Con más dinero ___ (comprar, yo) una casa.",
+   "a": [
+    "compraría"
+   ],
+   "ru": "Будь у меня больше денег, я купил бы дом.",
+   "why": "Правильный глагол: инфинитив + -ía."
+  },
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "—¿Qué hora es? —No sé, ___ las diez.",
+   "opts": [
+    "serán",
+    "son",
+    "serían"
+   ],
+   "a": [
+    "serán"
+   ],
+   "ru": "— Который час? — Не знаю, наверное, около десяти.",
+   "why": "Предположение о настоящем — Futuro: serán las diez = «наверное, сейчас десять»."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Cuando lo conocí, ___ unos veinte años.",
+   "opts": [
+    "tendría",
+    "tendrá",
+    "tendré"
+   ],
+   "a": [
+    "tendría"
+   ],
+   "ru": "Когда я с ним познакомился, ему было, наверное, лет двадцать.",
+   "why": "Предположение о прошлом — Condicional: tendría."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "¿___ usted repetirlo, por favor?",
+   "opts": [
+    "Podría",
+    "Podrá",
+    "Pudo"
+   ],
+   "a": [
+    "Podría"
+   ],
+   "ru": "Не могли бы вы повторить?",
+   "why": "Самая вежливая просьба — Condicional: ¿Podría…?"
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Si tengo tiempo, te ___.",
+   "opts": [
+    "llamaré",
+    "llamaría",
+    "llamara"
+   ],
+   "a": [
+    "llamaré"
+   ],
+   "ru": "Если будет время, я тебе позвоню.",
+   "why": "Реальное условие: si + Presente → Futuro (или Presente)."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Si tuviera tiempo, te ___.",
+   "opts": [
+    "llamaría",
+    "llamaré",
+    "llamo"
+   ],
+   "a": [
+    "llamaría"
+   ],
+   "ru": "Если бы у меня было время, я бы тебе позвонил.",
+   "why": "Нереальное условие: si + Imperfecto de Subjuntivo → Condicional."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Te prometo que ___ a tiempo.",
+   "opts": [
+    "llegaré",
+    "llegaría",
+    "llegue"
+   ],
+   "a": [
+    "llegaré"
+   ],
+   "ru": "Обещаю, что приду вовремя.",
+   "why": "Обещание о будущем — Futuro."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Yo que tú, ___ al médico.",
+   "opts": [
+    "iría",
+    "iré",
+    "voy"
+   ],
+   "a": [
+    "iría"
+   ],
+   "ru": "Я бы на твоём месте сходил к врачу.",
+   "why": "Yo que tú = «я на твоём месте» — дальше Condicional."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я тебе позвоню завтра.",
+   "a": [
+    "Te llamaré mañana.",
+    "Mañana te llamaré.",
+    "Te llamo mañana.",
+    "Mañana te llamo."
+   ],
+   "why": "Futuro: llamaré. В разговоре часто хватает настоящего: te llamo mañana."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я бы выпил кофе.",
+   "a": [
+    "Tomaría un café.",
+    "Me tomaría un café.",
+    "Yo tomaría un café.",
+    "Yo me tomaría un café."
+   ],
+   "why": "Condicional: tomaría. Me tomaría звучит разговорнее."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Что ты будешь делать?",
+   "a": [
+    "¿Qué harás?",
+    "¿Qué vas a hacer?"
+   ],
+   "why": "Futuro (harás) или ir a + инфинитив (vas a hacer) — в разговоре второе частотнее."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Наверное, он дома.",
+   "a": [
+    "Estará en casa.",
+    "Debe de estar en casa.",
+    "Debe estar en casa.",
+    "Seguramente está en casa.",
+    "Probablemente está en casa."
+   ],
+   "why": "Предположение о настоящем — Futuro: estará en casa."
+  },
+  {
+   "id": "translate-005",
+   "sub": "translate",
+   "q": "Мне бы хотелось поехать в Мексику.",
+   "a": [
+    "Me gustaría ir a México."
+   ],
+   "why": "Me gustaría + инфинитив."
+  },
+  {
+   "id": "translate-006",
+   "sub": "translate",
+   "q": "Сколько это будет стоить?",
+   "a": [
+    "¿Cuánto costará?",
+    "¿Cuánto va a costar?"
+   ],
+   "why": "Costar в Futuro — costará; в разговоре чаще va a costar."
+  }
+ ]
+}

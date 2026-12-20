@@ -1,0 +1,375 @@
+{
+ "id": "imperativo",
+ "title": "Imperativo с местоимениями",
+ "blurb": "Утвердительный и отрицательный повелительный: ven / no vengas, dímelo / no me lo digas, siéntate.",
+ "ref": {
+  "label": "Раздел 4",
+  "url": "https://spanish.f-y.name/04.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "___ (venir, tú) aquí, por favor.",
+   "a": [
+    "Ven"
+   ],
+   "ru": "Иди сюда, пожалуйста.",
+   "why": "Короткие неправильные формы tú: ven, ten, pon, sal, haz, di, ve, sé."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "No ___ (venir, tú) tarde.",
+   "a": [
+    "vengas"
+   ],
+   "ru": "Не приходи поздно.",
+   "why": "Отрицательный Imperativo — это Subjuntivo: no vengas."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "___ (hacer, tú) los deberes.",
+   "a": [
+    "Haz"
+   ],
+   "ru": "Сделай уроки.",
+   "why": "Hacer → haz."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "No ___ (hacer, tú) ruido.",
+   "a": [
+    "hagas"
+   ],
+   "ru": "Не шуми.",
+   "why": "No + Subjuntivo: no hagas."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "___ (poner, tú) la mesa.",
+   "a": [
+    "Pon"
+   ],
+   "ru": "Накрой на стол.",
+   "why": "Poner → pon."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "___ (decir, tú) la verdad.",
+   "a": [
+    "Di"
+   ],
+   "ru": "Скажи правду.",
+   "why": "Decir → di."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "___ (salir, tú) de ahí.",
+   "a": [
+    "Sal"
+   ],
+   "ru": "Выйди оттуда.",
+   "why": "Salir → sal."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "___ (tener, tú) cuidado.",
+   "a": [
+    "Ten"
+   ],
+   "ru": "Будь осторожен.",
+   "why": "Tener → ten."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "___ (pasar, usted), por favor.",
+   "a": [
+    "Pase"
+   ],
+   "ru": "Проходите, пожалуйста.",
+   "why": "Usted — форма Subjuntivo: pase."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "No ___ (preocuparse, usted).",
+   "a": [
+    "se preocupe"
+   ],
+   "ru": "Не беспокойтесь.",
+   "why": "Отрицание: местоимение перед глаголом — no se preocupe."
+  },
+  {
+   "id": "form-011",
+   "sub": "form",
+   "q": "___ (comer, vosotros) más despacio.",
+   "a": [
+    "Comed"
+   ],
+   "ru": "Ешьте медленнее.",
+   "why": "Vosotros: инфинитив с -d вместо -r: comed, hablad."
+  },
+  {
+   "id": "form-012",
+   "sub": "form",
+   "q": "No ___ (gritar, vosotros).",
+   "a": [
+    "gritéis"
+   ],
+   "ru": "Не кричите.",
+   "why": "Отрицание vosotros — Subjuntivo: no gritéis."
+  },
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Si tienes frío, ___ el jersey.",
+   "opts": [
+    "ponte",
+    "te pon",
+    "pónete"
+   ],
+   "a": [
+    "ponte"
+   ],
+   "ru": "Если тебе холодно, надень свитер.",
+   "why": "Ponerse: pon + te, слитно — ponte. Тильда не нужна: ударение и так на po-."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Este libro es muy bueno. ___.",
+   "opts": [
+    "Léelo",
+    "Lo lee",
+    "Lee lo"
+   ],
+   "a": [
+    "Léelo"
+   ],
+   "ru": "Эта книга очень хорошая. Прочитай её.",
+   "why": "В утвердительном Imperativo местоимение пишется слитно после глагола: léelo (с ударением, чтобы оно осталось на прежнем слоге)."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Este libro es malo. ___.",
+   "opts": [
+    "No lo leas",
+    "No léelo",
+    "No lo lees"
+   ],
+   "a": [
+    "No lo leas"
+   ],
+   "ru": "Эта книга плохая. Не читай её.",
+   "why": "В отрицательном — местоимение перед глаголом, глагол в Subjuntivo."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Quiero saberlo. ___.",
+   "opts": [
+    "Dímelo",
+    "Me lo di",
+    "Dilome"
+   ],
+   "a": [
+    "Dímelo"
+   ],
+   "ru": "Я хочу это знать. Скажи мне.",
+   "why": "Порядок: глагол + косвенное (me) + прямое (lo), слитно: dímelo."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Es un secreto. ___ a nadie.",
+   "opts": [
+    "No se lo digas",
+    "No díselo",
+    "No le lo digas"
+   ],
+   "a": [
+    "No se lo digas"
+   ],
+   "ru": "Это секрет. Никому не говори.",
+   "why": "Le + lo → se lo. В отрицании — перед глаголом."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___, por favor. Hay sitio.",
+   "opts": [
+    "Siéntate",
+    "Te sienta",
+    "Siéntete"
+   ],
+   "a": [
+    "Siéntate"
+   ],
+   "ru": "Садись, пожалуйста. Есть место.",
+   "why": "Sentarse: siéntate. Siéntete — от sentirse («почувствуй себя»)."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Niños, ___ las manos.",
+   "opts": [
+    "lavaos",
+    "lavados",
+    "lavad os"
+   ],
+   "a": [
+    "lavaos"
+   ],
+   "ru": "Дети, помойте руки.",
+   "why": "Vosotros + os: d выпадает — lavaos, sentaos (исключение — idos)."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Vamos a la playa. ___ ya.",
+   "opts": [
+    "Vámonos",
+    "Vámosnos",
+    "Vamonos nos"
+   ],
+   "a": [
+    "Vámonos"
+   ],
+   "ru": "Идём на пляж. Пошли уже.",
+   "why": "Nosotros + nos: s выпадает — vámonos, sentémonos."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Pablo, la puerta está abierta. ___, por favor.",
+   "opts": [
+    "Ciérrala",
+    "Ciérrale",
+    "La cierra"
+   ],
+   "a": [
+    "Ciérrala"
+   ],
+   "ru": "Дверь открыта. Закрой её, пожалуйста.",
+   "why": "Cerrar → cierra, + la слитно: ciérrala."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Señora, ___ aquí.",
+   "opts": [
+    "firme",
+    "firma",
+    "firmad"
+   ],
+   "a": [
+    "firme"
+   ],
+   "ru": "Сеньора, распишитесь здесь.",
+   "why": "Обращение на usted — форма Subjuntivo: firme."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "No ___ la ventana, hace frío.",
+   "opts": [
+    "abras",
+    "abre",
+    "abres"
+   ],
+   "a": [
+    "abras"
+   ],
+   "ru": "Не открывай окно, холодно.",
+   "why": "Отрицательный Imperativo tú — Subjuntivo: no abras."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "¡___ tranquilo!",
+   "opts": [
+    "Estate",
+    "Está",
+    "Estás"
+   ],
+   "a": [
+    "Estate"
+   ],
+   "ru": "Успокойся! (Сиди спокойно!)",
+   "why": "Estar в Imperativo tú — estate (с местоимением te)."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Скажи мне это.",
+   "a": [
+    "Dímelo."
+   ],
+   "why": "Di + me + lo, слитно: dímelo."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Не говори ему.",
+   "a": [
+    "No se lo digas.",
+    "No le digas.",
+    "No le digas nada.",
+    "No se lo digas a él."
+   ],
+   "why": "Отрицание: no + Subjuntivo; le + lo → se lo."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Садитесь (вы, один человек).",
+   "a": [
+    "Siéntese.",
+    "Siéntese, por favor."
+   ],
+   "why": "Usted: siéntese."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Приходи завтра.",
+   "a": [
+    "Ven mañana.",
+    "Vente mañana."
+   ],
+   "why": "Venir → ven. В разговоре часто vente."
+  },
+  {
+   "id": "translate-005",
+   "sub": "translate",
+   "q": "Не волнуйся.",
+   "a": [
+    "No te preocupes."
+   ],
+   "why": "Preocuparse: no te preocupes."
+  }
+ ]
+}

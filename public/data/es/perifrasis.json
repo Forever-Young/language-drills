@@ -1,0 +1,377 @@
+{
+ "id": "perifrasis",
+ "title": "Перифразы",
+ "blurb": "Acabar de, volver a, seguir + gerundio, dejar de, ponerse a, tener que, llevar + время: как сказать «только что», «снова», «перестать».",
+ "ref": {
+  "label": "Раздел 7",
+  "url": "https://spanish.f-y.name/07.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ llegar a casa. Todavía tengo el abrigo puesto.",
+   "opts": [
+    "Acabo de",
+    "Vuelvo a",
+    "Dejo de"
+   ],
+   "a": [
+    "Acabo de"
+   ],
+   "ru": "Я только что пришёл домой. Ещё даже пальто не снял.",
+   "why": "Acabar de + инфинитив — «только что»."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Se me olvidó la contraseña y tuve que ___ escribirla.",
+   "opts": [
+    "volver a",
+    "acabar de",
+    "dejar de"
+   ],
+   "a": [
+    "volver a"
+   ],
+   "ru": "Я забыл пароль, и пришлось вводить его снова.",
+   "why": "Volver a + инфинитив — «снова, ещё раз»."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Mi padre ___ fumar hace diez años.",
+   "opts": [
+    "dejó de",
+    "acabó de",
+    "volvió a"
+   ],
+   "a": [
+    "dejó de"
+   ],
+   "ru": "Мой отец бросил курить десять лет назад.",
+   "why": "Dejar de + инфинитив — «перестать»."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Cuando le conté el chiste, ___ reír.",
+   "opts": [
+    "se echó a",
+    "dejó de",
+    "acabó de"
+   ],
+   "a": [
+    "se echó a"
+   ],
+   "ru": "Когда я рассказал ему анекдот, он расхохотался.",
+   "why": "Echarse a + reír / llorar / correr — «вдруг начать»."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Después de cenar, ___ estudiar.",
+   "opts": [
+    "me puse a",
+    "acabé de",
+    "dejé de"
+   ],
+   "a": [
+    "me puse a"
+   ],
+   "ru": "После ужина я сел заниматься.",
+   "why": "Ponerse a + инфинитив — «приняться, начать»."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "¿Todavía ___ en la misma empresa?",
+   "opts": [
+    "sigues trabajando",
+    "sigues trabajar",
+    "sigues a trabajar"
+   ],
+   "a": [
+    "sigues trabajando"
+   ],
+   "ru": "Ты всё ещё работаешь в той же компании?",
+   "why": "Seguir + gerundio — «продолжать, всё ещё»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ tres años viviendo en Madrid.",
+   "opts": [
+    "Llevo",
+    "Sigo",
+    "Acabo"
+   ],
+   "a": [
+    "Llevo"
+   ],
+   "ru": "Я уже три года живу в Мадриде.",
+   "why": "Llevar + время + gerundio — «уже столько-то делаю»."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Mañana ___ levantarme a las seis.",
+   "opts": [
+    "tengo que",
+    "tengo de",
+    "debo de"
+   ],
+   "a": [
+    "tengo que"
+   ],
+   "ru": "Завтра мне надо встать в шесть.",
+   "why": "Tener que — «надо, должен». Deber de — предположение, а не обязанность."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___ llover. Coge el paraguas.",
+   "opts": [
+    "Va a",
+    "Acaba de",
+    "Deja de"
+   ],
+   "a": [
+    "Va a"
+   ],
+   "ru": "Сейчас пойдёт дождь. Возьми зонт.",
+   "why": "Ir a + инфинитив — ближайшее будущее, «вот-вот»."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "No ___ estudiar este fin de semana: ya aprobé.",
+   "opts": [
+    "hace falta",
+    "tengo de",
+    "hay de"
+   ],
+   "a": [
+    "hace falta"
+   ],
+   "ru": "В эти выходные заниматься не нужно: я уже сдал.",
+   "why": "Hace falta / no hace falta + инфинитив — «нужно / не нужно»."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ estudiar mucho para este examen.",
+   "opts": [
+    "Hay que",
+    "Tiene que",
+    "Hay de"
+   ],
+   "a": [
+    "Hay que"
+   ],
+   "ru": "К этому экзамену нужно много заниматься.",
+   "why": "Hay que — безличное «нужно» (всем, вообще)."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "El tren ___ llegar a las seis, pero va con retraso.",
+   "opts": [
+    "debía",
+    "acababa de",
+    "volvía a"
+   ],
+   "a": [
+    "debía"
+   ],
+   "ru": "Поезд должен был прибыть в шесть, но опаздывает.",
+   "why": "Deber — «должен»."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Él ___ de tener unos cuarenta años.",
+   "opts": [
+    "debe",
+    "tiene",
+    "hay"
+   ],
+   "a": [
+    "debe"
+   ],
+   "ru": "Ему, должно быть, лет сорок.",
+   "why": "Deber de + инфинитив — предположение. В разговоре часто без de."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Cuando llegué, ellos ___ cenar.",
+   "opts": [
+    "acababan de",
+    "volvían de",
+    "dejaban a"
+   ],
+   "a": [
+    "acababan de"
+   ],
+   "ru": "Когда я пришёл, они только что поужинали.",
+   "why": "Acabar de в прошлом — acababa de."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Poco a poco ___ entender a los andaluces.",
+   "opts": [
+    "voy",
+    "vengo",
+    "acabo"
+   ],
+   "a": [
+    "voy"
+   ],
+   "ru": "Понемногу я начинаю понимать андалусцев.",
+   "why": "Ir + gerundio — постепенный процесс: voy entendiendo."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Estoy ___ el libro que me regalaste.",
+   "opts": [
+    "leyendo",
+    "leído",
+    "leer"
+   ],
+   "a": [
+    "leyendo"
+   ],
+   "ru": "Я читаю книгу, которую ты мне подарил.",
+   "why": "Estar + gerundio — действие сейчас. Leer → leyendo."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Este año ___ ir al gimnasio tres veces por semana.",
+   "opts": [
+    "suelo",
+    "acabo",
+    "llevo"
+   ],
+   "a": [
+    "suelo"
+   ],
+   "ru": "В этом году я обычно хожу в спортзал три раза в неделю.",
+   "why": "Soler + инфинитив — «обычно, как правило»."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Ellos ___ (acabar de) salir.",
+   "a": [
+    "acaban de"
+   ],
+   "ru": "Они только что вышли.",
+   "why": "Acabar de: acaban de salir."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "No ___ (volver a, yo) hacerlo, te lo prometo.",
+   "a": [
+    "vuelvo a"
+   ],
+   "ru": "Я больше так не буду, обещаю.",
+   "why": "No volver a + инфинитив — «больше не делать»."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Mi hija ___ (seguir) durmiendo.",
+   "a": [
+    "sigue"
+   ],
+   "ru": "Моя дочь всё ещё спит.",
+   "why": "Seguir: sigue + gerundio."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "¿Cuánto tiempo ___ (llevar, tú) esperando?",
+   "a": [
+    "llevas"
+   ],
+   "ru": "Сколько ты уже ждёшь?",
+   "why": "Llevar + gerundio: llevas esperando."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Estamos ___ (dormir) la siesta.",
+   "a": [
+    "durmiendo"
+   ],
+   "ru": "Мы спим после обеда.",
+   "why": "Dormir → durmiendo (o→u в gerundio)."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я только что поел.",
+   "a": [
+    "Acabo de comer.",
+    "Yo acabo de comer."
+   ],
+   "why": "Acabar de + инфинитив."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Он снова опоздал.",
+   "a": [
+    "Volvió a llegar tarde.",
+    "Ha vuelto a llegar tarde.",
+    "Otra vez llegó tarde.",
+    "Otra vez ha llegado tarde.",
+    "Llegó tarde otra vez.",
+    "Ha llegado tarde otra vez."
+   ],
+   "why": "Volver a + инфинитив или otra vez."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Перестань кричать!",
+   "a": [
+    "¡Deja de gritar!",
+    "¡Para de gritar!"
+   ],
+   "why": "Dejar de + инфинитив."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Я уже два года учу испанский.",
+   "a": [
+    "Llevo dos años estudiando español.",
+    "Llevo dos años aprendiendo español.",
+    "Estudio español desde hace dos años.",
+    "Hace dos años que estudio español.",
+    "Hace dos años que aprendo español."
+   ],
+   "why": "Llevar + время + gerundio или hace … que."
+  }
+ ]
+}

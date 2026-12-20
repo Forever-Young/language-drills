@@ -1,0 +1,377 @@
+{
+ "id": "hacerse",
+ "title": "«Стать»: hacerse, ponerse, volverse, quedarse",
+ "blurb": "Как сказать «стать», «сделаться», «остаться»: по своей воле, на время, навсегда или в результате.",
+ "ref": {
+  "label": "Раздел 11",
+  "url": "https://spanish.f-y.name/11.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Cuando vio la nota, ___ muy contento.",
+   "opts": [
+    "se hizo",
+    "se puso",
+    "se volvió",
+    "se quedó"
+   ],
+   "a": [
+    "se puso"
+   ],
+   "ru": "Когда он увидел оценку, он очень обрадовался.",
+   "why": "Ponerse — быстрая, временная перемена настроения или состояния."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Después de muchos años de trabajo, ___ rico.",
+   "opts": [
+    "se hizo",
+    "se puso",
+    "se volvió",
+    "se quedó"
+   ],
+   "a": [
+    "se hizo"
+   ],
+   "ru": "После многих лет работы он разбогател.",
+   "why": "Hacerse — перемена благодаря усилиям, постепенно."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Con la edad ___ muy desconfiado.",
+   "opts": [
+    "se hizo",
+    "se puso",
+    "se volvió",
+    "se quedó"
+   ],
+   "a": [
+    "se volvió"
+   ],
+   "ru": "С возрастом он стал очень недоверчивым.",
+   "why": "Volverse — глубокая перемена характера, часто неожиданная."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Después del accidente ___ ciego.",
+   "opts": [
+    "se hizo",
+    "se puso",
+    "se volvió",
+    "se quedó"
+   ],
+   "a": [
+    "se quedó"
+   ],
+   "ru": "После аварии он ослеп.",
+   "why": "Quedarse — состояние как результат события, часто потеря: quedarse ciego, sordo, viudo."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Al oír su nombre, ___ rojo.",
+   "opts": [
+    "se hizo",
+    "se puso",
+    "se volvió",
+    "se quedó"
+   ],
+   "a": [
+    "se puso"
+   ],
+   "ru": "Услышав своё имя, он покраснел.",
+   "why": "Покраснеть, побледнеть — ponerse rojo, pálido."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Estudió Derecho y ___ abogado.",
+   "opts": [
+    "se hizo",
+    "se puso",
+    "se volvió",
+    "se quedó"
+   ],
+   "a": [
+    "se hizo"
+   ],
+   "ru": "Он изучал право и стал адвокатом.",
+   "why": "Профессия, убеждения, вера — hacerse: hacerse abogado, vegetariano, budista."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Cuando le dieron la noticia, ___ sin palabras.",
+   "opts": [
+    "se hizo",
+    "se puso",
+    "se volvió",
+    "se quedó"
+   ],
+   "a": [
+    "se quedó"
+   ],
+   "ru": "Когда ему сообщили новость, он потерял дар речи.",
+   "why": "Quedarse sin palabras — «остаться без слов»."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Mi abuelo ___ viudo a los setenta años.",
+   "opts": [
+    "se hizo",
+    "se puso",
+    "se volvió",
+    "se quedó"
+   ],
+   "a": [
+    "se quedó"
+   ],
+   "ru": "Мой дедушка овдовел в семьдесят лет.",
+   "why": "Quedarse viudo."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Desde que ganó el premio, ___ muy arrogante.",
+   "opts": [
+    "se hizo",
+    "se puso",
+    "se volvió",
+    "se quedó"
+   ],
+   "a": [
+    "se volvió"
+   ],
+   "ru": "С тех пор как он получил премию, он стал очень высокомерным.",
+   "why": "Перемена характера — volverse."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Mi hermana ___ vegetariana el año pasado.",
+   "opts": [
+    "se hizo",
+    "se puso",
+    "se quedó"
+   ],
+   "a": [
+    "se hizo"
+   ],
+   "ru": "Моя сестра в прошлом году стала вегетарианкой.",
+   "why": "Сознательный выбор — hacerse."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "El niño ___ enfermo en el viaje.",
+   "opts": [
+    "se puso",
+    "se hizo",
+    "se volvió"
+   ],
+   "a": [
+    "se puso"
+   ],
+   "ru": "Ребёнок заболел в поездке.",
+   "why": "Ponerse enfermo — заболеть (временное состояние)."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Me ___ dormido en el sofá.",
+   "opts": [
+    "quedé",
+    "puse",
+    "hice"
+   ],
+   "a": [
+    "quedé"
+   ],
+   "ru": "Я заснул на диване.",
+   "why": "Quedarse dormido — заснуть (нечаянно)."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Con tanto ruido ___ loco.",
+   "opts": [
+    "me vuelvo",
+    "me hago",
+    "me quedo"
+   ],
+   "a": [
+    "me vuelvo"
+   ],
+   "ru": "От такого шума я схожу с ума.",
+   "why": "Volverse loco — сойти с ума."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Cuando se lo dije, ___ muy serio.",
+   "opts": [
+    "se puso",
+    "se hizo",
+    "se quedó"
+   ],
+   "a": [
+    "se puso"
+   ],
+   "ru": "Когда я ему сказал, он сделался очень серьёзным.",
+   "why": "Мгновенная смена выражения — ponerse serio."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Este cantante ___ famoso con su primer disco.",
+   "opts": [
+    "se hizo",
+    "se puso",
+    "se quedó"
+   ],
+   "a": [
+    "se hizo"
+   ],
+   "ru": "Этот певец прославился с первым альбомом.",
+   "why": "Hacerse famoso — стать известным."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Se ___ embarazada en mayo.",
+   "opts": [
+    "quedó",
+    "puso",
+    "hizo"
+   ],
+   "a": [
+    "quedó"
+   ],
+   "ru": "Она забеременела в мае.",
+   "why": "Quedarse embarazada — устойчивое выражение."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Cuando bajó la temperatura, el agua ___ hielo.",
+   "opts": [
+    "se convirtió en",
+    "se puso",
+    "se hizo en"
+   ],
+   "a": [
+    "se convirtió en"
+   ],
+   "ru": "Когда упала температура, вода превратилась в лёд.",
+   "why": "Превратиться во что-то (с существительным) — convertirse en."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "___ director le costó veinte años.",
+   "opts": [
+    "Llegar a ser",
+    "Ponerse",
+    "Quedarse"
+   ],
+   "a": [
+    "Llegar a ser"
+   ],
+   "ru": "Чтобы стать директором, ему понадобилось двадцать лет.",
+   "why": "Llegar a ser — стать в итоге долгого пути."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Ayer Marta ___ (ponerse) nerviosa en el examen.",
+   "a": [
+    "se puso"
+   ],
+   "ru": "Вчера Марта разволновалась на экзамене.",
+   "why": "Ponerse nervioso — разнервничаться. Indefinido: se puso."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Los niños ___ (quedarse) callados.",
+   "a": [
+    "se quedaron"
+   ],
+   "ru": "Дети замолчали.",
+   "why": "Quedarse callado — замолчать. Indefinido: se quedaron."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Mi primo ___ (hacerse) médico hace dos años.",
+   "a": [
+    "se hizo"
+   ],
+   "ru": "Мой двоюродный брат стал врачом два года назад.",
+   "why": "Hacerse: se hizo."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Он покраснел.",
+   "a": [
+    "Se puso rojo.",
+    "Se ruborizó.",
+    "Se sonrojó."
+   ],
+   "why": "Ponerse rojo."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я заснул.",
+   "a": [
+    "Me quedé dormido.",
+    "Me dormí.",
+    "Me quedé dormida."
+   ],
+   "why": "Quedarse dormido или dormirse."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Она стала врачом.",
+   "a": [
+    "Se hizo médica.",
+    "Se hizo médico.",
+    "Llegó a ser médica.",
+    "Llegó a ser médico."
+   ],
+   "why": "Профессия — hacerse; результат долгого пути — llegar a ser."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Он сошёл с ума.",
+   "a": [
+    "Se volvió loco."
+   ],
+   "why": "Volverse loco."
+  }
+ ]
+}

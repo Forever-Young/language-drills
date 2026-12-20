@@ -4,15 +4,48 @@
  "reference": "https://spanish.f-y.name/",
  "topics": [
   {
-   "id": "ser-estar-hay",
-   "title": "Ser, estar или hay",
-   "blurb": "Кто или что это, где и в каком состоянии, есть ли вообще.",
+   "id": "presente",
+   "title": "Presente: формы",
+   "blurb": "Настоящее время: правильные глаголы, смена гласной (e→ie, o→ue, e→i) и неправильные формы.",
    "ref": {
-    "label": "Раздел 14",
-    "url": "https://spanish.f-y.name/14.html#ser-estar-практика"
+    "label": "Раздел 1",
+    "url": "https://spanish.f-y.name/01.html"
    },
-   "count": 40,
-   "slug": "ser-estar"
+   "count": 33,
+   "slug": "presente"
+  },
+  {
+   "id": "futuro-condicional",
+   "title": "Futuro и Condicional: формы",
+   "blurb": "Будущее время и условное наклонение: неправильные основы (tendr-, har-, podr-…) и вежливые формы.",
+   "ref": {
+    "label": "Раздел 2",
+    "url": "https://spanish.f-y.name/02.html"
+   },
+   "count": 29,
+   "slug": "futuro"
+  },
+  {
+   "id": "subjuntivo-formas",
+   "title": "Subjuntivo: формы",
+   "blurb": "Presente и Imperfecto de Subjuntivo: от формы «я» к que vengas, que haga, si tuviera.",
+   "ref": {
+    "label": "Раздел 3",
+    "url": "https://spanish.f-y.name/03.html"
+   },
+   "count": 29,
+   "slug": "subjuntivo"
+  },
+  {
+   "id": "imperativo",
+   "title": "Imperativo с местоимениями",
+   "blurb": "Утвердительный и отрицательный повелительный: ven / no vengas, dímelo / no me lo digas, siéntate.",
+   "ref": {
+    "label": "Раздел 4",
+    "url": "https://spanish.f-y.name/04.html"
+   },
+   "count": 29,
+   "slug": "imperativo"
   },
   {
    "id": "pasado",
@@ -24,6 +57,160 @@
    },
    "count": 38,
    "slug": "pasado"
+  },
+  {
+   "id": "perifrasis",
+   "title": "Перифразы",
+   "blurb": "Acabar de, volver a, seguir + gerundio, dejar de, ponerse a, tener que, llevar + время: как сказать «только что», «снова», «перестать».",
+   "ref": {
+    "label": "Раздел 7",
+    "url": "https://spanish.f-y.name/07.html"
+   },
+   "count": 26,
+   "slug": "perifrasis"
+  },
+  {
+   "id": "gustar",
+   "title": "Глаголы типа gustar",
+   "blurb": "Me gusta / me gustan, le duele, nos encanta, te falta: кому нравится и что нравится.",
+   "ref": {
+    "label": "Раздел 9",
+    "url": "https://spanish.f-y.name/09.html"
+   },
+   "count": 29,
+   "slug": "gustar"
+  },
+  {
+   "id": "hacerse",
+   "title": "«Стать»: hacerse, ponerse, volverse, quedarse",
+   "blurb": "Как сказать «стать», «сделаться», «остаться»: по своей воле, на время, навсегда или в результате.",
+   "ref": {
+    "label": "Раздел 11",
+    "url": "https://spanish.f-y.name/11.html"
+   },
+   "count": 25,
+   "slug": "hacerse"
+  },
+  {
+   "id": "indicativo-subjuntivo",
+   "title": "Indicativo или Subjuntivo",
+   "blurb": "Факт или желание, уверенность или сомнение: creo que / no creo que, cuando, para que, aunque.",
+   "ref": {
+    "label": "Раздел 13",
+    "url": "https://spanish.f-y.name/13.html"
+   },
+   "count": 31,
+   "slug": "indicativo-subjuntivo"
+  },
+  {
+   "id": "ser-estar-hay",
+   "title": "Ser, estar или hay",
+   "blurb": "Кто или что это, где и в каком состоянии, есть ли вообще.",
+   "ref": {
+    "label": "Раздел 14",
+    "url": "https://spanish.f-y.name/14.html#ser-estar-практика"
+   },
+   "count": 40,
+   "slug": "ser-estar"
+  },
+  {
+   "id": "condicionales",
+   "title": "Условные предложения",
+   "blurb": "Si tengo… / si tuviera… / si hubiera tenido…: реальное, нереальное и упущенное условие.",
+   "ref": {
+    "label": "Раздел 16",
+    "url": "https://spanish.f-y.name/16.html"
+   },
+   "count": 24,
+   "slug": "condicionales"
+  },
+  {
+   "id": "verbos-parecidos",
+   "title": "Похожие глаголы",
+   "blurb": "Llevar или traer, ir или venir, saber или conocer, pedir или preguntar, quedar или quedarse и другие пары.",
+   "ref": {
+    "label": "Разделы 18–19",
+    "url": "https://spanish.f-y.name/18.html"
+   },
+   "count": 28,
+   "slug": "verbos-parecidos"
+  },
+  {
+   "id": "articulos",
+   "title": "Артикли",
+   "blurb": "El или un, el или без артикля (вариант «—»): профессии, «вообще», дни недели, señor, части тела и одежда.",
+   "ref": {
+    "label": "Раздел 20",
+    "url": "https://spanish.f-y.name/20.html"
+   },
+   "count": 30,
+   "slug": "articulos"
+  },
+  {
+   "id": "pronombres",
+   "title": "Lo, la, le и se lo",
+   "blurb": "Прямое и косвенное дополнение: la veo, le escribo, se lo doy, dámelo.",
+   "ref": {
+    "label": "Раздел 21",
+    "url": "https://spanish.f-y.name/21.html"
+   },
+   "count": 26,
+   "slug": "pronombres"
+  },
+  {
+   "id": "por-para",
+   "title": "Por или para",
+   "blurb": "Причина или цель, путь или направление, срок, цена, адресат.",
+   "ref": {
+    "label": "Раздел 29",
+    "url": "https://spanish.f-y.name/29.html"
+   },
+   "count": 29,
+   "slug": "por-para"
+  },
+  {
+   "id": "verbo-preposicion",
+   "title": "Глагол и предлог",
+   "blurb": "Soñar con, pensar en, depender de, casarse con, enamorarse de: предлог, который нужно запомнить вместе с глаголом.",
+   "ref": {
+    "label": "Раздел 30",
+    "url": "https://spanish.f-y.name/30.html"
+   },
+   "count": 28,
+   "slug": "preposiciones"
+  },
+  {
+   "id": "falsos-amigos",
+   "title": "Ложные друзья переводчика",
+   "blurb": "Слова, похожие на русские или английские, но значащие другое: embarazada, constipado, éxito, carpeta.",
+   "ref": {
+    "label": "Раздел 36",
+    "url": "https://spanish.f-y.name/36.html"
+   },
+   "count": 26,
+   "slug": "falsos-amigos"
+  },
+  {
+   "id": "acentos",
+   "title": "Ударения и написание",
+   "blurb": "Где ставить тильду (tú/tu, sé/se, qué/que, más/mas), ударение по правилам, слова с h и b/v.",
+   "ref": {
+    "label": "Раздел 41",
+    "url": "https://spanish.f-y.name/41.html"
+   },
+   "count": 48,
+   "slug": "acentos"
+  },
+  {
+   "id": "numeros",
+   "title": "Числа, даты и время",
+   "blurb": "Числительные, порядковые, даты, часы и проценты: veintiún, quinientos, el primero de mayo, las tres menos cuarto.",
+   "ref": {
+    "label": "Разделы 42–45",
+    "url": "https://spanish.f-y.name/42.html"
+   },
+   "count": 35,
+   "slug": "numeros"
   }
  ]
 }

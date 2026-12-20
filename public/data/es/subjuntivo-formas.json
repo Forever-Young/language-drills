@@ -1,0 +1,355 @@
+{
+ "id": "subjuntivo-formas",
+ "title": "Subjuntivo: формы",
+ "blurb": "Presente и Imperfecto de Subjuntivo: от формы «я» к que vengas, que haga, si tuviera.",
+ "ref": {
+  "label": "Раздел 3",
+  "url": "https://spanish.f-y.name/03.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Quiero que tú ___ (venir).",
+   "a": [
+    "vengas"
+   ],
+   "ru": "Я хочу, чтобы ты пришёл.",
+   "why": "Presente de Subjuntivo строится от формы «я» настоящего: vengo → venga, vengas…"
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Espero que ___ (estar, vosotros) bien.",
+   "a": [
+    "estéis"
+   ],
+   "ru": "Надеюсь, у вас всё хорошо.",
+   "why": "Estar: esté, estés, esté, estemos, estéis, estén."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Es importante que ellos ___ (saber) la verdad.",
+   "a": [
+    "sepan"
+   ],
+   "ru": "Важно, чтобы они знали правду.",
+   "why": "Saber — неправильная основа sep-: sepa, sepas, sepan."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Ojalá ___ (hacer) buen tiempo.",
+   "a": [
+    "haga"
+   ],
+   "ru": "Хоть бы была хорошая погода.",
+   "why": "Hacer: hago → haga."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "No creo que ___ (ser) verdad.",
+   "a": [
+    "sea"
+   ],
+   "ru": "Не думаю, что это правда.",
+   "why": "Ser: sea, seas, sea, seamos, seáis, sean."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Te pido que lo ___ (hacer, tú) hoy.",
+   "a": [
+    "hagas"
+   ],
+   "ru": "Прошу тебя сделать это сегодня.",
+   "why": "Hacer: haga, hagas…"
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Cuando ___ (tener, yo) tiempo, te llamo.",
+   "a": [
+    "tenga"
+   ],
+   "ru": "Когда у меня будет время, я тебе позвоню.",
+   "why": "Tener: tengo → tenga. После cuando о будущем — Subjuntivo."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Dudo que ___ (ir, ellos) a la fiesta.",
+   "a": [
+    "vayan"
+   ],
+   "ru": "Сомневаюсь, что они пойдут на вечеринку.",
+   "why": "Ir: vaya, vayas, vaya, vayamos, vayáis, vayan."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "Busco a alguien que ___ (hablar) chino.",
+   "a": [
+    "hable"
+   ],
+   "ru": "Ищу человека, который говорит по-китайски.",
+   "why": "У глаголов на -ar в Subjuntivo гласная окончания меняется на -e: hable."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "Es mejor que ___ (dormir, tú) un poco.",
+   "a": [
+    "duermas"
+   ],
+   "ru": "Лучше тебе немного поспать.",
+   "why": "Dormir: duerma, duermas… (а в nosotros — durmamos)."
+  },
+  {
+   "id": "form-011",
+   "sub": "form",
+   "q": "Mis padres quieren que yo ___ (volver) pronto.",
+   "a": [
+    "vuelva"
+   ],
+   "ru": "Родители хотят, чтобы я скоро вернулся.",
+   "why": "Volver: vuelva — та же смена o→ue, что в настоящем."
+  },
+  {
+   "id": "form-012",
+   "sub": "form",
+   "q": "Lo repito para que lo ___ (entender, vosotros).",
+   "a": [
+    "entendáis"
+   ],
+   "ru": "Повторяю, чтобы вы поняли.",
+   "why": "Entender: entienda… но entendamos, entendáis. У глаголов на -er окончание -a."
+  },
+  {
+   "id": "form-013",
+   "sub": "form",
+   "q": "Ojalá ___ (haber) sitio.",
+   "a": [
+    "haya"
+   ],
+   "ru": "Хоть бы было место.",
+   "why": "Hay в Subjuntivo — haya."
+  },
+  {
+   "id": "form-014",
+   "sub": "form",
+   "q": "No hace falta que ___ (pedir, tú) permiso.",
+   "a": [
+    "pidas"
+   ],
+   "ru": "Не нужно спрашивать разрешения.",
+   "why": "Pedir: pida, pidas…"
+  },
+  {
+   "id": "form-015",
+   "sub": "form",
+   "q": "Quería que ___ (venir, tú) antes.",
+   "a": [
+    "vinieras",
+    "vinieses"
+   ],
+   "ru": "Я хотел, чтобы ты пришёл раньше.",
+   "why": "Imperfecto de Subjuntivo строится от Indefinido «они» (vinieron → viniera / viniese)."
+  },
+  {
+   "id": "form-016",
+   "sub": "form",
+   "q": "Si ___ (tener, yo) dinero, viajaría más.",
+   "a": [
+    "tuviera",
+    "tuviese"
+   ],
+   "ru": "Если бы у меня были деньги, я бы больше путешествовал.",
+   "why": "Tuvieron → tuviera / tuviese."
+  },
+  {
+   "id": "form-017",
+   "sub": "form",
+   "q": "Me pidió que le ___ (ayudar, yo).",
+   "a": [
+    "ayudara",
+    "ayudase"
+   ],
+   "ru": "Он попросил, чтобы я ему помог.",
+   "why": "Ayudaron → ayudara / ayudase."
+  },
+  {
+   "id": "form-018",
+   "sub": "form",
+   "q": "Ojalá ___ (estar, tú) aquí.",
+   "a": [
+    "estuvieras",
+    "estuvieses"
+   ],
+   "ru": "Жаль, что тебя здесь нет (вот бы ты был здесь).",
+   "why": "Estuvieron → estuviera. Ojalá + Imperfecto — нереальное желание."
+  },
+  {
+   "id": "form-019",
+   "sub": "form",
+   "q": "Si yo ___ (ser) tú, no lo haría.",
+   "a": [
+    "fuera",
+    "fuese"
+   ],
+   "ru": "Если бы я был тобой, я бы этого не делал.",
+   "why": "Ser и ir: fueron → fuera / fuese."
+  },
+  {
+   "id": "form-020",
+   "sub": "form",
+   "q": "Era necesario que ___ (decir, ellos) algo.",
+   "a": [
+    "dijeran",
+    "dijesen"
+   ],
+   "ru": "Нужно было, чтобы они что-нибудь сказали.",
+   "why": "Dijeron → dijeran (без i после j)."
+  },
+  {
+   "id": "form-021",
+   "sub": "form",
+   "q": "Actúa como si no ___ (pasar) nada.",
+   "a": [
+    "pasara",
+    "pasase"
+   ],
+   "ru": "Он ведёт себя так, будто ничего не случилось.",
+   "why": "После como si — всегда Imperfecto de Subjuntivo."
+  },
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Espero que ___ un buen viaje.",
+   "opts": [
+    "tengas",
+    "tienes",
+    "tendrás"
+   ],
+   "a": [
+    "tengas"
+   ],
+   "ru": "Надеюсь, у тебя будет хорошая поездка.",
+   "why": "Esperar que + Subjuntivo."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ojalá ___ mañana.",
+   "opts": [
+    "llueva",
+    "llueve",
+    "lloverá"
+   ],
+   "a": [
+    "llueva"
+   ],
+   "ru": "Хоть бы завтра пошёл дождь.",
+   "why": "Ojalá всегда требует Subjuntivo."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "No pienso que ___ tan difícil.",
+   "opts": [
+    "sea",
+    "es",
+    "será"
+   ],
+   "a": [
+    "sea"
+   ],
+   "ru": "Не думаю, что это так сложно.",
+   "why": "Отрицание мнения (no pienso que, no creo que) — Subjuntivo."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Si ___ más tiempo, aprendería alemán.",
+   "opts": [
+    "tuviera",
+    "tenga",
+    "tengo"
+   ],
+   "a": [
+    "tuviera"
+   ],
+   "ru": "Если бы у меня было больше времени, я бы выучил немецкий.",
+   "why": "Si + Imperfecto de Subjuntivo → Condicional. Presente de Subjuntivo после si не бывает."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Llámame antes de que ___.",
+   "opts": [
+    "te vayas",
+    "te vas",
+    "te irás"
+   ],
+   "a": [
+    "te vayas"
+   ],
+   "ru": "Позвони мне, прежде чем уйдёшь.",
+   "why": "Antes de que — всегда Subjuntivo."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я хочу, чтобы ты пришёл.",
+   "a": [
+    "Quiero que vengas.",
+    "Yo quiero que vengas.",
+    "Quiero que tú vengas."
+   ],
+   "why": "Querer que + Subjuntivo: vengas."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Надеюсь, всё будет хорошо.",
+   "a": [
+    "Espero que todo vaya bien.",
+    "Espero que todo salga bien.",
+    "Ojalá todo vaya bien.",
+    "Ojalá todo salga bien.",
+    "Espero que todo esté bien."
+   ],
+   "why": "Esperar que / ojalá + Subjuntivo."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Хоть бы он позвонил!",
+   "a": [
+    "¡Ojalá llame!",
+    "¡Ojalá me llame!",
+    "¡Ojalá llamara!",
+    "¡Ojalá me llamara!",
+    "¡Ojalá llamase!",
+    "¡Ojalá me llamase!"
+   ],
+   "why": "Ojalá + Subjuntivo: llame (ещё может позвонить) или llamara (надежды мало)."
+  }
+ ]
+}

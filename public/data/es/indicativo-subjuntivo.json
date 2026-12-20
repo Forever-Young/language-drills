@@ -1,0 +1,433 @@
+{
+ "id": "indicativo-subjuntivo",
+ "title": "Indicativo или Subjuntivo",
+ "blurb": "Факт или желание, уверенность или сомнение: creo que / no creo que, cuando, para que, aunque.",
+ "ref": {
+  "label": "Раздел 13",
+  "url": "https://spanish.f-y.name/13.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Creo que Ana ___ razón.",
+   "opts": [
+    "tiene",
+    "tenga"
+   ],
+   "a": [
+    "tiene"
+   ],
+   "ru": "Думаю, Ана права.",
+   "why": "Утвердительное мнение (creo que, pienso que) — Indicativo."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "No creo que Ana ___ razón.",
+   "opts": [
+    "tenga",
+    "tiene"
+   ],
+   "a": [
+    "tenga"
+   ],
+   "ru": "Не думаю, что Ана права.",
+   "why": "Отрицание мнения — Subjuntivo."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Quiero que me ___ la verdad.",
+   "opts": [
+    "digas",
+    "dices"
+   ],
+   "a": [
+    "digas"
+   ],
+   "ru": "Я хочу, чтобы ты сказал мне правду.",
+   "why": "Желание о другом человеке (querer que) — Subjuntivo."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Quiero ___ la verdad.",
+   "opts": [
+    "saber",
+    "sepa"
+   ],
+   "a": [
+    "saber"
+   ],
+   "ru": "Я хочу знать правду.",
+   "why": "Если подлежащее то же (я хочу — я знаю), нужен инфинитив, без que."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Sé que ___ en Valencia.",
+   "opts": [
+    "vives",
+    "vivas"
+   ],
+   "a": [
+    "vives"
+   ],
+   "ru": "Я знаю, что ты живёшь в Валенсии.",
+   "why": "Знание, факт — Indicativo."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Cuando ___ a casa, te llamo.",
+   "opts": [
+    "llegue",
+    "llego"
+   ],
+   "a": [
+    "llegue"
+   ],
+   "ru": "Когда приду домой, позвоню тебе.",
+   "why": "Cuando о будущем — Subjuntivo."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Cuando ___ a casa, siempre me ducho.",
+   "opts": [
+    "llego",
+    "llegue"
+   ],
+   "a": [
+    "llego"
+   ],
+   "ru": "Когда я прихожу домой, я всегда принимаю душ.",
+   "why": "Cuando о привычке (всегда так бывает) — Indicativo."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Te lo explico para que lo ___.",
+   "opts": [
+    "entiendas",
+    "entiendes"
+   ],
+   "a": [
+    "entiendas"
+   ],
+   "ru": "Объясняю, чтобы ты понял.",
+   "why": "Para que — всегда Subjuntivo."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Me alegro de que ___ bien.",
+   "opts": [
+    "estés",
+    "estás"
+   ],
+   "a": [
+    "estés"
+   ],
+   "ru": "Я рад, что у тебя всё хорошо.",
+   "why": "Эмоция по поводу (me alegro de que, me molesta que) — Subjuntivo, даже если это факт."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Es verdad que ___ mucho tráfico.",
+   "opts": [
+    "hay",
+    "haya"
+   ],
+   "a": [
+    "hay"
+   ],
+   "ru": "Правда, что пробок много.",
+   "why": "Es verdad que, es cierto que, está claro que — утверждение факта: Indicativo."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Es posible que ___ más tarde.",
+   "opts": [
+    "llueva",
+    "llueve"
+   ],
+   "a": [
+    "llueva"
+   ],
+   "ru": "Возможно, позже пойдёт дождь.",
+   "why": "Es posible que, puede que — Subjuntivo."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Busco un piso que ___ terraza.",
+   "opts": [
+    "tenga",
+    "tiene"
+   ],
+   "a": [
+    "tenga"
+   ],
+   "ru": "Ищу квартиру с террасой (какую-нибудь).",
+   "why": "Неизвестный, ещё не найденный предмет — Subjuntivo."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Vivo en un piso que ___ terraza.",
+   "opts": [
+    "tiene",
+    "tenga"
+   ],
+   "a": [
+    "tiene"
+   ],
+   "ru": "Я живу в квартире с террасой.",
+   "why": "Конкретный, существующий предмет — Indicativo."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Aunque ___ cansado, voy a ir.",
+   "opts": [
+    "estoy",
+    "esté"
+   ],
+   "a": [
+    "estoy"
+   ],
+   "ru": "Хотя я устал, я пойду.",
+   "why": "Aunque + Indicativo — факт: я действительно устал."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Aunque ___ mañana, iremos a la playa.",
+   "opts": [
+    "llueva",
+    "llueve"
+   ],
+   "a": [
+    "llueva"
+   ],
+   "ru": "Даже если завтра будет дождь, мы пойдём на пляж.",
+   "why": "Aunque + Subjuntivo — «даже если», неизвестно, будет ли."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Te llamo en cuanto ___ algo.",
+   "opts": [
+    "sepa",
+    "sé"
+   ],
+   "a": [
+    "sepa"
+   ],
+   "ru": "Позвоню, как только что-нибудь узнаю.",
+   "why": "En cuanto, hasta que, después de que о будущем — Subjuntivo."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Me parece que ___ una buena idea.",
+   "opts": [
+    "es",
+    "sea"
+   ],
+   "a": [
+    "es"
+   ],
+   "ru": "Мне кажется, это хорошая идея.",
+   "why": "Me parece que — мнение: Indicativo."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "No me parece que ___ una buena idea.",
+   "opts": [
+    "sea",
+    "es"
+   ],
+   "a": [
+    "sea"
+   ],
+   "ru": "Не думаю, что это хорошая идея.",
+   "why": "С отрицанием — Subjuntivo."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Necesito que me ___.",
+   "opts": [
+    "ayudes",
+    "ayudas"
+   ],
+   "a": [
+    "ayudes"
+   ],
+   "ru": "Мне нужно, чтобы ты мне помог.",
+   "why": "Necesitar que — Subjuntivo."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Estoy seguro de que ___ a venir.",
+   "opts": [
+    "va",
+    "vaya"
+   ],
+   "a": [
+    "va"
+   ],
+   "ru": "Я уверен, что он придёт.",
+   "why": "Уверенность — Indicativo."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Ojalá ___ suerte.",
+   "opts": [
+    "tengas",
+    "tienes"
+   ],
+   "a": [
+    "tengas"
+   ],
+   "ru": "Удачи тебе (пусть тебе повезёт).",
+   "why": "Ojalá — всегда Subjuntivo."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "No es que ___ mal, pero prefiero el otro.",
+   "opts": [
+    "sea",
+    "es"
+   ],
+   "a": [
+    "sea"
+   ],
+   "ru": "Не то чтобы он был плохой, но я предпочитаю другой.",
+   "why": "No es que — отрицание причины или оценки: Subjuntivo."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Me molesta que la gente ___ tan alto.",
+   "opts": [
+    "hable",
+    "habla"
+   ],
+   "a": [
+    "hable"
+   ],
+   "ru": "Меня раздражает, что люди так громко говорят.",
+   "why": "Оценка и эмоция — Subjuntivo."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "Pienso que mañana ___ sol.",
+   "opts": [
+    "hará",
+    "haga"
+   ],
+   "a": [
+    "hará"
+   ],
+   "ru": "Думаю, завтра будет солнечно.",
+   "why": "Утвердительное мнение о будущем — Futuro de Indicativo."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Es necesario que tú ___ (venir) mañana.",
+   "a": [
+    "vengas"
+   ],
+   "ru": "Нужно, чтобы ты пришёл завтра.",
+   "why": "Es necesario que — Subjuntivo: vengas."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Creo que ella ___ (estar) en la oficina.",
+   "a": [
+    "está"
+   ],
+   "ru": "Думаю, она в офисе.",
+   "why": "Creo que — Indicativo."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Espera aquí hasta que yo ___ (volver).",
+   "a": [
+    "vuelva"
+   ],
+   "ru": "Жди здесь, пока я не вернусь.",
+   "why": "Hasta que о будущем — Subjuntivo."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Dudo que él ___ (saber) cocinar.",
+   "a": [
+    "sepa"
+   ],
+   "ru": "Сомневаюсь, что он умеет готовить.",
+   "why": "Dudar que — Subjuntivo."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Не думаю, что это правда.",
+   "a": [
+    "No creo que sea verdad.",
+    "No creo que sea cierto.",
+    "No pienso que sea verdad."
+   ],
+   "why": "No creo que + Subjuntivo: sea."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Когда будешь в Мадриде, позвони мне.",
+   "a": [
+    "Cuando estés en Madrid, llámame.",
+    "Llámame cuando estés en Madrid."
+   ],
+   "why": "Cuando о будущем — Subjuntivo: estés."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Я рад, что ты здесь.",
+   "a": [
+    "Me alegro de que estés aquí.",
+    "Me alegra que estés aquí.",
+    "Me alegro de que estés acá."
+   ],
+   "why": "Me alegro de que + Subjuntivo."
+  }
+ ]
+}

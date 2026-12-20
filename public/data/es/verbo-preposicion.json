@@ -1,0 +1,427 @@
+{
+ "id": "verbo-preposicion",
+ "title": "Глагол и предлог",
+ "blurb": "Soñar con, pensar en, depender de, casarse con, enamorarse de: предлог, который нужно запомнить вместе с глаголом.",
+ "ref": {
+  "label": "Раздел 30",
+  "url": "https://spanish.f-y.name/30.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Anoche soñé ___ ti.",
+   "opts": [
+    "con",
+    "de",
+    "en"
+   ],
+   "a": [
+    "con"
+   ],
+   "ru": "Прошлой ночью ты мне снился.",
+   "why": "Soñar con — видеть во сне, мечтать о."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Siempre pienso ___ mi familia.",
+   "opts": [
+    "en",
+    "de",
+    "sobre"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Я всегда думаю о своей семье.",
+   "why": "Pensar en — думать о ком-то/чём-то."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "¿Qué piensas ___ esta película?",
+   "opts": [
+    "de",
+    "en",
+    "con"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Что ты думаешь об этом фильме?",
+   "why": "Pensar de — мнение о чём-то."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Todo depende ___ ti.",
+   "opts": [
+    "de",
+    "en",
+    "a"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Всё зависит от тебя.",
+   "why": "Depender de."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Se casó ___ una chica de Granada.",
+   "opts": [
+    "con",
+    "a",
+    "en"
+   ],
+   "a": [
+    "con"
+   ],
+   "ru": "Он женился на девушке из Гранады.",
+   "why": "Casarse con — жениться на, выйти замуж за."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Me enamoré ___ ella el primer día.",
+   "opts": [
+    "de",
+    "en",
+    "con"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я влюбился в неё в первый же день.",
+   "why": "Enamorarse de."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "No me acuerdo ___ su nombre.",
+   "opts": [
+    "de",
+    "en",
+    "—"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я не помню его имени.",
+   "why": "Acordarse de. (Recordar — без предлога: no recuerdo su nombre.)"
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "No recuerdo ___ su nombre.",
+   "opts": [
+    "—",
+    "de",
+    "en"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Я не помню его имени.",
+   "why": "Recordar — без предлога."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Tengo que ocuparme ___ los niños.",
+   "opts": [
+    "de",
+    "en",
+    "con"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Мне надо заняться детьми.",
+   "why": "Ocuparse de."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Mañana empiezo ___ trabajar.",
+   "opts": [
+    "a",
+    "de",
+    "—"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Завтра я начинаю работать.",
+   "why": "Empezar a + инфинитив."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Tardé dos horas ___ llegar.",
+   "opts": [
+    "en",
+    "a",
+    "de"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Я добирался два часа.",
+   "why": "Tardar en."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Confío ___ ti.",
+   "opts": [
+    "en",
+    "de",
+    "a"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Я тебе доверяю.",
+   "why": "Confiar en."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Me alegro ___ verte.",
+   "opts": [
+    "de",
+    "a",
+    "en"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Рад тебя видеть.",
+   "why": "Alegrarse de."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Me he olvidado ___ las llaves.",
+   "opts": [
+    "de",
+    "en",
+    "—"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я забыл ключи.",
+   "why": "Olvidarse de. (Olvidar — без предлога: he olvidado las llaves.)"
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Tienes que fijarte ___ los detalles.",
+   "opts": [
+    "en",
+    "de",
+    "a"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Нужно обращать внимание на детали.",
+   "why": "Fijarse en."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Esta casa huele ___ café.",
+   "opts": [
+    "a",
+    "de",
+    "con"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "В этом доме пахнет кофе.",
+   "why": "Oler a — пахнуть чем-то."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Este pastel sabe ___ limón.",
+   "opts": [
+    "a",
+    "de",
+    "con"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Этот пирог имеет вкус лимона.",
+   "why": "Saber a — иметь вкус чего-то."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Me he quejado ___ el ruido.",
+   "opts": [
+    "de",
+    "sobre",
+    "por"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я пожаловался на шум.",
+   "why": "Quejarse de."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Insistió ___ pagar.",
+   "opts": [
+    "en",
+    "a",
+    "de"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Он настоял на том, чтобы заплатить.",
+   "why": "Insistir en."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Me despedí ___ todos.",
+   "opts": [
+    "de",
+    "a",
+    "con"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я попрощался со всеми.",
+   "why": "Despedirse de."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Ayer me encontré ___ tu hermano.",
+   "opts": [
+    "con",
+    "a",
+    "de"
+   ],
+   "a": [
+    "con"
+   ],
+   "ru": "Вчера я встретил твоего брата.",
+   "why": "Encontrarse con — случайно встретить."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Me interesa aprender ___ cocinar.",
+   "opts": [
+    "a",
+    "de",
+    "—"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Мне интересно научиться готовить.",
+   "why": "Aprender a + инфинитив."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Él ayuda ___ su madre en la tienda.",
+   "opts": [
+    "a",
+    "de",
+    "con"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Он помогает маме в магазине.",
+   "why": "Ayudar a alguien (личное a)."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "Busco ___ un buen dentista.",
+   "opts": [
+    "—",
+    "a",
+    "de"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Я ищу хорошего стоматолога (какого-нибудь).",
+   "why": "Неизвестный, любой человек — без личного a."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "Busco ___ mi hermano. ¿Lo has visto?",
+   "opts": [
+    "a",
+    "—",
+    "de"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Я ищу брата. Ты его видел?",
+   "why": "Конкретный человек — личное a."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я думаю о тебе.",
+   "a": [
+    "Pienso en ti.",
+    "Estoy pensando en ti."
+   ],
+   "why": "Pensar en."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Это зависит от погоды.",
+   "a": [
+    "Depende del tiempo.",
+    "Eso depende del tiempo."
+   ],
+   "why": "Depender de + el = del."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Я не помню.",
+   "a": [
+    "No me acuerdo.",
+    "No recuerdo.",
+    "No lo recuerdo."
+   ],
+   "why": "Acordarse (de) или recordar."
+  }
+ ]
+}

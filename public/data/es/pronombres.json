@@ -1,0 +1,395 @@
+{
+ "id": "pronombres",
+ "title": "Lo, la, le и se lo",
+ "blurb": "Прямое и косвенное дополнение: la veo, le escribo, se lo doy, dámelo.",
+ "ref": {
+  "label": "Раздел 21",
+  "url": "https://spanish.f-y.name/21.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "¿Conoces a María? — Sí, ___ conozco.",
+   "opts": [
+    "la",
+    "le",
+    "lo"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "— Ты знаешь Марию? — Да, знаю.",
+   "why": "Прямое дополнение женского рода — la."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "¿Has visto mi libro? — No, no ___ he visto.",
+   "opts": [
+    "lo",
+    "le",
+    "la"
+   ],
+   "a": [
+    "lo"
+   ],
+   "ru": "— Ты видел мою книгу? — Нет, не видел.",
+   "why": "Предмет мужского рода — lo."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "¿Dónde están las llaves? — No ___ encuentro.",
+   "opts": [
+    "las",
+    "les",
+    "los"
+   ],
+   "a": [
+    "las"
+   ],
+   "ru": "— Где ключи? — Не могу их найти.",
+   "why": "Las llaves — las."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ escribo a mi madre todos los días.",
+   "opts": [
+    "Le",
+    "La",
+    "Lo"
+   ],
+   "a": [
+    "Le"
+   ],
+   "ru": "Я пишу маме каждый день.",
+   "why": "Писать кому — косвенное дополнение: le (a mi madre)."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "A mis amigos ___ mando fotos.",
+   "opts": [
+    "les",
+    "los",
+    "las"
+   ],
+   "a": [
+    "les"
+   ],
+   "ru": "Я отправляю друзьям фотографии.",
+   "why": "Кому отправляю — les."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Las fotos se ___ mando mañana.",
+   "opts": [
+    "las",
+    "les",
+    "los"
+   ],
+   "a": [
+    "las"
+   ],
+   "ru": "Фотографии я им отправлю завтра.",
+   "why": "Le/les + lo/la/los/las → se: se las mando."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "¿Le has dado el regalo? — Sí, ya ___ he dado.",
+   "opts": [
+    "se lo",
+    "le lo",
+    "se le"
+   ],
+   "a": [
+    "se lo"
+   ],
+   "ru": "— Ты отдал ему подарок? — Да, уже отдал.",
+   "why": "Le + lo невозможно — получается se lo."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "¿Me dejas el coche? — Sí, ___ dejo.",
+   "opts": [
+    "te lo",
+    "te le",
+    "lo te"
+   ],
+   "a": [
+    "te lo"
+   ],
+   "ru": "— Одолжишь мне машину? — Да, одолжу.",
+   "why": "Порядок: сначала косвенное (te), потом прямое (lo)."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Necesito el informe. ¿Puedes mandár___?",
+   "opts": [
+    "melo",
+    "lome",
+    "mele"
+   ],
+   "a": [
+    "melo"
+   ],
+   "ru": "Мне нужен отчёт. Можешь мне его отправить?",
+   "why": "С инфинитивом местоимения пишутся слитно, косвенное первым: mandármelo."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "A Juan no ___ llamo nunca.",
+   "opts": [
+    "lo",
+    "les",
+    "la"
+   ],
+   "a": [
+    "lo"
+   ],
+   "ru": "Хуану я никогда не звоню.",
+   "why": "Llamar — прямое дополнение: lo llamo. (В Испании часто говорят и le llamo — это допустимый leísmo для мужчин.)"
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "¿Ayudas a tus padres? — Sí, ___ ayudo.",
+   "opts": [
+    "los",
+    "les",
+    "se"
+   ],
+   "a": [
+    "los"
+   ],
+   "ru": "— Ты помогаешь родителям? — Да, помогаю.",
+   "why": "Ayudar a alguien — прямое дополнение: los ayudo."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ duele la cabeza a Pablo.",
+   "opts": [
+    "Le",
+    "Lo",
+    "La"
+   ],
+   "a": [
+    "Le"
+   ],
+   "ru": "У Пабло болит голова.",
+   "why": "При doler, gustar — косвенное: le."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Esta canción ___ conozco.",
+   "opts": [
+    "la",
+    "le",
+    "lo"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "Эту песню я знаю.",
+   "why": "Дополнение вынесено вперёд — его повторяют местоимением: esta canción la conozco."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "A ella ___ regalé flores.",
+   "opts": [
+    "le",
+    "la",
+    "se"
+   ],
+   "a": [
+    "le"
+   ],
+   "ru": "Ей я подарил цветы.",
+   "why": "Подарить кому — le."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Las flores ___ regalé ayer.",
+   "opts": [
+    "se las",
+    "le las",
+    "les las"
+   ],
+   "a": [
+    "se las"
+   ],
+   "ru": "Цветы я ей подарил вчера.",
+   "why": "Le + las → se las."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "¿El pan? Ya ___ he comprado.",
+   "opts": [
+    "lo",
+    "la",
+    "le"
+   ],
+   "a": [
+    "lo"
+   ],
+   "ru": "— Хлеб? Я его уже купил.",
+   "why": "El pan — мужской род, прямое дополнение: lo."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Compré un vestido y ___ devolví al día siguiente.",
+   "opts": [
+    "lo",
+    "le",
+    "la"
+   ],
+   "a": [
+    "lo"
+   ],
+   "ru": "Я купила платье и на следующий день его вернула.",
+   "why": "Un vestido — мужской род: lo."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "A mi abuela ___ visito los domingos.",
+   "opts": [
+    "la",
+    "le",
+    "lo"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "Бабушку я навещаю по воскресеньям.",
+   "why": "Visitar a alguien — прямое дополнение: la."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "¿Quién os ha dado las entradas? — ___ dio Marta.",
+   "opts": [
+    "Nos las",
+    "Nos les",
+    "Se las"
+   ],
+   "a": [
+    "Nos las"
+   ],
+   "ru": "— Кто вам дал билеты? — Нам их дала Марта.",
+   "why": "Косвенное (nos) + прямое (las). Se появляется только вместо le/les."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "¿Puedes ayudar___?",
+   "opts": [
+    "me",
+    "mí",
+    "yo"
+   ],
+   "a": [
+    "me"
+   ],
+   "ru": "Можешь мне помочь?",
+   "why": "Местоимение пишется слитно с инфинитивом: ayudarme."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "¿El vino? Pon___ en la nevera.",
+   "opts": [
+    "lo",
+    "le",
+    "la"
+   ],
+   "a": [
+    "lo"
+   ],
+   "ru": "— Вино? Поставь его в холодильник.",
+   "why": "El vino — lo, слитно с Imperativo: ponlo."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я тебя люблю.",
+   "a": [
+    "Te quiero.",
+    "Te amo.",
+    "Yo te quiero."
+   ],
+   "why": "Te — и прямое, и косвенное для «ты». В обычной речи — te quiero."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я его не знаю (этого человека).",
+   "a": [
+    "No lo conozco.",
+    "No le conozco.",
+    "Yo no lo conozco."
+   ],
+   "why": "Прямое дополнение: lo (в Испании допустимо le для мужчин)."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Дай мне это.",
+   "a": [
+    "Dámelo."
+   ],
+   "why": "Da + me + lo: dámelo."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Я ей это объясню.",
+   "a": [
+    "Se lo explicaré.",
+    "Se lo explico.",
+    "Se lo voy a explicar.",
+    "Voy a explicárselo."
+   ],
+   "why": "Le + lo → se lo."
+  },
+  {
+   "id": "translate-005",
+   "sub": "translate",
+   "q": "Мы им позвоним.",
+   "a": [
+    "Los llamaremos.",
+    "Los llamamos.",
+    "Les llamaremos.",
+    "Les llamamos.",
+    "Vamos a llamarlos.",
+    "Los vamos a llamar.",
+    "Vamos a llamarles.",
+    "Les vamos a llamar."
+   ],
+   "why": "Llamar — прямое дополнение: los. В Испании часто говорят les."
+  }
+ ]
+}

@@ -1,0 +1,502 @@
+{
+ "id": "numeros",
+ "title": "Числа, даты и время",
+ "blurb": "Числительные, порядковые, даты, часы и проценты: veintiún, quinientos, el primero de mayo, las tres menos cuarto.",
+ "ref": {
+  "label": "Разделы 42–45",
+  "url": "https://spanish.f-y.name/42.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Tengo ___ años.",
+   "opts": [
+    "veintiún",
+    "veintiuno",
+    "veintiuna"
+   ],
+   "a": [
+    "veintiún"
+   ],
+   "ru": "Мне двадцать один год.",
+   "why": "Перед существительным мужского рода uno сокращается: veintiún años."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Hay ___ personas en la sala.",
+   "opts": [
+    "veintiuna",
+    "veintiún",
+    "veintiuno"
+   ],
+   "a": [
+    "veintiuna",
+    "veintiún"
+   ],
+   "ru": "В зале двадцать один человек.",
+   "why": "Перед женским родом — veintiuna (допускается и veintiún)."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Este piso cuesta ___ euros.",
+   "opts": [
+    "doscientos mil",
+    "dos cientos mil",
+    "doscientas mil"
+   ],
+   "a": [
+    "doscientos mil"
+   ],
+   "ru": "Эта квартира стоит двести тысяч евро.",
+   "why": "Сотни согласуются с существительным: euros — мужской род, doscientos."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "En el pueblo viven ___ personas.",
+   "opts": [
+    "quinientas",
+    "quinientos",
+    "cincocientas"
+   ],
+   "a": [
+    "quinientas"
+   ],
+   "ru": "В деревне живут пятьсот человек.",
+   "why": "500 — quinientos (не cincocientos); с personas — женский род."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Mi abuela nació en ___.",
+   "opts": [
+    "mil novecientos cuarenta",
+    "diecinueve cuarenta",
+    "un mil novecientos cuarenta"
+   ],
+   "a": [
+    "mil novecientos cuarenta"
+   ],
+   "ru": "Моя бабушка родилась в 1940 году.",
+   "why": "Год читают как обычное число: mil novecientos cuarenta. Перед mil не ставят un."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "La reunión es el ___ de marzo.",
+   "opts": [
+    "tres",
+    "tercero",
+    "tercer"
+   ],
+   "a": [
+    "tres"
+   ],
+   "ru": "Собрание третьего марта.",
+   "why": "Даты — количественными числами: el tres de marzo."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Hoy es el ___ de mayo.",
+   "opts": [
+    "uno",
+    "primero",
+    "primer"
+   ],
+   "a": [
+    "uno",
+    "primero"
+   ],
+   "ru": "Сегодня первое мая.",
+   "why": "Первое число: el uno или el primero (в Латинской Америке — чаще primero)."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Vivo en el ___ piso.",
+   "opts": [
+    "tercer",
+    "tercero",
+    "tres"
+   ],
+   "a": [
+    "tercer"
+   ],
+   "ru": "Я живу на третьем этаже.",
+   "why": "Primero и tercero перед существительным мужского рода теряют -o: el tercer piso."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Es la ___ vez que vengo.",
+   "opts": [
+    "primera",
+    "primer",
+    "uno"
+   ],
+   "a": [
+    "primera"
+   ],
+   "ru": "Я здесь в первый раз.",
+   "why": "Vez — женский род: la primera vez."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Felipe ___ fue rey de España.",
+   "opts": [
+    "segundo",
+    "dos",
+    "el segundo"
+   ],
+   "a": [
+    "segundo"
+   ],
+   "ru": "Филипп II был королём Испании.",
+   "why": "Монархов до десятого читают порядковыми без артикля: Felipe segundo."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Alfonso ___ reinó en el siglo XIII.",
+   "opts": [
+    "décimo",
+    "diez",
+    "el diez"
+   ],
+   "a": [
+    "décimo"
+   ],
+   "ru": "Альфонс X правил в XIII веке.",
+   "why": "До десятого включительно — порядковые: Alfonso décimo."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Estamos en el siglo ___.",
+   "opts": [
+    "veintiuno",
+    "vigésimo primero",
+    "veintiún"
+   ],
+   "a": [
+    "veintiuno"
+   ],
+   "ru": "Мы живём в XXI веке.",
+   "why": "Века после десятого читают количественными: el siglo veintiuno."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Son las tres ___ cuarto.",
+   "opts": [
+    "menos",
+    "sin",
+    "y menos"
+   ],
+   "a": [
+    "menos"
+   ],
+   "ru": "Без четверти три.",
+   "why": "Без пятнадцати — menos cuarto: las tres menos cuarto = 2:45."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Son las cinco ___ media.",
+   "opts": [
+    "y",
+    "con",
+    "más"
+   ],
+   "a": [
+    "y"
+   ],
+   "ru": "Половина шестого (5:30).",
+   "why": "Половина — y media: las cinco y media."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "___ la una y diez.",
+   "opts": [
+    "Es",
+    "Son",
+    "Está"
+   ],
+   "a": [
+    "Es"
+   ],
+   "ru": "Десять минут второго.",
+   "why": "С la una — es; с остальными часами — son."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "La película empieza ___ las nueve.",
+   "opts": [
+    "a",
+    "en",
+    "de"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Фильм начинается в девять.",
+   "why": "Во сколько — a las…"
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Abrimos de nueve ___ dos.",
+   "opts": [
+    "a",
+    "hasta",
+    "en"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Мы открыты с девяти до двух.",
+   "why": "De … a … (или desde las … hasta las …)."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Llegó a las diez ___ la noche.",
+   "opts": [
+    "de",
+    "por",
+    "en"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Он приехал в десять вечера.",
+   "why": "С точным временем — de la mañana / tarde / noche."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "El ___ por ciento de los alumnos aprobó.",
+   "opts": [
+    "ochenta",
+    "ochentavo",
+    "octogésimo"
+   ],
+   "a": [
+    "ochenta"
+   ],
+   "ru": "Восемьдесят процентов студентов сдали.",
+   "why": "Проценты — количественное + por ciento, обычно с артиклем: el 80 %."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Me queda ___ de la pizza.",
+   "opts": [
+    "la mitad",
+    "el medio",
+    "media"
+   ],
+   "a": [
+    "la mitad"
+   ],
+   "ru": "У меня осталась половина пиццы.",
+   "why": "Половина чего-то — la mitad (medio — только как определение: medio kilo)."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Compra ___ kilo de tomates.",
+   "opts": [
+    "medio",
+    "la mitad",
+    "un medio"
+   ],
+   "a": [
+    "medio"
+   ],
+   "ru": "Купи полкило помидоров.",
+   "why": "Medio без артикля: medio kilo."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Un ___ de los votos.",
+   "opts": [
+    "tercio",
+    "tercero",
+    "tres"
+   ],
+   "a": [
+    "tercio"
+   ],
+   "ru": "Треть голосов.",
+   "why": "Дроби: un medio, un tercio, un cuarto, un quinto…"
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Gana el ___ que yo.",
+   "opts": [
+    "doble",
+    "dos veces",
+    "duplo"
+   ],
+   "a": [
+    "doble"
+   ],
+   "ru": "Он зарабатывает вдвое больше меня.",
+   "why": "Вдвое больше — el doble; втрое — el triple."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "Había ___ de personas.",
+   "opts": [
+    "millones",
+    "millón",
+    "mil"
+   ],
+   "a": [
+    "millones"
+   ],
+   "ru": "Там были миллионы людей.",
+   "why": "Millón — существительное: millones de personas (с de)."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "Este coche cuesta un ___ euros.",
+   "opts": [
+    "millón de",
+    "millón",
+    "mil de"
+   ],
+   "a": [
+    "millón de"
+   ],
+   "ru": "Эта машина стоит миллион евро.",
+   "why": "Un millón de euros. Mil — без de: mil euros."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "15 → ___",
+   "a": [
+    "quince"
+   ],
+   "why": "От 11 до 15 — отдельные слова: once, doce, trece, catorce, quince."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "16 → ___",
+   "a": [
+    "dieciséis"
+   ],
+   "why": "С 16 до 29 — одно слово: dieciséis (с ударением), veintidós, veintitrés, veintiséis."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "22 → ___",
+   "a": [
+    "veintidós"
+   ],
+   "why": "Veintidós — слитно и с ударением."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "31 → ___",
+   "a": [
+    "treinta y uno"
+   ],
+   "why": "С 31 — раздельно: treinta y uno."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "700 → ___",
+   "a": [
+    "setecientos"
+   ],
+   "why": "700 — setecientos (не sietecientos). Также 900 — novecientos."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "900 → ___",
+   "a": [
+    "novecientos"
+   ],
+   "why": "900 — novecientos (не nuevecientos)."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "1000 → ___",
+   "a": [
+    "mil"
+   ],
+   "why": "Тысяча — mil, без un."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Который час?",
+   "a": [
+    "¿Qué hora es?",
+    "¿Qué horas son?",
+    "¿Tienes hora?",
+    "¿Tiene hora?"
+   ],
+   "why": "¿Qué hora es? (в Латинской Америке также ¿qué horas son?)."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мой день рождения пятого июня.",
+   "a": [
+    "Mi cumpleaños es el cinco de junio.",
+    "Mi cumpleaños es el 5 de junio.",
+    "Cumplo años el cinco de junio.",
+    "Cumplo años el 5 de junio."
+   ],
+   "why": "Дата: el cinco de junio."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Без четверти восемь.",
+   "a": [
+    "Son las ocho menos cuarto.",
+    "Las ocho menos cuarto.",
+    "Son las siete y cuarenta y cinco.",
+    "Las siete y cuarenta y cinco.",
+    "Son cuarto para las ocho."
+   ],
+   "why": "Las ocho menos cuarto."
+  }
+ ]
+}

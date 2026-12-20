@@ -1,0 +1,398 @@
+{
+ "id": "presente",
+ "title": "Presente: формы",
+ "blurb": "Настоящее время: правильные глаголы, смена гласной (e→ie, o→ue, e→i) и неправильные формы.",
+ "ref": {
+  "label": "Раздел 1",
+  "url": "https://spanish.f-y.name/01.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Yo ___ (tener) dos hermanos.",
+   "a": [
+    "tengo"
+   ],
+   "ru": "У меня два брата.",
+   "why": "Tener: tengo, tienes, tiene, tenemos, tenéis, tienen — -go в форме «я» и e→ie под ударением."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "¿Tú ___ (poder) venir mañana?",
+   "a": [
+    "puedes"
+   ],
+   "ru": "Ты можешь прийти завтра?",
+   "why": "Poder: o→ue под ударением — puedo, puedes, puede, puedes… но podemos, podéis."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Nosotros ___ (poder) ayudarte.",
+   "a": [
+    "podemos"
+   ],
+   "ru": "Мы можем тебе помочь.",
+   "why": "В формах nosotros и vosotros ударение падает на окончание, поэтому гласная не меняется: podemos, podéis."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Yo no ___ (saber) la respuesta.",
+   "a": [
+    "sé"
+   ],
+   "ru": "Я не знаю ответа.",
+   "why": "Saber неправильный только в форме «я»: sé, sabes, sabe… С ударением, чтобы отличать от местоимения se."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Yo ___ (hacer) la cena todos los días.",
+   "a": [
+    "hago"
+   ],
+   "ru": "Я каждый день готовлю ужин.",
+   "why": "Hacer: hago, haces, hace… — -go только в форме «я»."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Ellos ___ (ir) al gimnasio los lunes.",
+   "a": [
+    "van"
+   ],
+   "ru": "По понедельникам они ходят в спортзал.",
+   "why": "Ir полностью неправильный: voy, vas, va, vamos, vais, van."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Yo ___ (salir) de casa a las ocho.",
+   "a": [
+    "salgo"
+   ],
+   "ru": "Я выхожу из дома в восемь.",
+   "why": "Salir: salgo, sales, sale… — ещё один глагол на -go."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "¿Qué ___ (querer) vosotros?",
+   "a": [
+    "queréis"
+   ],
+   "ru": "Что вы хотите?",
+   "why": "Querer меняет e→ie под ударением (quiero, quieres), но в vosotros ударение на окончании: queréis."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "Mi hijo ___ (dormir) muy poco.",
+   "a": [
+    "duerme"
+   ],
+   "ru": "Мой сын очень мало спит.",
+   "why": "Dormir: o→ue — duermo, duermes, duerme…"
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "Yo ___ (conocer) a tu primo.",
+   "a": [
+    "conozco"
+   ],
+   "ru": "Я знаком с твоим двоюродным братом.",
+   "why": "Глаголы на -cer, -cir после гласной в форме «я» получают -zco: conozco, parezco, traduzco."
+  },
+  {
+   "id": "form-011",
+   "sub": "form",
+   "q": "Ella siempre ___ (pedir) un café con leche.",
+   "a": [
+    "pide"
+   ],
+   "ru": "Она всегда заказывает кофе с молоком.",
+   "why": "Pedir: e→i — pido, pides, pide, pedimos…"
+  },
+  {
+   "id": "form-012",
+   "sub": "form",
+   "q": "Yo ___ (poner) la mesa.",
+   "a": [
+    "pongo"
+   ],
+   "ru": "Я накрываю на стол.",
+   "why": "Poner: pongo, pones, pone… — -go в форме «я»."
+  },
+  {
+   "id": "form-013",
+   "sub": "form",
+   "q": "¿A qué hora ___ (empezar) la clase?",
+   "a": [
+    "empieza"
+   ],
+   "ru": "Во сколько начинается урок?",
+   "why": "Empezar: e→ie под ударением — empiezo, empiezas, empieza…"
+  },
+  {
+   "id": "form-014",
+   "sub": "form",
+   "q": "Yo siempre ___ (decir) lo que pienso.",
+   "a": [
+    "digo"
+   ],
+   "ru": "Я всегда говорю то, что думаю.",
+   "why": "Decir: digo, dices, dice, decimos, decís, dicen — -go и e→i."
+  },
+  {
+   "id": "form-015",
+   "sub": "form",
+   "q": "Nosotros ___ (venir) en tren.",
+   "a": [
+    "venimos"
+   ],
+   "ru": "Мы приезжаем на поезде.",
+   "why": "Venir: vengo, vienes, viene, но venimos, venís — без смены гласной."
+  },
+  {
+   "id": "form-016",
+   "sub": "form",
+   "q": "Yo ___ (traer) el postre.",
+   "a": [
+    "traigo"
+   ],
+   "ru": "Я принесу десерт.",
+   "why": "Traer: traigo, traes, trae… — -igo в форме «я». Настоящее время часто обозначает ближайшее будущее."
+  },
+  {
+   "id": "form-017",
+   "sub": "form",
+   "q": "¿Tú ___ (jugar) al fútbol?",
+   "a": [
+    "juegas"
+   ],
+   "ru": "Ты играешь в футбол?",
+   "why": "Jugar — единственный глагол с u→ue: juego, juegas, juega…"
+  },
+  {
+   "id": "form-018",
+   "sub": "form",
+   "q": "Sin gafas yo ___ (ver) muy mal.",
+   "a": [
+    "veo"
+   ],
+   "ru": "Без очков я очень плохо вижу.",
+   "why": "Ver: veo, ves, ve, vemos, veis, ven."
+  },
+  {
+   "id": "form-019",
+   "sub": "form",
+   "q": "Ellos ___ (seguir) viviendo en Madrid.",
+   "a": [
+    "siguen"
+   ],
+   "ru": "Они по-прежнему живут в Мадриде.",
+   "why": "Seguir: e→i и gu→g в форме «я» — sigo, sigues, sigue…"
+  },
+  {
+   "id": "form-020",
+   "sub": "form",
+   "q": "Yo ___ (dar) clases de piano.",
+   "a": [
+    "doy"
+   ],
+   "ru": "Я даю уроки игры на фортепиано.",
+   "why": "Dar: doy, das, da, damos, dais, dan — как estoy и voy."
+  },
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Yo ___ en una oficina.",
+   "opts": [
+    "trabajo",
+    "trabaja",
+    "trabajas"
+   ],
+   "a": [
+    "trabajo"
+   ],
+   "ru": "Я работаю в офисе.",
+   "why": "Правильный глагол на -ar: форма «я» оканчивается на -o."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Mis padres ___ en Sevilla.",
+   "opts": [
+    "viven",
+    "vive",
+    "vivimos"
+   ],
+   "a": [
+    "viven"
+   ],
+   "ru": "Мои родители живут в Севилье.",
+   "why": "«Мои родители» — они: форма на -en у глаголов на -ir."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "¿___ inglés, Marta?",
+   "opts": [
+    "Hablas",
+    "Habla",
+    "Habláis"
+   ],
+   "a": [
+    "Hablas"
+   ],
+   "ru": "Марта, ты говоришь по-английски?",
+   "why": "Обращение на «ты» к одному человеку — форма tú: hablas."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Perdona, no ___ nada.",
+   "opts": [
+    "entiendo",
+    "entendo",
+    "entiende"
+   ],
+   "a": [
+    "entiendo"
+   ],
+   "ru": "Извини, я ничего не понимаю.",
+   "why": "Entender: e→ie под ударением — entiendo. Формы «entendo» нет."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "¿Cuánto ___ este libro?",
+   "opts": [
+    "cuesta",
+    "costa",
+    "cuestan"
+   ],
+   "a": [
+    "cuesta"
+   ],
+   "ru": "Сколько стоит эта книга?",
+   "why": "Costar: o→ue — cuesta. Одна книга — единственное число."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Nosotros ___ a casa temprano.",
+   "opts": [
+    "volvemos",
+    "vuelvemos",
+    "volvamos"
+   ],
+   "a": [
+    "volvemos"
+   ],
+   "ru": "Мы рано возвращаемся домой.",
+   "why": "В nosotros гласная не меняется: volvemos. Volvamos — Subjuntivo или «давайте вернёмся»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Por la noche ___ música.",
+   "opts": [
+    "oigo",
+    "oyo",
+    "oye"
+   ],
+   "a": [
+    "oigo"
+   ],
+   "ru": "Ночью я слушаю музыку.",
+   "why": "Oír: oigo, oyes, oye, oímos, oís, oyen."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Usted ___ razón.",
+   "opts": [
+    "tiene",
+    "tienes",
+    "tenéis"
+   ],
+   "a": [
+    "tiene"
+   ],
+   "ru": "Вы правы.",
+   "why": "Usted согласуется с глаголом в 3-м лице: usted tiene."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я не знаю.",
+   "a": [
+    "No sé.",
+    "No lo sé.",
+    "Yo no sé.",
+    "Yo no lo sé."
+   ],
+   "why": "Saber в форме «я» — sé. Часто добавляют lo: no lo sé."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Что ты делаешь?",
+   "a": [
+    "¿Qué haces?",
+    "¿Qué estás haciendo?"
+   ],
+   "why": "Hacer в форме tú — haces. Про действие прямо сейчас можно сказать и ¿qué estás haciendo?"
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Мы идём в кино.",
+   "a": [
+    "Vamos al cine.",
+    "Nosotros vamos al cine."
+   ],
+   "why": "Ir: vamos. A + el сливается в al."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Ты можешь мне помочь?",
+   "a": [
+    "¿Puedes ayudarme?",
+    "¿Me puedes ayudar?"
+   ],
+   "why": "Poder: puedes. Местоимение ставят после инфинитива (ayudarme) или перед глаголом (me puedes)."
+  },
+  {
+   "id": "translate-005",
+   "sub": "translate",
+   "q": "Я выхожу в семь.",
+   "a": [
+    "Salgo a las siete.",
+    "Yo salgo a las siete.",
+    "Salgo a las 7."
+   ],
+   "why": "Salir: salgo. Время — a las + число."
+  }
+ ]
+}

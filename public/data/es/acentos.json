@@ -1,0 +1,666 @@
+{
+ "id": "acentos",
+ "title": "Ударения и написание",
+ "blurb": "Где ставить тильду (tú/tu, sé/se, qué/que, más/mas), ударение по правилам, слова с h и b/v.",
+ "ref": {
+  "label": "Раздел 41",
+  "url": "https://spanish.f-y.name/41.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "¿___ quieres un café?",
+   "opts": [
+    "Tú",
+    "Tu"
+   ],
+   "a": [
+    "Tú"
+   ],
+   "ru": "Ты хочешь кофе?",
+   "why": "Tú (ты) — с тильдой; tu (твой) — без."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___ hermano es muy alto.",
+   "opts": [
+    "Tu",
+    "Tú"
+   ],
+   "a": [
+    "Tu"
+   ],
+   "ru": "Твой брат очень высокий.",
+   "why": "Tu (притяжательное «твой») — без тильды."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "No ___ dónde está.",
+   "opts": [
+    "sé",
+    "se"
+   ],
+   "a": [
+    "sé"
+   ],
+   "ru": "Я не знаю, где он.",
+   "why": "Sé (знаю, будь) — с тильдой; se (местоимение) — без."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ella ___ levanta a las siete.",
+   "opts": [
+    "se",
+    "sé"
+   ],
+   "a": [
+    "se"
+   ],
+   "ru": "Она встаёт в семь.",
+   "why": "Местоимение se — без тильды."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "¿___ hora es?",
+   "opts": [
+    "Qué",
+    "Que"
+   ],
+   "a": [
+    "Qué"
+   ],
+   "ru": "Который час?",
+   "why": "Вопросительные слова — с тильдой: qué, cómo, dónde, cuándo, quién, cuánto."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Creo ___ tienes razón.",
+   "opts": [
+    "que",
+    "qué"
+   ],
+   "a": [
+    "que"
+   ],
+   "ru": "Думаю, ты прав.",
+   "why": "Союз que — без тильды."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "No sé ___ hacer.",
+   "opts": [
+    "qué",
+    "que"
+   ],
+   "a": [
+    "qué"
+   ],
+   "ru": "Не знаю, что делать.",
+   "why": "Косвенный вопрос — тоже с тильдой: no sé qué hacer."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Quiero ___ agua, por favor.",
+   "opts": [
+    "más",
+    "mas"
+   ],
+   "a": [
+    "más"
+   ],
+   "ru": "Ещё воды, пожалуйста.",
+   "why": "Más (больше, ещё) — с тильдой. Mas без тильды — книжное «но»."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Este libro es para ___.",
+   "opts": [
+    "él",
+    "el"
+   ],
+   "a": [
+    "él"
+   ],
+   "ru": "Эта книга для него.",
+   "why": "Él (он) — с тильдой; el (артикль) — без."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "___ coche es nuevo.",
+   "opts": [
+    "El",
+    "Él"
+   ],
+   "a": [
+    "El"
+   ],
+   "ru": "Машина новая.",
+   "why": "Артикль el — без тильды."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "¿Vienes? — ___, claro.",
+   "opts": [
+    "Sí",
+    "Si"
+   ],
+   "a": [
+    "Sí"
+   ],
+   "ru": "— Придёшь? — Да, конечно.",
+   "why": "Sí (да; себя) — с тильдой; si (если) — без."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ llueve, no salgo.",
+   "opts": [
+    "Si",
+    "Sí"
+   ],
+   "a": [
+    "Si"
+   ],
+   "ru": "Если пойдёт дождь, я не выйду.",
+   "why": "Si (если) — без тильды."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Esto es para ___.",
+   "opts": [
+    "mí",
+    "mi"
+   ],
+   "a": [
+    "mí"
+   ],
+   "ru": "Это для меня.",
+   "why": "Mí (мне, меня после предлога) — с тильдой; mi (мой) — без."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "¿Quieres un ___?",
+   "opts": [
+    "té",
+    "te"
+   ],
+   "a": [
+    "té"
+   ],
+   "ru": "Хочешь чаю?",
+   "why": "Té (чай) — с тильдой; te (тебя) — без."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Dame ___ número.",
+   "opts": [
+    "tu",
+    "tú"
+   ],
+   "a": [
+    "tu"
+   ],
+   "ru": "Дай мне свой номер.",
+   "why": "Tu número — «твой номер»."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Te lo digo ___ que me lo preguntas.",
+   "opts": [
+    "porque",
+    "por qué",
+    "porqué"
+   ],
+   "a": [
+    "porque"
+   ],
+   "ru": "Говорю тебе, потому что ты спрашиваешь.",
+   "why": "Porque (потому что) — слитно, без тильды."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "¿___ no viniste?",
+   "opts": [
+    "Por qué",
+    "Porque",
+    "Porqué"
+   ],
+   "a": [
+    "Por qué"
+   ],
+   "ru": "Почему ты не пришёл?",
+   "why": "Вопрос «почему» — раздельно и с тильдой: por qué."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ana ___ ido al médico.",
+   "opts": [
+    "ha",
+    "a",
+    "ah"
+   ],
+   "a": [
+    "ha"
+   ],
+   "ru": "Ана сходила к врачу.",
+   "why": "Ha — форма haber (с h); a — предлог."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Voy ___ comprar pan.",
+   "opts": [
+    "a",
+    "ha",
+    "ah"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Я схожу за хлебом.",
+   "why": "Ir a + инфинитив — предлог a."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Mañana ___ una fiesta.",
+   "opts": [
+    "hay",
+    "ay",
+    "ahí"
+   ],
+   "a": [
+    "hay"
+   ],
+   "ru": "Завтра будет вечеринка.",
+   "why": "Hay — «есть, имеется»; ahí — «там»; ¡ay! — «ой»."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Pon las llaves ___, en la mesa.",
+   "opts": [
+    "ahí",
+    "hay",
+    "ay"
+   ],
+   "a": [
+    "ahí"
+   ],
+   "ru": "Положи ключи вон туда, на стол.",
+   "why": "Ahí — «там»."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Estoy ___ de trabajar tanto.",
+   "opts": [
+    "harto",
+    "arto"
+   ],
+   "a": [
+    "harto"
+   ],
+   "ru": "Я устал столько работать.",
+   "why": "Harto — с h."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Quiero ___ al cine.",
+   "opts": [
+    "ir",
+    "hir"
+   ],
+   "a": [
+    "ir"
+   ],
+   "ru": "Я хочу пойти в кино.",
+   "why": "Ir — без h; hacer, haber, hablar — с h."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "La ___ de mi casa es roja.",
+   "opts": [
+    "valla",
+    "vaya",
+    "baya"
+   ],
+   "a": [
+    "valla"
+   ],
+   "ru": "Забор у моего дома красный.",
+   "why": "Valla — забор; vaya — от ir; baya — ягода. Пишутся по-разному, звучат одинаково."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "¡Que te ___ bien!",
+   "opts": [
+    "vaya",
+    "valla",
+    "baya"
+   ],
+   "a": [
+    "vaya"
+   ],
+   "ru": "Удачи тебе! (Пусть у тебя всё пойдёт хорошо!)",
+   "why": "Vaya — Subjuntivo от ir."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "Me gusta ___ en el mar.",
+   "opts": [
+    "nadar",
+    "naddar"
+   ],
+   "a": [
+    "nadar"
+   ],
+   "ru": "Мне нравится плавать в море.",
+   "why": "Двойные согласные в испанском только cc, ll, rr и nn."
+  },
+  {
+   "id": "choose-027",
+   "sub": "choose",
+   "q": "Hoy ___ la carta.",
+   "opts": [
+    "escribí",
+    "escriví"
+   ],
+   "a": [
+    "escribí"
+   ],
+   "ru": "Сегодня я написал письмо.",
+   "why": "Escribir — с b."
+  },
+  {
+   "id": "choose-028",
+   "sub": "choose",
+   "q": "Me ___ mucho la cabeza.",
+   "opts": [
+    "duele",
+    "duéle"
+   ],
+   "a": [
+    "duele"
+   ],
+   "ru": "У меня сильно болит голова.",
+   "why": "Duele — слово на гласную с ударением на предпоследнем слоге: тильда не нужна."
+  },
+  {
+   "id": "choose-029",
+   "sub": "choose",
+   "q": "El ___ sale a las seis.",
+   "opts": [
+    "autobús",
+    "autobus"
+   ],
+   "a": [
+    "autobús"
+   ],
+   "ru": "Автобус уходит в шесть.",
+   "why": "Ударение на последнем слоге, слово на -s: нужна тильда."
+  },
+  {
+   "id": "choose-030",
+   "sub": "choose",
+   "q": "Es un ___ muy fácil.",
+   "opts": [
+    "examen",
+    "exámen"
+   ],
+   "a": [
+    "examen"
+   ],
+   "ru": "Это очень лёгкий экзамен.",
+   "why": "Examen — ударение на предпоследнем, оканчивается на -n: тильда не нужна. Во множественном — exámenes (тильда появляется)."
+  },
+  {
+   "id": "choose-031",
+   "sub": "choose",
+   "q": "Tengo dos ___ mañana.",
+   "opts": [
+    "exámenes",
+    "examenes"
+   ],
+   "a": [
+    "exámenes"
+   ],
+   "ru": "Завтра у меня два экзамена.",
+   "why": "Ударение на третьем слоге с конца — тильда всегда."
+  },
+  {
+   "id": "choose-032",
+   "sub": "choose",
+   "q": "Mi ___ es Pedro.",
+   "opts": [
+    "nombre",
+    "nómbre"
+   ],
+   "a": [
+    "nombre"
+   ],
+   "ru": "Меня зовут Педро.",
+   "why": "Nombre — обычное ударение, тильда не нужна."
+  },
+  {
+   "id": "choose-033",
+   "sub": "choose",
+   "q": "Hay mucho ___ en la calle.",
+   "opts": [
+    "tráfico",
+    "trafico"
+   ],
+   "a": [
+    "tráfico"
+   ],
+   "ru": "На улице сильное движение.",
+   "why": "Ударение на третьем слоге с конца — тильда. Trafico без тильды — «я торгую»."
+  },
+  {
+   "id": "choose-034",
+   "sub": "choose",
+   "q": "Me encanta la ___.",
+   "opts": [
+    "música",
+    "musica"
+   ],
+   "a": [
+    "música"
+   ],
+   "ru": "Я обожаю музыку.",
+   "why": "Ударение на третьем слоге с конца — тильда."
+  },
+  {
+   "id": "choose-035",
+   "sub": "choose",
+   "q": "Este ___ es de mi abuelo.",
+   "opts": [
+    "árbol",
+    "arbol"
+   ],
+   "a": [
+    "árbol"
+   ],
+   "ru": "Это дерево моего дедушки.",
+   "why": "Ударение на предпоследнем, слово на согласную (не -n, -s): нужна тильда."
+  },
+  {
+   "id": "choose-036",
+   "sub": "choose",
+   "q": "Vivo en ___.",
+   "opts": [
+    "Perú",
+    "Peru"
+   ],
+   "a": [
+    "Perú"
+   ],
+   "ru": "Я живу в Перу.",
+   "why": "Ударение на последнем, слово на гласную: тильда."
+  },
+  {
+   "id": "choose-037",
+   "sub": "choose",
+   "q": "Ayer ___ con mi madre.",
+   "opts": [
+    "hablé",
+    "hable"
+   ],
+   "a": [
+    "hablé"
+   ],
+   "ru": "Вчера я поговорил с мамой.",
+   "why": "Hablé (Indefinido) — с тильдой; hable — Subjuntivo."
+  },
+  {
+   "id": "choose-038",
+   "sub": "choose",
+   "q": "Me gusta la ___ española.",
+   "opts": [
+    "canción",
+    "cancion"
+   ],
+   "a": [
+    "canción"
+   ],
+   "ru": "Мне нравится испанская песня.",
+   "why": "Слова на -ción — с тильдой; во множественном canciones — без."
+  },
+  {
+   "id": "choose-039",
+   "sub": "choose",
+   "q": "Me gustan estas ___.",
+   "opts": [
+    "canciones",
+    "canciónes"
+   ],
+   "a": [
+    "canciones"
+   ],
+   "ru": "Мне нравятся эти песни.",
+   "why": "Во множественном ударение уже на предпоследнем слоге перед -s: тильда исчезает."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Mi ___ (lapiz) es rojo.",
+   "a": [
+    "lápiz"
+   ],
+   "ru": "Мой карандаш красный.",
+   "why": "Ударение на предпоследнем, слово на -z: нужна тильда."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Mañana ___ (ire) a Toledo.",
+   "a": [
+    "iré"
+   ],
+   "ru": "Завтра я поеду в Толедо.",
+   "why": "Futuro: ударение на последнем слоге, слово на гласную — тильда."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "El ___ (sabado) no trabajo.",
+   "a": [
+    "sábado"
+   ],
+   "ru": "В субботу я не работаю.",
+   "why": "Ударение на третьем слоге с конца — тильда."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "No tengo ___ (telefono).",
+   "a": [
+    "teléfono"
+   ],
+   "ru": "У меня нет телефона.",
+   "why": "Teléfono — тильда на третьем слоге с конца."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ella ___ (esta) en casa.",
+   "a": [
+    "está"
+   ],
+   "ru": "Она дома.",
+   "why": "Está (глагол estar) — с тильдой; esta (эта) — без."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "¿___ (Donde) vives?",
+   "a": [
+    "Dónde"
+   ],
+   "ru": "Где ты живёшь?",
+   "why": "Вопросительное dónde — с тильдой."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Mi ___ (pais) es grande.",
+   "a": [
+    "país"
+   ],
+   "ru": "Моя страна большая.",
+   "why": "País: тильда разбивает дифтонг ai — pa-ís."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Cada ___ (dia) estudio una hora.",
+   "a": [
+    "día"
+   ],
+   "ru": "Каждый день я занимаюсь час.",
+   "why": "Día: тильда разбивает ia — dí-a."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "No ___ (tenia) tiempo.",
+   "a": [
+    "tenía"
+   ],
+   "ru": "У меня не было времени.",
+   "why": "Imperfecto на -ía: тильда на í."
+  }
+ ],
+ "strict": true
+}

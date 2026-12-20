@@ -1,0 +1,349 @@
+{
+ "id": "condicionales",
+ "title": "Условные предложения",
+ "blurb": "Si tengo… / si tuviera… / si hubiera tenido…: реальное, нереальное и упущенное условие.",
+ "ref": {
+  "label": "Раздел 16",
+  "url": "https://spanish.f-y.name/16.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Si ___ tiempo, iré a verte.",
+   "opts": [
+    "tengo",
+    "tenga",
+    "tendré"
+   ],
+   "a": [
+    "tengo"
+   ],
+   "ru": "Если будет время, я приду к тебе.",
+   "why": "Реальное условие: si + Presente. После si не бывает Futuro и Presente de Subjuntivo."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Si ___ más dinero, viajaría por todo el mundo.",
+   "opts": [
+    "tuviera",
+    "tengo",
+    "tendría"
+   ],
+   "a": [
+    "tuviera"
+   ],
+   "ru": "Если бы у меня было больше денег, я бы путешествовал по всему миру.",
+   "why": "Нереальное условие о настоящем: si + Imperfecto de Subjuntivo."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Si ___ antes, habríamos llegado a tiempo.",
+   "opts": [
+    "hubiéramos salido",
+    "saliéramos",
+    "habíamos salido"
+   ],
+   "a": [
+    "hubiéramos salido"
+   ],
+   "ru": "Если бы мы вышли раньше, мы бы успели.",
+   "why": "Упущенное условие о прошлом: si + Pluscuamperfecto de Subjuntivo."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Si llueve, ___ en casa.",
+   "opts": [
+    "nos quedamos",
+    "nos quedaríamos",
+    "nos quedáramos"
+   ],
+   "a": [
+    "nos quedamos"
+   ],
+   "ru": "Если пойдёт дождь, мы останемся дома.",
+   "why": "Реальное условие: si + Presente → Presente или Futuro."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Si yo fuera tú, no ___ nada.",
+   "opts": [
+    "diría",
+    "diré",
+    "digo"
+   ],
+   "a": [
+    "diría"
+   ],
+   "ru": "На твоём месте я бы ничего не говорил.",
+   "why": "Si + Imperfecto de Subjuntivo → Condicional."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Si me hubieras llamado, te ___.",
+   "opts": [
+    "habría ayudado",
+    "ayudaría",
+    "ayudaré"
+   ],
+   "a": [
+    "habría ayudado"
+   ],
+   "ru": "Если бы ты мне позвонил, я бы тебе помог.",
+   "why": "Прошлое → Condicional compuesto: habría ayudado (в разговоре также hubiera ayudado)."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Si tienes hambre, ___ algo.",
+   "opts": [
+    "come",
+    "comerías",
+    "comieras"
+   ],
+   "a": [
+    "come"
+   ],
+   "ru": "Если голоден, поешь что-нибудь.",
+   "why": "Реальное условие + совет — Imperativo."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Si ___ calor, abrimos la ventana.",
+   "opts": [
+    "hace",
+    "haga",
+    "hiciera"
+   ],
+   "a": [
+    "hace"
+   ],
+   "ru": "Если жарко, открываем окно.",
+   "why": "Si + Presente."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Si ___ hablar ruso, te lo traduciría.",
+   "opts": [
+    "supiera",
+    "sé",
+    "sabría"
+   ],
+   "a": [
+    "supiera"
+   ],
+   "ru": "Если бы я знал русский, я бы тебе перевёл.",
+   "why": "Нереальное (я не знаю) — supiera."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Si no ___ tan tarde, iría contigo.",
+   "opts": [
+    "fuera",
+    "es",
+    "sería"
+   ],
+   "a": [
+    "fuera"
+   ],
+   "ru": "Если бы не было так поздно, я бы пошёл с тобой.",
+   "why": "Si + Imperfecto de Subjuntivo."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Si lo ___, te lo habría dicho.",
+   "opts": [
+    "hubiera sabido",
+    "supiera",
+    "sabía"
+   ],
+   "a": [
+    "hubiera sabido"
+   ],
+   "ru": "Если бы я знал, я бы тебе сказал.",
+   "why": "О прошлом: si + hubiera + participio."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Te acompaño si ___.",
+   "opts": [
+    "quieres",
+    "quieras",
+    "querrás"
+   ],
+   "a": [
+    "quieres"
+   ],
+   "ru": "Я тебя провожу, если хочешь.",
+   "why": "Si + Presente."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Si ganara la lotería, ___ de trabajar.",
+   "opts": [
+    "dejaría",
+    "dejaré",
+    "dejo"
+   ],
+   "a": [
+    "dejaría"
+   ],
+   "ru": "Если бы я выиграл в лотерею, я бы бросил работу.",
+   "why": "Нереальное условие → Condicional."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Si mañana ___ sol, iremos a la playa.",
+   "opts": [
+    "hace",
+    "hará",
+    "haga"
+   ],
+   "a": [
+    "hace"
+   ],
+   "ru": "Если завтра будет солнце, пойдём на пляж.",
+   "why": "После si о будущем — Presente, а не Futuro."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Si ___ (estudiar, tú) más, aprobarías.",
+   "a": [
+    "estudiaras",
+    "estudiases"
+   ],
+   "ru": "Если бы ты больше занимался, ты бы сдал.",
+   "why": "Si + Imperfecto de Subjuntivo: estudiaras."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Si ___ (venir, vosotros) mañana, cenamos juntos.",
+   "a": [
+    "venís"
+   ],
+   "ru": "Если придёте завтра, поужинаем вместе.",
+   "why": "Si + Presente: venís."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Si yo ___ (poder), te ayudaría.",
+   "a": [
+    "pudiera",
+    "pudiese"
+   ],
+   "ru": "Если бы я мог, я бы тебе помог.",
+   "why": "Pudieron → pudiera."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Si hubieras estudiado, ___ (aprobar, tú).",
+   "a": [
+    "habrías aprobado",
+    "hubieras aprobado"
+   ],
+   "ru": "Если бы ты занимался, ты бы сдал.",
+   "why": "Прошлое: habrías aprobado (или hubieras aprobado)."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Si ___ (tener, nosotros) coche, iríamos a la sierra.",
+   "a": [
+    "tuviéramos",
+    "tuviésemos"
+   ],
+   "ru": "Если бы у нас была машина, мы бы поехали в горы.",
+   "why": "Tuvieron → tuviéramos (с ударением)."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Si no ___ (llover), saldremos.",
+   "a": [
+    "llueve"
+   ],
+   "ru": "Если не будет дождя, выйдем.",
+   "why": "Si + Presente."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Si me ___ (decir, tú) la verdad, no me habría enfadado.",
+   "a": [
+    "hubieras dicho",
+    "hubieses dicho"
+   ],
+   "ru": "Если бы ты сказал мне правду, я бы не рассердился.",
+   "why": "Si + hubieras + participio."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Если у меня будет время, я позвоню.",
+   "a": [
+    "Si tengo tiempo, llamaré.",
+    "Si tengo tiempo, te llamaré.",
+    "Si tengo tiempo, te llamo.",
+    "Si tengo tiempo, llamo."
+   ],
+   "why": "Si + Presente → Futuro или Presente."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Если бы я был богат, я бы купил дом.",
+   "a": [
+    "Si fuera rico, compraría una casa.",
+    "Si fuese rico, compraría una casa.",
+    "Si fuera rica, compraría una casa.",
+    "Si fuese rica, compraría una casa.",
+    "Si yo fuera rico, compraría una casa."
+   ],
+   "why": "Si + fuera → compraría."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Если бы я знал, я бы пришёл.",
+   "a": [
+    "Si lo hubiera sabido, habría venido.",
+    "Si lo hubiera sabido, hubiera venido.",
+    "Si hubiera sabido, habría venido.",
+    "Si lo hubiese sabido, habría venido.",
+    "Si lo hubiera sabido, habría ido.",
+    "Si lo hubiera sabido, hubiera ido."
+   ],
+   "why": "Прошлое: si + hubiera sabido → habría venido."
+  }
+ ]
+}

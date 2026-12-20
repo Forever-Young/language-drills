@@ -1,0 +1,400 @@
+{
+ "id": "gustar",
+ "title": "Глаголы типа gustar",
+ "blurb": "Me gusta / me gustan, le duele, nos encanta, te falta: кому нравится и что нравится.",
+ "ref": {
+  "label": "Раздел 9",
+  "url": "https://spanish.f-y.name/09.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Me ___ el café.",
+   "opts": [
+    "gusta",
+    "gustan",
+    "gusto"
+   ],
+   "a": [
+    "gusta"
+   ],
+   "ru": "Мне нравится кофе.",
+   "why": "Глагол согласуется с тем, что нравится: el café — gusta."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Me ___ las películas de miedo.",
+   "opts": [
+    "gustan",
+    "gusta",
+    "gusto"
+   ],
+   "a": [
+    "gustan"
+   ],
+   "ru": "Мне нравятся фильмы ужасов.",
+   "why": "Las películas — множественное число: gustan."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Me ___ bailar y cantar.",
+   "opts": [
+    "gusta",
+    "gustan",
+    "gustamos"
+   ],
+   "a": [
+    "gusta"
+   ],
+   "ru": "Я люблю танцевать и петь.",
+   "why": "С инфинитивами — всегда единственное число: me gusta bailar y cantar."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "¿A ti te ___ los perros?",
+   "opts": [
+    "gustan",
+    "gusta",
+    "gustas"
+   ],
+   "a": [
+    "gustan"
+   ],
+   "ru": "Тебе нравятся собаки?",
+   "why": "Los perros — gustan."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "A mi padre ___ gusta el fútbol.",
+   "opts": [
+    "le",
+    "lo",
+    "se"
+   ],
+   "a": [
+    "le"
+   ],
+   "ru": "Моему отцу нравится футбол.",
+   "why": "Кому нравится — косвенное местоимение le, даже если назван человек: a mi padre le gusta."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "A nosotros ___ encanta viajar.",
+   "opts": [
+    "nos",
+    "les",
+    "os"
+   ],
+   "a": [
+    "nos"
+   ],
+   "ru": "Мы обожаем путешествовать.",
+   "why": "A nosotros — nos."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Me ___ la cabeza.",
+   "opts": [
+    "duele",
+    "duelen",
+    "dolo"
+   ],
+   "a": [
+    "duele"
+   ],
+   "ru": "У меня болит голова.",
+   "why": "Doler, как gustar: la cabeza — duele."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Me ___ los pies.",
+   "opts": [
+    "duelen",
+    "duele",
+    "dolen"
+   ],
+   "a": [
+    "duelen"
+   ],
+   "ru": "У меня болят ноги (ступни).",
+   "why": "Los pies — duelen (o→ue)."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Nos ___ dos sillas.",
+   "opts": [
+    "faltan",
+    "falta",
+    "faltamos"
+   ],
+   "a": [
+    "faltan"
+   ],
+   "ru": "Нам не хватает двух стульев.",
+   "why": "Faltar: не хватает чего — dos sillas — faltan."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "A Lucía le ___ mucho su nuevo trabajo.",
+   "opts": [
+    "interesa",
+    "interesan",
+    "interesas"
+   ],
+   "a": [
+    "interesa"
+   ],
+   "ru": "Люсии очень интересна её новая работа.",
+   "why": "Su trabajo — единственное число."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "¿Te ___ si abro la ventana?",
+   "opts": [
+    "importa",
+    "importas",
+    "importan"
+   ],
+   "a": [
+    "importa"
+   ],
+   "ru": "Ты не против, если я открою окно?",
+   "why": "Importar — «быть важным, мешать»: ¿te importa…?"
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "A mis hijos les ___ los videojuegos.",
+   "opts": [
+    "encantan",
+    "encanta",
+    "encantamos"
+   ],
+   "a": [
+    "encantan"
+   ],
+   "ru": "Мои дети обожают видеоигры.",
+   "why": "Los videojuegos — encantan."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Me ___ tú.",
+   "opts": [
+    "gustas",
+    "gusta",
+    "gusto"
+   ],
+   "a": [
+    "gustas"
+   ],
+   "ru": "Ты мне нравишься.",
+   "why": "Нравится «ты» — глагол в форме tú: me gustas."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Creo que le ___ (a ella).",
+   "opts": [
+    "gusto",
+    "gusta",
+    "gustas"
+   ],
+   "a": [
+    "gusto"
+   ],
+   "ru": "Думаю, я ей нравлюсь.",
+   "why": "Нравлюсь «я» — gusto: le gusto."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "A mí no me gusta el ajo. — A mí ___.",
+   "opts": [
+    "tampoco",
+    "también",
+    "sí"
+   ],
+   "a": [
+    "tampoco"
+   ],
+   "ru": "— Я не люблю чеснок. — Я тоже.",
+   "why": "Согласие с отрицанием — tampoco."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Me encanta el mar. — A mí ___.",
+   "opts": [
+    "también",
+    "tampoco",
+    "yo"
+   ],
+   "a": [
+    "también"
+   ],
+   "ru": "— Я обожаю море. — Я тоже.",
+   "why": "Согласие с утверждением — a mí también (не yo también)."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "A mí no me gusta madrugar. — A mí ___.",
+   "opts": [
+    "sí",
+    "también",
+    "tampoco no"
+   ],
+   "a": [
+    "sí"
+   ],
+   "ru": "— Я не люблю рано вставать. — А я люблю.",
+   "why": "Несогласие с отрицанием — a mí sí."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "A ellos les ___ (gustar) la música clásica.",
+   "a": [
+    "gusta"
+   ],
+   "ru": "Им нравится классическая музыка.",
+   "why": "La música — единственное число: gusta."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "A mí me ___ (molestar) los ruidos por la noche.",
+   "a": [
+    "molestan"
+   ],
+   "ru": "Меня раздражает шум по ночам.",
+   "why": "Los ruidos — molestan."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "¿Os ___ (apetecer) un café?",
+   "a": [
+    "apetece"
+   ],
+   "ru": "Хотите кофе?",
+   "why": "Apetecer — «хотеться» (в Испании очень частотно): un café — apetece."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Me ___ (quedar) diez euros.",
+   "a": [
+    "quedan"
+   ],
+   "ru": "У меня осталось десять евро.",
+   "why": "Quedar — «оставаться»: diez euros — quedan."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "A Pedro le ___ (doler) la espalda.",
+   "a": [
+    "duele"
+   ],
+   "ru": "У Педро болит спина.",
+   "why": "La espalda — duele."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Ayer me ___ (gustar) mucho la película.",
+   "a": [
+    "gustó"
+   ],
+   "ru": "Вчера мне очень понравился фильм.",
+   "why": "Прошедшее: gustó (одна вещь), gustaron (несколько)."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Me ___ (encantar) los conciertos del verano pasado.",
+   "a": [
+    "encantaron"
+   ],
+   "ru": "Мне очень понравились концерты прошлым летом.",
+   "why": "Los conciertos — множественное: encantaron."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Мне нравится этот город.",
+   "a": [
+    "Me gusta esta ciudad.",
+    "Me gusta mucho esta ciudad."
+   ],
+   "why": "Esta ciudad — gusta."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "У меня болит горло.",
+   "a": [
+    "Me duele la garganta."
+   ],
+   "why": "Doler + определённый артикль: me duele la garganta (не «mi garganta»)."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Тебе нравятся кошки?",
+   "a": [
+    "¿Te gustan los gatos?",
+    "¿A ti te gustan los gatos?"
+   ],
+   "why": "Los gatos — gustan. Про животных вообще — с артиклем los."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Нам не хватает времени.",
+   "a": [
+    "Nos falta tiempo.",
+    "Nos falta el tiempo."
+   ],
+   "why": "Faltar: nos falta tiempo."
+  },
+  {
+   "id": "translate-005",
+   "sub": "translate",
+   "q": "Мне всё равно.",
+   "a": [
+    "Me da igual.",
+    "Me da lo mismo.",
+    "Me es igual."
+   ],
+   "why": "Устойчивое выражение: me da igual."
+  }
+ ]
+}

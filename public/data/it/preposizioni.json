@@ -1,0 +1,486 @@
+{
+ "id": "preposizioni",
+ "title": "Предлоги и глагол + предлог",
+ "blurb": "Per, da, a, in, di, su, con, tra: da tre anni, per tre anni, fra un'ora; cominciare a, finire di, pensare a, smettere di.",
+ "ref": {
+  "label": "Разделы 30–31",
+  "url": "https://italian.f-y.name/30.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Studio italiano ___ tre anni.",
+   "opts": [
+    "da",
+    "fra",
+    "per"
+   ],
+   "a": [
+    "da"
+   ],
+   "ru": "Я учу итальянский уже три года.",
+   "why": "Действие длится до сих пор — da + presente."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ho studiato italiano ___ tre anni.",
+   "opts": [
+    "per",
+    "fra",
+    "da"
+   ],
+   "a": [
+    "per"
+   ],
+   "ru": "Я учил итальянский три года.",
+   "why": "Законченный срок — per."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Il treno parte ___ dieci minuti.",
+   "opts": [
+    "tra",
+    "per",
+    "da"
+   ],
+   "a": [
+    "tra"
+   ],
+   "ru": "Поезд отправляется через десять минут.",
+   "why": "«Через» (в будущем) — tra / fra."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Sono partito tre giorni ___.",
+   "opts": [
+    "da",
+    "fa",
+    "tra"
+   ],
+   "a": [
+    "fa"
+   ],
+   "ru": "Я уехал три дня назад.",
+   "why": "«Назад» — fa после срока."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Questo regalo è ___ te.",
+   "opts": [
+    "a",
+    "da",
+    "per"
+   ],
+   "a": [
+    "per"
+   ],
+   "ru": "Этот подарок для тебя.",
+   "why": "«Для» — per."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Vengo ___ Milano.",
+   "opts": [
+    "a",
+    "di",
+    "da"
+   ],
+   "a": [
+    "da"
+   ],
+   "ru": "Я приехал из Милана.",
+   "why": "Откуда (движение) — da."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Sono ___ Milano.",
+   "opts": [
+    "di",
+    "da",
+    "a"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Я из Милана (родом).",
+   "why": "Essere di — происхождение."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Una tazza ___ caffè.",
+   "opts": [
+    "da",
+    "di",
+    "per"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Чашка кофе.",
+   "why": "С содержимым — di."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Una tazza ___ caffè.",
+   "opts": [
+    "per",
+    "da",
+    "di"
+   ],
+   "a": [
+    "da"
+   ],
+   "ru": "Кофейная чашка.",
+   "why": "Назначение предмета — da: tazza da caffè."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ho una macchina ___ vendere.",
+   "opts": [
+    "da",
+    "per",
+    "di"
+   ],
+   "a": [
+    "da"
+   ],
+   "ru": "У меня есть машина на продажу.",
+   "why": "Da + инфинитив — «которую нужно / можно»."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Vado in Italia ___ aereo.",
+   "opts": [
+    "con",
+    "per",
+    "in"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "Я лечу в Италию самолётом.",
+   "why": "Транспорт — in: in aereo, in treno, in macchina."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Vado al lavoro ___ piedi.",
+   "opts": [
+    "in",
+    "a",
+    "con"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Я хожу на работу пешком.",
+   "why": "Устойчиво: a piedi."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Il libro è ___ tavolo.",
+   "opts": [
+    "al",
+    "nel",
+    "sul"
+   ],
+   "a": [
+    "sul"
+   ],
+   "ru": "Книга на столе.",
+   "why": "«На поверхности» — su."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "La farmacia è ___ la banca e il bar.",
+   "opts": [
+    "per",
+    "tra",
+    "da"
+   ],
+   "a": [
+    "tra"
+   ],
+   "ru": "Аптека между банком и баром.",
+   "why": "«Между» — tra / fra."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ho cominciato ___ studiare.",
+   "opts": [
+    "di",
+    "—",
+    "a"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Я начал заниматься.",
+   "why": "Cominciare a + инфинитив."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Ho finito ___ lavorare.",
+   "opts": [
+    "—",
+    "di",
+    "a"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Я закончил работать.",
+   "why": "Finire di + инфинитив."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Ho deciso ___ partire.",
+   "opts": [
+    "di",
+    "—",
+    "a"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Я решил уехать.",
+   "why": "Decidere di."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Devo ___ partire.",
+   "opts": [
+    "di",
+    "a",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Мне надо уехать.",
+   "why": "После модальных инфинитив без предлога."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Penso spesso ___ te.",
+   "opts": [
+    "di",
+    "a",
+    "su"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Я часто думаю о тебе.",
+   "why": "Pensare a — «думать о»."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Che cosa pensi ___ questo film?",
+   "opts": [
+    "su",
+    "a",
+    "di"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Что ты думаешь об этом фильме?",
+   "why": "Pensare di — мнение."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Ho smesso ___ fumare.",
+   "opts": [
+    "a",
+    "di",
+    "—"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Я бросил курить.",
+   "why": "Smettere di."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Mi aiuti ___ portare la valigia?",
+   "opts": [
+    "di",
+    "a",
+    "—"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Поможешь мне донести чемодан?",
+   "why": "Aiutare a + инфинитив."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Continua ___ piovere.",
+   "opts": [
+    "a",
+    "di",
+    "—"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Дождь продолжает идти.",
+   "why": "Continuare a."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "Ho bisogno ___ aiuto.",
+   "opts": [
+    "di",
+    "a",
+    "da"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Мне нужна помощь.",
+   "why": "Avere bisogno di."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "Sono stanco ___ aspettare.",
+   "opts": [
+    "a",
+    "di",
+    "da"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Я устал ждать.",
+   "why": "Essere stanco di."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "Ho voglia ___ un gelato.",
+   "opts": [
+    "di",
+    "per",
+    "a"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Хочу мороженого.",
+   "why": "Avere voglia di."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Abito qui ___ (с) 2015.",
+   "a": [
+    "dal"
+   ],
+   "ru": "Я живу здесь с 2015 года.",
+   "why": "«С» (начало срока) — da: dal 2015."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Mi sono dimenticato ___ chiamarti.",
+   "a": [
+    "di"
+   ],
+   "ru": "Я забыл тебе позвонить.",
+   "why": "Dimenticarsi di."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ti invito ___ cena.",
+   "a": [
+    "a"
+   ],
+   "ru": "Приглашаю тебя на ужин.",
+   "why": "Invitare a."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Ho paura ___ volare.",
+   "a": [
+    "di"
+   ],
+   "ru": "Я боюсь летать.",
+   "why": "Avere paura di."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Sono riuscito ___ finire.",
+   "a": [
+    "a"
+   ],
+   "ru": "Мне удалось закончить.",
+   "why": "Riuscire a."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я живу здесь пять лет.",
+   "a": [
+    "Abito qui da cinque anni.",
+    "Vivo qui da cinque anni.",
+    "Abito qua da cinque anni."
+   ],
+   "why": "Длится до сих пор — da + presente."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Увидимся через час.",
+   "a": [
+    "Ci vediamo tra un'ora.",
+    "Ci vediamo fra un'ora."
+   ],
+   "why": "«Через» — tra / fra."
+  }
+ ]
+}

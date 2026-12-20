@@ -1,0 +1,431 @@
+{
+ "id": "falsi-amici",
+ "title": "Ложные друзья",
+ "blurb": "Слова, похожие на русские или английские, но с другим значением: camera, firma, magazzino, educato, parenti, libreria, morbido, pretendere.",
+ "ref": {
+  "label": "Раздел 37",
+  "url": "https://italian.f-y.name/37.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Prenoto una ___ doppia in albergo.",
+   "opts": [
+    "camera",
+    "cella",
+    "stanza da letto"
+   ],
+   "a": [
+    "camera"
+   ],
+   "ru": "Я бронирую двухместный номер в отеле.",
+   "why": "Camera — комната, номер; фотоаппарат — macchina fotografica."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Metti la tua ___ qui, in fondo al documento.",
+   "opts": [
+    "ditta",
+    "firma",
+    "marca"
+   ],
+   "a": [
+    "firma"
+   ],
+   "ru": "Поставь подпись здесь, внизу документа.",
+   "why": "Firma — подпись; фирма — ditta, azienda."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Lavoro in una ___ di informatica.",
+   "opts": [
+    "fattoria",
+    "ditta",
+    "firma"
+   ],
+   "a": [
+    "ditta"
+   ],
+   "ru": "Я работаю в IT-фирме.",
+   "why": "Фирма — ditta (azienda); firma — подпись."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "La merce è nel ___.",
+   "opts": [
+    "negozio",
+    "mercato",
+    "magazzino"
+   ],
+   "a": [
+    "magazzino"
+   ],
+   "ru": "Товар на складе.",
+   "why": "Magazzino — склад; магазин — negozio."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Compro il pane in un piccolo ___.",
+   "opts": [
+    "ufficio",
+    "negozio",
+    "magazzino"
+   ],
+   "a": [
+    "negozio"
+   ],
+   "ru": "Я покупаю хлеб в маленьком магазине.",
+   "why": "Магазин — negozio."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Il bambino è molto ___: saluta sempre.",
+   "opts": [
+    "educato",
+    "laureato",
+    "istruito"
+   ],
+   "a": [
+    "educato"
+   ],
+   "ru": "Ребёнок очень вежливый: всегда здоровается.",
+   "why": "Educato — воспитанный, вежливый; образованный — istruito, colto."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "A Natale vengono tutti i miei ___: zii, cugini, nonni.",
+   "opts": [
+    "padri",
+    "genitori",
+    "parenti"
+   ],
+   "a": [
+    "parenti"
+   ],
+   "ru": "На Рождество приезжают все родственники: дяди, двоюродные братья, бабушки и дедушки.",
+   "why": "Parenti — родственники; родители — genitori."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Compro libri in ___.",
+   "opts": [
+    "biblioteca",
+    "cartoleria",
+    "libreria"
+   ],
+   "a": [
+    "libreria"
+   ],
+   "ru": "Я покупаю книги в книжном магазине.",
+   "why": "Libreria — книжный магазин (и книжный шкаф); библиотека — biblioteca."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Prendo libri in prestito in ___.",
+   "opts": [
+    "libreria",
+    "biblioteca",
+    "edicola"
+   ],
+   "a": [
+    "biblioteca"
+   ],
+   "ru": "Я беру книги в библиотеке.",
+   "why": "Библиотека — biblioteca."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Questo cuscino è molto ___.",
+   "opts": [
+    "morboso",
+    "morbido",
+    "molle"
+   ],
+   "a": [
+    "morbido"
+   ],
+   "ru": "Эта подушка очень мягкая.",
+   "why": "Morbido — мягкий; морбидный, болезненный — morboso."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Il cliente ___ uno sconto.",
+   "opts": [
+    "finge",
+    "pretenda",
+    "pretende"
+   ],
+   "a": [
+    "pretende"
+   ],
+   "ru": "Клиент требует скидку.",
+   "why": "Pretendere — требовать; притворяться — fingere."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Non ___ di dormire, ti vedo!",
+   "opts": [
+    "fingere",
+    "simulare",
+    "pretendere"
+   ],
+   "a": [
+    "fingere"
+   ],
+   "ru": "Не притворяйся, что спишь, я тебя вижу!",
+   "why": "Притворяться — fingere."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "___ lavoro a Roma.",
+   "opts": [
+    "Eventualmente",
+    "Attualmente",
+    "Effettivamente"
+   ],
+   "a": [
+    "Attualmente"
+   ],
+   "ru": "В настоящее время я работаю в Риме.",
+   "why": "Attualmente — сейчас, а не «на самом деле» (in realtà)."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "___ ti chiamo domani.",
+   "opts": [
+    "Attualmente",
+    "Eventualmente",
+    "Finalmente"
+   ],
+   "a": [
+    "Eventualmente"
+   ],
+   "ru": "Если что, позвоню тебе завтра.",
+   "why": "Eventualmente — при случае, возможно; «в конце концов» — alla fine."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Sei una persona molto ___.",
+   "opts": [
+    "sensibile",
+    "sensata",
+    "ragionevole"
+   ],
+   "a": [
+    "sensibile"
+   ],
+   "ru": "Ты очень чувствительный человек.",
+   "why": "Sensibile — чувствительный; разумный — sensato, ragionevole."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Alla ___ ho parlato del mio libro.",
+   "opts": [
+    "conferenza",
+    "riunione",
+    "assemblea"
+   ],
+   "a": [
+    "conferenza"
+   ],
+   "ru": "На лекции я рассказал о своей книге.",
+   "why": "Conferenza — доклад, лекция; конференция — convegno, congresso."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Ho ___ il pacco alla posta.",
+   "opts": [
+    "ritardato",
+    "pensionato",
+    "ritirato"
+   ],
+   "a": [
+    "ritirato"
+   ],
+   "ru": "Я забрал посылку на почте.",
+   "why": "Ritirare — забрать; выйти на пенсию — andare in pensione."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Nel locale c'era troppo ___.",
+   "opts": [
+    "voce",
+    "diceria",
+    "rumore"
+   ],
+   "a": [
+    "rumore"
+   ],
+   "ru": "В заведении было слишком шумно.",
+   "why": "Rumore — шум; слух (сплетня) — voce, diceria."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Metto il ___ sul pane.",
+   "opts": [
+    "asino",
+    "olio",
+    "burro"
+   ],
+   "a": [
+    "burro"
+   ],
+   "ru": "Я мажу хлеб сливочным маслом.",
+   "why": "Burro — сливочное масло; растительное — olio."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Abito in una ___ in campagna.",
+   "opts": [
+    "officina",
+    "fabbrica",
+    "fattoria"
+   ],
+   "a": [
+    "fattoria"
+   ],
+   "ru": "Я живу на ферме за городом.",
+   "why": "Fattoria — ферма; фабрика — fabbrica."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Lavora in una ___ di automobili.",
+   "opts": [
+    "fattoria",
+    "fabbrica",
+    "magazzino"
+   ],
+   "a": [
+    "fabbrica"
+   ],
+   "ru": "Он работает на автомобильном заводе.",
+   "why": "Фабрика, завод — fabbrica."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Ho fatto una ___ della spesa.",
+   "opts": [
+    "lista",
+    "foglio",
+    "carta"
+   ],
+   "a": [
+    "lista"
+   ],
+   "ru": "Я составил список покупок.",
+   "why": "Lista — список; лист бумаги — foglio."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Mi dai un ___ di carta?",
+   "opts": [
+    "fogliame",
+    "foglio",
+    "lista"
+   ],
+   "a": [
+    "foglio"
+   ],
+   "ru": "Дашь мне лист бумаги?",
+   "why": "Foglio — лист."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "Qual è l'___ della lezione?",
+   "opts": [
+    "prova",
+    "argomentazione",
+    "argomento"
+   ],
+   "a": [
+    "argomento"
+   ],
+   "ru": "Какая тема урока?",
+   "why": "Argomento — тема; довод — argomentazione."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "Il vino è in ___.",
+   "opts": [
+    "trattoria",
+    "cantina",
+    "mensa"
+   ],
+   "a": [
+    "cantina"
+   ],
+   "ru": "Вино в погребе.",
+   "why": "Cantina — погреб, подвал; столовая — mensa."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "Mi ha ___ un vestito molto elegante.",
+   "opts": [
+    "presentato",
+    "prestato",
+    "regalato"
+   ],
+   "a": [
+    "regalato"
+   ],
+   "ru": "Он подарил мне очень элегантное платье.",
+   "why": "«Дарить» — regalare; presentare — представить, познакомить."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Мои родители живут в Неаполе.",
+   "a": [
+    "I miei genitori abitano a Napoli.",
+    "I miei genitori vivono a Napoli."
+   ],
+   "why": "Родители — genitori, не parenti."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Это мой фотоаппарат.",
+   "a": [
+    "Questa è la mia macchina fotografica.",
+    "È la mia macchina fotografica."
+   ],
+   "why": "Фотоаппарат — macchina fotografica, не camera."
+  }
+ ]
+}

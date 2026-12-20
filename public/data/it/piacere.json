@@ -1,0 +1,377 @@
+{
+ "id": "piacere",
+ "title": "Piacere и похожие глаголы",
+ "blurb": "Mi piace / mi piacciono, a me piace, mi è piaciuto, mi manchi, mi serve, mi basta: кому нравится и что нравится.",
+ "ref": {
+  "label": "Раздел 13",
+  "url": "https://italian.f-y.name/13.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Mi ___ la pizza.",
+   "opts": [
+    "piaccio",
+    "piacciono",
+    "piace"
+   ],
+   "a": [
+    "piace"
+   ],
+   "ru": "Я люблю пиццу.",
+   "why": "Подлежащее la pizza — ед. ч.: piace."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Mi ___ i film italiani.",
+   "opts": [
+    "piacciono",
+    "piace",
+    "piaccio"
+   ],
+   "a": [
+    "piacciono"
+   ],
+   "ru": "Мне нравятся итальянские фильмы.",
+   "why": "Подлежащее мн. ч. — piacciono."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ti ___ ballare?",
+   "opts": [
+    "piacciono",
+    "piace",
+    "piaci"
+   ],
+   "a": [
+    "piace"
+   ],
+   "ru": "Тебе нравится танцевать?",
+   "why": "С инфинитивом — всегда piace."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ piace il caffè?",
+   "opts": [
+    "Ti",
+    "Te",
+    "Tu"
+   ],
+   "a": [
+    "Ti"
+   ],
+   "ru": "Ты любишь кофе?",
+   "why": "Кому нравится — косвенное местоимение: ti."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "A Marco ___ il calcio.",
+   "opts": [
+    "piaccio",
+    "piace",
+    "piacciono"
+   ],
+   "a": [
+    "piace"
+   ],
+   "ru": "Марко нравится футбол.",
+   "why": "A Marco уже называет кому — местоимение gli не нужно."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "A Marco non ___ il calcio.",
+   "opts": [
+    "piace",
+    "piacciono",
+    "gli"
+   ],
+   "a": [
+    "piace"
+   ],
+   "ru": "Марко не любит футбол.",
+   "why": "Подлежащее il calcio ед. ч.: non piace."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ piace il mare.",
+   "opts": [
+    "La",
+    "Lei",
+    "Le"
+   ],
+   "a": [
+    "Le"
+   ],
+   "ru": "Ей нравится море.",
+   "why": "«Ей» — косвенное le."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "A ___ piace il jazz, e a te?",
+   "opts": [
+    "mi",
+    "me",
+    "io"
+   ],
+   "a": [
+    "me"
+   ],
+   "ru": "Мне нравится джаз, а тебе?",
+   "why": "После a — ударное местоимение: a me."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Mi ___ molto la festa.",
+   "opts": [
+    "è piaciuta",
+    "ha piaciuto",
+    "è piaciuto"
+   ],
+   "a": [
+    "è piaciuta"
+   ],
+   "ru": "Мне очень понравился праздник.",
+   "why": "Piacere — essere, согласуется с la festa."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ci ___ i tuoi amici.",
+   "opts": [
+    "hanno piaciuto",
+    "sono piaciuti",
+    "è piaciuto"
+   ],
+   "a": [
+    "sono piaciuti"
+   ],
+   "ru": "Нам понравились твои друзья.",
+   "why": "Согласование с подлежащим i tuoi amici."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Mi ___ tanto!",
+   "opts": [
+    "manchi",
+    "mancano",
+    "manca"
+   ],
+   "a": [
+    "manchi"
+   ],
+   "ru": "Я так по тебе скучаю!",
+   "why": "Mancare: тот, по кому скучают, — подлежащее: tu manchi a me."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ti ___ i tuoi genitori?",
+   "opts": [
+    "manca",
+    "mancano",
+    "manchi"
+   ],
+   "a": [
+    "mancano"
+   ],
+   "ru": "Ты скучаешь по родителям?",
+   "why": "Подлежащее i tuoi genitori → mancano."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Mi ___ una penna.",
+   "opts": [
+    "servo",
+    "servono",
+    "serve"
+   ],
+   "a": [
+    "serve"
+   ],
+   "ru": "Мне нужна ручка.",
+   "why": "Servire «быть нужным» — как piacere: una penna serve a me."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Ci ___ due ore per arrivare.",
+   "opts": [
+    "vogliono",
+    "volete",
+    "vuole"
+   ],
+   "a": [
+    "vogliono"
+   ],
+   "ru": "Чтобы доехать, нужно два часа.",
+   "why": "Volerci согласуется с тем, что нужно: ci vogliono due ore."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Mi ___ cinque minuti.",
+   "opts": [
+    "basto",
+    "bastano",
+    "basta"
+   ],
+   "a": [
+    "bastano"
+   ],
+   "ru": "Мне хватит пяти минут.",
+   "why": "Bastare согласуется с cinque minuti — мн. ч."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Non mi ___.",
+   "opts": [
+    "piaccio",
+    "piace",
+    "piaci"
+   ],
+   "a": [
+    "piaci"
+   ],
+   "ru": "Ты мне не нравишься.",
+   "why": "Нравится «ты» — подлежащее tu: piaci."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Ai bambini ___ (piacere) i dolci.",
+   "a": [
+    "piacciono"
+   ],
+   "ru": "Дети любят сладкое.",
+   "why": "Подлежащее i dolci — мн. ч."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Che cosa ti ___ (servire)?",
+   "a": [
+    "serve"
+   ],
+   "ru": "Что тебе нужно?",
+   "why": "Che cosa — ед. ч.: serve."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ci ___ (mancare) ancora due giorni.",
+   "a": [
+    "mancano"
+   ],
+   "ru": "Нам осталось ещё два дня.",
+   "why": "Mancare «оставаться (до чего-то)» согласуется с due giorni."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Ieri mi ___ (piacere) molto il concerto.",
+   "a": [
+    "è piaciuto"
+   ],
+   "ru": "Вчера мне очень понравился концерт.",
+   "why": "Passato prossimo с essere, согласование с il concerto."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Le foto vi ___ (piacere)?",
+   "a": [
+    "sono piaciute",
+    "piacciono"
+   ],
+   "ru": "Вам понравились фотографии?",
+   "why": "Le foto (ж. р. мн. ч.) → sono piaciute; в настоящем — piacciono."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Mi ___ (piacere) andare in Italia.",
+   "a": [
+    "piacerebbe"
+   ],
+   "ru": "Я бы хотел поехать в Италию.",
+   "why": "Мечта — condizionale piacerebbe."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Non mi ___ (bastare) i soldi.",
+   "a": [
+    "bastano"
+   ],
+   "ru": "Мне не хватает денег.",
+   "why": "I soldi — мн. ч."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Мне нравится этот город.",
+   "a": [
+    "Mi piace questa città.",
+    "Questa città mi piace."
+   ],
+   "why": "Подлежащее — город, ед. ч."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Нам нравятся фильмы.",
+   "a": [
+    "Ci piacciono i film.",
+    "A noi piacciono i film."
+   ],
+   "why": "Подлежащее мн. ч.: piacciono."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Ты мне нравишься.",
+   "a": [
+    "Mi piaci.",
+    "Tu mi piaci."
+   ],
+   "why": "Подлежащее tu."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Мне нужно время.",
+   "a": [
+    "Mi serve tempo.",
+    "Mi serve del tempo.",
+    "Ho bisogno di tempo."
+   ],
+   "why": "Servire или avere bisogno di."
+  }
+ ]
+}

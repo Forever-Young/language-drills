@@ -1,0 +1,448 @@
+{
+ "id": "articoli",
+ "title": "Артикли",
+ "blurb": "Форма артикля (il / lo / l' / i / gli / le, un / uno / un') и когда артикль нужен: mia madre / la mia casa, вариант «—» для «без артикля».",
+ "ref": {
+  "label": "Раздел 20",
+  "url": "https://italian.f-y.name/20.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ studente è in classe.",
+   "opts": [
+    "Lo",
+    "L'",
+    "Il"
+   ],
+   "a": [
+    "Lo"
+   ],
+   "ru": "Студент в классе.",
+   "why": "Перед s + согласная — lo."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___ amico di Marco è simpatico.",
+   "opts": [
+    "L'",
+    "Lo",
+    "Il"
+   ],
+   "a": [
+    "L'"
+   ],
+   "ru": "Друг Марко милый.",
+   "why": "Перед гласной — l'."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ho comprato ___ zaino nuovo.",
+   "opts": [
+    "un",
+    "uno",
+    "un'"
+   ],
+   "a": [
+    "uno"
+   ],
+   "ru": "Я купил новый рюкзак.",
+   "why": "Перед z — uno."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ho ___ amica a Roma.",
+   "opts": [
+    "una",
+    "un",
+    "un'"
+   ],
+   "a": [
+    "un'"
+   ],
+   "ru": "У меня есть подруга в Риме.",
+   "why": "Женский род перед гласной — un' с апострофом."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ho ___ amico a Roma.",
+   "opts": [
+    "un'",
+    "uno",
+    "un"
+   ],
+   "a": [
+    "un"
+   ],
+   "ru": "У меня есть друг в Риме.",
+   "why": "Мужской род перед гласной — un без апострофа."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Dove sono ___ zii?",
+   "opts": [
+    "i",
+    "gli",
+    "le"
+   ],
+   "a": [
+    "gli"
+   ],
+   "ru": "Где дядя и тётя?",
+   "why": "Мн. ч. от lo — gli; gli zii — дядя и тётя вместе."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ studenti sono stanchi.",
+   "opts": [
+    "Gli",
+    "Le",
+    "I"
+   ],
+   "a": [
+    "Gli"
+   ],
+   "ru": "Студенты устали.",
+   "why": "Lo studente → gli studenti."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "___ libri sono sul tavolo.",
+   "opts": [
+    "I",
+    "Gli",
+    "Le"
+   ],
+   "a": [
+    "I"
+   ],
+   "ru": "Книги на столе.",
+   "why": "Il libro → i libri."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___ psicologo è bravo.",
+   "opts": [
+    "Lo",
+    "Il",
+    "L'"
+   ],
+   "a": [
+    "Lo"
+   ],
+   "ru": "Психолог хороший.",
+   "why": "Перед ps — lo."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "___ mia madre è insegnante.",
+   "opts": [
+    "La",
+    "Una",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Моя мама — учительница.",
+   "why": "Близкие родственники в ед. ч. с притяжательным — без артикля."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ mie sorelle vivono a Milano.",
+   "opts": [
+    "—",
+    "Mie",
+    "Le"
+   ],
+   "a": [
+    "Le"
+   ],
+   "ru": "Мои сёстры живут в Милане.",
+   "why": "Во мн. ч. артикль с притяжательным возвращается."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ mia casa è grande.",
+   "opts": [
+    "Una",
+    "La",
+    "—"
+   ],
+   "a": [
+    "La"
+   ],
+   "ru": "Мой дом большой.",
+   "why": "С притяжательным перед обычным существительным артикль нужен."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Mio padre fa ___ medico.",
+   "opts": [
+    "un",
+    "il",
+    "—"
+   ],
+   "a": [
+    "il"
+   ],
+   "ru": "Мой отец работает врачом.",
+   "why": "Fare + профессия — с артиклем: fa il medico."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Mio padre è ___ medico.",
+   "opts": [
+    "—",
+    "lo",
+    "il"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Мой отец — врач.",
+   "why": "Essere + профессия — без артикля."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "___ Italia è bella.",
+   "opts": [
+    "L'",
+    "La",
+    "—"
+   ],
+   "a": [
+    "L'"
+   ],
+   "ru": "Италия прекрасна.",
+   "why": "Страны — с артиклем: l'Italia."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Vado in ___ Italia.",
+   "opts": [
+    "—",
+    "la",
+    "l'"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Я еду в Италию.",
+   "why": "После in перед страной артикль обычно не ставят."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Abito a ___ Roma.",
+   "opts": [
+    "il",
+    "la",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Я живу в Риме.",
+   "why": "Города — без артикля."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Mi piace ___ musica classica.",
+   "opts": [
+    "una",
+    "—",
+    "la"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "Я люблю классическую музыку.",
+   "why": "Предмет «вообще» — с определённым артиклем."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Vado al lavoro ___ lunedì.",
+   "opts": [
+    "—",
+    "un",
+    "il"
+   ],
+   "a": [
+    "il"
+   ],
+   "ru": "Я хожу на работу по понедельникам.",
+   "why": "Il lunedì — «каждый понедельник»; без артикля — «в этот понедельник»."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Mi lavo ___ mani.",
+   "opts": [
+    "—",
+    "le",
+    "mie"
+   ],
+   "a": [
+    "le"
+   ],
+   "ru": "Я мою руки.",
+   "why": "Части тела — с артиклем, без притяжательного."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Vuoi ___ caffè?",
+   "opts": [
+    "un",
+    "il",
+    "—"
+   ],
+   "a": [
+    "un"
+   ],
+   "ru": "Хочешь кофе?",
+   "why": "Одна чашка — un caffè."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Ho comprato ___ pane.",
+   "opts": [
+    "del",
+    "—",
+    "il"
+   ],
+   "a": [
+    "del",
+    "—"
+   ],
+   "ru": "Я купил хлеба.",
+   "why": "Неопределённое количество — партитив del или без артикля."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "___ signor Rossi è arrivato.",
+   "opts": [
+    "Lo",
+    "—",
+    "Il"
+   ],
+   "a": [
+    "Il"
+   ],
+   "ru": "Синьор Росси пришёл.",
+   "why": "О человеке с титулом говорят с артиклем: il signor Rossi."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "Buongiorno, ___ signor Rossi!",
+   "opts": [
+    "il",
+    "lo",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Здравствуйте, синьор Росси!",
+   "why": "При обращении артикля нет."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "Parlo ___ italiano.",
+   "opts": [
+    "un",
+    "l'",
+    "—"
+   ],
+   "a": [
+    "—",
+    "l'"
+   ],
+   "ru": "Я говорю по-итальянски.",
+   "why": "После parlare артикль можно опустить: parlo italiano / parlo l'italiano."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "___ (определённый артикль) zucchero è finito.",
+   "a": [
+    "Lo"
+   ],
+   "ru": "Сахар закончился.",
+   "why": "Перед z — lo."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "___ (определённый артикль) yogurt è nel frigo.",
+   "a": [
+    "Lo"
+   ],
+   "ru": "Йогурт в холодильнике.",
+   "why": "Перед y — lo."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "___ (определённый артикль) acqua è fredda.",
+   "a": [
+    "L'"
+   ],
+   "ru": "Вода холодная.",
+   "why": "Перед гласной — l'."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "___ (определённый артикль) gnocchi sono buoni.",
+   "a": [
+    "Gli"
+   ],
+   "ru": "Ньокки вкусные.",
+   "why": "Перед gn — lo / gli."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "___ (неопределённый артикль) idea interessante.",
+   "a": [
+    "Un'"
+   ],
+   "ru": "Интересная идея.",
+   "why": "Женский род перед гласной — un'."
+  }
+ ]
+}

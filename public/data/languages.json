@@ -1,5 +1,6 @@
 {
  "languages": [
-  { "code": "es", "name": "Испанский", "native": "Español", "reference": "https://spanish.f-y.name/" }
+  { "code": "es", "name": "Испанский", "native": "Español", "reference": "https://spanish.f-y.name/" },
+  { "code": "it", "name": "Итальянский", "native": "Italiano", "reference": "https://italian.f-y.name/" }
  ]
 }

@@ -1,0 +1,336 @@
+{
+ "id": "modali",
+ "title": "Модальные глаголы",
+ "blurb": "Potere, volere, dovere, sapere: «мочь» и «уметь», вежливые формы, вспомогательный глагол и место местоимений.",
+ "ref": {
+  "label": "Раздел 8",
+  "url": "https://italian.f-y.name/08.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ nuotare?",
+   "opts": [
+    "Puoi",
+    "Conosci",
+    "Sai"
+   ],
+   "a": [
+    "Sai"
+   ],
+   "ru": "Ты умеешь плавать?",
+   "why": "Умение — sapere."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Oggi non ___ nuotare, ho il raffreddore.",
+   "opts": [
+    "devo",
+    "posso",
+    "so"
+   ],
+   "a": [
+    "posso"
+   ],
+   "ru": "Сегодня я не могу плавать: у меня насморк.",
+   "why": "Возможность в данной ситуации — potere."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___ parlare con il direttore.",
+   "opts": [
+    "Vorrei",
+    "Volessi",
+    "Voglio"
+   ],
+   "a": [
+    "Vorrei"
+   ],
+   "ru": "Я хотел бы поговорить с директором.",
+   "why": "Вежливо — vorrei."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ andare dal medico.",
+   "opts": [
+    "Devi",
+    "Sai",
+    "Vuoi"
+   ],
+   "a": [
+    "Devi"
+   ],
+   "ru": "Тебе нужно сходить к врачу.",
+   "why": "Необходимость — dovere."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Non ___ fumare qui.",
+   "opts": [
+    "si deve",
+    "si sa",
+    "si può"
+   ],
+   "a": [
+    "si può"
+   ],
+   "ru": "Здесь нельзя курить.",
+   "why": "Запрет — non si può."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ essere stanco dopo il viaggio.",
+   "opts": [
+    "Puoi",
+    "Devi",
+    "Sai"
+   ],
+   "a": [
+    "Devi"
+   ],
+   "ru": "Ты, должно быть, устал после поездки.",
+   "why": "Dovere выражает и предположение: «должно быть»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Gli ___ dei soldi.",
+   "opts": [
+    "posso",
+    "devo",
+    "voglio"
+   ],
+   "a": [
+    "devo"
+   ],
+   "ru": "Я должен ему денег.",
+   "why": "Dovere + существительное — «быть должным»."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Marco non è ___ venire.",
+   "opts": [
+    "potuta",
+    "potere",
+    "potuto"
+   ],
+   "a": [
+    "potuto"
+   ],
+   "ru": "Марко не смог прийти.",
+   "why": "С venire — essere, причастие согласуется с Marco: potuto."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Non ho ___ dirglielo.",
+   "opts": [
+    "volere",
+    "vuole",
+    "voluto"
+   ],
+   "a": [
+    "voluto"
+   ],
+   "ru": "Я не захотел ему это сказать.",
+   "why": "Dire — с avere: ho voluto dire."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Non ___ dirtelo.",
+   "opts": [
+    "ti posso",
+    "posso",
+    "posso ti"
+   ],
+   "a": [
+    "posso"
+   ],
+   "ru": "Я не могу тебе это сказать.",
+   "why": "Местоимение — к инфинитиву (dirtelo) или перед модальным: non te lo posso dire."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ chiamare domani.",
+   "opts": [
+    "Ti voglio",
+    "Voglio ti",
+    "Voglio"
+   ],
+   "a": [
+    "Ti voglio"
+   ],
+   "ru": "Я хочу позвонить тебе завтра.",
+   "why": "Местоимение ставят перед модальным (ti voglio chiamare) или присоединяют к инфинитиву (voglio chiamarti), но не после модального."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "___ (potere, tu) ripetere, per favore?",
+   "a": [
+    "Puoi",
+    "Potresti"
+   ],
+   "ru": "Можешь повторить, пожалуйста?",
+   "why": "Potere: posso, puoi, può; вежливее — potresti."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Non ___ (sapere, io) guidare.",
+   "a": [
+    "so"
+   ],
+   "ru": "Я не умею водить машину.",
+   "why": "Умение — sapere."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ieri ___ (dovere, io) lavorare fino a tardi.",
+   "a": [
+    "ho dovuto"
+   ],
+   "ru": "Вчера мне пришлось работать допоздна.",
+   "why": "Однократная необходимость в прошлом — passato prossimo."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Da bambino ___ (dovere, io) fare i compiti ogni sera.",
+   "a": [
+    "dovevo"
+   ],
+   "ru": "В детстве я должен был каждый вечер делать уроки.",
+   "why": "Регулярная обязанность в прошлом — imperfetto."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "___ (volere, voi) un caffè?",
+   "a": [
+    "Volete"
+   ],
+   "ru": "Хотите кофе?",
+   "why": "Volere: vogliamo, volete, vogliono."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Non ___ (potere, loro) venire stasera.",
+   "a": [
+    "possono"
+   ],
+   "ru": "Они не могут прийти сегодня вечером.",
+   "why": "Potere: possono."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Non ___ (dovere, tu) preoccuparti.",
+   "a": [
+    "devi"
+   ],
+   "ru": "Тебе не нужно волноваться.",
+   "why": "Non dovere — «не нужно»; сравните: non si deve — «нельзя»."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "___ (sapere) che cosa è successo?",
+   "a": [
+    "Sai",
+    "Sapete"
+   ],
+   "ru": "Знаешь, что случилось?",
+   "why": "Sapere — знать факт."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "___ (dovere, tu) dirmelo prima!",
+   "a": [
+    "Avresti dovuto"
+   ],
+   "ru": "Тебе надо было сказать мне раньше!",
+   "why": "Упрёк — condizionale composto: avresti dovuto."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "Sono ___ (dovere) partire presto.",
+   "a": [
+    "dovuto",
+    "dovuta"
+   ],
+   "ru": "Мне пришлось уехать рано.",
+   "why": "С partire — essere: sono dovuto partire."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Можно войти?",
+   "a": [
+    "Posso entrare?",
+    "Si può entrare?",
+    "È permesso?"
+   ],
+   "why": "Разрешение — posso; при входе часто говорят È permesso?"
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я не умею готовить.",
+   "a": [
+    "Non so cucinare.",
+    "Io non so cucinare."
+   ],
+   "why": "Умение — sapere."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Мне надо идти.",
+   "a": [
+    "Devo andare.",
+    "Devo andarmene.",
+    "Devo andare via."
+   ],
+   "why": "Необходимость — dovere."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Я бы хотел пойти с вами.",
+   "a": [
+    "Vorrei venire con voi.",
+    "Vorrei venire con Lei.",
+    "Vorrei andare con voi."
+   ],
+   "why": "Вежливое желание — vorrei."
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+{
+ "id": "futuro-condizionale",
+ "title": "Futuro и condizionale: формы",
+ "blurb": "Будущее время и condizionale: неправильные основы (sarò, avrò, andrò, verrò, vorrei) и вежливые просьбы.",
+ "ref": {
+  "label": "Раздел 2",
+  "url": "https://italian.f-y.name/02.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Domani ___ a Roma.",
+   "opts": [
+    "andavo",
+    "andrei",
+    "andrò"
+   ],
+   "a": [
+    "andrò"
+   ],
+   "ru": "Завтра я поеду в Рим.",
+   "why": "Andare сокращает основу: andr- → andrò."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "L'anno prossimo ___ vent'anni.",
+   "opts": [
+    "avrò",
+    "avevo",
+    "avrei"
+   ],
+   "a": [
+    "avrò"
+   ],
+   "ru": "В следующем году мне исполнится двадцать.",
+   "why": "Avere: avrò — будущее; avrei — condizionale."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Quando ___ grande, farò il medico.",
+   "opts": [
+    "sono",
+    "sarò",
+    "sarei"
+   ],
+   "a": [
+    "sarò"
+   ],
+   "ru": "Когда вырасту, буду врачом.",
+   "why": "Essere в будущем — sarò. После quando о будущем итальянец ставит futuro."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ un caffè, per favore.",
+   "opts": [
+    "Voglio",
+    "Vorrei",
+    "Vorrò"
+   ],
+   "a": [
+    "Vorrei"
+   ],
+   "ru": "Я бы хотел кофе, пожалуйста.",
+   "why": "Вежливая просьба — condizionale vorrei."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "___ aiutarmi?",
+   "opts": [
+    "Potresti",
+    "Puoi",
+    "Potrai"
+   ],
+   "a": [
+    "Potresti"
+   ],
+   "ru": "Ты не мог бы мне помочь?",
+   "why": "Вежливая просьба: potresti. Основа potr-."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Al tuo posto, ___ con lui.",
+   "opts": [
+    "parlavo",
+    "parlerei",
+    "parlerò"
+   ],
+   "a": [
+    "parlerei"
+   ],
+   "ru": "На твоём месте я бы с ним поговорил.",
+   "why": "У глаголов на -are в futuro и condizionale a → e: parlerei."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Stasera ___ la pizza.",
+   "opts": [
+    "mangeremmo",
+    "mangiamo",
+    "mangeremo"
+   ],
+   "a": [
+    "mangeremo"
+   ],
+   "ru": "Сегодня вечером мы будем есть пиццу.",
+   "why": "Mangiare теряет i: mangerò, mangeremo."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Domani ___ a trovarti.",
+   "opts": [
+    "verrò",
+    "vengo",
+    "verrei"
+   ],
+   "a": [
+    "verrò"
+   ],
+   "ru": "Завтра я приду к тебе в гости.",
+   "why": "Venire: основа verr- (verrò, verrai)."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Non so dov'è Marco: ___ a casa.",
+   "opts": [
+    "sarà",
+    "è stato",
+    "sia"
+   ],
+   "a": [
+    "sarà"
+   ],
+   "ru": "Не знаю, где Марко: наверное, дома.",
+   "why": "Futuro выражает предположение о настоящем: sarà a casa."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ha detto che ___ il giorno dopo.",
+   "opts": [
+    "verrebbe",
+    "sarebbe venuto",
+    "verrà"
+   ],
+   "a": [
+    "sarebbe venuto"
+   ],
+   "ru": "Он сказал, что придёт на следующий день.",
+   "why": "Будущее в прошедшем по-итальянски — condizionale composto."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ bello andare al mare!",
+   "opts": [
+    "Fosse",
+    "Sarebbe",
+    "Sarà"
+   ],
+   "a": [
+    "Sarebbe"
+   ],
+   "ru": "Было бы здорово поехать на море!",
+   "why": "Мечта, «было бы» — condizionale sarebbe."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Secondo il giornale, il ministro ___ dimesso.",
+   "opts": [
+    "si è",
+    "si sarebbe",
+    "si sarà"
+   ],
+   "a": [
+    "si sarebbe"
+   ],
+   "ru": "По данным газеты, министр подал в отставку.",
+   "why": "Condizionale передаёт непроверенную информацию: «якобы»."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Domani ___ (piovere).",
+   "a": [
+    "pioverà"
+   ],
+   "ru": "Завтра будет дождь.",
+   "why": "Piovere → pioverà."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Fra un'ora ___ (finire, io).",
+   "a": [
+    "finirò"
+   ],
+   "ru": "Через час я закончу.",
+   "why": "Futuro от finire: finirò, без -isc-."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Quando ___ (vedere, tu) Luca, salutalo.",
+   "a": [
+    "vedrai"
+   ],
+   "ru": "Когда увидишь Луку, передай привет.",
+   "why": "Vedere сокращает основу: vedr-."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Che cosa ___ (fare, voi) quest'estate?",
+   "a": [
+    "farete"
+   ],
+   "ru": "Что вы будете делать этим летом?",
+   "why": "Fare: farò, farai, farà, faremo, farete, faranno."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "___ (dovere, tu) studiare di più.",
+   "a": [
+    "Dovresti"
+   ],
+   "ru": "Тебе следовало бы больше заниматься.",
+   "why": "Dovere: dovr- → dovresti, совет."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Ci ___ (piacere) venire con voi.",
+   "a": [
+    "piacerebbe"
+   ],
+   "ru": "Мы бы с удовольствием пошли с вами.",
+   "why": "Piacere в condizionale — piacerebbe (подлежащее — «пойти»)."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Al tuo posto non lo ___ (dire, io).",
+   "a": [
+    "direi"
+   ],
+   "ru": "На твоём месте я бы этого не говорил.",
+   "why": "Dire в condizionale — direi."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Loro ___ (rimanere) qui fino a lunedì.",
+   "a": [
+    "rimarranno"
+   ],
+   "ru": "Они останутся здесь до понедельника.",
+   "why": "Rimanere: основа rimarr- (rimarrò, rimarranno)."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "___ (bere, io) volentieri un bicchiere di vino.",
+   "a": [
+    "Berrei"
+   ],
+   "ru": "Я бы с удовольствием выпил бокал вина.",
+   "why": "Bere: основа berr- → berrei."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "Ti ___ (pagare, io) domani.",
+   "a": [
+    "pagherò"
+   ],
+   "ru": "Я заплачу тебе завтра.",
+   "why": "Перед e добавляется h: pagherò."
+  },
+  {
+   "id": "form-011",
+   "sub": "form",
+   "q": "Sono sicuro che ___ (avere, tu) successo.",
+   "a": [
+    "avrai"
+   ],
+   "ru": "Я уверен, что у тебя всё получится.",
+   "why": "Avere → avrai."
+  },
+  {
+   "id": "form-012",
+   "sub": "form",
+   "q": "Se potessi, ___ (venire, io) subito.",
+   "a": [
+    "verrei"
+   ],
+   "ru": "Если бы мог, я бы сразу пришёл.",
+   "why": "Venire в condizionale — verrei."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я бы хотел чай.",
+   "a": [
+    "Vorrei un tè.",
+    "Vorrei un tè, per favore.",
+    "Io vorrei un tè."
+   ],
+   "why": "Вежливое «хотел бы» — vorrei."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мы поедем в Италию летом.",
+   "a": [
+    "Andremo in Italia in estate.",
+    "In estate andremo in Italia.",
+    "Andremo in Italia d'estate.",
+    "D'estate andremo in Italia."
+   ],
+   "why": "Andare в будущем: andremo."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Ты не мог бы закрыть окно?",
+   "a": [
+    "Potresti chiudere la finestra?"
+   ],
+   "why": "Просьба — condizionale potresti."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Наверное, ему тридцать лет.",
+   "a": [
+    "Avrà trent'anni.",
+    "Avrà trenta anni."
+   ],
+   "why": "Futuro для предположения: avrà."
+  }
+ ]
+}

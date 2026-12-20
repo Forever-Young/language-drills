@@ -1,0 +1,409 @@
+{
+ "id": "genere-numero",
+ "title": "Род и число",
+ "blurb": "Род существительных и множественное число: il problema, la mano / le mani, l'uovo / le uova, la città / le città, l'amico / gli amici.",
+ "ref": {
+  "label": "Раздел 19",
+  "url": "https://italian.f-y.name/19.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Questo è ___ problema difficile.",
+   "opts": [
+    "uno",
+    "una",
+    "un"
+   ],
+   "a": [
+    "un"
+   ],
+   "ru": "Это трудная задача.",
+   "why": "Problema — мужского рода, хотя на -a: un problema, i problemi."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Il clima qui è ___.",
+   "opts": [
+    "calda",
+    "calde",
+    "caldo"
+   ],
+   "a": [
+    "caldo"
+   ],
+   "ru": "Климат здесь жаркий.",
+   "why": "Clima — мужского рода, хотя на -a."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ho la mano ___.",
+   "opts": [
+    "freddo",
+    "fredda",
+    "freddi"
+   ],
+   "a": [
+    "fredda"
+   ],
+   "ru": "У меня холодная рука.",
+   "why": "La mano — женского рода, хотя на -o."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Mi fanno male le ___.",
+   "opts": [
+    "mani",
+    "mano",
+    "mana"
+   ],
+   "a": [
+    "mani"
+   ],
+   "ru": "У меня болят руки.",
+   "why": "La mano → le mani."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ho comprato una dozzina di ___.",
+   "opts": [
+    "uova",
+    "uove",
+    "uovo"
+   ],
+   "a": [
+    "uova"
+   ],
+   "ru": "Я купил дюжину яиц.",
+   "why": "L'uovo → le uova: мн. ч. на -a, женского рода."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Le uova sono ___.",
+   "opts": [
+    "fresche",
+    "freschi",
+    "fresca"
+   ],
+   "a": [
+    "fresche"
+   ],
+   "ru": "Яйца свежие.",
+   "why": "Le uova — женского рода мн. ч., поэтому fresche."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ho visitato molte ___ italiane.",
+   "opts": [
+    "città",
+    "cittadini",
+    "cittadine"
+   ],
+   "a": [
+    "città"
+   ],
+   "ru": "Я побывал во многих итальянских городах.",
+   "why": "Слова с ударением на последнем слоге не меняются: la città → le città."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "La radio è ___.",
+   "opts": [
+    "rotti",
+    "rotto",
+    "rotta"
+   ],
+   "a": [
+    "rotta"
+   ],
+   "ru": "Радио сломалось.",
+   "why": "La radio — женского рода, хотя на -o; во мн. ч. не меняется."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "La foto è ___.",
+   "opts": [
+    "bella",
+    "bello",
+    "belle"
+   ],
+   "a": [
+    "bella"
+   ],
+   "ru": "Фотография красивая.",
+   "why": "La foto — женского рода (от fotografia)."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Le foto sono ___.",
+   "opts": [
+    "bella",
+    "belli",
+    "belle"
+   ],
+   "a": [
+    "belle"
+   ],
+   "ru": "Фотографии красивые.",
+   "why": "Foto во мн. ч. не меняется: le foto."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "I miei ___ abitano a Napoli.",
+   "opts": [
+    "amici",
+    "amiche",
+    "amico"
+   ],
+   "a": [
+    "amici"
+   ],
+   "ru": "Мои друзья живут в Неаполе.",
+   "why": "Amico → amici (звук «ч»)."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Domani vengono i ___ di mia moglie.",
+   "opts": [
+    "parenti",
+    "parentela",
+    "parente"
+   ],
+   "a": [
+    "parenti"
+   ],
+   "ru": "Завтра приезжают родственники жены.",
+   "why": "Il parente → i parenti: -e → -i."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Ho mal di ___.",
+   "opts": [
+    "testo",
+    "teste",
+    "testa"
+   ],
+   "a": [
+    "testa"
+   ],
+   "ru": "У меня болит голова.",
+   "why": "La testa — голова; il testo — текст."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Il tema del film è ___.",
+   "opts": [
+    "serio",
+    "seria",
+    "serie"
+   ],
+   "a": [
+    "serio"
+   ],
+   "ru": "Тема фильма серьёзная.",
+   "why": "Tema — мужского рода, хотя на -a."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Mia sorella fa la ___.",
+   "opts": [
+    "pittore",
+    "pittori",
+    "pittrice"
+   ],
+   "a": [
+    "pittrice"
+   ],
+   "ru": "Моя сестра художница.",
+   "why": "Pittore → pittrice: -tore → -trice."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "La mia amica è una brava ___.",
+   "opts": [
+    "cantanti",
+    "cantore",
+    "cantante"
+   ],
+   "a": [
+    "cantante"
+   ],
+   "ru": "Моя подруга хорошая певица.",
+   "why": "Слова на -nte одинаковы в обоих родах: il / la cantante."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Il programma è ___.",
+   "opts": [
+    "nuova",
+    "nuovo",
+    "nuove"
+   ],
+   "a": [
+    "nuovo"
+   ],
+   "ru": "Программа новая.",
+   "why": "Programma — мужского рода, как problema, tema, sistema."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "I ___ (medico, мн. ч.) sono arrivati.",
+   "a": [
+    "medici"
+   ],
+   "ru": "Врачи приехали.",
+   "why": "Medico → medici: ударение на третьем от конца слоге — -ci."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Ho visto molti ___ (tedesco, мн. ч.) a Roma.",
+   "a": [
+    "tedeschi"
+   ],
+   "ru": "Я видел в Риме много немцев.",
+   "why": "Tedesco → tedeschi: ударение на предпоследнем — -chi."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "I ___ (lago, мн. ч.) del Nord sono bellissimi.",
+   "a": [
+    "laghi"
+   ],
+   "ru": "Северные озёра очень красивы.",
+   "why": "Lago → laghi: h сохраняет звук «г»."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Le ___ (amica, мн. ч.) di Anna sono simpatiche.",
+   "a": [
+    "amiche"
+   ],
+   "ru": "Подруги Анны милые.",
+   "why": "Amica → amiche."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ho due ___ (braccio, мн. ч.) forti.",
+   "a": [
+    "braccia"
+   ],
+   "ru": "У меня две сильные руки.",
+   "why": "Il braccio → le braccia."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Le mie ___ (dito, мн. ч.) sono lunghe.",
+   "a": [
+    "dita"
+   ],
+   "ru": "У меня длинные пальцы.",
+   "why": "Il dito → le dita."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Ci sono tre ___ (uomo, мн. ч.) in macchina.",
+   "a": [
+    "uomini"
+   ],
+   "ru": "В машине трое мужчин.",
+   "why": "Uomo → uomini — неправильная форма."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Ho comprato due ___ (paio, мн. ч.) di scarpe.",
+   "a": [
+    "paia"
+   ],
+   "ru": "Я купил две пары обуви.",
+   "why": "Il paio → le paia."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "Le ___ (farmacia, мн. ч.) sono chiuse.",
+   "a": [
+    "farmacie"
+   ],
+   "ru": "Аптеки закрыты.",
+   "why": "Farmacia → farmacie: ударное -ia сохраняет i."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "I ___ (problema, мн. ч.) sono tanti.",
+   "a": [
+    "problemi"
+   ],
+   "ru": "Проблем много.",
+   "why": "Il problema → i problemi."
+  },
+  {
+   "id": "form-011",
+   "sub": "form",
+   "q": "Ho letto due ___ (articolo, мн. ч.) interessanti.",
+   "a": [
+    "articoli"
+   ],
+   "ru": "Я прочитал две интересные статьи.",
+   "why": "L'articolo → gli articoli."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Это мои друзья.",
+   "a": [
+    "Questi sono i miei amici.",
+    "Sono i miei amici."
+   ],
+   "why": "Amico → amici."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "У меня две руки.",
+   "a": [
+    "Ho due mani."
+   ],
+   "why": "La mano → le mani."
+  }
+ ]
+}

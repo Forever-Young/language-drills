@@ -1,0 +1,420 @@
+{
+ "id": "indicativo-congiuntivo",
+ "title": "Indicativo, congiuntivo или infinito",
+ "blurb": "Выбор наклонения: so che è / penso che sia / penso di andare, союзы perché, benché, prima che, affinché.",
+ "ref": {
+  "label": "Раздел 9",
+  "url": "https://italian.f-y.name/09.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "So che Luca ___ in ufficio.",
+   "opts": [
+    "essere",
+    "sia",
+    "è"
+   ],
+   "a": [
+    "è"
+   ],
+   "ru": "Я знаю, что Лука в офисе.",
+   "why": "Sapere — уверенность, факт: indicativo."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Penso che Luca ___ in ufficio.",
+   "opts": [
+    "essere",
+    "sia",
+    "è"
+   ],
+   "a": [
+    "sia"
+   ],
+   "ru": "Думаю, Лука в офисе.",
+   "why": "Мнение (pensare) — congiuntivo."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Penso ___ domani.",
+   "opts": [
+    "che parto",
+    "che parta",
+    "di partire"
+   ],
+   "a": [
+    "di partire"
+   ],
+   "ru": "Я думаю уехать завтра.",
+   "why": "Подлежащее одно и то же — di + инфинитив."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Spero ___ presto.",
+   "opts": [
+    "di tornare",
+    "che torni",
+    "che torno"
+   ],
+   "a": [
+    "di tornare"
+   ],
+   "ru": "Надеюсь скоро вернуться.",
+   "why": "Одно подлежащее — sperare di + инфинитив."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Spero che tu ___ presto.",
+   "opts": [
+    "torni",
+    "tornando",
+    "tornare"
+   ],
+   "a": [
+    "torni"
+   ],
+   "ru": "Надеюсь, ты скоро вернёшься.",
+   "why": "Разные подлежащие — che + congiuntivo."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "È vero che ___ stanco.",
+   "opts": [
+    "sia",
+    "sono",
+    "essere"
+   ],
+   "a": [
+    "sono"
+   ],
+   "ru": "Правда, я устал.",
+   "why": "È vero che — утверждение факта: indicativo."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "È possibile che ___ domani.",
+   "opts": [
+    "piovere",
+    "piova",
+    "piove"
+   ],
+   "a": [
+    "piova"
+   ],
+   "ru": "Возможно, завтра будет дождь.",
+   "why": "Возможность — congiuntivo."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Sono contento che tu ___ qui.",
+   "opts": [
+    "sia",
+    "essere",
+    "sei"
+   ],
+   "a": [
+    "sia"
+   ],
+   "ru": "Я рад, что ты здесь.",
+   "why": "Чувство (essere contento che) — congiuntivo."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Sono contento di ___ qui.",
+   "opts": [
+    "sia",
+    "essere",
+    "sono"
+   ],
+   "a": [
+    "essere"
+   ],
+   "ru": "Я рад, что я здесь.",
+   "why": "Одно подлежащее — di + инфинитив."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Benché ___ tardi, continuo a lavorare.",
+   "opts": [
+    "essere",
+    "sia",
+    "è"
+   ],
+   "a": [
+    "sia"
+   ],
+   "ru": "Хотя уже поздно, я продолжаю работать.",
+   "why": "Benché всегда требует congiuntivo."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ti chiamo prima che ___.",
+   "opts": [
+    "parta",
+    "parti",
+    "partire"
+   ],
+   "a": [
+    "parta"
+   ],
+   "ru": "Я позвоню тебе до того, как ты уедешь.",
+   "why": "Prima che + congiuntivo (разные подлежащие)."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ti chiamo prima di ___.",
+   "opts": [
+    "parta",
+    "partire",
+    "parto"
+   ],
+   "a": [
+    "partire"
+   ],
+   "ru": "Я позвоню тебе перед отъездом.",
+   "why": "Одно подлежащее — prima di + инфинитив."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Te lo dico perché ___ la verità.",
+   "opts": [
+    "sai",
+    "sappia",
+    "sapere"
+   ],
+   "a": [
+    "sappia"
+   ],
+   "ru": "Говорю тебе, чтобы ты знал правду.",
+   "why": "Perché в значении «чтобы» — congiuntivo."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Non vengo perché ___ stanco.",
+   "opts": [
+    "essere",
+    "sono",
+    "sia"
+   ],
+   "a": [
+    "sono"
+   ],
+   "ru": "Я не приду, потому что устал.",
+   "why": "Perché «потому что» — indicativo."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Cerco una casa che ___ un giardino.",
+   "opts": [
+    "abbia",
+    "ha",
+    "avere"
+   ],
+   "a": [
+    "abbia"
+   ],
+   "ru": "Я ищу дом, в котором был бы сад.",
+   "why": "Искомое, ещё не найденное — congiuntivo."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Ho una casa che ___ un giardino.",
+   "opts": [
+    "ha",
+    "avere",
+    "abbia"
+   ],
+   "a": [
+    "ha"
+   ],
+   "ru": "У меня дом с садом.",
+   "why": "Реальный предмет — indicativo."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "È il film più bello che io ___ mai visto.",
+   "opts": [
+    "avessi",
+    "abbia",
+    "ho"
+   ],
+   "a": [
+    "abbia"
+   ],
+   "ru": "Это самый красивый фильм, который я видел.",
+   "why": "После превосходной степени — congiuntivo."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Non so se ___ venire.",
+   "opts": [
+    "posso",
+    "possa",
+    "potere"
+   ],
+   "a": [
+    "posso",
+    "possa"
+   ],
+   "ru": "Не знаю, смогу ли я прийти.",
+   "why": "После non so se допустимо и indicativo (разговорно), и congiuntivo (книжнее)."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Dopo che ___ arrivato, ti chiamo.",
+   "opts": [
+    "sono",
+    "essere",
+    "sia"
+   ],
+   "a": [
+    "sono"
+   ],
+   "ru": "Когда приеду, позвоню тебе.",
+   "why": "Dopo che — indicativo."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Bisogna ___ pazienza.",
+   "opts": [
+    "avere",
+    "che ha",
+    "che abbia"
+   ],
+   "a": [
+    "avere"
+   ],
+   "ru": "Нужно иметь терпение.",
+   "why": "Обобщённо, без лица — инфинитив."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Credo che ___ (avere, tu) ragione.",
+   "a": [
+    "abbia"
+   ],
+   "ru": "Думаю, ты прав.",
+   "why": "Credere che — congiuntivo: tu abbia."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Mi sembra che lui ___ (essere) stanco.",
+   "a": [
+    "sia"
+   ],
+   "ru": "Мне кажется, он устал.",
+   "why": "Mi sembra che — congiuntivo."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Voglio che voi ___ (venire) con noi.",
+   "a": [
+    "veniate"
+   ],
+   "ru": "Я хочу, чтобы вы пошли с нами.",
+   "why": "Volere che — congiuntivo."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Nonostante ___ (fare) freddo, siamo usciti.",
+   "a": [
+    "facesse"
+   ],
+   "ru": "Несмотря на холод, мы вышли.",
+   "why": "Nonostante + congiuntivo; главное в прошлом → imperfetto."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Lo faccio affinché tu ___ (essere) felice.",
+   "a": [
+    "sia"
+   ],
+   "ru": "Я делаю это, чтобы ты был счастлив.",
+   "why": "Affinché — congiuntivo."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Sono sicuro che lei ___ (venire).",
+   "a": [
+    "viene",
+    "verrà"
+   ],
+   "ru": "Я уверен, что она придёт.",
+   "why": "Уверенность — indicativo."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Думаю, он дома.",
+   "a": [
+    "Penso che sia a casa.",
+    "Credo che sia a casa.",
+    "Penso che lui sia a casa.",
+    "Credo che lui sia a casa."
+   ],
+   "why": "Мнение — congiuntivo."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я знаю, что он дома.",
+   "a": [
+    "So che è a casa.",
+    "Io so che è a casa.",
+    "So che lui è a casa."
+   ],
+   "why": "Уверенность — indicativo."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Надеюсь увидеть тебя скоро.",
+   "a": [
+    "Spero di vederti presto.",
+    "Spero di rivederti presto."
+   ],
+   "why": "Одно подлежащее — di + инфинитив."
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "id": "comparativi",
+ "title": "Сравнения",
+ "blurb": "Più … di или che, meno, tanto … quanto, migliore / meglio, peggiore / peggio, il più bello, bellissimo.",
+ "ref": {
+  "label": "Раздел 27",
+  "url": "https://italian.f-y.name/27.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Marco è più alto ___ Luca.",
+   "opts": [
+    "di",
+    "che",
+    "come"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Марко выше Луки.",
+   "why": "Сравнение двух лиц или предметов — di."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "È più facile parlare ___ scrivere.",
+   "opts": [
+    "di",
+    "come",
+    "che"
+   ],
+   "a": [
+    "che"
+   ],
+   "ru": "Говорить легче, чем писать.",
+   "why": "Сравнение двух глаголов — che."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Questo libro è più interessante ___ utile.",
+   "opts": [
+    "del",
+    "di",
+    "che"
+   ],
+   "a": [
+    "che"
+   ],
+   "ru": "Эта книга скорее интересная, чем полезная.",
+   "why": "Два прилагательных о одном предмете — che."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "A Roma ci sono più turisti ___ abitanti.",
+   "opts": [
+    "degli",
+    "di",
+    "che"
+   ],
+   "a": [
+    "che"
+   ],
+   "ru": "В Риме больше туристов, чем жителей.",
+   "why": "Два существительных в количестве — che."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Roma è più grande ___ Milano.",
+   "opts": [
+    "di",
+    "come",
+    "che"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Рим больше Милана.",
+   "why": "Два города — di."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Fa più caldo oggi ___ ieri.",
+   "opts": [
+    "che",
+    "di",
+    "come"
+   ],
+   "a": [
+    "che",
+    "di"
+   ],
+   "ru": "Сегодня теплее, чем вчера.",
+   "why": "Сравниваются два обстоятельства времени — по правилу che; в разговоре часто говорят и di ieri."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Il vino è più buono ___ birra.",
+   "opts": [
+    "della",
+    "che",
+    "di"
+   ],
+   "a": [
+    "della"
+   ],
+   "ru": "Вино вкуснее пива.",
+   "why": "Di + la → della."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Questo ristorante è ___ di quello.",
+   "opts": [
+    "meglio",
+    "migliore",
+    "più meglio"
+   ],
+   "a": [
+    "migliore"
+   ],
+   "ru": "Этот ресторан лучше того.",
+   "why": "«Лучший» (прилагательное) — migliore."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Oggi sto ___ di ieri.",
+   "opts": [
+    "più bene",
+    "meglio",
+    "migliore"
+   ],
+   "a": [
+    "meglio"
+   ],
+   "ru": "Сегодня мне лучше, чем вчера.",
+   "why": "«Лучше» (наречие) — meglio."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Parla italiano ___ di me.",
+   "opts": [
+    "migliore",
+    "più buono",
+    "meglio"
+   ],
+   "a": [
+    "meglio"
+   ],
+   "ru": "Он говорит по-итальянски лучше меня.",
+   "why": "При глаголе — наречие meglio."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "È il ___ film dell'anno.",
+   "opts": [
+    "migliore",
+    "meglio",
+    "più bene"
+   ],
+   "a": [
+    "migliore"
+   ],
+   "ru": "Это лучший фильм года.",
+   "why": "Превосходная степень прилагательного — il migliore."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "È la città più bella ___ mondo.",
+   "opts": [
+    "del",
+    "nel",
+    "di"
+   ],
+   "a": [
+    "del"
+   ],
+   "ru": "Это самый красивый город в мире.",
+   "why": "После превосходной степени — di: del mondo."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Questa torta è ___.",
+   "opts": [
+    "più buonissima",
+    "molto buonissima",
+    "buonissima"
+   ],
+   "a": [
+    "buonissima"
+   ],
+   "ru": "Этот торт очень вкусный.",
+   "why": "-issimo уже означает «очень»; molto с ним не ставят."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Luca è alto ___ suo padre.",
+   "opts": [
+    "che",
+    "di",
+    "quanto"
+   ],
+   "a": [
+    "quanto"
+   ],
+   "ru": "Лука такой же высокий, как его отец.",
+   "why": "Равенство — (tanto) … quanto или (così) … come."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Non è così difficile ___ sembra.",
+   "opts": [
+    "di",
+    "che",
+    "come"
+   ],
+   "a": [
+    "come"
+   ],
+   "ru": "Это не так трудно, как кажется.",
+   "why": "Così … come."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Questa situazione è ___ di quella di ieri.",
+   "opts": [
+    "più male",
+    "peggiore",
+    "peggio"
+   ],
+   "a": [
+    "peggiore"
+   ],
+   "ru": "Эта ситуация хуже вчерашней.",
+   "why": "Прилагательное «худший» — peggiore."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Mi sento ___ di ieri.",
+   "opts": [
+    "peggio",
+    "più male",
+    "peggiore"
+   ],
+   "a": [
+    "peggio"
+   ],
+   "ru": "Я чувствую себя хуже, чем вчера.",
+   "why": "Наречие — peggio."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ho meno tempo ___ te.",
+   "opts": [
+    "come",
+    "che",
+    "di"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "У меня меньше времени, чем у тебя.",
+   "why": "Сравнение двух лиц — di te."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Mio fratello è ___ di me.",
+   "opts": [
+    "migliore",
+    "più maggiore",
+    "maggiore"
+   ],
+   "a": [
+    "maggiore"
+   ],
+   "ru": "Мой брат старше меня.",
+   "why": "О братьях и сёстрах «старший» — maggiore, «младший» — minore."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "È più bello ___ pensassi.",
+   "opts": [
+    "di quanto",
+    "che",
+    "come"
+   ],
+   "a": [
+    "di quanto"
+   ],
+   "ru": "Это красивее, чем я думал.",
+   "why": "Сравнение с придаточным — di quanto (+ congiuntivo)."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Anna è ___ (самая умная) della classe.",
+   "a": [
+    "la più intelligente"
+   ],
+   "ru": "Анна самая умная в классе.",
+   "why": "Превосходная степень: la più + прилагательное."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Questo vestito è ___ (дороже) di quello.",
+   "a": [
+    "più caro"
+   ],
+   "ru": "Это платье дороже того.",
+   "why": "Più + прилагательное."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Il caffè qui è ___ (очень вкусный).",
+   "a": [
+    "buonissimo",
+    "ottimo"
+   ],
+   "ru": "Кофе здесь очень вкусный.",
+   "why": "Buonissimo или ottimo."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Il tempo oggi è ___ (ужасный, превосходная степень).",
+   "a": [
+    "pessimo",
+    "bruttissimo"
+   ],
+   "ru": "Погода сегодня ужасная.",
+   "why": "Pessimo — превосходная степень от cattivo; разговорно bruttissimo."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Questo è il ___ (худший) giorno della mia vita.",
+   "a": [
+    "peggiore",
+    "peggior"
+   ],
+   "ru": "Это худший день в моей жизни.",
+   "why": "Il peggiore (перед существительным часто peggior)."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Il treno è ___ (быстрее) dell'autobus.",
+   "a": [
+    "più veloce"
+   ],
+   "ru": "Поезд быстрее автобуса.",
+   "why": "Più veloce di."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Ты лучше меня.",
+   "a": [
+    "Sei migliore di me.",
+    "Tu sei migliore di me.",
+    "Sei meglio di me."
+   ],
+   "why": "Прилагательное — migliore; в разговоре слышно и sei meglio di me."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Сегодня холоднее, чем вчера.",
+   "a": [
+    "Oggi fa più freddo di ieri.",
+    "Oggi fa più freddo che ieri.",
+    "Fa più freddo oggi che ieri."
+   ],
+   "why": "Più freddo di ieri; с двумя обстоятельствами — che."
+  }
+ ]
+}

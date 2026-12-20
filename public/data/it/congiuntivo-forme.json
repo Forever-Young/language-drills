@@ -1,0 +1,369 @@
+{
+ "id": "congiuntivo-forme",
+ "title": "Congiuntivo: формы",
+ "blurb": "Congiuntivo presente, passato и imperfetto: che io sia, che tu abbia, che lui faccia, se fossi, se avessi.",
+ "ref": {
+  "label": "Раздел 3",
+  "url": "https://italian.f-y.name/03.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Penso che Marco ___ ragione.",
+   "opts": [
+    "avesse",
+    "abbia",
+    "ha"
+   ],
+   "a": [
+    "abbia"
+   ],
+   "ru": "Думаю, что Марко прав.",
+   "why": "Pensare che + congiuntivo presente: abbia."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Spero che tu ___ bene.",
+   "opts": [
+    "stia",
+    "stai",
+    "stessi"
+   ],
+   "a": [
+    "stia"
+   ],
+   "ru": "Надеюсь, у тебя всё хорошо.",
+   "why": "Stare: che io/tu/lui stia."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "È importante che voi ___ in tempo.",
+   "opts": [
+    "arrivate",
+    "arrivaste",
+    "arriviate"
+   ],
+   "a": [
+    "arriviate"
+   ],
+   "ru": "Важно, чтобы вы пришли вовремя.",
+   "why": "У «вы» в congiuntivo presente — -iate: arriviate."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Voglio che loro ___ la verità.",
+   "opts": [
+    "sappiano",
+    "sapessero",
+    "sanno"
+   ],
+   "a": [
+    "sappiano"
+   ],
+   "ru": "Я хочу, чтобы они знали правду.",
+   "why": "Sapere: che io sappia, che loro sappiano."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Credo che ___ già partiti.",
+   "opts": [
+    "fossero",
+    "sono",
+    "siano"
+   ],
+   "a": [
+    "siano"
+   ],
+   "ru": "Думаю, они уже уехали.",
+   "why": "Congiuntivo passato: siano partiti — действие раньше главного."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Se ___ ricco, comprerei una barca.",
+   "opts": [
+    "sarei",
+    "sia",
+    "fossi"
+   ],
+   "a": [
+    "fossi"
+   ],
+   "ru": "Если бы я был богат, купил бы лодку.",
+   "why": "Нереальное условие: se + congiuntivo imperfetto fossi."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Se ___ tempo, verrei.",
+   "opts": [
+    "avrei",
+    "avessi",
+    "abbia"
+   ],
+   "a": [
+    "avessi"
+   ],
+   "ru": "Если бы у меня было время, я бы пришёл.",
+   "why": "Avere в imperfetto congiuntivo — avessi."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Pensavo che tu ___ a casa.",
+   "opts": [
+    "eri",
+    "fossi",
+    "sia"
+   ],
+   "a": [
+    "fossi"
+   ],
+   "ru": "Я думал, что ты дома.",
+   "why": "Главное в прошедшем → congiuntivo imperfetto."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Magari ___ vero!",
+   "opts": [
+    "sia",
+    "era",
+    "fosse"
+   ],
+   "a": [
+    "fosse"
+   ],
+   "ru": "Если бы это было правдой!",
+   "why": "Magari + imperfetto congiuntivo — несбыточное желание."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Bisogna che tu ___ subito.",
+   "opts": [
+    "partissi",
+    "parta",
+    "parti"
+   ],
+   "a": [
+    "parta"
+   ],
+   "ru": "Тебе нужно уехать сразу.",
+   "why": "Глаголы на -ere и -ire: che io/tu/lui parta."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Credo che Anna ___ già.",
+   "opts": [
+    "avesse mangiato",
+    "abbia mangiato",
+    "ha mangiato"
+   ],
+   "a": [
+    "abbia mangiato"
+   ],
+   "ru": "Думаю, Анна уже поела.",
+   "why": "Действие раньше момента речи: congiuntivo passato."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Non pensavo che ___ così tardi.",
+   "opts": [
+    "è",
+    "fosse",
+    "sia"
+   ],
+   "a": [
+    "fosse"
+   ],
+   "ru": "Я не думал, что так поздно.",
+   "why": "Главное в прошедшем → fosse."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Penso che lui ___ (essere) stanco.",
+   "a": [
+    "sia"
+   ],
+   "ru": "Думаю, он устал.",
+   "why": "Essere: sia, sia, sia, siamo, siate, siano."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Spero che voi ___ (venire) alla festa.",
+   "a": [
+    "veniate"
+   ],
+   "ru": "Надеюсь, вы придёте на праздник.",
+   "why": "Venire: venga, venga, venga, veniamo, veniate, vengano."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Voglio che tu ___ (fare) attenzione.",
+   "a": [
+    "faccia"
+   ],
+   "ru": "Я хочу, чтобы ты был внимателен.",
+   "why": "Fare: che io/tu/lui faccia."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "È meglio che io ___ (andare).",
+   "a": [
+    "vada"
+   ],
+   "ru": "Мне лучше уйти.",
+   "why": "Andare: vada, vada, vada, andiamo, andiate, vadano."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Dubito che lui ___ (potere) venire.",
+   "a": [
+    "possa"
+   ],
+   "ru": "Сомневаюсь, что он сможет прийти.",
+   "why": "Potere: possa."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Non credo che loro ___ (capire).",
+   "a": [
+    "capiscano"
+   ],
+   "ru": "Не думаю, что они понимают.",
+   "why": "-isc- сохраняется: capisca, capiscano."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Bisogna che noi ___ (dire) la verità.",
+   "a": [
+    "diciamo"
+   ],
+   "ru": "Нам нужно сказать правду.",
+   "why": "Форма «мы» совпадает с presente: diciamo."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Se ___ (sapere, io) la risposta, te la direi.",
+   "a": [
+    "sapessi"
+   ],
+   "ru": "Если бы я знал ответ, я бы тебе сказал.",
+   "why": "Imperfetto congiuntivo: sapessi."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "Volevo che tu ___ (venire) con me.",
+   "a": [
+    "venissi"
+   ],
+   "ru": "Я хотел, чтобы ты пошёл со мной.",
+   "why": "Главное в прошлом → imperfetto: venissi."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "Se ___ (fare) bel tempo, usciremmo.",
+   "a": [
+    "facesse"
+   ],
+   "ru": "Если бы была хорошая погода, мы бы пошли гулять.",
+   "why": "Fare: facessi, facesse — от основы fac-."
+  },
+  {
+   "id": "form-011",
+   "sub": "form",
+   "q": "Se loro ___ (dare) una mano, finiremmo prima.",
+   "a": [
+    "dessero"
+   ],
+   "ru": "Если бы они помогли, мы бы закончили раньше.",
+   "why": "Dare: dessi, desse, dessero."
+  },
+  {
+   "id": "form-012",
+   "sub": "form",
+   "q": "Benché ___ (piovere), siamo usciti.",
+   "a": [
+    "piovesse"
+   ],
+   "ru": "Хотя шёл дождь, мы вышли.",
+   "why": "Benché всегда с congiuntivo; главное в прошлом → piovesse."
+  },
+  {
+   "id": "form-013",
+   "sub": "form",
+   "q": "Spero che tu ___ (stare) meglio.",
+   "a": [
+    "stia"
+   ],
+   "ru": "Надеюсь, тебе лучше.",
+   "why": "Stare: che tu stia."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я думаю, что он прав.",
+   "a": [
+    "Penso che abbia ragione.",
+    "Credo che abbia ragione.",
+    "Penso che lui abbia ragione.",
+    "Credo che lui abbia ragione."
+   ],
+   "why": "Мнение (pensare, credere) → congiuntivo."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Если бы я был тобой…",
+   "a": [
+    "Se fossi in te…",
+    "Se io fossi in te…",
+    "Se fossi te…"
+   ],
+   "why": "Нереальное: se fossi. Устойчиво — se fossi in te."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Надеюсь, что ты придёшь.",
+   "a": [
+    "Spero che tu venga.",
+    "Spero che verrai.",
+    "Spero di vederti."
+   ],
+   "why": "После sperare che — congiuntivo, в разговоре допустимо и futuro."
+  }
+ ]
+}

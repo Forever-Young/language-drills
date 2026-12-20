@@ -1,0 +1,401 @@
+{
+ "id": "avere-essere",
+ "title": "Avere или essere",
+ "blurb": "Вспомогательный глагол в passato prossimo: движение и состояние с essere, возвратные глаголы, глаголы с двумя вспомогательными и согласование причастия.",
+ "ref": {
+  "label": "Раздел 7",
+  "url": "https://italian.f-y.name/07.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ieri ___ andati al cinema.",
+   "opts": [
+    "abbiamo",
+    "siamo",
+    "stiamo"
+   ],
+   "a": [
+    "siamo"
+   ],
+   "ru": "Вчера мы ходили в кино.",
+   "why": "Andare — глагол движения к цели, берёт essere."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___ mangiato troppo.",
+   "opts": [
+    "Mi sono",
+    "Sono",
+    "Ho"
+   ],
+   "a": [
+    "Ho"
+   ],
+   "ru": "Я переел.",
+   "why": "Переходный глагол mangiare — с avere."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Mi ___ svegliato tardi.",
+   "opts": [
+    "è",
+    "ho",
+    "sono"
+   ],
+   "a": [
+    "sono"
+   ],
+   "ru": "Я проснулся поздно.",
+   "why": "Возвратные глаголы всегда с essere."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Il film ___ cominciato alle nove.",
+   "opts": [
+    "si è",
+    "ha",
+    "è"
+   ],
+   "a": [
+    "è"
+   ],
+   "ru": "Фильм начался в девять.",
+   "why": "Без дополнения cominciare берёт essere."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Il regista ___ cominciato il film con una scena di guerra.",
+   "opts": [
+    "ha",
+    "si è",
+    "è"
+   ],
+   "a": [
+    "ha"
+   ],
+   "ru": "Режиссёр начал фильм со сцены войны.",
+   "why": "С прямым дополнением cominciare берёт avere."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Le vacanze ___ finite.",
+   "opts": [
+    "hanno",
+    "si sono",
+    "sono"
+   ],
+   "a": [
+    "sono"
+   ],
+   "ru": "Каникулы закончились.",
+   "why": "Finire без дополнения — essere, причастие согласуется."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ finito il lavoro?",
+   "opts": [
+    "Hai",
+    "Sei",
+    "Ti sei"
+   ],
+   "a": [
+    "Hai"
+   ],
+   "ru": "Ты закончил работу?",
+   "why": "С прямым дополнением finire — avere."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Stanotte ___ dormito male.",
+   "opts": [
+    "ho",
+    "sono",
+    "mi sono"
+   ],
+   "a": [
+    "ho"
+   ],
+   "ru": "Этой ночью я плохо спал.",
+   "why": "Dormire — с avere, хотя дополнения нет."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Quanto ___ costato?",
+   "opts": [
+    "ha",
+    "si è",
+    "è"
+   ],
+   "a": [
+    "è"
+   ],
+   "ru": "Сколько это стоило?",
+   "why": "Costare — essere."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Mi ___ piaciuto molto il film.",
+   "opts": [
+    "ha",
+    "è",
+    "sono"
+   ],
+   "a": [
+    "è"
+   ],
+   "ru": "Мне очень понравился фильм.",
+   "why": "Piacere — essere, согласуется с подлежащим film."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ti ___ piaciute le foto?",
+   "opts": [
+    "sono",
+    "hanno",
+    "è"
+   ],
+   "a": [
+    "sono"
+   ],
+   "ru": "Тебе понравились фотографии?",
+   "why": "Подлежащее le foto (ж. р. мн. ч.) → sono piaciute."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ camminato per tre ore.",
+   "opts": [
+    "Siamo",
+    "Abbiamo",
+    "Ci siamo"
+   ],
+   "a": [
+    "Abbiamo"
+   ],
+   "ru": "Мы шли пешком три часа.",
+   "why": "Camminare — движение без цели, avere."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Il treno ___ partito in ritardo.",
+   "opts": [
+    "si è",
+    "ha",
+    "è"
+   ],
+   "a": [
+    "è"
+   ],
+   "ru": "Поезд отправился с опозданием.",
+   "why": "Partire — глагол движения, essere."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Non ___ potuto venire.",
+   "opts": [
+    "sono",
+    "ho",
+    "mi sono"
+   ],
+   "a": [
+    "sono",
+    "ho"
+   ],
+   "ru": "Я не смог прийти.",
+   "why": "С модальным берут вспомогательный глагол инфинитива (venire → sono potuto), но в разговоре часто и ho potuto."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "___ dovuto lavorare fino a tardi.",
+   "opts": [
+    "Sono",
+    "Ho",
+    "Mi sono"
+   ],
+   "a": [
+    "Ho"
+   ],
+   "ru": "Мне пришлось работать допоздна.",
+   "why": "Lavorare берёт avere, значит и ho dovuto lavorare."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Siamo ___ alle sei.",
+   "opts": [
+    "partito",
+    "partiti",
+    "partite"
+   ],
+   "a": [
+    "partiti"
+   ],
+   "ru": "Мы уехали в шесть.",
+   "why": "С essere причастие согласуется: мы (м. р. или смешанная группа) — partiti."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Le ragazze sono ___ presto.",
+   "opts": [
+    "uscite",
+    "uscito",
+    "usciti"
+   ],
+   "a": [
+    "uscite"
+   ],
+   "ru": "Девушки ушли рано.",
+   "why": "Ж. р. мн. ч. — -e."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Laura ___ stata a Parigi.",
+   "opts": [
+    "è",
+    "ha",
+    "si è"
+   ],
+   "a": [
+    "è"
+   ],
+   "ru": "Лаура была в Париже.",
+   "why": "Essere образует passato prossimo с essere: è stata."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Mia sorella ___ (nascere) nel 1990.",
+   "a": [
+    "è nata"
+   ],
+   "ru": "Моя сестра родилась в 1990 году.",
+   "why": "Nascere — essere, согласование: nata."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Noi ___ (rimanere) a casa.",
+   "a": [
+    "siamo rimasti",
+    "siamo rimaste"
+   ],
+   "ru": "Мы остались дома.",
+   "why": "Rimanere — essere; причастие rimasto."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Loro ___ (salire) sul treno.",
+   "a": [
+    "sono saliti",
+    "sono salite"
+   ],
+   "ru": "Они сели в поезд.",
+   "why": "Salire без дополнения — essere."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "___ (salire, io) le scale a piedi.",
+   "a": [
+    "Ho salito"
+   ],
+   "ru": "Я поднялся по лестнице пешком.",
+   "why": "С прямым дополнением (le scale) salire берёт avere."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Il prezzo ___ (aumentare) molto.",
+   "a": [
+    "è aumentato"
+   ],
+   "ru": "Цена сильно выросла.",
+   "why": "Aumentare без дополнения — essere."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Mi ___ (lavare) le mani.",
+   "a": [
+    "sono lavato",
+    "sono lavata"
+   ],
+   "ru": "Я вымыл руки.",
+   "why": "Возвратная форма — essere."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Che cosa ___ (succedere)?",
+   "a": [
+    "è successo"
+   ],
+   "ru": "Что случилось?",
+   "why": "Succedere — essere."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Мы приехали вчера.",
+   "a": [
+    "Siamo arrivati ieri.",
+    "Siamo arrivate ieri.",
+    "Ieri siamo arrivati."
+   ],
+   "why": "Arrivare — essere, согласование."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я забыл ключи.",
+   "a": [
+    "Ho dimenticato le chiavi.",
+    "Mi sono dimenticato le chiavi.",
+    "Mi sono dimenticata le chiavi."
+   ],
+   "why": "Dimenticare — avere; dimenticarsi — essere."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Она очень устала.",
+   "a": [
+    "Si è stancata molto.",
+    "È molto stanca."
+   ],
+   "why": "Stancarsi — essere."
+  }
+ ]
+}

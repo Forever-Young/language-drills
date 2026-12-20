@@ -1,0 +1,227 @@
+{
+ "lang": "it",
+ "name": "Итальянский",
+ "reference": "https://italian.f-y.name/",
+ "topics": [
+  {
+   "id": "indicativo",
+   "title": "Indicativo: формы",
+   "blurb": "Presente и passato prossimo: правильные глаголы на -are, -ere, -ire, глаголы на -isc- и неправильные формы (vado, faccio, ho fatto, è venuto).",
+   "ref": {
+    "label": "Разделы 1, 5",
+    "url": "https://italian.f-y.name/01.html"
+   },
+   "count": 30,
+   "slug": "indicativo"
+  },
+  {
+   "id": "futuro-condizionale",
+   "title": "Futuro и condizionale: формы",
+   "blurb": "Будущее время и condizionale: неправильные основы (sarò, avrò, andrò, verrò, vorrei) и вежливые просьбы.",
+   "ref": {
+    "label": "Раздел 2",
+    "url": "https://italian.f-y.name/02.html"
+   },
+   "count": 28,
+   "slug": "futuro"
+  },
+  {
+   "id": "congiuntivo-forme",
+   "title": "Congiuntivo: формы",
+   "blurb": "Congiuntivo presente, passato и imperfetto: che io sia, che tu abbia, che lui faccia, se fossi, se avessi.",
+   "ref": {
+    "label": "Раздел 3",
+    "url": "https://italian.f-y.name/03.html"
+   },
+   "count": 28,
+   "slug": "congiuntivo"
+  },
+  {
+   "id": "imperativo",
+   "title": "Imperativo с местоимениями",
+   "blurb": "Повелительное наклонение: vieni / non venire, dimmi, fallo, non dirmelo, si accomodi; gerundio и infinito.",
+   "ref": {
+    "label": "Раздел 4",
+    "url": "https://italian.f-y.name/04.html"
+   },
+   "count": 28,
+   "slug": "imperativo"
+  },
+  {
+   "id": "passato",
+   "title": "Passato prossimo или imperfetto",
+   "blurb": "Событие или фон, однократное или привычное: ieri sono andato / da bambino andavo, mentre leggevo è squillato il telefono.",
+   "ref": {
+    "label": "Раздел 6",
+    "url": "https://italian.f-y.name/06.html"
+   },
+   "count": 28,
+   "slug": "passato"
+  },
+  {
+   "id": "avere-essere",
+   "title": "Avere или essere",
+   "blurb": "Вспомогательный глагол в passato prossimo: движение и состояние с essere, возвратные глаголы, глаголы с двумя вспомогательными и согласование причастия.",
+   "ref": {
+    "label": "Раздел 7",
+    "url": "https://italian.f-y.name/07.html"
+   },
+   "count": 28,
+   "slug": "avere-essere"
+  },
+  {
+   "id": "modali",
+   "title": "Модальные глаголы",
+   "blurb": "Potere, volere, dovere, sapere: «мочь» и «уметь», вежливые формы, вспомогательный глагол и место местоимений.",
+   "ref": {
+    "label": "Раздел 8",
+    "url": "https://italian.f-y.name/08.html"
+   },
+   "count": 25,
+   "slug": "modali"
+  },
+  {
+   "id": "indicativo-congiuntivo",
+   "title": "Indicativo, congiuntivo или infinito",
+   "blurb": "Выбор наклонения: so che è / penso che sia / penso di andare, союзы perché, benché, prima che, affinché.",
+   "ref": {
+    "label": "Раздел 9",
+    "url": "https://italian.f-y.name/09.html"
+   },
+   "count": 29,
+   "slug": "modi"
+  },
+  {
+   "id": "periodo-ipotetico",
+   "title": "Periodo ipotetico",
+   "blurb": "Условные предложения: реальное (se piove, resto), возможное (se avessi tempo, verrei) и нереальное в прошлом (se l'avessi saputo, sarei venuto).",
+   "ref": {
+    "label": "Раздел 11",
+    "url": "https://italian.f-y.name/11.html"
+   },
+   "count": 25,
+   "slug": "se"
+  },
+  {
+   "id": "piacere",
+   "title": "Piacere и похожие глаголы",
+   "blurb": "Mi piace / mi piacciono, a me piace, mi è piaciuto, mi manchi, mi serve, mi basta: кому нравится и что нравится.",
+   "ref": {
+    "label": "Раздел 13",
+    "url": "https://italian.f-y.name/13.html"
+   },
+   "count": 27,
+   "slug": "piacere"
+  },
+  {
+   "id": "genere-numero",
+   "title": "Род и число",
+   "blurb": "Род существительных и множественное число: il problema, la mano / le mani, l'uovo / le uova, la città / le città, l'amico / gli amici.",
+   "ref": {
+    "label": "Раздел 19",
+    "url": "https://italian.f-y.name/19.html"
+   },
+   "count": 30,
+   "slug": "genere"
+  },
+  {
+   "id": "articoli",
+   "title": "Артикли",
+   "blurb": "Форма артикля (il / lo / l' / i / gli / le, un / uno / un') и когда артикль нужен: mia madre / la mia casa, вариант «—» для «без артикля».",
+   "ref": {
+    "label": "Раздел 20",
+    "url": "https://italian.f-y.name/20.html"
+   },
+   "count": 30,
+   "slug": "articoli"
+  },
+  {
+   "id": "preposizioni-articolate",
+   "title": "Слитные предлоги и a / in",
+   "blurb": "Al, allo, all', nel, dello, sugli: предлог с артиклем; a или in перед городами, странами и местами (a Roma, in Italia, in ufficio, al cinema).",
+   "ref": {
+    "label": "Раздел 21",
+    "url": "https://italian.f-y.name/21.html"
+   },
+   "count": 30,
+   "slug": "preposizioni-articolate"
+  },
+  {
+   "id": "pronomi",
+   "title": "Местоимения lo, gli, glielo",
+   "blurb": "Прямое и косвенное дополнение: lo vedo, gli scrivo, le telefono, glielo do, me lo dici, l'ho vista; место местоимений.",
+   "ref": {
+    "label": "Раздел 22",
+    "url": "https://italian.f-y.name/22.html"
+   },
+   "count": 29,
+   "slug": "pronomi"
+  },
+  {
+   "id": "ci-ne",
+   "title": "Ci и ne",
+   "blurb": "Ci «там, туда, об этом» и ne «его, из них, об этом»: ci vado, ci penso, ne voglio due, ne parliamo, ce l'ho, me ne vado.",
+   "ref": {
+    "label": "Раздел 23",
+    "url": "https://italian.f-y.name/23.html"
+   },
+   "count": 28,
+   "slug": "ci-ne"
+  },
+  {
+   "id": "relativi",
+   "title": "Che, cui, il quale, chi",
+   "blurb": "Относительные слова: il libro che leggo, la ragazza con cui parlo, la città in cui vivo, il cui, chi cerca trova, quello che.",
+   "ref": {
+    "label": "Раздел 25",
+    "url": "https://italian.f-y.name/25.html"
+   },
+   "count": 27,
+   "slug": "relativi"
+  },
+  {
+   "id": "comparativi",
+   "title": "Сравнения",
+   "blurb": "Più … di или che, meno, tanto … quanto, migliore / meglio, peggiore / peggio, il più bello, bellissimo.",
+   "ref": {
+    "label": "Раздел 27",
+    "url": "https://italian.f-y.name/27.html"
+   },
+   "count": 28,
+   "slug": "comparativi"
+  },
+  {
+   "id": "preposizioni",
+   "title": "Предлоги и глагол + предлог",
+   "blurb": "Per, da, a, in, di, su, con, tra: da tre anni, per tre anni, fra un'ora; cominciare a, finire di, pensare a, smettere di.",
+   "ref": {
+    "label": "Разделы 30–31",
+    "url": "https://italian.f-y.name/30.html"
+   },
+   "count": 33,
+   "slug": "preposizioni"
+  },
+  {
+   "id": "falsi-amici",
+   "title": "Ложные друзья",
+   "blurb": "Слова, похожие на русские или английские, но с другим значением: camera, firma, magazzino, educato, parenti, libreria, morbido, pretendere.",
+   "ref": {
+    "label": "Раздел 37",
+    "url": "https://italian.f-y.name/37.html"
+   },
+   "count": 28,
+   "slug": "falsi-amici"
+  },
+  {
+   "id": "ortografia",
+   "title": "Ударения и апостроф",
+   "blurb": "Где нужен знак ударения (è / e, là / la, sì / si, perché, città) и апостроф (un'amica, qual è, po', l'ho); заглавные буквы. Проверка строгая.",
+   "ref": {
+    "label": "Раздел 40",
+    "url": "https://italian.f-y.name/40.html"
+   },
+   "count": 28,
+   "slug": "ortografia"
+  }
+ ]
+}

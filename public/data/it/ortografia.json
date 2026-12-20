@@ -1,0 +1,381 @@
+{
+ "id": "ortografia",
+ "title": "Ударения и апостроф",
+ "blurb": "Где нужен знак ударения (è / e, là / la, sì / si, perché, città) и апостроф (un'amica, qual è, po', l'ho); заглавные буквы. Проверка строгая.",
+ "ref": {
+  "label": "Раздел 40",
+  "url": "https://italian.f-y.name/40.html"
+ },
+ "strict": true,
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Marco ___ italiano.",
+   "opts": [
+    "e",
+    "è"
+   ],
+   "a": [
+    "è"
+   ],
+   "ru": "Марко итальянец.",
+   "why": "È (есть) — с ударением; e (и) — без."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Marco ___ Luca sono amici.",
+   "opts": [
+    "e",
+    "è"
+   ],
+   "a": [
+    "e"
+   ],
+   "ru": "Марко и Лука друзья.",
+   "why": "Союз «и» — e без ударения."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Vuoi un caffè? — ___, grazie.",
+   "opts": [
+    "Si",
+    "Sì"
+   ],
+   "a": [
+    "Sì"
+   ],
+   "ru": "Хочешь кофе? — Да, спасибо.",
+   "why": "«Да» — sì; si — местоимение «себя»."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Lui ___ lava le mani.",
+   "opts": [
+    "si",
+    "sì"
+   ],
+   "a": [
+    "si"
+   ],
+   "ru": "Он моет руки.",
+   "why": "Возвратное местоимение — si без ударения."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Il libro è ___.",
+   "opts": [
+    "là",
+    "la"
+   ],
+   "a": [
+    "là"
+   ],
+   "ru": "Книга там.",
+   "why": "«Там» — là; la — артикль или местоимение."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ casa è grande.",
+   "opts": [
+    "La",
+    "Là"
+   ],
+   "a": [
+    "La"
+   ],
+   "ru": "Дом большой.",
+   "why": "Артикль — la."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Non ___ niente.",
+   "opts": [
+    "sò",
+    "so"
+   ],
+   "a": [
+    "so"
+   ],
+   "ru": "Я ничего не знаю.",
+   "why": "Односложные формы без двусмысленности ударения не получают: so, sa, va, fa, sto."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Dammi ___ libro.",
+   "opts": [
+    "quel",
+    "quell'"
+   ],
+   "a": [
+    "quel"
+   ],
+   "ru": "Дай мне ту книгу.",
+   "why": "Перед согласной — quel."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___ amica di Laura è simpatica.",
+   "opts": [
+    "L'",
+    "La"
+   ],
+   "a": [
+    "L'"
+   ],
+   "ru": "Подруга Лауры симпатичная.",
+   "why": "Перед гласной la → l'."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ho ___ amica a Roma.",
+   "opts": [
+    "un'",
+    "un"
+   ],
+   "a": [
+    "un'"
+   ],
+   "ru": "У меня подруга в Риме.",
+   "why": "Женский род перед гласной — un' с апострофом."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ho ___ amico a Roma.",
+   "opts": [
+    "un",
+    "un'"
+   ],
+   "a": [
+    "un"
+   ],
+   "ru": "У меня друг в Риме.",
+   "why": "Мужской род — un без апострофа: un amico."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ è il tuo nome?",
+   "opts": [
+    "Qual",
+    "Qual'"
+   ],
+   "a": [
+    "Qual"
+   ],
+   "ru": "Как тебя зовут?",
+   "why": "Qual è — без апострофа: это усечение, а не элизия."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Dammi un ___ d'acqua.",
+   "opts": [
+    "po",
+    "pò",
+    "po'"
+   ],
+   "a": [
+    "po'"
+   ],
+   "ru": "Дай мне немного воды.",
+   "why": "Po' — усечение от poco, с апострофом."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "___ di' la verità!",
+   "opts": [
+    "Mì",
+    "Mi"
+   ],
+   "a": [
+    "Mi"
+   ],
+   "ru": "Скажи мне правду!",
+   "why": "Mi — без ударения."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "___ questo è importante?",
+   "opts": [
+    "Perche",
+    "Perché",
+    "Perchè"
+   ],
+   "a": [
+    "Perché"
+   ],
+   "ru": "Почему это важно?",
+   "why": "Perché — с закрытым ударением é."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Andiamo ___ mare.",
+   "opts": [
+    "à",
+    "al"
+   ],
+   "a": [
+    "al"
+   ],
+   "ru": "Поедем на море.",
+   "why": "В итальянском предлог a без знака ударения."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Arrivo ___.",
+   "opts": [
+    "lunedí",
+    "lunedì",
+    "lunedi"
+   ],
+   "a": [
+    "lunedì"
+   ],
+   "ru": "Приеду в понедельник.",
+   "why": "Дни недели на -dì: lunedì, martedì."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ci vediamo a ___.",
+   "opts": [
+    "settembre",
+    "Settembre"
+   ],
+   "a": [
+    "settembre"
+   ],
+   "ru": "Увидимся в сентябре.",
+   "why": "Месяцы и дни недели пишутся со строчной."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Parlo ___.",
+   "opts": [
+    "italiano",
+    "Italiano"
+   ],
+   "a": [
+    "italiano"
+   ],
+   "ru": "Я говорю по-итальянски.",
+   "why": "Языки и национальности — со строчной."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "La ___ (citta) è bella.",
+   "a": [
+    "città"
+   ],
+   "ru": "Город красивый.",
+   "why": "Ударение на последнем слоге — знак: città."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Il ___ (caffe) è caldo.",
+   "a": [
+    "caffè"
+   ],
+   "ru": "Кофе горячий.",
+   "why": "Открытое e на конце — è: caffè."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Non lo so ___ (perche).",
+   "a": [
+    "perché"
+   ],
+   "ru": "Не знаю почему.",
+   "why": "Perché — закрытое é."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "___ (Piu) tardi ti chiamo.",
+   "a": [
+    "Più"
+   ],
+   "ru": "Позже позвоню.",
+   "why": "Più — с ударением на u."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ho visto il ___ (papa).",
+   "a": [
+    "papà"
+   ],
+   "ru": "Я видел папу.",
+   "why": "Papà — ударение на последнем."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Non c'è ___ (ne) pane né latte.",
+   "a": [
+    "né"
+   ],
+   "ru": "Нет ни хлеба, ни молока.",
+   "why": "«Ни… ни» — né … né, с ударением."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "___ (Un'altra / Un altra) volta!",
+   "a": [
+    "Un'altra"
+   ],
+   "ru": "Ещё раз!",
+   "why": "Женский род перед гласной: un'altra."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "___ (Ciò / Cio) che dici è vero.",
+   "a": [
+    "Ciò"
+   ],
+   "ru": "То, что ты говоришь, правда.",
+   "why": "Ciò — с ударением."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "Questa ___ (virtu) è rara.",
+   "a": [
+    "virtù"
+   ],
+   "ru": "Эта добродетель редкая.",
+   "why": "Virtù — ударение на последнем."
+  }
+ ]
+}

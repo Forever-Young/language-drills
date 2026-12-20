@@ -1,0 +1,393 @@
+{
+ "id": "ci-ne",
+ "title": "Ci и ne",
+ "blurb": "Ci «там, туда, об этом» и ne «его, из них, об этом»: ci vado, ci penso, ne voglio due, ne parliamo, ce l'ho, me ne vado.",
+ "ref": {
+  "label": "Раздел 23",
+  "url": "https://italian.f-y.name/23.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Vai a Roma? — Sì, ___ vado domani.",
+   "opts": [
+    "lo",
+    "ne",
+    "ci"
+   ],
+   "a": [
+    "ci"
+   ],
+   "ru": "Едешь в Рим? — Да, еду завтра.",
+   "why": "Ci заменяет место: a Roma → ci."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Quante mele vuoi? — ___ voglio tre.",
+   "opts": [
+    "Ne",
+    "Le",
+    "Ci"
+   ],
+   "a": [
+    "Ne"
+   ],
+   "ru": "Сколько яблок хочешь? — Хочу три.",
+   "why": "Ne заменяет «из них» при числе."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Pensi al lavoro? — No, non ___ penso.",
+   "opts": [
+    "ne",
+    "ci",
+    "lo"
+   ],
+   "a": [
+    "ci"
+   ],
+   "ru": "Думаешь о работе? — Нет, не думаю.",
+   "why": "Pensare a qualcosa → pensarci."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Che ne pensi del film? — ___ penso bene.",
+   "opts": [
+    "Lo",
+    "Ne",
+    "Ci"
+   ],
+   "a": [
+    "Ne"
+   ],
+   "ru": "Что думаешь о фильме? — Думаю хорошо.",
+   "why": "Pensare di (мнение о чём-то) → ne."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Parliamo del viaggio? — Sì, ___ parliamo dopo.",
+   "opts": [
+    "lo",
+    "ne",
+    "ci"
+   ],
+   "a": [
+    "ne"
+   ],
+   "ru": "Поговорим о поездке? — Да, поговорим потом.",
+   "why": "Parlare di → ne."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Hai la macchina? — Sì, ___ ho.",
+   "opts": [
+    "ne",
+    "ci",
+    "ce l'"
+   ],
+   "a": [
+    "ce l'"
+   ],
+   "ru": "У тебя есть машина? — Да, есть.",
+   "why": "В разговоре avere с lo / la получает ci: ce l'ho."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Hai le chiavi? — No, non ___ ho.",
+   "opts": [
+    "ci le",
+    "ce le",
+    "ne le"
+   ],
+   "a": [
+    "ce le"
+   ],
+   "ru": "У тебя есть ключи? — Нет.",
+   "why": "Ci + le → ce le."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "È tardi, ___ vado.",
+   "opts": [
+    "me ne",
+    "ne mi",
+    "mi ne"
+   ],
+   "a": [
+    "me ne"
+   ],
+   "ru": "Уже поздно, я пошёл.",
+   "why": "Andarsene: me ne vado."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Quanti anni hai? — ___ ho trenta.",
+   "opts": [
+    "Li",
+    "Ne",
+    "Ci"
+   ],
+   "a": [
+    "Ne"
+   ],
+   "ru": "Сколько тебе лет? — Тридцать.",
+   "why": "Ne при числе: ne ho trenta."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Quanto tempo ___ vuole?",
+   "opts": [
+    "ci",
+    "si",
+    "ne"
+   ],
+   "a": [
+    "ci"
+   ],
+   "ru": "Сколько времени нужно?",
+   "why": "Volerci — «требоваться»: ci vuole un'ora."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Non ___ credo.",
+   "opts": [
+    "ne",
+    "ci",
+    "la"
+   ],
+   "a": [
+    "ci"
+   ],
+   "ru": "Я в это не верю.",
+   "why": "Credere a qualcosa → crederci."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Sei stato a Venezia? — Sì, ___ sono stato due volte.",
+   "opts": [
+    "ne",
+    "ci",
+    "lo"
+   ],
+   "a": [
+    "ci"
+   ],
+   "ru": "Ты был в Венеции? — Да, был два раза.",
+   "why": "Ci — место."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Vuoi del caffè? — Sì, ___ prendo un po'.",
+   "opts": [
+    "ne",
+    "lo",
+    "ci"
+   ],
+   "a": [
+    "ne"
+   ],
+   "ru": "Хочешь кофе? — Да, возьму немного.",
+   "why": "Ne — часть: un po' di caffè."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Non ___ posso più!",
+   "opts": [
+    "lo",
+    "ci",
+    "ne"
+   ],
+   "a": [
+    "ne"
+   ],
+   "ru": "Я больше не могу!",
+   "why": "Устойчиво: non ne posso più."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ti piace la musica? — Sì, ma non ___ capisco niente.",
+   "opts": [
+    "la",
+    "ne",
+    "ci"
+   ],
+   "a": [
+    "ne"
+   ],
+   "ru": "Тебе нравится музыка? — Да, но я в ней ничего не понимаю.",
+   "why": "Capire niente di qualcosa → non ne capisco niente."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Hai comprato le mele? — Sì, ___ ho comprate cinque.",
+   "opts": [
+    "ci",
+    "ne",
+    "le"
+   ],
+   "a": [
+    "ne"
+   ],
+   "ru": "Ты купил яблоки? — Да, купил пять.",
+   "why": "Ne + число; причастие согласуется с ne: comprate."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Riesci a farlo? — Sì, ___ riesco.",
+   "opts": [
+    "ci",
+    "ne",
+    "lo"
+   ],
+   "a": [
+    "ci"
+   ],
+   "ru": "Получается это сделать? — Да, получается.",
+   "why": "Riuscire a → riuscirci."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Quanti fratelli hai? — Non ___ ho.",
+   "opts": [
+    "li",
+    "ne",
+    "ci"
+   ],
+   "a": [
+    "ne"
+   ],
+   "ru": "Сколько у тебя братьев? — Ни одного.",
+   "why": "Ne при нулевом количестве: non ne ho."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Vieni alla festa? — Sì, ___ (туда) vengo.",
+   "a": [
+    "ci"
+   ],
+   "ru": "Придёшь на праздник? — Да, приду.",
+   "why": "Ci — место."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Hai paura dei cani? — Sì, ___ (их) ho paura.",
+   "a": [
+    "ne"
+   ],
+   "ru": "Боишься собак? — Да, боюсь.",
+   "why": "Avere paura di → ne."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Hai il biglietto? — Sì, ___ (он у меня есть) ho.",
+   "a": [
+    "ce l'"
+   ],
+   "ru": "У тебя есть билет? — Да.",
+   "why": "Ce l'ho."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Quante sigarette fumi? — ___ (их) fumo dieci al giorno.",
+   "a": [
+    "Ne"
+   ],
+   "ru": "Сколько сигарет ты куришь? — Десять в день.",
+   "why": "Ne + число."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ci vediamo stasera? — Sì, ___ (на это) conto!",
+   "a": [
+    "ci"
+   ],
+   "ru": "Увидимся вечером? — Да, рассчитываю!",
+   "why": "Contare su → contarci."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Andiamo via? — Sì, ___ (уходим) andiamo.",
+   "a": [
+    "ce ne"
+   ],
+   "ru": "Уходим? — Да, уходим.",
+   "why": "Andarsene, «мы»: ce ne andiamo."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "У меня его нет.",
+   "a": [
+    "Non ce l'ho."
+   ],
+   "why": "Avere + lo в разговоре: non ce l'ho."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я туда не пойду.",
+   "a": [
+    "Non ci vado.",
+    "Io non ci vado."
+   ],
+   "why": "Ci — место."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Я хочу два.",
+   "a": [
+    "Ne voglio due."
+   ],
+   "why": "Ne + число."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Я ухожу.",
+   "a": [
+    "Me ne vado.",
+    "Vado via."
+   ],
+   "why": "Andarsene или andare via."
+  }
+ ]
+}

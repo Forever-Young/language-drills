@@ -1,0 +1,416 @@
+{
+ "id": "pronomi",
+ "title": "Местоимения lo, gli, glielo",
+ "blurb": "Прямое и косвенное дополнение: lo vedo, gli scrivo, le telefono, glielo do, me lo dici, l'ho vista; место местоимений.",
+ "ref": {
+  "label": "Раздел 22",
+  "url": "https://italian.f-y.name/22.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Conosci Maria? — Sì, ___ conosco.",
+   "opts": [
+    "le",
+    "la",
+    "lo"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "Ты знаешь Марию? — Да, знаю.",
+   "why": "Прямое дополнение ж. р. — la."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Hai visto Paolo? — Sì, ___ ho visto ieri.",
+   "opts": [
+    "lo ho",
+    "gli",
+    "l'"
+   ],
+   "a": [
+    "l'"
+   ],
+   "ru": "Ты видел Паоло? — Да, видел вчера.",
+   "why": "Lo перед ho → l'."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Telefoni a Maria? — Sì, ___ telefono stasera.",
+   "opts": [
+    "la",
+    "gli",
+    "le"
+   ],
+   "a": [
+    "le"
+   ],
+   "ru": "Позвонишь Марии? — Да, позвоню ей вечером.",
+   "why": "Telefonare a qualcuno — косвенное: le."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Scrivi a Marco? — Sì, ___ scrivo domani.",
+   "opts": [
+    "le",
+    "lo",
+    "gli"
+   ],
+   "a": [
+    "gli"
+   ],
+   "ru": "Напишешь Марко? — Да, напишу ему завтра.",
+   "why": "Косвенное м. р. — gli."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Hai visto le ragazze? — Sì, ___ ho viste.",
+   "opts": [
+    "li",
+    "l'",
+    "le"
+   ],
+   "a": [
+    "le"
+   ],
+   "ru": "Ты видел девушек? — Да, видел.",
+   "why": "Прямое ж. р. мн. ч. — le; перед h не сокращается."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Hai comprato i biglietti? — Sì, ___ ho comprati.",
+   "opts": [
+    "li",
+    "gli",
+    "le"
+   ],
+   "a": [
+    "li"
+   ],
+   "ru": "Ты купил билеты? — Да, купил.",
+   "why": "Прямое м. р. мн. ч. — li; причастие согласуется: comprati."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Hai visto Anna? — Sì, l'ho ___.",
+   "opts": [
+    "vista",
+    "visto",
+    "visti"
+   ],
+   "a": [
+    "vista"
+   ],
+   "ru": "Ты видел Анну? — Да, видел.",
+   "why": "С lo / la / li / le причастие согласуется: l'ho vista."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Il libro a Marco? ___ do domani.",
+   "opts": [
+    "Lo gli",
+    "Glielo",
+    "Gli lo"
+   ],
+   "a": [
+    "Glielo"
+   ],
+   "ru": "Книгу Марко? Отдам ему завтра.",
+   "why": "Gli + lo → glielo, слитно."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "La lettera a Maria? ___ mando oggi.",
+   "opts": [
+    "La le",
+    "Le la",
+    "Gliela"
+   ],
+   "a": [
+    "Gliela"
+   ],
+   "ru": "Письмо Марии? Отправлю ей сегодня.",
+   "why": "Le + la тоже даёт gliela."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Mi dai il sale? — Sì, ___ do subito.",
+   "opts": [
+    "ti lo",
+    "lo ti",
+    "te lo"
+   ],
+   "a": [
+    "te lo"
+   ],
+   "ru": "Дашь мне соль? — Да, сейчас дам.",
+   "why": "Ti + lo → te lo: i меняется на e."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Puoi prestarmi la penna? — Certo, ___ presto.",
+   "opts": [
+    "te la",
+    "la ti",
+    "ti la"
+   ],
+   "a": [
+    "te la"
+   ],
+   "ru": "Можешь одолжить ручку? — Конечно, одолжу.",
+   "why": "Ti + la → te la."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Chi ___ ha detto?",
+   "opts": [
+    "ti ha",
+    "te l'",
+    "ti l'"
+   ],
+   "a": [
+    "te l'"
+   ],
+   "ru": "Кто тебе это сказал?",
+   "why": "Ti + lo → te lo; перед ha → te l'ha."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Non posso ___.",
+   "opts": [
+    "lo fare",
+    "farlo",
+    "fallo"
+   ],
+   "a": [
+    "farlo"
+   ],
+   "ru": "Я не могу это сделать.",
+   "why": "К инфинитиву местоимение присоединяется: farlo (или non lo posso fare)."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Signora, ___ ringrazio.",
+   "opts": [
+    "La",
+    "Le",
+    "Lo"
+   ],
+   "a": [
+    "La"
+   ],
+   "ru": "Синьора, благодарю вас.",
+   "why": "Ringraziare требует прямого дополнения; вежливое — La."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Signore, ___ posso offrire un caffè?",
+   "opts": [
+    "La",
+    "Le",
+    "Lo"
+   ],
+   "a": [
+    "Le"
+   ],
+   "ru": "Синьор, могу я угостить вас кофе?",
+   "why": "Offrire a qualcuno — косвенное; вежливое — Le."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Aiuti tua madre? — Sì, ___ aiuto sempre.",
+   "opts": [
+    "le",
+    "la",
+    "gli"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "Ты помогаешь маме? — Да, всегда помогаю.",
+   "why": "Aiutare — с прямым дополнением, в отличие от русского «помогать кому»."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Hai chiesto a Paolo? — Sì, ___ ho chiesto.",
+   "opts": [
+    "gli",
+    "l'",
+    "lo"
+   ],
+   "a": [
+    "gli"
+   ],
+   "ru": "Ты спросил Паоло? — Да, спросил его.",
+   "why": "Chiedere a qualcuno — косвенное gli, в отличие от русского «спросить кого»."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "___ piace questo vestito?",
+   "opts": [
+    "Tu",
+    "Te",
+    "Ti"
+   ],
+   "a": [
+    "Ti"
+   ],
+   "ru": "Тебе нравится это платье?",
+   "why": "Piacere — с косвенным местоимением."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Vieni con ___?",
+   "opts": [
+    "io",
+    "mi",
+    "me"
+   ],
+   "a": [
+    "me"
+   ],
+   "ru": "Пойдёшь со мной?",
+   "why": "После предлога — ударная форма: con me."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Questo regalo è per ___.",
+   "opts": [
+    "te",
+    "ti",
+    "tu"
+   ],
+   "a": [
+    "te"
+   ],
+   "ru": "Этот подарок тебе.",
+   "why": "После per — ударная форма te."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Le chiavi? ___ (их, мн. ж.) ho perse.",
+   "a": [
+    "Le"
+   ],
+   "ru": "Ключи? Я их потерял.",
+   "why": "Прямое ж. р. мн. ч. — le."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Vuoi un caffè? — Sì, ___ (его) prendo volentieri.",
+   "a": [
+    "lo"
+   ],
+   "ru": "Хочешь кофе? — Да, с удовольствием.",
+   "why": "Прямое м. р. ед. ч. — lo."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Mi presti la macchina? — Sì, ___ (тебе её) presto.",
+   "a": [
+    "te la"
+   ],
+   "ru": "Одолжишь мне машину? — Да, одолжу.",
+   "why": "Ti + la → te la."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Hai detto la verità a Luca? — Sì, ___ (ему её) ho detta.",
+   "a": [
+    "gliel'"
+   ],
+   "ru": "Ты сказал Луке правду? — Да, сказал.",
+   "why": "Gli + la → gliela; перед ho — gliel'ho."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ai bambini? ___ (им) racconto una storia.",
+   "a": [
+    "Gli"
+   ],
+   "ru": "Детям? Я рассказываю им сказку.",
+   "why": "В разговоре «им» — gli; книжно — racconto loro una storia."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Dammi il libro! — Te ___ (его) do subito.",
+   "a": [
+    "lo"
+   ],
+   "ru": "Дай мне книгу! — Сейчас дам.",
+   "why": "Te + lo."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я тебя люблю.",
+   "a": [
+    "Ti amo.",
+    "Ti voglio bene."
+   ],
+   "why": "Прямое ti; ti voglio bene — о близких людях."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я ему позвоню.",
+   "a": [
+    "Gli telefono.",
+    "Lo chiamo.",
+    "Gli telefonerò.",
+    "Lo chiamerò."
+   ],
+   "why": "Telefonare a — косвенное gli; chiamare — прямое lo."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Скажи мне это.",
+   "a": [
+    "Dimmelo."
+   ],
+   "why": "Di' + me + lo → dimmelo."
+  }
+ ]
+}

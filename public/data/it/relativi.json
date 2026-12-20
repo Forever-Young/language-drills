@@ -1,0 +1,392 @@
+{
+ "id": "relativi",
+ "title": "Che, cui, il quale, chi",
+ "blurb": "Относительные слова: il libro che leggo, la ragazza con cui parlo, la città in cui vivo, il cui, chi cerca trova, quello che.",
+ "ref": {
+  "label": "Раздел 25",
+  "url": "https://italian.f-y.name/25.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Il libro ___ leggo è interessante.",
+   "opts": [
+    "cui",
+    "che",
+    "il quale"
+   ],
+   "a": [
+    "che"
+   ],
+   "ru": "Книга, которую я читаю, интересная.",
+   "why": "Прямое дополнение без предлога — che."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "La ragazza ___ parla è mia sorella.",
+   "opts": [
+    "che",
+    "cui",
+    "chi"
+   ],
+   "a": [
+    "che"
+   ],
+   "ru": "Девушка, которая говорит, — моя сестра.",
+   "why": "Подлежащее — che."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "La ragazza con ___ parlo è mia sorella.",
+   "opts": [
+    "cui",
+    "quale",
+    "che"
+   ],
+   "a": [
+    "cui"
+   ],
+   "ru": "Девушка, с которой я говорю, — моя сестра.",
+   "why": "После предлога — cui."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "La città in ___ vivo è piccola.",
+   "opts": [
+    "cui",
+    "quale",
+    "che"
+   ],
+   "a": [
+    "cui"
+   ],
+   "ru": "Город, в котором я живу, маленький.",
+   "why": "После предлога — cui (или dove: la città dove vivo)."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "È un amico ___ mi fido.",
+   "opts": [
+    "a cui",
+    "di cui",
+    "che"
+   ],
+   "a": [
+    "di cui"
+   ],
+   "ru": "Это друг, которому я доверяю.",
+   "why": "Fidarsi di → di cui."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Il motivo per ___ ti chiamo è semplice.",
+   "opts": [
+    "che",
+    "cui",
+    "quale"
+   ],
+   "a": [
+    "cui"
+   ],
+   "ru": "Причина, по которой я тебе звоню, проста.",
+   "why": "Per cui."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "La persona a ___ ho scritto non ha risposto.",
+   "opts": [
+    "che",
+    "cui",
+    "chi"
+   ],
+   "a": [
+    "cui"
+   ],
+   "ru": "Человек, которому я написал, не ответил.",
+   "why": "Scrivere a → a cui."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "___ cerca trova.",
+   "opts": [
+    "Chi",
+    "Che",
+    "Cui"
+   ],
+   "a": [
+    "Chi"
+   ],
+   "ru": "Кто ищет, тот найдёт.",
+   "why": "Chi — «тот, кто», без существительного."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Non capisco ___ dici.",
+   "opts": [
+    "che",
+    "quello che",
+    "cui"
+   ],
+   "a": [
+    "quello che"
+   ],
+   "ru": "Я не понимаю, что ты говоришь.",
+   "why": "«То, что» — quello che (ciò che)."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "È ___ volevo dirti.",
+   "opts": [
+    "che",
+    "quello che",
+    "il quale"
+   ],
+   "a": [
+    "quello che"
+   ],
+   "ru": "Это то, что я хотел тебе сказать.",
+   "why": "«То, что» — quello che."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ecco la signora ___ figlio studia con me.",
+   "opts": [
+    "il cui",
+    "che",
+    "cui"
+   ],
+   "a": [
+    "il cui"
+   ],
+   "ru": "Вот синьора, сын которой учится со мной.",
+   "why": "«Чей» — il cui; артикль согласуется с figlio."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ecco lo scrittore ___ libri ho letto.",
+   "opts": [
+    "i cui",
+    "che",
+    "il cui"
+   ],
+   "a": [
+    "i cui"
+   ],
+   "ru": "Вот писатель, чьи книги я читал.",
+   "why": "Артикль согласуется с libri: i cui."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Ho incontrato la sorella di Marco, ___ vive a Roma.",
+   "opts": [
+    "la quale",
+    "cui",
+    "il quale"
+   ],
+   "a": [
+    "la quale"
+   ],
+   "ru": "Я встретил сестру Марко, которая живёт в Риме.",
+   "why": "Il quale согласуется в роде и снимает двусмысленность: la quale — сестра."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Il giorno in ___ ci siamo conosciuti pioveva.",
+   "opts": [
+    "cui",
+    "che",
+    "quale"
+   ],
+   "a": [
+    "cui"
+   ],
+   "ru": "В день, когда мы познакомились, шёл дождь.",
+   "why": "In cui (в разговоре и che: il giorno che)."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Non c'è ___ ti possa aiutare.",
+   "opts": [
+    "nessuno che",
+    "chi",
+    "cui"
+   ],
+   "a": [
+    "nessuno che"
+   ],
+   "ru": "Нет никого, кто мог бы тебе помочь.",
+   "why": "Nessuno che + congiuntivo."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Sono cose di ___ non voglio parlare.",
+   "opts": [
+    "quali",
+    "cui",
+    "che"
+   ],
+   "a": [
+    "cui"
+   ],
+   "ru": "Это вещи, о которых я не хочу говорить.",
+   "why": "Parlare di → di cui."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "La ragione per la ___ sono qui è semplice.",
+   "opts": [
+    "che",
+    "cui",
+    "quale"
+   ],
+   "a": [
+    "quale"
+   ],
+   "ru": "Причина, по которой я здесь, проста.",
+   "why": "Per la quale — то же, что per cui, книжнее."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Tutto ___ hai detto è vero.",
+   "opts": [
+    "cui",
+    "quello che",
+    "che"
+   ],
+   "a": [
+    "quello che"
+   ],
+   "ru": "Всё, что ты сказал, правда.",
+   "why": "Tutto quello che (tutto ciò che)."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Il film ___ (который) abbiamo visto era bello.",
+   "a": [
+    "che"
+   ],
+   "ru": "Фильм, который мы посмотрели, был хороший.",
+   "why": "Прямое дополнение — che."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "L'amico ___ (с которым) vado in vacanza è simpatico.",
+   "a": [
+    "con cui",
+    "con il quale"
+   ],
+   "ru": "Друг, с которым я еду в отпуск, приятный.",
+   "why": "Con cui / con il quale."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "La casa ___ (в котором) abito è vecchia.",
+   "a": [
+    "in cui",
+    "dove",
+    "nella quale"
+   ],
+   "ru": "Дом, в котором я живу, старый.",
+   "why": "In cui, dove или nella quale."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "___ (Кто) dorme non piglia pesci.",
+   "a": [
+    "Chi"
+   ],
+   "ru": "Кто спит, тот рыбы не поймает.",
+   "why": "Chi — «тот, кто»."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Fai ___ (то, что) vuoi.",
+   "a": [
+    "quello che",
+    "ciò che",
+    "quel che"
+   ],
+   "ru": "Делай что хочешь.",
+   "why": "Quello che / ciò che."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "È la ragazza ___ (чьё) nome non ricordo.",
+   "a": [
+    "il cui"
+   ],
+   "ru": "Это девушка, имени которой я не помню.",
+   "why": "Il cui nome."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Человек, которого я жду, опаздывает.",
+   "a": [
+    "La persona che aspetto è in ritardo.",
+    "La persona che sto aspettando è in ritardo."
+   ],
+   "why": "Прямое дополнение — che."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Это то, что мне нужно.",
+   "a": [
+    "È quello che mi serve.",
+    "È ciò che mi serve.",
+    "È quello di cui ho bisogno.",
+    "È ciò di cui ho bisogno."
+   ],
+   "why": "Quello che / quello di cui."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Друг, о котором я тебе говорил.",
+   "a": [
+    "L'amico di cui ti ho parlato.",
+    "L'amico del quale ti ho parlato."
+   ],
+   "why": "Parlare di → di cui."
+  }
+ ]
+}

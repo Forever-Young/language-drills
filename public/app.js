@@ -5,8 +5,14 @@
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const MODE_KEY = "drills:mode"; // "guest" | "account"; unset until the person chooses
-const ACCENTS = { es: ["á", "é", "í", "ó", "ú", "ñ", "ü", "¿", "¡"] };
-const SPEECH = { es: "es-ES" };
+const ACCENTS = {
+  es: ["á", "é", "í", "ó", "ú", "ñ", "ü", "¿", "¡"],
+  eo: ["ĉ", "ĝ", "ĥ", "ĵ", "ŝ", "ŭ"],
+  fr: ["é", "è", "ê", "à", "â", "ç", "ù", "û", "ô", "î", "ï", "ë", "œ"],
+  de: ["ä", "ö", "ü", "ß"],
+  it: ["à", "è", "é", "ì", "ò", "ù"],
+};
+const SPEECH = { es: "es-ES", en: "en-GB", eo: "eo", fr: "fr-FR", de: "de-DE", it: "it-IT" };
 
 async function getJSON(url, opts) {
   const res = await fetch(url, { credentials: "same-origin", ...opts });
@@ -376,11 +382,15 @@ function notice(text) {
 
 // ---------- quiz logic ----------
 
+// Esperanto typed without the special letters: cx, gx, hx, jx, sx, ux (the x-system).
+const X_SYSTEM = { c: "ĉ", g: "ĝ", h: "ĥ", j: "ĵ", s: "ŝ", u: "ŭ" };
 function norm(s) {
-  return s.normalize("NFC").toLowerCase().replace(/[¿?¡!.,;:«»"()]/g, " ").replace(/\s+/g, " ").trim();
+  s = s.normalize("NFC").toLowerCase().replace(/[’‘ʼ`]/g, "'");
+  if (State.lang === "eo") s = s.replace(/([cghjsu])x/g, (_, c) => X_SYSTEM[c]);
+  return s.replace(/[¿?¡!.,;:«»„“"()]/g, " ").replace(/\s+/g, " ").trim();
 }
 function stripAccents(s) {
-  return s.replace(/ñ/g, "\u0001").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\u0001/g, "ñ");
+  return s.replace(/ñ/g, "\u0001").replace(/ß/g, "ss").replace(/œ/g, "oe").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\u0001/g, "ñ");
 }
 function check(item, answer) {
   const a = norm(answer);

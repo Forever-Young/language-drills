@@ -1,0 +1,379 @@
+{
+ "id": "indicativo",
+ "title": "Indicativo: формы",
+ "blurb": "Presente и passato prossimo: правильные глаголы на -are, -ere, -ire, глаголы на -isc- и неправильные формы (vado, faccio, ho fatto, è venuto).",
+ "ref": {
+  "label": "Разделы 1, 5",
+  "url": "https://italian.f-y.name/01.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Io ___ in un ufficio.",
+   "opts": [
+    "lavora",
+    "lavori",
+    "lavoro"
+   ],
+   "a": [
+    "lavoro"
+   ],
+   "ru": "Я работаю в офисе.",
+   "why": "Глагол на -are: форма «я» оканчивается на -o."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Tu ___ troppo.",
+   "opts": [
+    "parlo",
+    "parla",
+    "parli"
+   ],
+   "a": [
+    "parli"
+   ],
+   "ru": "Ты слишком много говоришь.",
+   "why": "Форма «ты» у всех спряжений оканчивается на -i."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Noi ___ la televisione la sera.",
+   "opts": [
+    "guardano",
+    "guardate",
+    "guardiamo"
+   ],
+   "a": [
+    "guardiamo"
+   ],
+   "ru": "Мы смотрим телевизор по вечерам.",
+   "why": "Форма «мы» у всех глаголов — на -iamo."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Loro ___ in centro.",
+   "opts": [
+    "abitano",
+    "abita",
+    "abitate"
+   ],
+   "a": [
+    "abitano"
+   ],
+   "ru": "Они живут в центре.",
+   "why": "Форма «они» у глаголов на -are — -ano, ударение на основе: àbitano."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Io ___ alle otto.",
+   "opts": [
+    "finisce",
+    "finisco",
+    "finiamo"
+   ],
+   "a": [
+    "finisco"
+   ],
+   "ru": "Я заканчиваю в восемь.",
+   "why": "Finire спрягается с -isc-: finisco, finisci, finisce, finiamo, finite, finiscono."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Voi ___ subito?",
+   "opts": [
+    "capite",
+    "capisci",
+    "capiscono"
+   ],
+   "a": [
+    "capite"
+   ],
+   "ru": "Вы сразу понимаете?",
+   "why": "У глаголов на -isc- вставки нет в формах «мы» и «вы»: capiamo, capite."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Domani ___ al mare.",
+   "opts": [
+    "vado",
+    "andavo",
+    "vai"
+   ],
+   "a": [
+    "vado"
+   ],
+   "ru": "Завтра я еду на море.",
+   "why": "Andare неправильный: vado, vai, va, andiamo, andate, vanno."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Che cosa ___ stasera?",
+   "opts": [
+    "fate",
+    "fa",
+    "fai"
+   ],
+   "a": [
+    "fai"
+   ],
+   "ru": "Что ты делаешь сегодня вечером?",
+   "why": "Fare: faccio, fai, fa, facciamo, fate, fanno."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Ieri ___ una pizza.",
+   "opts": [
+    "siamo mangiati",
+    "abbiamo mangiato",
+    "abbiamo mangiata"
+   ],
+   "a": [
+    "abbiamo mangiato"
+   ],
+   "ru": "Вчера мы съели пиццу.",
+   "why": "Mangiare берёт avere; причастие с avere не согласуется с подлежащим."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Maria ___ alle sei.",
+   "opts": [
+    "è arrivato",
+    "è arrivata",
+    "ha arrivato"
+   ],
+   "a": [
+    "è arrivata"
+   ],
+   "ru": "Мария приехала в шесть.",
+   "why": "Arrivare берёт essere, причастие согласуется: Maria è arrivata."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Il treno ___ (partire) alle nove.",
+   "a": [
+    "parte"
+   ],
+   "ru": "Поезд отправляется в девять.",
+   "why": "Partire — без -isc-: parto, parti, parte."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Io non ___ (sapere) la risposta.",
+   "a": [
+    "so"
+   ],
+   "ru": "Я не знаю ответа.",
+   "why": "Sapere: so, sai, sa, sappiamo, sapete, sanno."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Che cosa ___ (volere, tu)?",
+   "a": [
+    "vuoi"
+   ],
+   "ru": "Чего ты хочешь?",
+   "why": "Volere: voglio, vuoi, vuole, vogliamo, volete, vogliono."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Noi ___ (venire) con voi.",
+   "a": [
+    "veniamo"
+   ],
+   "ru": "Мы идём с вами.",
+   "why": "Venire: vengo, vieni, viene, veniamo, venite, vengono."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Loro ___ (dire) sempre la verità.",
+   "a": [
+    "dicono"
+   ],
+   "ru": "Они всегда говорят правду.",
+   "why": "Dire: dico, dici, dice, diciamo, dite, dicono."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Io ___ (uscire) con gli amici.",
+   "a": [
+    "esco"
+   ],
+   "ru": "Я иду гулять с друзьями.",
+   "why": "Uscire: esco, esci, esce, usciamo, uscite, escono — у «мы» и «вы» снова u-."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Tu ___ (cercare) le chiavi?",
+   "a": [
+    "cerchi"
+   ],
+   "ru": "Ты ищешь ключи?",
+   "why": "Перед -i добавляется h, чтобы сохранить звук «к»: cerchi, cerchiamo."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Io ___ (bere) solo acqua.",
+   "a": [
+    "bevo"
+   ],
+   "ru": "Я пью только воду.",
+   "why": "Bere спрягается от старой основы bev-: bevo, bevi, beve."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "Ho già ___ (fare) i compiti.",
+   "a": [
+    "fatto"
+   ],
+   "ru": "Я уже сделал уроки.",
+   "why": "Fare → fatto: неправильное причастие."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "Chi ha ___ (aprire) la finestra?",
+   "a": [
+    "aperto"
+   ],
+   "ru": "Кто открыл окно?",
+   "why": "Aprire → aperto."
+  },
+  {
+   "id": "form-011",
+   "sub": "form",
+   "q": "Non abbiamo ___ (vedere) il film.",
+   "a": [
+    "visto",
+    "veduto"
+   ],
+   "ru": "Мы не видели фильм.",
+   "why": "Обычная форма — visto; veduto звучит книжно."
+  },
+  {
+   "id": "form-012",
+   "sub": "form",
+   "q": "Mi hanno ___ (dire) tutto.",
+   "a": [
+    "detto"
+   ],
+   "ru": "Мне всё рассказали.",
+   "why": "Dire → detto."
+  },
+  {
+   "id": "form-013",
+   "sub": "form",
+   "q": "Hai ___ (leggere) il libro?",
+   "a": [
+    "letto"
+   ],
+   "ru": "Ты прочитал книгу?",
+   "why": "Leggere → letto."
+  },
+  {
+   "id": "form-014",
+   "sub": "form",
+   "q": "Le ragazze sono ___ (venire) a piedi.",
+   "a": [
+    "venute"
+   ],
+   "ru": "Девушки пришли пешком.",
+   "why": "Venire → venuto; с essere согласуется: venute."
+  },
+  {
+   "id": "form-015",
+   "sub": "form",
+   "q": "Ho ___ (prendere) il treno.",
+   "a": [
+    "preso"
+   ],
+   "ru": "Я поехал на поезде.",
+   "why": "Prendere → preso."
+  },
+  {
+   "id": "form-016",
+   "sub": "form",
+   "q": "Abbiamo ___ (scrivere) una lettera.",
+   "a": [
+    "scritto"
+   ],
+   "ru": "Мы написали письмо.",
+   "why": "Scrivere → scritto."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я не понимаю.",
+   "a": [
+    "Non capisco.",
+    "Io non capisco."
+   ],
+   "why": "Capire с -isc-: capisco."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мы идём в кино.",
+   "a": [
+    "Andiamo al cinema.",
+    "Noi andiamo al cinema."
+   ],
+   "why": "Andare: andiamo; «в кино» — al cinema."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Что ты сказал?",
+   "a": [
+    "Che cosa hai detto?",
+    "Cosa hai detto?",
+    "Che hai detto?"
+   ],
+   "why": "Dire → detto, с avere."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Она уже ушла.",
+   "a": [
+    "È già uscita.",
+    "Lei è già uscita.",
+    "È già andata via.",
+    "Se n'è già andata."
+   ],
+   "why": "Uscire и andare берут essere; причастие на -a."
+  }
+ ]
+}

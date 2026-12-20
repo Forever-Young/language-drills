@@ -1,0 +1,402 @@
+{
+ "id": "passato",
+ "title": "Passato prossimo или imperfetto",
+ "blurb": "Событие или фон, однократное или привычное: ieri sono andato / da bambino andavo, mentre leggevo è squillato il telefono.",
+ "ref": {
+  "label": "Раздел 6",
+  "url": "https://italian.f-y.name/06.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Da bambino ___ al mare ogni estate.",
+   "opts": [
+    "andai",
+    "sono andato",
+    "andavo"
+   ],
+   "a": [
+    "andavo"
+   ],
+   "ru": "В детстве я каждое лето ездил на море.",
+   "why": "Привычка в прошлом — imperfetto."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ieri ___ al mare.",
+   "opts": [
+    "vado",
+    "andavo",
+    "sono andato"
+   ],
+   "a": [
+    "sono andato"
+   ],
+   "ru": "Вчера я ездил на море.",
+   "why": "Законченное событие с указанием времени — passato prossimo."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Mentre ___, è squillato il telefono.",
+   "opts": [
+    "leggevo",
+    "lessi",
+    "ho letto"
+   ],
+   "a": [
+    "leggevo"
+   ],
+   "ru": "Пока я читал, зазвонил телефон.",
+   "why": "Фон (действие в процессе) — imperfetto."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Mentre leggevo, ___ il telefono.",
+   "opts": [
+    "ha squillato",
+    "è squillato",
+    "squillava"
+   ],
+   "a": [
+    "è squillato"
+   ],
+   "ru": "Пока я читал, зазвонил телефон.",
+   "why": "Событие на фоне — passato prossimo. Squillare берёт essere или avere, обычно è squillato."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "La casa ___ grande e luminosa.",
+   "opts": [
+    "fu",
+    "è stata",
+    "era"
+   ],
+   "a": [
+    "era"
+   ],
+   "ru": "Дом был большой и светлый.",
+   "why": "Описание в прошлом — imperfetto."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ieri ___ tutto il giorno.",
+   "opts": [
+    "piovve",
+    "pioveva",
+    "ha piovuto"
+   ],
+   "a": [
+    "ha piovuto"
+   ],
+   "ru": "Вчера весь день шёл дождь.",
+   "why": "Ограниченный срок (tutto il giorno) — passato prossimo."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Quando sono uscito, ___.",
+   "opts": [
+    "pioveva",
+    "ha piovuto",
+    "piove"
+   ],
+   "a": [
+    "pioveva"
+   ],
+   "ru": "Когда я вышел, шёл дождь.",
+   "why": "Обстановка в момент события — imperfetto."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "___ in Francia per tre anni.",
+   "opts": [
+    "Ho vissuto",
+    "Vivevo",
+    "Vivo"
+   ],
+   "a": [
+    "Ho vissuto"
+   ],
+   "ru": "Я прожил во Франции три года.",
+   "why": "Срок per tre anni ограничен — passato prossimo."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Non sono venuto perché ___ la febbre.",
+   "opts": [
+    "avevo",
+    "ho avuto",
+    "ebbi"
+   ],
+   "a": [
+    "avevo"
+   ],
+   "ru": "Я не пришёл, потому что у меня была температура.",
+   "why": "Состояние-причина — imperfetto."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "___ Marco ieri alla festa.",
+   "opts": [
+    "Conosco",
+    "Conoscevo",
+    "Ho conosciuto"
+   ],
+   "a": [
+    "Ho conosciuto"
+   ],
+   "ru": "Вчера на празднике я познакомился с Марко.",
+   "why": "Conoscere в passato prossimo — «познакомиться»."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ già Marco da anni.",
+   "opts": [
+    "Conobbi",
+    "Conoscevo",
+    "Ho conosciuto"
+   ],
+   "a": [
+    "Conoscevo"
+   ],
+   "ru": "Я уже много лет знал Марко.",
+   "why": "В imperfetto — «знать», состояние."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ieri ho saputo che ___ incinta.",
+   "opts": [
+    "fu",
+    "era",
+    "è stata"
+   ],
+   "a": [
+    "era"
+   ],
+   "ru": "Вчера я узнал, что она беременна.",
+   "why": "Сопутствующее состояние — imperfetto."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Ho saputo la notizia ieri. Prima non lo ___.",
+   "opts": [
+    "ho saputo",
+    "sapevo",
+    "seppi"
+   ],
+   "a": [
+    "sapevo"
+   ],
+   "ru": "Я узнал новость вчера. Раньше я этого не знал.",
+   "why": "Sapere: passato prossimo — «узнать», imperfetto — «знать»."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "___ uscire, ma pioveva.",
+   "opts": [
+    "Ho voluto",
+    "Voglio",
+    "Volevo"
+   ],
+   "a": [
+    "Volevo"
+   ],
+   "ru": "Я хотел выйти, но шёл дождь.",
+   "why": "Намерение, которое не осуществилось, — volevo."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Quando ___ piccola, avevo paura del buio.",
+   "opts": [
+    "sono stata",
+    "ero",
+    "fui"
+   ],
+   "a": [
+    "ero"
+   ],
+   "ru": "Когда я была маленькой, я боялась темноты.",
+   "why": "Период жизни как фон — imperfetto."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Ogni domenica ___ dalla nonna.",
+   "opts": [
+    "abbiamo pranzato",
+    "pranziamo",
+    "pranzavamo"
+   ],
+   "a": [
+    "pranzavamo"
+   ],
+   "ru": "Каждое воскресенье мы обедали у бабушки.",
+   "why": "Ogni domenica — повторяемость, imperfetto."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Domenica scorsa ___ dalla nonna.",
+   "opts": [
+    "abbiamo pranzato",
+    "pranzavamo",
+    "pranziamo"
+   ],
+   "a": [
+    "abbiamo pranzato"
+   ],
+   "ru": "В прошлое воскресенье мы обедали у бабушки.",
+   "why": "Одно конкретное воскресенье — passato prossimo."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Mi ___ alle sette, ho fatto colazione e sono uscito.",
+   "opts": [
+    "alzavo",
+    "alzo",
+    "sono alzato"
+   ],
+   "a": [
+    "sono alzato"
+   ],
+   "ru": "Я встал в семь, позавтракал и вышел.",
+   "why": "Цепочка событий — passato prossimo."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Che ore ___ (essere) quando sei tornato?",
+   "a": [
+    "erano"
+   ],
+   "ru": "Сколько было времени, когда ты вернулся?",
+   "why": "Время суток в прошлом — imperfetto: erano le dieci."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Ieri sera ___ (vedere, noi) un bel film.",
+   "a": [
+    "abbiamo visto"
+   ],
+   "ru": "Вчера вечером мы посмотрели хороший фильм.",
+   "why": "Событие — passato prossimo, vedere → visto."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Da piccolo ___ (giocare, io) sempre a calcio.",
+   "a": [
+    "giocavo"
+   ],
+   "ru": "В детстве я всегда играл в футбол.",
+   "why": "Привычка — imperfetto."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "___ (fare) freddo e non c'era nessuno.",
+   "a": [
+    "Faceva"
+   ],
+   "ru": "Было холодно, и никого не было.",
+   "why": "Описание погоды — imperfetto: faceva freddo."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Mentre noi ___ (cenare), è arrivato Luca.",
+   "a": [
+    "cenavamo"
+   ],
+   "ru": "Пока мы ужинали, пришёл Лука.",
+   "why": "Фон — imperfetto."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "L'anno scorso ___ (cambiare, io) lavoro.",
+   "a": [
+    "ho cambiato"
+   ],
+   "ru": "В прошлом году я сменил работу.",
+   "why": "Однократное событие — passato prossimo."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "В детстве я жил в Риме.",
+   "a": [
+    "Da bambino vivevo a Roma.",
+    "Da bambina vivevo a Roma.",
+    "Da piccolo abitavo a Roma.",
+    "Da bambino abitavo a Roma.",
+    "Da piccola vivevo a Roma."
+   ],
+   "why": "Фон, период жизни — imperfetto."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Вчера я встретил Анну.",
+   "a": [
+    "Ieri ho incontrato Anna.",
+    "Ho incontrato Anna ieri."
+   ],
+   "why": "Однократное событие — passato prossimo."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Было поздно, и я устал.",
+   "a": [
+    "Era tardi ed ero stanco.",
+    "Era tardi e io ero stanco.",
+    "Era tardi ed ero stanca.",
+    "Era tardi e ero stanco."
+   ],
+   "why": "Описание состояния — imperfetto."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Когда я вошёл, она читала.",
+   "a": [
+    "Quando sono entrato, leggeva.",
+    "Quando sono entrato, lei leggeva.",
+    "Quando sono entrata, leggeva.",
+    "Quando sono entrata, lei leggeva."
+   ],
+   "why": "Событие — passato prossimo, фон — imperfetto."
+  }
+ ]
+}

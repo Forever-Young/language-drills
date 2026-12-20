@@ -1,0 +1,367 @@
+{
+ "id": "imperativo",
+ "title": "Imperativo с местоимениями",
+ "blurb": "Повелительное наклонение: vieni / non venire, dimmi, fallo, non dirmelo, si accomodi; gerundio и infinito.",
+ "ref": {
+  "label": "Раздел 4",
+  "url": "https://italian.f-y.name/04.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ qui, per favore!",
+   "opts": [
+    "Venire",
+    "Vieni",
+    "Venga"
+   ],
+   "a": [
+    "Vieni"
+   ],
+   "ru": "Иди сюда, пожалуйста!",
+   "why": "Imperativo для tu от venire — vieni."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Non ___ niente!",
+   "opts": [
+    "di'",
+    "dire",
+    "dici"
+   ],
+   "a": [
+    "dire"
+   ],
+   "ru": "Ничего не говори!",
+   "why": "Отрицательный императив для tu — non + инфинитив."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___ la verità!",
+   "opts": [
+    "Dirmi",
+    "Dimmi",
+    "Dici"
+   ],
+   "a": [
+    "Dimmi"
+   ],
+   "ru": "Скажи мне правду!",
+   "why": "Di' + mi → dimmi: у односложных форм согласный удваивается."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ subito!",
+   "opts": [
+    "Fallo",
+    "Farlo",
+    "Lo fa"
+   ],
+   "a": [
+    "Fallo"
+   ],
+   "ru": "Сделай это сейчас же!",
+   "why": "Fa' + lo → fallo, удвоение согласной."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Non ___!",
+   "opts": [
+    "dimmelo",
+    "dirlo",
+    "dirmelo"
+   ],
+   "a": [
+    "dirmelo"
+   ],
+   "ru": "Не говори мне этого!",
+   "why": "При отрицании местоимения присоединяются к инфинитиву: non dirmelo (или non me lo dire)."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Signora, ___ pure!",
+   "opts": [
+    "si accomoda",
+    "si accomodi",
+    "accomodati"
+   ],
+   "a": [
+    "si accomodi"
+   ],
+   "ru": "Синьора, проходите, садитесь!",
+   "why": "Для Lei императив — форма congiuntivo, местоимение впереди: si accomodi."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ attenzione!",
+   "opts": [
+    "Faccia",
+    "Fate",
+    "Fa'"
+   ],
+   "a": [
+    "Fate"
+   ],
+   "ru": "Ребята, будьте внимательны!",
+   "why": "Для voi императив совпадает с presente: fate."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "___ pure, è aperto.",
+   "opts": [
+    "Entri",
+    "Entrate",
+    "Entra"
+   ],
+   "a": [
+    "Entri"
+   ],
+   "ru": "Входите, открыто.",
+   "why": "Вежливое обращение к одному человеку на Lei — entri."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___ a casa presto!",
+   "opts": [
+    "Torniamoci",
+    "Torniamo",
+    "Tornare"
+   ],
+   "a": [
+    "Torniamo"
+   ],
+   "ru": "Давайте вернёмся домой пораньше!",
+   "why": "Форма «мы» — призыв «давайте»: torniamo."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "___ i bambini, per favore.",
+   "opts": [
+    "Chiamagli",
+    "Chiamali",
+    "Li chiama"
+   ],
+   "a": [
+    "Chiamali"
+   ],
+   "ru": "Позови детей, пожалуйста.",
+   "why": "Прямое дополнение мн. ч. м. р. — li, присоединяется к императиву tu."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Il pane? ___ due, per favore.",
+   "opts": [
+    "Me lo dia",
+    "Dammene",
+    "Me ne dia"
+   ],
+   "a": [
+    "Me ne dia"
+   ],
+   "ru": "Хлеб? Дайте мне две штуки, пожалуйста.",
+   "why": "Lei: местоимения перед глаголом; mi + ne → me ne."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ho imparato molto ___ i giornali.",
+   "opts": [
+    "leggendo",
+    "leggere",
+    "letto"
+   ],
+   "a": [
+    "leggendo"
+   ],
+   "ru": "Я многому научился, читая газеты.",
+   "why": "Gerundio — способ: leggendo."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "___ (andare, tu) via!",
+   "a": [
+    "Vai",
+    "Va'"
+   ],
+   "ru": "Уходи!",
+   "why": "Andare для tu: va' или vai."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "___ (stare, tu) tranquillo!",
+   "a": [
+    "Stai",
+    "Sta'"
+   ],
+   "ru": "Не волнуйся!",
+   "why": "Stare для tu: sta' или stai."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "___ (dare, tu) mi una mano!",
+   "a": [
+    "Dammi"
+   ],
+   "ru": "Помоги мне!",
+   "why": "Da' + mi → dammi."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "___ (mettere, voi) le scarpe!",
+   "a": [
+    "Mettete"
+   ],
+   "ru": "Наденьте обувь!",
+   "why": "Voi: mettete."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "___ (scusare, Lei), dov'è la stazione?",
+   "a": [
+    "Scusi"
+   ],
+   "ru": "Извините, где вокзал?",
+   "why": "Вежливо — scusi, к другу — scusa."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Non ___ (preoccuparsi, tu)!",
+   "a": [
+    "preoccuparti",
+    "ti preoccupare"
+   ],
+   "ru": "Не волнуйся!",
+   "why": "Отрицание: non preoccuparti или non ti preoccupare."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "___ (sedersi, tu), prego.",
+   "a": [
+    "Siediti"
+   ],
+   "ru": "Садись, пожалуйста.",
+   "why": "Sedersi: siedi + ti → siediti."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "___ (dire, tu) glielo subito!",
+   "a": [
+    "Diglielo"
+   ],
+   "ru": "Скажи ему это сразу!",
+   "why": "Di' + glielo → diglielo, gl не удваивается."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "___ (aspettare, Lei) un momento, per favore.",
+   "a": [
+    "Aspetti"
+   ],
+   "ru": "Подождите минутку, пожалуйста.",
+   "why": "Lei от глагола на -are — окончание -i."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "___ (fare, tu) mi sapere!",
+   "a": [
+    "Fammi"
+   ],
+   "ru": "Дай мне знать!",
+   "why": "Fa' + mi → fammi."
+  },
+  {
+   "id": "form-011",
+   "sub": "form",
+   "q": "Sbagliando si ___ (imparare).",
+   "a": [
+    "impara"
+   ],
+   "ru": "На ошибках учатся.",
+   "why": "Безличное si + 3 л. ед. ч."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Позвони мне завтра.",
+   "a": [
+    "Chiamami domani.",
+    "Telefonami domani."
+   ],
+   "why": "Местоимение присоединяется к императиву tu: chiamami."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Не трогай!",
+   "a": [
+    "Non toccare!"
+   ],
+   "why": "Non + инфинитив для tu."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Пойдём!",
+   "a": [
+    "Andiamo!"
+   ],
+   "why": "«Давайте» — форма «мы»."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Скажи мне.",
+   "a": [
+    "Dimmi."
+   ],
+   "why": "Di' + mi → dimmi."
+  },
+  {
+   "id": "translate-005",
+   "sub": "translate",
+   "q": "Подождите, пожалуйста.",
+   "a": [
+    "Aspetti, per favore.",
+    "Aspettate, per favore.",
+    "Per favore, aspetti.",
+    "Per favore, aspettate."
+   ],
+   "why": "Lei: aspetti; нескольким людям — aspettate."
+  }
+ ]
+}

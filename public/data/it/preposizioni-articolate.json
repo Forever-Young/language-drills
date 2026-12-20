@@ -1,0 +1,436 @@
+{
+ "id": "preposizioni-articolate",
+ "title": "Слитные предлоги и a / in",
+ "blurb": "Al, allo, all', nel, dello, sugli: предлог с артиклем; a или in перед городами, странами и местами (a Roma, in Italia, in ufficio, al cinema).",
+ "ref": {
+  "label": "Раздел 21",
+  "url": "https://italian.f-y.name/21.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Vado ___ cinema.",
+   "opts": [
+    "allo",
+    "a il",
+    "al"
+   ],
+   "a": [
+    "al"
+   ],
+   "ru": "Я иду в кино.",
+   "why": "A + il → al."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Andiamo ___ stadio.",
+   "opts": [
+    "allo",
+    "nello",
+    "al"
+   ],
+   "a": [
+    "allo"
+   ],
+   "ru": "Пойдём на стадион.",
+   "why": "A + lo → allo (перед s + согласная)."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Il libro è ___ tavolo.",
+   "opts": [
+    "sullo",
+    "nel",
+    "sul"
+   ],
+   "a": [
+    "sul"
+   ],
+   "ru": "Книга на столе.",
+   "why": "Su + il → sul."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Le chiavi sono ___ borsa.",
+   "opts": [
+    "nella",
+    "alla",
+    "nel"
+   ],
+   "a": [
+    "nella"
+   ],
+   "ru": "Ключи в сумке.",
+   "why": "In + la → nella."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "È la macchina ___ professore.",
+   "opts": [
+    "dal",
+    "del",
+    "dello"
+   ],
+   "a": [
+    "del"
+   ],
+   "ru": "Это машина преподавателя.",
+   "why": "Di + il → del."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Torno ___ ufficio alle sei.",
+   "opts": [
+    "dal",
+    "dall'",
+    "dallo"
+   ],
+   "a": [
+    "dall'"
+   ],
+   "ru": "Я возвращаюсь из офиса в шесть.",
+   "why": "Da + l' → dall'."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Parlo ___ studenti.",
+   "opts": [
+    "ai",
+    "gli",
+    "agli"
+   ],
+   "a": [
+    "agli"
+   ],
+   "ru": "Я говорю со студентами.",
+   "why": "A + gli → agli."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ho messo i soldi ___ zaino.",
+   "opts": [
+    "nell'",
+    "nel",
+    "nello"
+   ],
+   "a": [
+    "nello"
+   ],
+   "ru": "Я положил деньги в рюкзак.",
+   "why": "In + lo → nello (перед z)."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Abito ___ Roma.",
+   "opts": [
+    "a",
+    "in",
+    "nella"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Я живу в Риме.",
+   "why": "С городами — a."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Abito ___ Italia.",
+   "opts": [
+    "nell'",
+    "a",
+    "in"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "Я живу в Италии.",
+   "why": "Со странами — in без артикля."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Abito ___ Stati Uniti.",
+   "opts": [
+    "in",
+    "agli",
+    "negli"
+   ],
+   "a": [
+    "negli"
+   ],
+   "ru": "Я живу в США.",
+   "why": "Со странами во мн. ч. артикль сохраняется: negli Stati Uniti."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Vado ___ Sicilia.",
+   "opts": [
+    "a",
+    "alla",
+    "in"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "Я еду на Сицилию.",
+   "why": "Большие острова и регионы — in."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Vado ___ Capri.",
+   "opts": [
+    "in",
+    "a",
+    "nella"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Я еду на Капри.",
+   "why": "Маленькие острова — a, как города."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Lavoro ___ ufficio.",
+   "opts": [
+    "all'",
+    "in",
+    "a"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "Я работаю в офисе.",
+   "why": "Устойчиво: in ufficio, in banca, in farmacia."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Stasera andiamo ___ teatro.",
+   "opts": [
+    "a",
+    "in",
+    "nel"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Сегодня вечером мы идём в театр.",
+   "why": "Устойчиво: a teatro, a scuola, a casa."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Sono ___ casa.",
+   "opts": [
+    "alla",
+    "in",
+    "a"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Я дома.",
+   "why": "A casa — «дома», без артикля."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Vado ___ medico.",
+   "opts": [
+    "al",
+    "nel",
+    "dal"
+   ],
+   "a": [
+    "dal"
+   ],
+   "ru": "Я иду к врачу.",
+   "why": "К человеку — da: dal medico."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Vado ___ Marco.",
+   "opts": [
+    "in",
+    "da",
+    "a"
+   ],
+   "a": [
+    "da"
+   ],
+   "ru": "Я иду к Марко.",
+   "why": "К кому-то (домой) — da."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Vado ___ supermercato.",
+   "opts": [
+    "nel",
+    "al",
+    "in"
+   ],
+   "a": [
+    "al"
+   ],
+   "ru": "Я иду в супермаркет.",
+   "why": "С артиклем: al supermercato."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Siamo ___ montagna.",
+   "opts": [
+    "alla",
+    "in",
+    "a"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "Мы в горах.",
+   "why": "Устойчиво: in montagna, in campagna, al mare."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Siamo ___ mare.",
+   "opts": [
+    "in",
+    "al",
+    "nel"
+   ],
+   "a": [
+    "al"
+   ],
+   "ru": "Мы на море.",
+   "why": "Устойчиво: al mare."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Ho parlato ___ amica di Laura.",
+   "opts": [
+    "dell'",
+    "nell'",
+    "con l'"
+   ],
+   "a": [
+    "con l'"
+   ],
+   "ru": "Я поговорил с подругой Лауры.",
+   "why": "С con обычно не сливают: con l', con il."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Il gatto dorme ___ (su + il) divano.",
+   "a": [
+    "sul"
+   ],
+   "ru": "Кот спит на диване.",
+   "why": "Su + il → sul."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Abito vicino ___ (a + la) stazione.",
+   "a": [
+    "alla"
+   ],
+   "ru": "Я живу рядом с вокзалом.",
+   "why": "A + la → alla."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Torno ___ (da + gli) Stati Uniti.",
+   "a": [
+    "dagli"
+   ],
+   "ru": "Я возвращаюсь из США.",
+   "why": "Da + gli → dagli."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "È il libro ___ (di + lo) studente.",
+   "a": [
+    "dello"
+   ],
+   "ru": "Это книга студента.",
+   "why": "Di + lo → dello."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Metti il latte ___ (in + il) frigo.",
+   "a": [
+    "nel"
+   ],
+   "ru": "Поставь молоко в холодильник.",
+   "why": "In + il → nel."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Ci vediamo ___ (a + le) otto.",
+   "a": [
+    "alle"
+   ],
+   "ru": "Увидимся в восемь.",
+   "why": "Время: alle otto."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я живу в Милане.",
+   "a": [
+    "Abito a Milano.",
+    "Vivo a Milano.",
+    "Io abito a Milano."
+   ],
+   "why": "С городами — a."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мы едем в Испанию.",
+   "a": [
+    "Andiamo in Spagna.",
+    "Noi andiamo in Spagna."
+   ],
+   "why": "Со странами — in."
+  }
+ ]
+}

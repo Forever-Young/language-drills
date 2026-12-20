@@ -1,0 +1,385 @@
+{
+ "id": "y-en",
+ "title": "Y и en",
+ "blurb": "Y «туда, об этом» и en «оттуда, его, из них»: j'y vais, j'y pense, j'en veux deux, j'en viens, il n'y en a plus, je m'en vais.",
+ "ref": {
+  "label": "Раздел 26",
+  "url": "https://french.f-y.name/26.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Tu vas à Paris ? — Oui, j'___ vais demain.",
+   "opts": [
+    "y",
+    "le",
+    "en"
+   ],
+   "a": [
+    "y"
+   ],
+   "ru": "Едешь в Париж? — Да, завтра.",
+   "why": "Y заменяет место с à / en / dans."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Tu reviens de Paris ? — Oui, j'___ reviens.",
+   "opts": [
+    "le",
+    "en",
+    "y"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Ты возвращаешься из Парижа? — Да.",
+   "why": "Откуда (de + место) — en."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Tu veux des pommes ? — Oui, j'___ veux trois.",
+   "opts": [
+    "y",
+    "en",
+    "les"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Хочешь яблок? — Да, три.",
+   "why": "En при количестве: j'en veux trois."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Tu penses à ton examen ? — Oui, j'___ pense.",
+   "opts": [
+    "en",
+    "lui",
+    "y"
+   ],
+   "a": [
+    "y"
+   ],
+   "ru": "Думаешь об экзамене? — Да.",
+   "why": "Penser à + вещь → y."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Tu penses à ta mère ? — Oui, je pense à ___.",
+   "opts": [
+    "y",
+    "lui",
+    "elle"
+   ],
+   "a": [
+    "elle"
+   ],
+   "ru": "Думаешь о маме? — Да, думаю о ней.",
+   "why": "Penser à + человек — à + ударная форма, не y."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Tu parles de ton voyage ? — Oui, j'___ parle souvent.",
+   "opts": [
+    "en",
+    "y",
+    "le"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Ты рассказываешь о поездке? — Да, часто.",
+   "why": "Parler de + вещь → en."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Tu as du pain ? — Non, je n'___ ai pas.",
+   "opts": [
+    "le",
+    "en",
+    "y"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "У тебя есть хлеб? — Нет.",
+   "why": "Партитив du pain → en."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Il ___ a beaucoup de monde.",
+   "opts": [
+    "l'",
+    "y",
+    "en"
+   ],
+   "a": [
+    "y"
+   ],
+   "ru": "Здесь много народу.",
+   "why": "Il y a — «есть, имеется»."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Du café ? Il n'y ___ a plus.",
+   "opts": [
+    "le",
+    "en",
+    "y"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Кофе? Больше нет.",
+   "why": "Il n'y en a plus — y и en вместе."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Je m'___ vais.",
+   "opts": [
+    "le",
+    "en",
+    "y"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Я ухожу.",
+   "why": "S'en aller — уходить."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Tu as besoin de ton stylo ? — Oui, j'___ ai besoin.",
+   "opts": [
+    "le",
+    "en",
+    "y"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Тебе нужна ручка? — Да.",
+   "why": "Avoir besoin de → en."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Tu t'intéresses à la musique ? — Oui, je m'___ intéresse.",
+   "opts": [
+    "en",
+    "y",
+    "la"
+   ],
+   "a": [
+    "y"
+   ],
+   "ru": "Ты интересуешься музыкой? — Да.",
+   "why": "S'intéresser à + вещь → y."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Combien de frères as-tu ? — J'___ ai deux.",
+   "opts": [
+    "en",
+    "y",
+    "les"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Сколько у тебя братьев? — Двое.",
+   "why": "En + число."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "On ___ va !",
+   "opts": [
+    "le",
+    "en",
+    "y"
+   ],
+   "a": [
+    "y"
+   ],
+   "ru": "Пошли!",
+   "why": "On y va — «пошли, поехали»."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ça ___ est, j'ai fini !",
+   "opts": [
+    "l'",
+    "y",
+    "en"
+   ],
+   "a": [
+    "y"
+   ],
+   "ru": "Всё, я закончил!",
+   "why": "Ça y est — «готово, всё»."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Je n'___ peux rien.",
+   "opts": [
+    "y",
+    "en",
+    "le"
+   ],
+   "a": [
+    "y"
+   ],
+   "ru": "Я тут ничего не могу поделать.",
+   "why": "N'y pouvoir rien — устойчиво."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Tu es sûr de ça ? — Oui, j'___ suis sûr.",
+   "opts": [
+    "le",
+    "en",
+    "y"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Ты в этом уверен? — Да.",
+   "why": "Être sûr de → en."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Tu as répondu à la lettre ? — Oui, j'___ ai répondu.",
+   "opts": [
+    "en",
+    "lui",
+    "y"
+   ],
+   "a": [
+    "y"
+   ],
+   "ru": "Ты ответил на письмо? — Да.",
+   "why": "Répondre à + вещь → y."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Tu vas au marché ? — Oui, j'___ (туда) vais.",
+   "a": [
+    "y"
+   ],
+   "ru": "Идёшь на рынок? — Да.",
+   "why": "Y — место."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Tu veux du thé ? — Oui, j'___ (его) veux bien.",
+   "a": [
+    "en"
+   ],
+   "ru": "Хочешь чаю? — С удовольствием.",
+   "why": "Партитив → en."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Vas-___ (туда) !",
+   "a": [
+    "y"
+   ],
+   "ru": "Иди туда!",
+   "why": "Impératif: vas-y."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Prends-___ (их) deux !",
+   "a": [
+    "en"
+   ],
+   "ru": "Возьми два!",
+   "why": "Impératif + en: prends-en deux."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Tu as peur des chiens ? — Oui, j'___ (их) ai peur.",
+   "a": [
+    "en"
+   ],
+   "ru": "Ты боишься собак? — Да.",
+   "why": "Avoir peur de → en."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Il ___ (туда) a mis du sel.",
+   "a": [
+    "y"
+   ],
+   "ru": "Он положил туда соль.",
+   "why": "Y — место."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я туда не пойду.",
+   "a": [
+    "Je n'y vais pas.",
+    "Je n'irai pas.",
+    "Je n'y irai pas."
+   ],
+   "why": "Y — место."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "У меня их два.",
+   "a": [
+    "J'en ai deux."
+   ],
+   "why": "En + число."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Я ухожу.",
+   "a": [
+    "Je m'en vais.",
+    "Je pars."
+   ],
+   "why": "S'en aller / partir."
+  }
+ ]
+}

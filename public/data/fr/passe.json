@@ -1,0 +1,388 @@
+{
+ "id": "passe",
+ "title": "Passé composé или imparfait",
+ "blurb": "Событие или фон в прошлом: hier je suis allé / avant j'allais, je lisais quand il a sonné, il faisait beau; plus-que-parfait.",
+ "ref": {
+  "label": "Раздел 6",
+  "url": "https://french.f-y.name/06.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Quand j'étais enfant, j'___ à la mer chaque été.",
+   "opts": [
+    "vais",
+    "allais",
+    "suis allé"
+   ],
+   "a": [
+    "allais"
+   ],
+   "ru": "В детстве я каждое лето ездил на море.",
+   "why": "Привычка в прошлом — imparfait."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "L'été dernier, je ___ à la mer.",
+   "opts": [
+    "suis allé",
+    "allais",
+    "vais"
+   ],
+   "a": [
+    "suis allé"
+   ],
+   "ru": "Прошлым летом я ездил на море.",
+   "why": "Однократное событие — passé composé."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Je ___ quand le téléphone a sonné.",
+   "opts": [
+    "lisais",
+    "ai lu",
+    "lis"
+   ],
+   "a": [
+    "lisais"
+   ],
+   "ru": "Я читал, когда зазвонил телефон.",
+   "why": "Фон, действие в процессе — imparfait."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Je lisais quand le téléphone ___.",
+   "opts": [
+    "a sonné",
+    "sonne",
+    "sonnait"
+   ],
+   "a": [
+    "a sonné"
+   ],
+   "ru": "Я читал, когда зазвонил телефон.",
+   "why": "Событие на фоне — passé composé."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Il ___ beau et les enfants jouaient dehors.",
+   "opts": [
+    "a fait",
+    "fait",
+    "faisait"
+   ],
+   "a": [
+    "faisait"
+   ],
+   "ru": "Была хорошая погода, дети играли на улице.",
+   "why": "Описание обстановки — imparfait."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Hier, il ___ toute la journée.",
+   "opts": [
+    "a plu",
+    "pleuvait",
+    "pleut"
+   ],
+   "a": [
+    "a plu"
+   ],
+   "ru": "Вчера весь день шёл дождь.",
+   "why": "Ограниченный срок (toute la journée) — passé composé."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Quand je suis sorti, il ___.",
+   "opts": [
+    "pleuvait",
+    "pleut",
+    "a plu"
+   ],
+   "a": [
+    "pleuvait"
+   ],
+   "ru": "Когда я вышел, шёл дождь.",
+   "why": "Обстановка в момент события — imparfait."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "J'___ à Lyon pendant trois ans.",
+   "opts": [
+    "habite",
+    "habitais",
+    "ai habité"
+   ],
+   "a": [
+    "ai habité"
+   ],
+   "ru": "Я прожил в Лионе три года.",
+   "why": "Срок pendant trois ans закончен — passé composé."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Je ne suis pas venu parce que j'___ malade.",
+   "opts": [
+    "suis",
+    "ai été",
+    "étais"
+   ],
+   "a": [
+    "étais"
+   ],
+   "ru": "Я не пришёл, потому что болел.",
+   "why": "Состояние-причина — imparfait."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Nous ___ Paul à une fête l'année dernière.",
+   "opts": [
+    "avons rencontré",
+    "rencontrions",
+    "rencontrons"
+   ],
+   "a": [
+    "avons rencontré"
+   ],
+   "ru": "Мы познакомились с Полем на празднике в прошлом году.",
+   "why": "Однократное событие — passé composé."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Je ___ sortir, mais il pleuvait.",
+   "opts": [
+    "voulais",
+    "ai voulu",
+    "veux"
+   ],
+   "a": [
+    "voulais"
+   ],
+   "ru": "Я хотел выйти, но шёл дождь.",
+   "why": "Намерение, которое не осуществилось, — imparfait."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Tous les dimanches, nous ___ chez ma grand-mère.",
+   "opts": [
+    "déjeunions",
+    "avons déjeuné",
+    "déjeunons"
+   ],
+   "a": [
+    "déjeunions"
+   ],
+   "ru": "Каждое воскресенье мы обедали у бабушки.",
+   "why": "Повторяемость — imparfait."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Dimanche dernier, nous ___ chez ma grand-mère.",
+   "opts": [
+    "déjeunions",
+    "avons déjeuné",
+    "déjeunons"
+   ],
+   "a": [
+    "avons déjeuné"
+   ],
+   "ru": "В прошлое воскресенье мы обедали у бабушки.",
+   "why": "Одно конкретное воскресенье — passé composé."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Je me ___ à sept heures, j'ai pris un café et je suis sorti.",
+   "opts": [
+    "suis levé",
+    "lève",
+    "levais"
+   ],
+   "a": [
+    "suis levé"
+   ],
+   "ru": "Я встал в семь, выпил кофе и вышел.",
+   "why": "Цепочка событий — passé composé."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Quand je suis arrivé, le film ___ déjà commencé.",
+   "opts": [
+    "avait",
+    "a",
+    "était"
+   ],
+   "a": [
+    "avait"
+   ],
+   "ru": "Когда я пришёл, фильм уже начался.",
+   "why": "Действие раньше другого прошлого — plus-que-parfait."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Il m'a dit qu'il ___ déjà mangé.",
+   "opts": [
+    "aurait",
+    "a",
+    "avait"
+   ],
+   "a": [
+    "avait"
+   ],
+   "ru": "Он сказал, что уже поел.",
+   "why": "Предшествование в прошлом — plus-que-parfait."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "___ minuit quand nous sommes rentrés.",
+   "opts": [
+    "Il était",
+    "Il a été",
+    "Il est"
+   ],
+   "a": [
+    "Il était"
+   ],
+   "ru": "Была полночь, когда мы вернулись.",
+   "why": "Время суток в прошлом — imparfait."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Soudain, quelqu'un ___ à la porte.",
+   "opts": [
+    "a frappé",
+    "frappait",
+    "frappe"
+   ],
+   "a": [
+    "a frappé"
+   ],
+   "ru": "Вдруг кто-то постучал в дверь.",
+   "why": "Soudain — внезапное событие, passé composé."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Hier soir, nous ___ (voir) un bon film.",
+   "a": [
+    "avons vu"
+   ],
+   "ru": "Вчера вечером мы посмотрели хороший фильм.",
+   "why": "Событие — passé composé."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Avant, je ___ (fumer) beaucoup.",
+   "a": [
+    "fumais"
+   ],
+   "ru": "Раньше я много курил.",
+   "why": "Avant — привычка в прошлом, imparfait."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "La maison ___ (être) grande et claire.",
+   "a": [
+    "était"
+   ],
+   "ru": "Дом был большой и светлый.",
+   "why": "Описание — imparfait."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Pendant que nous ___ (dîner), Marc est arrivé.",
+   "a": [
+    "dînions"
+   ],
+   "ru": "Пока мы ужинали, пришёл Марк.",
+   "why": "Pendant que — фон, imparfait."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "L'année dernière, j'___ (changer) de travail.",
+   "a": [
+    "ai changé"
+   ],
+   "ru": "В прошлом году я сменил работу.",
+   "why": "Событие — passé composé."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Il ___ (avoir) vingt ans quand il est parti.",
+   "a": [
+    "avait"
+   ],
+   "ru": "Ему было двадцать, когда он уехал.",
+   "why": "Возраст в прошлом — imparfait."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "В детстве я жил в Париже.",
+   "a": [
+    "Quand j'étais petit, j'habitais à Paris.",
+    "Quand j'étais petite, j'habitais à Paris.",
+    "Enfant, j'habitais à Paris.",
+    "Quand j'étais enfant, j'habitais à Paris.",
+    "Quand j'étais enfant, je vivais à Paris."
+   ],
+   "why": "Период жизни — imparfait."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Вчера я встретил Анну.",
+   "a": [
+    "Hier, j'ai rencontré Anne.",
+    "J'ai rencontré Anne hier.",
+    "Hier, j'ai croisé Anne."
+   ],
+   "why": "Однократное событие — passé composé."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Было холодно.",
+   "a": [
+    "Il faisait froid."
+   ],
+   "why": "Описание погоды — imparfait."
+  }
+ ]
+}

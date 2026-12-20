@@ -1,0 +1,356 @@
+{
+ "id": "imperatif",
+ "title": "Impératif и gérondif",
+ "blurb": "Повелительное наклонение с местоимениями (dis-moi, donne-le-moi, ne le dis pas, vas-y) и gérondif (en lisant).",
+ "ref": {
+  "label": "Раздел 4",
+  "url": "https://french.f-y.name/04.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ ici !",
+   "opts": [
+    "Viens",
+    "Venir",
+    "Viennes"
+   ],
+   "a": [
+    "Viens"
+   ],
+   "ru": "Иди сюда!",
+   "why": "Impératif для tu — форма présent без местоимения: viens."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___ attention !",
+   "opts": [
+    "Fais",
+    "Fasse",
+    "Fait"
+   ],
+   "a": [
+    "Fais"
+   ],
+   "ru": "Будь внимателен!",
+   "why": "Faire: fais, faisons, faites."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___ la porte, s'il te plaît.",
+   "opts": [
+    "Fermes",
+    "Fermer",
+    "Ferme"
+   ],
+   "a": [
+    "Ferme"
+   ],
+   "ru": "Закрой дверь, пожалуйста.",
+   "why": "У глаголов на -er в impératif для tu нет -s: ferme."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___-moi la vérité !",
+   "opts": [
+    "Dit",
+    "Dites",
+    "Dis"
+   ],
+   "a": [
+    "Dis"
+   ],
+   "ru": "Скажи мне правду!",
+   "why": "Утвердительный impératif: местоимение после глагола через дефис."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "___ !",
+   "opts": [
+    "Dis-le-moi",
+    "Le-moi dis",
+    "Dis-moi-le"
+   ],
+   "a": [
+    "Dis-le-moi"
+   ],
+   "ru": "Скажи мне это!",
+   "why": "Порядок: глагол — прямое (le) — косвенное (moi)."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ne ___ dis pas !",
+   "opts": [
+    "moi le",
+    "le me",
+    "me le"
+   ],
+   "a": [
+    "me le"
+   ],
+   "ru": "Не говори мне этого!",
+   "why": "При отрицании местоимения стоят перед глаголом: ne me le dis pas."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ !",
+   "opts": [
+    "Te lève",
+    "Lève-te",
+    "Lève-toi"
+   ],
+   "a": [
+    "Lève-toi"
+   ],
+   "ru": "Вставай!",
+   "why": "После глагола te → toi."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ne ___ pas !",
+   "opts": [
+    "inquiète-te",
+    "inquiète-toi",
+    "t'inquiète"
+   ],
+   "a": [
+    "t'inquiète"
+   ],
+   "ru": "Не волнуйся!",
+   "why": "При отрицании местоимение — перед глаголом: ne t'inquiète pas."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___ !",
+   "opts": [
+    "Vas-y",
+    "Allez-y-toi",
+    "Va-y"
+   ],
+   "a": [
+    "Vas-y"
+   ],
+   "ru": "Давай, иди!",
+   "why": "Перед y возвращается -s: vas-y."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "___ patients !",
+   "opts": [
+    "Soient",
+    "Soyez",
+    "Êtes"
+   ],
+   "a": [
+    "Soyez"
+   ],
+   "ru": "Будьте терпеливы!",
+   "why": "Être: sois, soyons, soyez."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ peur !",
+   "opts": [
+    "N'avoir pas",
+    "N'aie pas",
+    "N'as pas"
+   ],
+   "a": [
+    "N'aie pas"
+   ],
+   "ru": "Не бойся!",
+   "why": "Avoir: aie, ayons, ayez."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ ensemble !",
+   "opts": [
+    "Partir",
+    "Partons",
+    "Partez"
+   ],
+   "a": [
+    "Partons"
+   ],
+   "ru": "Пойдём вместе!",
+   "why": "Форма «мы» — призыв «давай»."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Il chante ___ la douche.",
+   "opts": [
+    "en prendre",
+    "prenant",
+    "en prenant"
+   ],
+   "a": [
+    "en prenant"
+   ],
+   "ru": "Он поёт, принимая душ.",
+   "why": "Gérondif — en + причастие на -ant: одновременное действие."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "C'est ___ qu'on devient forgeron.",
+   "opts": [
+    "forgeant",
+    "en forger",
+    "en forgeant"
+   ],
+   "a": [
+    "en forgeant"
+   ],
+   "ru": "Дело мастера боится.",
+   "why": "Gérondif показывает способ: en forgeant."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "___ (prendre, vous) la première rue à droite.",
+   "a": [
+    "Prenez"
+   ],
+   "ru": "Сверните на первую улицу направо.",
+   "why": "Vous: prenez."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "___ (attendre, tu) une minute !",
+   "a": [
+    "Attends"
+   ],
+   "ru": "Подожди минутку!",
+   "why": "Attendre: attends."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "___ (aller, nous) au cinéma !",
+   "a": [
+    "Allons"
+   ],
+   "ru": "Пойдём в кино!",
+   "why": "Aller, «мы»: allons."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "___ (asseoir, vous)-vous, je vous en prie.",
+   "a": [
+    "Asseyez"
+   ],
+   "ru": "Садитесь, пожалуйста.",
+   "why": "S'asseoir: asseyez-vous."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "___ (donner, tu)-le-moi.",
+   "a": [
+    "Donne"
+   ],
+   "ru": "Дай мне это.",
+   "why": "-er без -s: donne."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "___ (savoir, vous) que c'est interdit.",
+   "a": [
+    "Sachez"
+   ],
+   "ru": "Знайте, что это запрещено.",
+   "why": "Savoir: sache, sachons, sachez."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "___ (manger, tu)-en un peu !",
+   "a": [
+    "Manges"
+   ],
+   "ru": "Съешь немного!",
+   "why": "Перед en у глаголов на -er возвращается -s: manges-en."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Il est tombé en ___ (courir).",
+   "a": [
+    "courant"
+   ],
+   "ru": "Он упал на бегу.",
+   "why": "Gérondif: en courant."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "En ___ (faire) du sport, on reste en forme.",
+   "a": [
+    "faisant"
+   ],
+   "ru": "Занимаясь спортом, остаёшься в форме.",
+   "why": "Faire → faisant."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Позвони мне завтра.",
+   "a": [
+    "Appelle-moi demain.",
+    "Téléphone-moi demain."
+   ],
+   "why": "Местоимение после глагола: appelle-moi."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Не трогай!",
+   "a": [
+    "Ne touche pas !",
+    "Touche pas !"
+   ],
+   "why": "Ne … pas вокруг глагола."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Дайте мне это, пожалуйста.",
+   "a": [
+    "Donnez-le-moi, s'il vous plaît.",
+    "Donnez-moi ça, s'il vous plaît.",
+    "Donnez-la-moi, s'il vous plaît."
+   ],
+   "why": "Порядок: глагол — le — moi."
+  }
+ ]
+}

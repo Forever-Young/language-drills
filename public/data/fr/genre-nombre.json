@@ -1,0 +1,403 @@
+{
+ "id": "genre-nombre",
+ "title": "Род и число",
+ "blurb": "Род существительных и согласование прилагательных: le problème, la plage, un musée; beau / bel / belle, travaux, yeux, nouveaux.",
+ "ref": {
+  "label": "Раздел 23",
+  "url": "https://french.f-y.name/23.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "C'est ___ problème difficile.",
+   "opts": [
+    "un",
+    "une",
+    "des"
+   ],
+   "a": [
+    "un"
+   ],
+   "ru": "Это трудная задача.",
+   "why": "Problème — мужского рода, хотя на -e."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Nous allons à ___ plage.",
+   "opts": [
+    "l'",
+    "le",
+    "la"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "Мы идём на пляж.",
+   "why": "Plage — женского рода."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "J'ai visité ___ musée.",
+   "opts": [
+    "des",
+    "un",
+    "une"
+   ],
+   "a": [
+    "un"
+   ],
+   "ru": "Я сходил в музей.",
+   "why": "Musée — мужского рода, хотя на -ée."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ voiture est rouge.",
+   "opts": [
+    "Ses",
+    "Son",
+    "Sa"
+   ],
+   "a": [
+    "Sa"
+   ],
+   "ru": "Его машина красная.",
+   "why": "Voiture — женского рода: sa voiture."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "C'est ___ homme.",
+   "opts": [
+    "un beau",
+    "une belle",
+    "un bel"
+   ],
+   "a": [
+    "un bel"
+   ],
+   "ru": "Это красивый мужчина.",
+   "why": "Перед гласной или немой h — bel."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "C'est un ___ livre.",
+   "opts": [
+    "belle",
+    "beau",
+    "bel"
+   ],
+   "a": [
+    "beau"
+   ],
+   "ru": "Это красивая книга.",
+   "why": "Перед согласной — beau."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "J'ai acheté une ___ maison.",
+   "opts": [
+    "nouvel",
+    "nouveau",
+    "nouvelle"
+   ],
+   "a": [
+    "nouvelle"
+   ],
+   "ru": "Я купил новый дом.",
+   "why": "Maison — женского рода: nouvelle."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Elle a les yeux ___.",
+   "opts": [
+    "bleues",
+    "bleu",
+    "bleus"
+   ],
+   "a": [
+    "bleus"
+   ],
+   "ru": "У неё голубые глаза.",
+   "why": "Les yeux — мужской род мн. ч.: bleus."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Elle porte des chaussures ___.",
+   "opts": [
+    "orange",
+    "marrons",
+    "marron"
+   ],
+   "a": [
+    "marron"
+   ],
+   "ru": "Она в коричневых туфлях.",
+   "why": "Цвета-существительные (marron, orange) не изменяются."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Les ___ commencent lundi.",
+   "opts": [
+    "travailleurs",
+    "travail",
+    "travaux"
+   ],
+   "a": [
+    "travaux"
+   ],
+   "ru": "Работы начинаются в понедельник.",
+   "why": "Travail → travaux."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "J'ai mal aux ___.",
+   "opts": [
+    "yeux",
+    "oreilles",
+    "œil"
+   ],
+   "a": [
+    "yeux"
+   ],
+   "ru": "У меня болят глаза.",
+   "why": "Œil → yeux."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ce sont mes ___.",
+   "opts": [
+    "chevaux",
+    "cheval",
+    "chèvres"
+   ],
+   "a": [
+    "chevaux"
+   ],
+   "ru": "Это мои лошади.",
+   "why": "Cheval → chevaux."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Il a deux ___.",
+   "opts": [
+    "bijou",
+    "bisous",
+    "bijoux"
+   ],
+   "a": [
+    "bijoux"
+   ],
+   "ru": "У него два украшения.",
+   "why": "Bijou → bijoux (одно из семи слов на -ou с -x)."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Les ___ sont fermés.",
+   "opts": [
+    "magasins",
+    "magasin",
+    "magazines"
+   ],
+   "a": [
+    "magasins"
+   ],
+   "ru": "Магазины закрыты.",
+   "why": "Обычное мн. ч. — -s."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ma sœur est ___.",
+   "opts": [
+    "actrices",
+    "actrice",
+    "acteur"
+   ],
+   "a": [
+    "actrice"
+   ],
+   "ru": "Моя сестра актриса.",
+   "why": "-teur → -trice."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Elle est très ___.",
+   "opts": [
+    "gentil",
+    "gentille",
+    "gentils"
+   ],
+   "a": [
+    "gentille"
+   ],
+   "ru": "Она очень милая.",
+   "why": "Gentil → gentille."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Cette idée est ___.",
+   "opts": [
+    "bons",
+    "bon",
+    "bonne"
+   ],
+   "a": [
+    "bonne"
+   ],
+   "ru": "Это хорошая идея.",
+   "why": "Bon → bonne."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ces femmes sont ___.",
+   "opts": [
+    "heureux",
+    "heureuses",
+    "heureuse"
+   ],
+   "a": [
+    "heureuses"
+   ],
+   "ru": "Эти женщины счастливы.",
+   "why": "-eux → -euse, мн. ч. -euses."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Une ___ amie m'a appelé.",
+   "opts": [
+    "vieux",
+    "vieille",
+    "vieil"
+   ],
+   "a": [
+    "vieille"
+   ],
+   "ru": "Мне позвонила старая подруга.",
+   "why": "Vieux → vieille."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "___ eau est froide.",
+   "opts": [
+    "L'",
+    "Le",
+    "La"
+   ],
+   "a": [
+    "L'"
+   ],
+   "ru": "Вода холодная.",
+   "why": "Перед гласной le и la → l'; eau — женского рода."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Elle est ___ (actif).",
+   "a": [
+    "active"
+   ],
+   "ru": "Она энергичная.",
+   "why": "-if → -ive."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Les films sont ___ (nouveau).",
+   "a": [
+    "nouveaux"
+   ],
+   "ru": "Фильмы новые.",
+   "why": "Nouveau → nouveaux."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Une chemise ___ (blanc).",
+   "a": [
+    "blanche"
+   ],
+   "ru": "Белая рубашка.",
+   "why": "Blanc → blanche; цвет стоит после существительного."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Les ___ (journal) sont sur la table.",
+   "a": [
+    "journaux"
+   ],
+   "ru": "Газеты на столе.",
+   "why": "-al → -aux."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ma grand-mère est ___ (vieux).",
+   "a": [
+    "vieille"
+   ],
+   "ru": "Моя бабушка старая.",
+   "why": "Vieux → vieille."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Ces rues sont ___ (long).",
+   "a": [
+    "longues"
+   ],
+   "ru": "Эти улицы длинные.",
+   "why": "Long → longue, мн. ч. longues."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Это красивый город.",
+   "a": [
+    "C'est une belle ville."
+   ],
+   "why": "Ville — женского рода: belle."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "У меня голубые глаза.",
+   "a": [
+    "J'ai les yeux bleus."
+   ],
+   "why": "Œil → yeux; цвет согласуется."
+  }
+ ]
+}

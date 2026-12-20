@@ -1,0 +1,422 @@
+{
+ "id": "nombres",
+ "title": "Числа и даты",
+ "blurb": "Числительные (soixante-dix, quatre-vingts, quatre-vingt-dix), их написание, порядковые (premier, deuxième), даты (le 1er mai) и время.",
+ "ref": {
+  "label": "Разделы 45–46",
+  "url": "https://french.f-y.name/45.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "70 — ___",
+   "opts": [
+    "soixante et dix",
+    "septante",
+    "soixante-dix"
+   ],
+   "a": [
+    "soixante-dix"
+   ],
+   "ru": "70",
+   "why": "Во Франции 70 — soixante-dix; septante говорят в Бельгии и Швейцарии."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "80 — ___",
+   "opts": [
+    "quatre-vingts",
+    "quatre-vingt",
+    "huitante"
+   ],
+   "a": [
+    "quatre-vingts"
+   ],
+   "ru": "80",
+   "why": "Круглое quatre-vingts пишется с -s."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "81 — ___",
+   "opts": [
+    "quatre-vingt-un",
+    "quatre-vingts-un",
+    "quatre-vingt-et-un"
+   ],
+   "a": [
+    "quatre-vingt-un"
+   ],
+   "ru": "81",
+   "why": "Если за vingt что-то следует, -s нет; et в 81 не ставят."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "21 — ___",
+   "opts": [
+    "vingt et un",
+    "vingt et une",
+    "vingt-un"
+   ],
+   "a": [
+    "vingt et un"
+   ],
+   "ru": "21",
+   "why": "21, 31, 41… — с et (по реформе 1990 года — vingt-et-un)."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "90 — ___",
+   "opts": [
+    "quatre-vingts-dix",
+    "quatre-vingt-dix",
+    "nonante"
+   ],
+   "a": [
+    "quatre-vingt-dix"
+   ],
+   "ru": "90",
+   "why": "Во Франции — quatre-vingt-dix."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "200 — ___",
+   "opts": [
+    "deux-cent",
+    "deux cent",
+    "deux cents"
+   ],
+   "a": [
+    "deux cents"
+   ],
+   "ru": "200",
+   "why": "Круглые сотни — с -s: deux cents."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "250 — ___",
+   "opts": [
+    "deux-cents-cinquante",
+    "deux cent cinquante",
+    "deux cents cinquante"
+   ],
+   "a": [
+    "deux cent cinquante"
+   ],
+   "ru": "250",
+   "why": "Если за cent следует число, -s нет."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "1000 — ___",
+   "opts": [
+    "mille",
+    "milles",
+    "un mille"
+   ],
+   "a": [
+    "mille"
+   ],
+   "ru": "1000",
+   "why": "Mille не изменяется и без un."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "J'ai ___ ans.",
+   "opts": [
+    "trente",
+    "trente ans de",
+    "trentième"
+   ],
+   "a": [
+    "trente"
+   ],
+   "ru": "Мне тридцать лет.",
+   "why": "Возраст — avoir + число + ans."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "C'est mon ___ voyage en France.",
+   "opts": [
+    "un",
+    "premier",
+    "unième"
+   ],
+   "a": [
+    "premier"
+   ],
+   "ru": "Это моя первая поездка во Францию.",
+   "why": "«Первый» — premier, не unième."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Il habite au ___ étage.",
+   "opts": [
+    "trois",
+    "troisièmes",
+    "troisième"
+   ],
+   "a": [
+    "troisième"
+   ],
+   "ru": "Он живёт на четвёртом этаже.",
+   "why": "Этажи считают с rez-de-chaussée: troisième étage — русский четвёртый."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Aujourd'hui, c'est le ___ mai.",
+   "opts": [
+    "un",
+    "premier",
+    "une"
+   ],
+   "a": [
+    "premier"
+   ],
+   "ru": "Сегодня первое мая.",
+   "why": "Первое число месяца — le premier."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Aujourd'hui, c'est le ___ mai.",
+   "opts": [
+    "second",
+    "deuxième",
+    "deux"
+   ],
+   "a": [
+    "deux"
+   ],
+   "ru": "Сегодня второе мая.",
+   "why": "Остальные числа — количественные: le deux mai."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Louis ___",
+   "opts": [
+    "quatorze",
+    "quatorzième",
+    "le quatorze"
+   ],
+   "a": [
+    "quatorze"
+   ],
+   "ru": "Людовик XIV",
+   "why": "Монархов называют количественным: Louis XIV — Louis Quatorze."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Le ___ siècle",
+   "opts": [
+    "vingt-un",
+    "vingt et unième",
+    "vingt et un"
+   ],
+   "a": [
+    "vingt et unième"
+   ],
+   "ru": "Двадцать первый век.",
+   "why": "Века — порядковые: le XXIe siècle."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Il est ___ heures et demie.",
+   "opts": [
+    "deux",
+    "deuxième",
+    "second"
+   ],
+   "a": [
+    "deux"
+   ],
+   "ru": "Половина третьего.",
+   "why": "Il est deux heures et demie."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Il est trois heures ___ le quart.",
+   "opts": [
+    "avant",
+    "moins",
+    "et"
+   ],
+   "a": [
+    "moins"
+   ],
+   "ru": "Без четверти три.",
+   "why": "Moins le quart."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "J'ai acheté une ___ d'œufs.",
+   "opts": [
+    "douzaine",
+    "dizaine",
+    "douze"
+   ],
+   "a": [
+    "douzaine"
+   ],
+   "ru": "Я купил дюжину яиц.",
+   "why": "Douzaine — дюжина."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Il y avait une ___ de personnes.",
+   "opts": [
+    "vingt",
+    "vingtaine",
+    "vingtième"
+   ],
+   "a": [
+    "vingtaine"
+   ],
+   "ru": "Там было человек двадцать.",
+   "why": "-aine — «около»: une vingtaine."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "La ___ du gâteau.",
+   "opts": [
+    "demi",
+    "demie",
+    "moitié"
+   ],
+   "a": [
+    "moitié"
+   ],
+   "ru": "Половина торта.",
+   "why": "Половина от целого — la moitié."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Une heure et ___.",
+   "opts": [
+    "moitié",
+    "demie",
+    "demi"
+   ],
+   "a": [
+    "demie"
+   ],
+   "ru": "Полтора часа.",
+   "why": "После существительного demi согласуется: une heure et demie."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "17 — ___",
+   "a": [
+    "dix-sept"
+   ],
+   "ru": "17",
+   "why": "17–19 — через дефис: dix-sept, dix-huit, dix-neuf."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "75 — ___",
+   "a": [
+    "soixante-quinze"
+   ],
+   "ru": "75",
+   "why": "60 + 15."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "99 — ___",
+   "a": [
+    "quatre-vingt-dix-neuf"
+   ],
+   "ru": "99",
+   "why": "4 × 20 + 19."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "2e — ___",
+   "a": [
+    "deuxième",
+    "second"
+   ],
+   "ru": "второй",
+   "why": "Deuxième; second — когда второго больше нет."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "1er — ___",
+   "a": [
+    "premier"
+   ],
+   "ru": "первый",
+   "why": "Premier — 1er, première — 1re."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "300 — ___",
+   "a": [
+    "trois cents"
+   ],
+   "ru": "300",
+   "why": "Круглые сотни — с -s."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Мне двадцать лет.",
+   "a": [
+    "J'ai vingt ans."
+   ],
+   "why": "Avoir + ans."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Сегодня первое января.",
+   "a": [
+    "Aujourd'hui, c'est le premier janvier.",
+    "Nous sommes le premier janvier.",
+    "On est le premier janvier.",
+    "C'est le premier janvier."
+   ],
+   "why": "Первое число — le premier."
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "id": "accord-participe",
+ "title": "Согласование participe passé",
+ "blurb": "Когда причастие меняет окончание: с être — с подлежащим, с avoir — с прямым дополнением, стоящим раньше (la lettre que j'ai écrite), у возвратных глаголов.",
+ "ref": {
+  "label": "Раздел 8",
+  "url": "https://french.f-y.name/08.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Marie est ___ hier.",
+   "opts": [
+    "partie",
+    "parti",
+    "parties"
+   ],
+   "a": [
+    "partie"
+   ],
+   "ru": "Мари уехала вчера.",
+   "why": "С être причастие согласуется с подлежащим: Marie → partie."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Mes amis sont ___ à Paris.",
+   "opts": [
+    "allés",
+    "allé",
+    "allées"
+   ],
+   "a": [
+    "allés"
+   ],
+   "ru": "Мои друзья поехали в Париж.",
+   "why": "Мужской род мн. ч. — -s."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Mes sœurs sont ___ tard.",
+   "opts": [
+    "rentrés",
+    "rentrée",
+    "rentrées"
+   ],
+   "a": [
+    "rentrées"
+   ],
+   "ru": "Мои сёстры вернулись поздно.",
+   "why": "Женский род мн. ч. — -es."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Elle a ___ une lettre.",
+   "opts": [
+    "écrit",
+    "écrite",
+    "écrits"
+   ],
+   "a": [
+    "écrit"
+   ],
+   "ru": "Она написала письмо.",
+   "why": "С avoir причастие не согласуется с подлежащим; дополнение стоит после — тоже без согласования."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "La lettre qu'elle a ___ est longue.",
+   "opts": [
+    "écrite",
+    "écrit",
+    "écrites"
+   ],
+   "a": [
+    "écrite"
+   ],
+   "ru": "Письмо, которое она написала, длинное.",
+   "why": "Прямое дополнение (que = la lettre) стоит раньше — согласование: écrite."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ces fleurs, je les ai ___ au marché.",
+   "opts": [
+    "acheté",
+    "achetées",
+    "achetés"
+   ],
+   "a": [
+    "achetées"
+   ],
+   "ru": "Эти цветы я купил на рынке.",
+   "why": "Les (= ces fleurs) стоит раньше — achetées."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Tu as vu Anne ? — Oui, je l'ai ___.",
+   "opts": [
+    "vu",
+    "vue",
+    "vus"
+   ],
+   "a": [
+    "vue"
+   ],
+   "ru": "Ты видел Анну? — Да, видел.",
+   "why": "L' = Anne, стоит раньше — vue."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Quelles robes as-tu ___ ?",
+   "opts": [
+    "choisies",
+    "choisis",
+    "choisi"
+   ],
+   "a": [
+    "choisies"
+   ],
+   "ru": "Какие платья ты выбрала?",
+   "why": "Quelles robes — прямое дополнение впереди: choisies."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Elle s'est ___ tôt.",
+   "opts": [
+    "levé",
+    "levées",
+    "levée"
+   ],
+   "a": [
+    "levée"
+   ],
+   "ru": "Она встала рано.",
+   "why": "Возвратный глагол, se = прямое дополнение — согласование."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Elle s'est ___ les mains.",
+   "opts": [
+    "lavée",
+    "lavé",
+    "lavées"
+   ],
+   "a": [
+    "lavé"
+   ],
+   "ru": "Она вымыла руки.",
+   "why": "Прямое дополнение les mains стоит после — согласования нет."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Les mains qu'elle s'est ___ …",
+   "opts": [
+    "lavée",
+    "lavées",
+    "lavé"
+   ],
+   "a": [
+    "lavées"
+   ],
+   "ru": "Руки, которые она вымыла…",
+   "why": "Прямое дополнение (que = les mains) впереди — lavées."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ils se sont ___ au téléphone.",
+   "opts": [
+    "parlé",
+    "parlés",
+    "parlées"
+   ],
+   "a": [
+    "parlé"
+   ],
+   "ru": "Они поговорили по телефону.",
+   "why": "Parler à quelqu'un: se — косвенное дополнение, согласования нет."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Elles se sont ___ dans la rue.",
+   "opts": [
+    "rencontrés",
+    "rencontré",
+    "rencontrées"
+   ],
+   "a": [
+    "rencontrées"
+   ],
+   "ru": "Они встретились на улице.",
+   "why": "Rencontrer quelqu'un: se — прямое, согласование."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Les pommes ? J'en ai ___ trois.",
+   "opts": [
+    "mangées",
+    "mangés",
+    "mangé"
+   ],
+   "a": [
+    "mangé"
+   ],
+   "ru": "Яблоки? Я съел три.",
+   "why": "С en причастие не согласуется."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Les efforts qu'il a ___ sont énormes.",
+   "opts": [
+    "dû faire",
+    "due faire",
+    "dus faire"
+   ],
+   "a": [
+    "dû faire"
+   ],
+   "ru": "Усилия, которые ему пришлось сделать, огромны.",
+   "why": "Que — дополнение инфинитива faire, а не dû: согласования нет."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Il a ___ beaucoup de neige.",
+   "opts": [
+    "neigés",
+    "neigée",
+    "neigé"
+   ],
+   "a": [
+    "neigé"
+   ],
+   "ru": "Выпало много снега.",
+   "why": "Безличный глагол — причастие неизменно."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Nous sommes ___, Pierre et moi.",
+   "opts": [
+    "arrivé",
+    "arrivés",
+    "arrivées"
+   ],
+   "a": [
+    "arrivés"
+   ],
+   "ru": "Мы с Пьером приехали.",
+   "why": "Смешанная группа — мужской род мн. ч."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "La voiture que j'ai ___ réparer …",
+   "opts": [
+    "faite",
+    "fait",
+    "faits"
+   ],
+   "a": [
+    "fait"
+   ],
+   "ru": "Машина, которую я отдал в ремонт…",
+   "why": "Fait + инфинитив не согласуется."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Elles sont ___ (venir) en train.",
+   "a": [
+    "venues"
+   ],
+   "ru": "Они приехали на поезде.",
+   "why": "Être + ж. р. мн. ч.: venues."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Les livres que tu m'as ___ (prêter) sont super.",
+   "a": [
+    "prêtés"
+   ],
+   "ru": "Книги, которые ты мне одолжил, отличные.",
+   "why": "Que = les livres впереди — prêtés."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ma valise ? Je l'ai ___ (perdre).",
+   "a": [
+    "perdue"
+   ],
+   "ru": "Мой чемодан? Я его потерял.",
+   "why": "L' = la valise — perdue."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Ils se sont ___ (dire) bonjour.",
+   "a": [
+    "dit"
+   ],
+   "ru": "Они поздоровались.",
+   "why": "Dire à quelqu'un: se — косвенное, без согласования."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Elle s'est ___ (couper) au doigt.",
+   "a": [
+    "coupée"
+   ],
+   "ru": "Она порезала палец.",
+   "why": "Se — прямое дополнение (порезала себя): coupée."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Elle s'est ___ (couper) le doigt.",
+   "a": [
+    "coupé"
+   ],
+   "ru": "Она порезала палец.",
+   "why": "Прямое дополнение le doigt после глагола — без согласования."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Quelle chanson as-tu ___ (chanter) ?",
+   "a": [
+    "chantée"
+   ],
+   "ru": "Какую песню ты спел?",
+   "why": "Quelle chanson впереди — chantée."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Она пришла.",
+   "a": [
+    "Elle est venue.",
+    "Elle est arrivée."
+   ],
+   "why": "Être + ж. р.: -e."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мы (девушки) ушли.",
+   "a": [
+    "Nous sommes parties.",
+    "Nous sommes sorties.",
+    "On est parties."
+   ],
+   "why": "Être + ж. р. мн. ч.: -es."
+  }
+ ]
+}

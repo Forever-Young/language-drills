@@ -1,0 +1,405 @@
+{
+ "id": "indicatif-subjonctif",
+ "title": "Indicatif, subjonctif или infinitif",
+ "blurb": "Выбор наклонения: je sais qu'il est / je veux qu'il soit / je veux partir; je pense que / je ne pense pas que; союзы parce que, pour que, bien que, avant que.",
+ "ref": {
+  "label": "Раздел 10",
+  "url": "https://french.f-y.name/10.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Je sais qu'il ___ malade.",
+   "opts": [
+    "être",
+    "soit",
+    "est"
+   ],
+   "a": [
+    "est"
+   ],
+   "ru": "Я знаю, что он болен.",
+   "why": "Знание, факт — indicatif."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Je veux qu'il ___ là.",
+   "opts": [
+    "soit",
+    "être",
+    "est"
+   ],
+   "a": [
+    "soit"
+   ],
+   "ru": "Я хочу, чтобы он был здесь.",
+   "why": "Желание + другое лицо — subjonctif."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Je veux ___ demain.",
+   "opts": [
+    "que je parte",
+    "partir",
+    "que je pars"
+   ],
+   "a": [
+    "partir"
+   ],
+   "ru": "Я хочу уехать завтра.",
+   "why": "Одно подлежащее — инфинитив."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Je pense qu'il ___ raison.",
+   "opts": [
+    "avoir",
+    "ait",
+    "a"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Я думаю, что он прав.",
+   "why": "Je pense que в утверждении — indicatif."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Je ne pense pas qu'il ___ raison.",
+   "opts": [
+    "avoir",
+    "a",
+    "ait"
+   ],
+   "a": [
+    "ait"
+   ],
+   "ru": "Не думаю, что он прав.",
+   "why": "Отрицание мнения — subjonctif."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Penses-tu qu'il ___ ?",
+   "opts": [
+    "viendra",
+    "venir",
+    "vienne"
+   ],
+   "a": [
+    "vienne",
+    "viendra"
+   ],
+   "ru": "Ты думаешь, он придёт?",
+   "why": "Вопрос с инверсией допускает subjonctif; в разговоре чаще indicatif."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Il est certain qu'il ___.",
+   "opts": [
+    "venir",
+    "viendra",
+    "vienne"
+   ],
+   "a": [
+    "viendra"
+   ],
+   "ru": "Точно, что он придёт.",
+   "why": "Уверенность — indicatif."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Il est possible qu'il ___.",
+   "opts": [
+    "viendra",
+    "vient",
+    "vienne"
+   ],
+   "a": [
+    "vienne"
+   ],
+   "ru": "Возможно, он придёт.",
+   "why": "Возможность — subjonctif."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Je suis content que tu ___ là.",
+   "opts": [
+    "es",
+    "être",
+    "sois"
+   ],
+   "a": [
+    "sois"
+   ],
+   "ru": "Я рад, что ты здесь.",
+   "why": "Чувство — subjonctif."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Je suis content d'___ là.",
+   "opts": [
+    "sois",
+    "être",
+    "suis"
+   ],
+   "a": [
+    "être"
+   ],
+   "ru": "Я рад, что я здесь.",
+   "why": "Одно подлежащее — de + инфинитив."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Je reste parce qu'il ___.",
+   "opts": [
+    "pleuvoir",
+    "pleut",
+    "pleuve"
+   ],
+   "a": [
+    "pleut"
+   ],
+   "ru": "Я остаюсь, потому что идёт дождь.",
+   "why": "Parce que — indicatif."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Je t'explique pour que tu ___.",
+   "opts": [
+    "comprends",
+    "comprennes",
+    "comprendre"
+   ],
+   "a": [
+    "comprennes"
+   ],
+   "ru": "Объясняю, чтобы ты понял.",
+   "why": "Pour que — subjonctif."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Je t'explique pour ___.",
+   "opts": [
+    "je t'aide",
+    "t'aider",
+    "que je t'aide"
+   ],
+   "a": [
+    "t'aider"
+   ],
+   "ru": "Объясняю, чтобы тебе помочь.",
+   "why": "Одно подлежащее — pour + инфинитив."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Appelle-moi avant qu'il ___.",
+   "opts": [
+    "part",
+    "partir",
+    "parte"
+   ],
+   "a": [
+    "parte"
+   ],
+   "ru": "Позвони мне до того, как он уйдёт.",
+   "why": "Avant que — subjonctif."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Appelle-moi avant de ___.",
+   "opts": [
+    "partir",
+    "parte",
+    "pars"
+   ],
+   "a": [
+    "partir"
+   ],
+   "ru": "Позвони мне перед уходом.",
+   "why": "Одно подлежащее — avant de + инфинитив."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Après qu'il ___ parti, j'ai rangé.",
+   "opts": [
+    "est",
+    "être",
+    "soit"
+   ],
+   "a": [
+    "est"
+   ],
+   "ru": "После того как он ушёл, я прибрался.",
+   "why": "Après que — по норме indicatif."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Bien qu'il ___ riche, il est malheureux.",
+   "opts": [
+    "soit",
+    "est",
+    "être"
+   ],
+   "a": [
+    "soit"
+   ],
+   "ru": "Хотя он богат, он несчастен.",
+   "why": "Bien que — subjonctif."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Je cherche un appartement qui ___ un balcon.",
+   "opts": [
+    "avoir",
+    "ait",
+    "a"
+   ],
+   "a": [
+    "ait"
+   ],
+   "ru": "Я ищу квартиру с балконом (какую-нибудь).",
+   "why": "Искомое — subjonctif."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "J'ai un appartement qui ___ un balcon.",
+   "opts": [
+    "a",
+    "ait",
+    "avoir"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "У меня квартира с балконом.",
+   "why": "Реальный предмет — indicatif."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "C'est le meilleur film que j'___ vu.",
+   "opts": [
+    "aie",
+    "avoir",
+    "ai"
+   ],
+   "a": [
+    "aie",
+    "ai"
+   ],
+   "ru": "Это лучший фильм, который я видел.",
+   "why": "После превосходной степени чаще subjonctif; indicatif подчёркивает факт."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Il faut que vous ___ (savoir) la vérité.",
+   "a": [
+    "sachiez"
+   ],
+   "ru": "Вам нужно знать правду.",
+   "why": "Il faut que — subjonctif."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "J'espère que tu ___ (aller) bien.",
+   "a": [
+    "vas"
+   ],
+   "ru": "Надеюсь, у тебя всё хорошо.",
+   "why": "Espérer que — indicatif."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Je doute qu'il ___ (pouvoir) venir.",
+   "a": [
+    "puisse"
+   ],
+   "ru": "Сомневаюсь, что он сможет прийти.",
+   "why": "Сомнение — subjonctif."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Je crois qu'elle ___ (être) chez elle.",
+   "a": [
+    "est"
+   ],
+   "ru": "Думаю, она дома.",
+   "why": "Croire que в утверждении — indicatif."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Quand tu ___ (arriver), appelle-moi.",
+   "a": [
+    "arriveras"
+   ],
+   "ru": "Когда приедешь, позвони.",
+   "why": "Quand о будущем — futur."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я хочу, чтобы ты знал.",
+   "a": [
+    "Je veux que tu saches."
+   ],
+   "why": "Желание + другое лицо — subjonctif."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я надеюсь, что он придёт.",
+   "a": [
+    "J'espère qu'il viendra."
+   ],
+   "why": "Espérer que — indicatif (futur)."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Не думаю, что это правда.",
+   "a": [
+    "Je ne pense pas que ce soit vrai.",
+    "Je ne crois pas que ce soit vrai."
+   ],
+   "why": "Отрицание мнения — subjonctif."
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "id": "subjonctif-formes",
+ "title": "Subjonctif: формы",
+ "blurb": "Présent и passé du subjonctif: que je sois, que tu aies, qu'il fasse, qu'il puisse, que nous allions; после il faut que, je veux que.",
+ "ref": {
+  "label": "Раздел 3",
+  "url": "https://french.f-y.name/03.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Il faut que tu ___ patient.",
+   "opts": [
+    "sois",
+    "seras",
+    "es"
+   ],
+   "a": [
+    "sois"
+   ],
+   "ru": "Тебе нужно быть терпеливым.",
+   "why": "Être в subjonctif: que je sois, que tu sois."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Je veux qu'il ___ raison.",
+   "opts": [
+    "a",
+    "aura",
+    "ait"
+   ],
+   "a": [
+    "ait"
+   ],
+   "ru": "Я хочу, чтобы он оказался прав.",
+   "why": "Avoir: qu'il ait."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Il faut que nous ___ maintenant.",
+   "opts": [
+    "partirons",
+    "partions",
+    "partons"
+   ],
+   "a": [
+    "partions"
+   ],
+   "ru": "Нам надо уходить сейчас.",
+   "why": "Nous в subjonctif — -ions: que nous partions."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Je doute qu'elle ___ venir.",
+   "opts": [
+    "puisse",
+    "pourra",
+    "peut"
+   ],
+   "a": [
+    "puisse"
+   ],
+   "ru": "Сомневаюсь, что она сможет прийти.",
+   "why": "Pouvoir: qu'elle puisse."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Il faut que tu ___ tes devoirs.",
+   "opts": [
+    "fasses",
+    "fais",
+    "feras"
+   ],
+   "a": [
+    "fasses"
+   ],
+   "ru": "Тебе нужно сделать уроки.",
+   "why": "Faire: que je fasse, que tu fasses."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Bien qu'il ___ tard, je travaille encore.",
+   "opts": [
+    "est",
+    "était",
+    "soit"
+   ],
+   "a": [
+    "soit"
+   ],
+   "ru": "Хотя уже поздно, я ещё работаю.",
+   "why": "Bien que — всегда subjonctif."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Je suis content que vous ___ là.",
+   "opts": [
+    "êtes",
+    "soyez",
+    "serez"
+   ],
+   "a": [
+    "soyez"
+   ],
+   "ru": "Я рад, что вы здесь.",
+   "why": "Чувство + que → subjonctif: que vous soyez."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Il faut que j'___ à la banque.",
+   "opts": [
+    "aille",
+    "vais",
+    "allais"
+   ],
+   "a": [
+    "aille"
+   ],
+   "ru": "Мне нужно сходить в банк.",
+   "why": "Aller: que j'aille, que nous allions."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Je veux que tu ___ la vérité.",
+   "opts": [
+    "sais",
+    "savais",
+    "saches"
+   ],
+   "a": [
+    "saches"
+   ],
+   "ru": "Я хочу, чтобы ты знал правду.",
+   "why": "Savoir: que je sache."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Je suis désolé que tu ___ malade.",
+   "opts": [
+    "avais été",
+    "aies été",
+    "as été"
+   ],
+   "a": [
+    "aies été"
+   ],
+   "ru": "Мне жаль, что ты болел.",
+   "why": "Действие раньше — subjonctif passé: que tu aies été."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Il est possible qu'il ___ déjà.",
+   "opts": [
+    "part",
+    "est parti",
+    "soit parti"
+   ],
+   "a": [
+    "soit parti"
+   ],
+   "ru": "Возможно, он уже ушёл.",
+   "why": "Возможность + действие раньше — subjonctif passé."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Je cherche quelqu'un qui ___ parler chinois.",
+   "opts": [
+    "saura",
+    "sache",
+    "sait"
+   ],
+   "a": [
+    "sache"
+   ],
+   "ru": "Я ищу кого-нибудь, кто умеет говорить по-китайски.",
+   "why": "Человек пока неизвестен — subjonctif."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Il faut que tu ___ (venir) demain.",
+   "a": [
+    "viennes"
+   ],
+   "ru": "Тебе нужно прийти завтра.",
+   "why": "Venir: que je vienne, que nous venions."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Je veux que vous ___ (prendre) un taxi.",
+   "a": [
+    "preniez"
+   ],
+   "ru": "Я хочу, чтобы вы взяли такси.",
+   "why": "Prendre: que je prenne, que vous preniez."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Il faut qu'ils ___ (finir) avant midi.",
+   "a": [
+    "finissent"
+   ],
+   "ru": "Им нужно закончить до полудня.",
+   "why": "Основа от ils finissent + -ent."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Je préfère que tu ___ (rester) ici.",
+   "a": [
+    "restes"
+   ],
+   "ru": "Я предпочитаю, чтобы ты остался здесь.",
+   "why": "-er: que tu restes."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Il faut que nous ___ (être) prudents.",
+   "a": [
+    "soyons"
+   ],
+   "ru": "Нам нужно быть осторожными.",
+   "why": "Être: que nous soyons."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "J'ai peur qu'il ne ___ (pleuvoir).",
+   "a": [
+    "pleuve"
+   ],
+   "ru": "Боюсь, что пойдёт дождь.",
+   "why": "Pleuvoir: qu'il pleuve; ne здесь не отрицание."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Il faut que je ___ (faire) les courses.",
+   "a": [
+    "fasse"
+   ],
+   "ru": "Мне надо сходить за продуктами.",
+   "why": "Faire: que je fasse."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Je veux qu'elle ___ (avoir) le temps.",
+   "a": [
+    "ait"
+   ],
+   "ru": "Я хочу, чтобы у неё было время.",
+   "why": "Avoir: qu'elle ait."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "Avant que tu ___ (partir), on mange.",
+   "a": [
+    "partes"
+   ],
+   "ru": "Перед тем как ты уйдёшь, поедим.",
+   "why": "Avant que + subjonctif."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "Pour que vous ___ (comprendre), je répète.",
+   "a": [
+    "compreniez"
+   ],
+   "ru": "Чтобы вы поняли, я повторю.",
+   "why": "Pour que + subjonctif."
+  },
+  {
+   "id": "form-011",
+   "sub": "form",
+   "q": "Il faut qu'on ___ (aller) au marché.",
+   "a": [
+    "aille"
+   ],
+   "ru": "Нам надо сходить на рынок.",
+   "why": "On = он по форме: qu'on aille."
+  },
+  {
+   "id": "form-012",
+   "sub": "form",
+   "q": "Je ne pense pas qu'il ___ (vouloir) venir.",
+   "a": [
+    "veuille"
+   ],
+   "ru": "Не думаю, что он захочет прийти.",
+   "why": "Vouloir: qu'il veuille."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Тебе нужно уйти.",
+   "a": [
+    "Il faut que tu partes.",
+    "Tu dois partir.",
+    "Il faut que tu t'en ailles."
+   ],
+   "why": "Il faut que + subjonctif."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я хочу, чтобы ты пришёл.",
+   "a": [
+    "Je veux que tu viennes."
+   ],
+   "why": "Vouloir que + subjonctif."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Хотя он устал, он работает.",
+   "a": [
+    "Bien qu'il soit fatigué, il travaille.",
+    "Quoiqu'il soit fatigué, il travaille."
+   ],
+   "why": "Bien que — subjonctif."
+  }
+ ]
+}

@@ -1,0 +1,377 @@
+{
+ "id": "comparatifs",
+ "title": "Сравнения",
+ "blurb": "Plus … que, moins, aussi … que, autant de; meilleur или mieux, pire, le plus beau; plus de / plus que.",
+ "ref": {
+  "label": "Раздел 30",
+  "url": "https://french.f-y.name/30.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Paul est plus grand ___ moi.",
+   "opts": [
+    "de",
+    "comme",
+    "que"
+   ],
+   "a": [
+    "que"
+   ],
+   "ru": "Поль выше меня.",
+   "why": "Сравнение — que."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Il est ___ grand que son frère.",
+   "opts": [
+    "autant",
+    "si",
+    "aussi"
+   ],
+   "a": [
+    "aussi"
+   ],
+   "ru": "Он такой же высокий, как брат.",
+   "why": "Равенство с прилагательным — aussi … que."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "J'ai ___ de livres que toi.",
+   "opts": [
+    "autant",
+    "si",
+    "aussi"
+   ],
+   "a": [
+    "autant"
+   ],
+   "ru": "У меня столько же книг, сколько у тебя.",
+   "why": "С существительным — autant de."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ce restaurant est ___ que l'autre.",
+   "opts": [
+    "meilleur",
+    "plus bon",
+    "mieux"
+   ],
+   "a": [
+    "meilleur"
+   ],
+   "ru": "Этот ресторан лучше того.",
+   "why": "Прилагательное bon → meilleur."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Elle chante ___ que moi.",
+   "opts": [
+    "mieux",
+    "meilleur",
+    "plus bien"
+   ],
+   "a": [
+    "mieux"
+   ],
+   "ru": "Она поёт лучше меня.",
+   "why": "Наречие bien → mieux."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Je me sens ___ aujourd'hui.",
+   "opts": [
+    "meilleur",
+    "bien mieux que",
+    "mieux"
+   ],
+   "a": [
+    "mieux"
+   ],
+   "ru": "Сегодня я чувствую себя лучше.",
+   "why": "При глаголе — mieux."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "C'est le ___ film de l'année.",
+   "opts": [
+    "plus bon",
+    "mieux",
+    "meilleur"
+   ],
+   "a": [
+    "meilleur"
+   ],
+   "ru": "Это лучший фильм года.",
+   "why": "Превосходная — le meilleur."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "C'est la plus belle ville ___ monde.",
+   "opts": [
+    "dans le",
+    "de",
+    "du"
+   ],
+   "a": [
+    "du"
+   ],
+   "ru": "Это самый красивый город в мире.",
+   "why": "После превосходной — de: du monde."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "La situation est ___ qu'hier.",
+   "opts": [
+    "mal",
+    "pire",
+    "plus mal"
+   ],
+   "a": [
+    "pire"
+   ],
+   "ru": "Ситуация хуже, чем вчера.",
+   "why": "Mauvais → pire (или plus mauvais)."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Il y a ___ de 100 personnes.",
+   "opts": [
+    "plus",
+    "davantage",
+    "plus que"
+   ],
+   "a": [
+    "plus"
+   ],
+   "ru": "Здесь больше ста человек.",
+   "why": "Перед числом — plus de."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Il travaille ___ que moi.",
+   "opts": [
+    "plus de",
+    "plus des",
+    "plus"
+   ],
+   "a": [
+    "plus"
+   ],
+   "ru": "Он работает больше меня.",
+   "why": "С глаголом — plus que."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Il a ___ d'argent que moi.",
+   "opts": [
+    "moins",
+    "peu",
+    "moins que"
+   ],
+   "a": [
+    "moins"
+   ],
+   "ru": "У него меньше денег, чем у меня.",
+   "why": "С существительным — moins de … que."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Ce livre est ___ intéressant que le film.",
+   "opts": [
+    "moins de",
+    "mineur",
+    "moins"
+   ],
+   "a": [
+    "moins"
+   ],
+   "ru": "Эта книга менее интересна, чем фильм.",
+   "why": "Moins + прилагательное + que."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "C'est ___ bon !",
+   "opts": [
+    "trop beaucoup",
+    "beaucoup",
+    "très"
+   ],
+   "a": [
+    "très"
+   ],
+   "ru": "Это очень вкусно!",
+   "why": "С прилагательным — très, не beaucoup."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Il fait ___ chaud qu'hier.",
+   "opts": [
+    "davantage de",
+    "plus",
+    "plus de"
+   ],
+   "a": [
+    "plus"
+   ],
+   "ru": "Сегодня жарче, чем вчера.",
+   "why": "Plus + прилагательное."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "C'est ___ cher que je pensais.",
+   "opts": [
+    "le plus",
+    "plus de",
+    "plus"
+   ],
+   "a": [
+    "plus"
+   ],
+   "ru": "Это дороже, чем я думал.",
+   "why": "Plus … que + придаточное."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Elle est la ___ intelligente de la classe.",
+   "opts": [
+    "meilleure",
+    "plus",
+    "mieux"
+   ],
+   "a": [
+    "plus"
+   ],
+   "ru": "Она самая умная в классе.",
+   "why": "Превосходная: la plus + прилагательное."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Mon frère est ___ que moi.",
+   "opts": [
+    "plus vieux de",
+    "aîné de",
+    "plus âgé"
+   ],
+   "a": [
+    "plus âgé"
+   ],
+   "ru": "Мой брат старше меня.",
+   "why": "Plus âgé que (aîné — «старший», без que)."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Ce gâteau est ___ (лучше) que l'autre.",
+   "a": [
+    "meilleur"
+   ],
+   "ru": "Этот торт лучше другого.",
+   "why": "Bon → meilleur."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Tu parles français ___ (лучше) que moi.",
+   "a": [
+    "mieux"
+   ],
+   "ru": "Ты говоришь по-французски лучше меня.",
+   "why": "Bien → mieux."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Paris est ___ (самый большой) ville de France.",
+   "a": [
+    "la plus grande"
+   ],
+   "ru": "Париж — самый большой город Франции.",
+   "why": "Ville — женского рода: la plus grande."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Il a ___ (столько же) d'amis que moi.",
+   "a": [
+    "autant"
+   ],
+   "ru": "У него столько же друзей, сколько у меня.",
+   "why": "Autant de + существительное."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ce n'est pas ___ (так) facile que ça.",
+   "a": [
+    "si",
+    "aussi"
+   ],
+   "ru": "Это не так просто.",
+   "why": "В отрицании можно si или aussi."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "C'est le ___ (худший) jour de ma vie.",
+   "a": [
+    "pire"
+   ],
+   "ru": "Это худший день в моей жизни.",
+   "why": "Le pire."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Ты лучше меня.",
+   "a": [
+    "Tu es meilleur que moi.",
+    "Tu es meilleure que moi."
+   ],
+   "why": "Bon → meilleur."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я чувствую себя лучше.",
+   "a": [
+    "Je me sens mieux.",
+    "Je vais mieux.",
+    "Ça va mieux."
+   ],
+   "why": "При глаголе — mieux."
+  }
+ ]
+}

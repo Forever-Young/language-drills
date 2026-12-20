@@ -1,0 +1,433 @@
+{
+ "id": "faux-amis",
+ "title": "Ложные друзья",
+ "blurb": "Слова, похожие на русские или английские, но с другим значением: magazine, cabinet, caution, cave, actuellement, librairie, location, supporter, attendre.",
+ "ref": {
+  "label": "Раздел 40",
+  "url": "https://french.f-y.name/40.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "J'achète du pain dans un petit ___.",
+   "opts": [
+    "magazine",
+    "cabinet",
+    "magasin"
+   ],
+   "a": [
+    "magasin"
+   ],
+   "ru": "Я покупаю хлеб в маленьком магазине.",
+   "why": "Магазин — magasin; magazine — журнал."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Je lis un ___ de mode.",
+   "opts": [
+    "magazine",
+    "magasin",
+    "journal intime"
+   ],
+   "a": [
+    "magazine"
+   ],
+   "ru": "Я читаю модный журнал.",
+   "why": "Magazine — журнал."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Le médecin reçoit dans son ___.",
+   "opts": [
+    "magasin",
+    "cabinet",
+    "bureau de tabac"
+   ],
+   "a": [
+    "cabinet"
+   ],
+   "ru": "Врач принимает в своём кабинете.",
+   "why": "Cabinet — кабинет врача или юриста."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Pour louer l'appartement, il faut payer une ___.",
+   "opts": [
+    "prudence",
+    "caution",
+    "location"
+   ],
+   "a": [
+    "caution"
+   ],
+   "ru": "Чтобы снять квартиру, нужно внести залог.",
+   "why": "Caution — залог."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Le vin est à la ___.",
+   "opts": [
+    "caverne",
+    "grotte",
+    "cave"
+   ],
+   "a": [
+    "cave"
+   ],
+   "ru": "Вино в погребе.",
+   "why": "Cave — погреб; пещера — grotte."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___, je travaille à Lyon.",
+   "opts": [
+    "En fait",
+    "Actuellement",
+    "Éventuellement"
+   ],
+   "a": [
+    "Actuellement"
+   ],
+   "ru": "Сейчас я работаю в Лионе.",
+   "why": "Actuellement — «в настоящее время», а не «на самом деле»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___, je n'ai pas aimé le film.",
+   "opts": [
+    "En fait",
+    "Éventuellement",
+    "Actuellement"
+   ],
+   "a": [
+    "En fait"
+   ],
+   "ru": "На самом деле фильм мне не понравился.",
+   "why": "«На самом деле» — en fait."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "J'achète mes livres à la ___.",
+   "opts": [
+    "librairie",
+    "bibliothèque",
+    "papeterie"
+   ],
+   "a": [
+    "librairie"
+   ],
+   "ru": "Я покупаю книги в книжном магазине.",
+   "why": "Librairie — книжный магазин."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "J'emprunte des livres à la ___.",
+   "opts": [
+    "boutique",
+    "bibliothèque",
+    "librairie"
+   ],
+   "a": [
+    "bibliothèque"
+   ],
+   "ru": "Я беру книги в библиотеке.",
+   "why": "Библиотека — bibliothèque."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "La ___ de la voiture coûte 50 euros par jour.",
+   "opts": [
+    "place",
+    "location",
+    "position"
+   ],
+   "a": [
+    "location"
+   ],
+   "ru": "Аренда машины стоит 50 евро в день.",
+   "why": "Location — аренда."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Je ne ___ pas le bruit.",
+   "opts": [
+    "aide",
+    "soutiens",
+    "supporte"
+   ],
+   "a": [
+    "supporte"
+   ],
+   "ru": "Я не выношу шум.",
+   "why": "Supporter — терпеть, выносить; поддерживать — soutenir."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Je t'___ devant le cinéma.",
+   "opts": [
+    "attends",
+    "assiste",
+    "visite"
+   ],
+   "a": [
+    "attends"
+   ],
+   "ru": "Я жду тебя у кинотеатра.",
+   "why": "Attendre — ждать."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "J'ai ___ à la conférence.",
+   "opts": [
+    "assisté",
+    "aidé",
+    "attendu"
+   ],
+   "a": [
+    "assisté"
+   ],
+   "ru": "Я был на конференции.",
+   "why": "Assister à — присутствовать."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Il ___ qu'il est malade, mais je ne le crois pas.",
+   "opts": [
+    "feint de",
+    "prétend",
+    "fait semblant"
+   ],
+   "a": [
+    "prétend"
+   ],
+   "ru": "Он утверждает, что болен, но я не верю.",
+   "why": "Prétendre — утверждать; притворяться — faire semblant."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Tu as de la ___ pour le parking ?",
+   "opts": [
+    "argent",
+    "caisse",
+    "monnaie"
+   ],
+   "a": [
+    "monnaie"
+   ],
+   "ru": "У тебя есть мелочь на парковку?",
+   "why": "Monnaie — мелочь; деньги вообще — l'argent."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Il a une ___ à la jambe.",
+   "opts": [
+    "bénédiction",
+    "blessure",
+    "injure"
+   ],
+   "a": [
+    "blessure"
+   ],
+   "ru": "У него рана на ноге.",
+   "why": "Blessure — рана."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Mon fils va au ___.",
+   "opts": [
+    "collège",
+    "lycée professionnel",
+    "université"
+   ],
+   "a": [
+    "collège"
+   ],
+   "ru": "Мой сын ходит в среднюю школу.",
+   "why": "Collège — средняя школа (11–15 лет)."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Cette rue est très ___.",
+   "opts": [
+    "large",
+    "longue",
+    "grande"
+   ],
+   "a": [
+    "large"
+   ],
+   "ru": "Эта улица очень широкая.",
+   "why": "Large — широкий."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Tes mains sont ___ !",
+   "opts": [
+    "propres",
+    "soldes",
+    "sales"
+   ],
+   "a": [
+    "sales"
+   ],
+   "ru": "У тебя грязные руки!",
+   "why": "Sale — грязный."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Il porte une ___ et une cravate.",
+   "opts": [
+    "gilet",
+    "blouse",
+    "veste"
+   ],
+   "a": [
+    "veste"
+   ],
+   "ru": "Он в пиджаке и галстуке.",
+   "why": "Veste — пиджак; жилет — gilet."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Elle a une ___ en or.",
+   "opts": [
+    "sac",
+    "bagage",
+    "bague"
+   ],
+   "a": [
+    "bague"
+   ],
+   "ru": "У неё золотое кольцо.",
+   "why": "Bague — кольцо."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Il met une ___ pour le soleil.",
+   "opts": [
+    "casque",
+    "cagoule",
+    "casquette"
+   ],
+   "a": [
+    "casquette"
+   ],
+   "ru": "Он надевает кепку от солнца.",
+   "why": "Casquette — кепка; каска — casque."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Quelle ___ ! Le film était nul.",
+   "opts": [
+    "déception",
+    "illusion",
+    "tromperie"
+   ],
+   "a": [
+    "déception"
+   ],
+   "ru": "Какое разочарование! Фильм был ужасный.",
+   "why": "Déception — разочарование."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "Il était très ___ quand on l'a félicité.",
+   "opts": [
+    "fier",
+    "enceinte",
+    "embarrassé"
+   ],
+   "a": [
+    "embarrassé"
+   ],
+   "ru": "Он очень смутился, когда его поздравили.",
+   "why": "Embarrassé — смущённый."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "Ma sœur est ___ de trois mois.",
+   "opts": [
+    "embarrassée",
+    "gênée",
+    "enceinte"
+   ],
+   "a": [
+    "enceinte"
+   ],
+   "ru": "Моя сестра на третьем месяце беременности.",
+   "why": "Беременная — enceinte."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "Je mets du ___ sur ma tartine.",
+   "opts": [
+    "crème",
+    "confiture",
+    "beurre"
+   ],
+   "a": [
+    "beurre"
+   ],
+   "ru": "Я мажу бутерброд сливочным маслом.",
+   "why": "Beurre — сливочное масло."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Мне надо отдохнуть.",
+   "a": [
+    "J'ai besoin de me reposer.",
+    "Je dois me reposer.",
+    "Il faut que je me repose."
+   ],
+   "why": "Отдыхать — se reposer (rester — оставаться)."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я понял свою ошибку.",
+   "a": [
+    "Je me suis rendu compte de mon erreur.",
+    "J'ai compris mon erreur.",
+    "J'ai réalisé mon erreur."
+   ],
+   "why": "Осознать — se rendre compte (réaliser в этом смысле — разговорное)."
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "id": "relatifs",
+ "title": "Qui, que, dont, où, lequel",
+ "blurb": "Относительные слова: le livre que je lis, l'homme qui parle, le film dont je parle, la ville où j'habite, la raison pour laquelle, ce qui / ce que.",
+ "ref": {
+  "label": "Раздел 28",
+  "url": "https://french.f-y.name/28.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Le livre ___ je lis est intéressant.",
+   "opts": [
+    "qui",
+    "dont",
+    "que"
+   ],
+   "a": [
+    "que"
+   ],
+   "ru": "Книга, которую я читаю, интересная.",
+   "why": "Прямое дополнение — que."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "L'homme ___ parle est mon père.",
+   "opts": [
+    "qui",
+    "que",
+    "dont"
+   ],
+   "a": [
+    "qui"
+   ],
+   "ru": "Человек, который говорит, — мой отец.",
+   "why": "Подлежащее — qui."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Le film ___ je parle est sorti hier.",
+   "opts": [
+    "que",
+    "où",
+    "dont"
+   ],
+   "a": [
+    "dont"
+   ],
+   "ru": "Фильм, о котором я говорю, вышел вчера.",
+   "why": "Parler de → dont."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "La ville ___ j'habite est petite.",
+   "opts": [
+    "dont",
+    "que",
+    "où"
+   ],
+   "a": [
+    "où"
+   ],
+   "ru": "Город, в котором я живу, маленький.",
+   "why": "Место — où."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Le jour ___ je t'ai rencontré, il pleuvait.",
+   "opts": [
+    "où",
+    "que",
+    "quand"
+   ],
+   "a": [
+    "où"
+   ],
+   "ru": "В тот день, когда я тебя встретил, шёл дождь.",
+   "why": "После слов времени — où, а не quand."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "C'est un ami ___ je peux compter.",
+   "opts": [
+    "que",
+    "sur qui",
+    "dont"
+   ],
+   "a": [
+    "sur qui"
+   ],
+   "ru": "Это друг, на которого я могу рассчитывать.",
+   "why": "Compter sur + человек → sur qui."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "La personne ___ j'ai écrit n'a pas répondu.",
+   "opts": [
+    "dont",
+    "à qui",
+    "que"
+   ],
+   "a": [
+    "à qui"
+   ],
+   "ru": "Человек, которому я написал, не ответил.",
+   "why": "Écrire à + человек → à qui."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "La raison pour ___ je suis venu est simple.",
+   "opts": [
+    "lequel",
+    "laquelle",
+    "qui"
+   ],
+   "a": [
+    "laquelle"
+   ],
+   "ru": "Причина, по которой я пришёл, проста.",
+   "why": "Raison — женского рода: pour laquelle."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Le stylo avec ___ j'écris est cassé.",
+   "opts": [
+    "laquelle",
+    "que",
+    "lequel"
+   ],
+   "a": [
+    "lequel"
+   ],
+   "ru": "Ручка, которой я пишу, сломана.",
+   "why": "Предлог + вещь — lequel (stylo — м. р.)."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Je ne comprends pas ___ tu dis.",
+   "opts": [
+    "ce qui",
+    "que",
+    "ce que"
+   ],
+   "a": [
+    "ce que"
+   ],
+   "ru": "Я не понимаю, что ты говоришь.",
+   "why": "«То, что» в роли дополнения — ce que."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ m'intéresse, c'est l'histoire.",
+   "opts": [
+    "Ce qui",
+    "Ce que",
+    "Qui"
+   ],
+   "a": [
+    "Ce qui"
+   ],
+   "ru": "Меня интересует история.",
+   "why": "«То, что» в роли подлежащего — ce qui."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Dis-moi ___ tu as besoin.",
+   "opts": [
+    "dont",
+    "ce que",
+    "ce dont"
+   ],
+   "a": [
+    "ce dont"
+   ],
+   "ru": "Скажи мне, что тебе нужно.",
+   "why": "Avoir besoin de → ce dont."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "C'est la femme ___ le fils est médecin.",
+   "opts": [
+    "dont",
+    "qui",
+    "que"
+   ],
+   "a": [
+    "dont"
+   ],
+   "ru": "Это женщина, сын которой врач.",
+   "why": "«Чей» — dont."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Le bureau dans ___ je travaille est grand.",
+   "opts": [
+    "laquelle",
+    "lequel",
+    "où"
+   ],
+   "a": [
+    "lequel"
+   ],
+   "ru": "Кабинет, в котором я работаю, большой.",
+   "why": "Dans + lequel (bureau — м. р.); можно и просто où."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Les amis avec ___ je pars sont sympas.",
+   "opts": [
+    "que",
+    "qui",
+    "lesquels qui"
+   ],
+   "a": [
+    "qui"
+   ],
+   "ru": "Друзья, с которыми я еду, приятные.",
+   "why": "Предлог + люди — qui (или lesquels)."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "C'est le restaurant ___ on a mangé.",
+   "opts": [
+    "où",
+    "dont",
+    "que"
+   ],
+   "a": [
+    "où"
+   ],
+   "ru": "Это ресторан, где мы ели.",
+   "why": "Место — où."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "C'est moi ___ ai raison.",
+   "opts": [
+    "qui",
+    "qu'il",
+    "que"
+   ],
+   "a": [
+    "qui"
+   ],
+   "ru": "Это я прав.",
+   "why": "C'est moi qui + глагол в форме «я»: ai."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Tout ___ brille n'est pas or.",
+   "opts": [
+    "ce que",
+    "ce qui",
+    "que"
+   ],
+   "a": [
+    "ce qui"
+   ],
+   "ru": "Не всё то золото, что блестит.",
+   "why": "Tout ce qui — подлежащее."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Le café ___ (который) je bois est bon.",
+   "a": [
+    "que"
+   ],
+   "ru": "Кофе, который я пью, хороший.",
+   "why": "Прямое дополнение — que."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "La fille ___ (которая) chante est ma sœur.",
+   "a": [
+    "qui"
+   ],
+   "ru": "Девушка, которая поёт, — моя сестра.",
+   "why": "Подлежащее — qui."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "C'est un livre ___ (о котором) on parle beaucoup.",
+   "a": [
+    "dont"
+   ],
+   "ru": "Это книга, о которой много говорят.",
+   "why": "Parler de → dont."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Le pays ___ (где) je suis né est loin.",
+   "a": [
+    "où"
+   ],
+   "ru": "Страна, где я родился, далеко.",
+   "why": "Место — où."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Fais ___ (то, что) tu veux.",
+   "a": [
+    "ce que"
+   ],
+   "ru": "Делай что хочешь.",
+   "why": "Дополнение — ce que."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "___ (То, что) est important, c'est la santé.",
+   "a": [
+    "Ce qui"
+   ],
+   "ru": "Важно здоровье.",
+   "why": "Подлежащее — ce qui."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Человек, которого я жду, опаздывает.",
+   "a": [
+    "La personne que j'attends est en retard."
+   ],
+   "why": "Прямое дополнение — que."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Это то, что мне нужно.",
+   "a": [
+    "C'est ce dont j'ai besoin.",
+    "C'est ce qu'il me faut."
+   ],
+   "why": "Avoir besoin de → ce dont."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Это дом, где я живу.",
+   "a": [
+    "C'est la maison où j'habite.",
+    "C'est la maison où je vis."
+   ],
+   "why": "Место — où."
+  }
+ ]
+}

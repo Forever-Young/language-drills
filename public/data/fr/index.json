@@ -1,0 +1,227 @@
+{
+ "lang": "fr",
+ "name": "Французский",
+ "reference": "https://french.f-y.name/",
+ "topics": [
+  {
+   "id": "indicatif",
+   "title": "Indicatif: формы",
+   "blurb": "Présent, passé composé и imparfait: три группы глаголов, неправильные формы (vais, fais, peux, prends) и причастия (fait, pris, venu).",
+   "ref": {
+    "label": "Разделы 1, 5",
+    "url": "https://french.f-y.name/01.html"
+   },
+   "count": 31,
+   "slug": "indicatif"
+  },
+  {
+   "id": "futur-conditionnel",
+   "title": "Futur и conditionnel: формы",
+   "blurb": "Futur simple и conditionnel présent: неправильные основы (ser-, aur-, ir-, fer-, viendr-, pourr-) и вежливые просьбы (je voudrais, pourriez-vous).",
+   "ref": {
+    "label": "Раздел 2",
+    "url": "https://french.f-y.name/02.html"
+   },
+   "count": 27,
+   "slug": "futur"
+  },
+  {
+   "id": "subjonctif-formes",
+   "title": "Subjonctif: формы",
+   "blurb": "Présent и passé du subjonctif: que je sois, que tu aies, qu'il fasse, qu'il puisse, que nous allions; после il faut que, je veux que.",
+   "ref": {
+    "label": "Раздел 3",
+    "url": "https://french.f-y.name/03.html"
+   },
+   "count": 27,
+   "slug": "subjonctif"
+  },
+  {
+   "id": "imperatif",
+   "title": "Impératif и gérondif",
+   "blurb": "Повелительное наклонение с местоимениями (dis-moi, donne-le-moi, ne le dis pas, vas-y) и gérondif (en lisant).",
+   "ref": {
+    "label": "Раздел 4",
+    "url": "https://french.f-y.name/04.html"
+   },
+   "count": 26,
+   "slug": "imperatif"
+  },
+  {
+   "id": "passe",
+   "title": "Passé composé или imparfait",
+   "blurb": "Событие или фон в прошлом: hier je suis allé / avant j'allais, je lisais quand il a sonné, il faisait beau; plus-que-parfait.",
+   "ref": {
+    "label": "Раздел 6",
+    "url": "https://french.f-y.name/06.html"
+   },
+   "count": 27,
+   "slug": "passe"
+  },
+  {
+   "id": "avoir-etre",
+   "title": "Avoir или être",
+   "blurb": "Вспомогательный глагол в passé composé: глаголы движения и состояния с être, возвратные глаголы, глаголы с двумя вспомогательными (sortir, monter, passer).",
+   "ref": {
+    "label": "Раздел 7",
+    "url": "https://french.f-y.name/07.html"
+   },
+   "count": 27,
+   "slug": "avoir-etre"
+  },
+  {
+   "id": "accord-participe",
+   "title": "Согласование participe passé",
+   "blurb": "Когда причастие меняет окончание: с être — с подлежащим, с avoir — с прямым дополнением, стоящим раньше (la lettre que j'ai écrite), у возвратных глаголов.",
+   "ref": {
+    "label": "Раздел 8",
+    "url": "https://french.f-y.name/08.html"
+   },
+   "count": 27,
+   "slug": "accord"
+  },
+  {
+   "id": "modaux",
+   "title": "Модальные глаголы",
+   "blurb": "Pouvoir, vouloir, devoir, savoir, falloir: «мочь» и «уметь», savoir или connaître, il faut, вежливые формы и предположение (il doit être).",
+   "ref": {
+    "label": "Раздел 9",
+    "url": "https://french.f-y.name/09.html"
+   },
+   "count": 26,
+   "slug": "modaux"
+  },
+  {
+   "id": "indicatif-subjonctif",
+   "title": "Indicatif, subjonctif или infinitif",
+   "blurb": "Выбор наклонения: je sais qu'il est / je veux qu'il soit / je veux partir; je pense que / je ne pense pas que; союзы parce que, pour que, bien que, avant que.",
+   "ref": {
+    "label": "Раздел 10",
+    "url": "https://french.f-y.name/10.html"
+   },
+   "count": 28,
+   "slug": "modes"
+  },
+  {
+   "id": "si",
+   "title": "Условные предложения с si",
+   "blurb": "Si + présent → futur, si + imparfait → conditionnel, si + plus-que-parfait → conditionnel passé; после si не ставят futur и conditionnel.",
+   "ref": {
+    "label": "Раздел 12",
+    "url": "https://french.f-y.name/12.html"
+   },
+   "count": 26,
+   "slug": "si"
+  },
+  {
+   "id": "genre-nombre",
+   "title": "Род и число",
+   "blurb": "Род существительных и согласование прилагательных: le problème, la plage, un musée; beau / bel / belle, travaux, yeux, nouveaux.",
+   "ref": {
+    "label": "Раздел 23",
+    "url": "https://french.f-y.name/23.html"
+   },
+   "count": 28,
+   "slug": "genre"
+  },
+  {
+   "id": "articles",
+   "title": "Артикли",
+   "blurb": "Le, un, du или без артикля: j'aime le café / je bois du café / je ne bois pas de café, beaucoup de, professions, страны (en France, au Japon), вариант «—».",
+   "ref": {
+    "label": "Раздел 24",
+    "url": "https://french.f-y.name/24.html"
+   },
+   "count": 32,
+   "slug": "articles"
+  },
+  {
+   "id": "pronoms",
+   "title": "Местоимения le, lui, leur",
+   "blurb": "Прямое и косвенное дополнение: je le vois, je lui parle, je leur écris, je le lui donne, me le, ударные moi, toi, lui.",
+   "ref": {
+    "label": "Раздел 25",
+    "url": "https://french.f-y.name/25.html"
+   },
+   "count": 29,
+   "slug": "pronoms"
+  },
+  {
+   "id": "y-en",
+   "title": "Y и en",
+   "blurb": "Y «туда, об этом» и en «оттуда, его, из них»: j'y vais, j'y pense, j'en veux deux, j'en viens, il n'y en a plus, je m'en vais.",
+   "ref": {
+    "label": "Раздел 26",
+    "url": "https://french.f-y.name/26.html"
+   },
+   "count": 27,
+   "slug": "y-en"
+  },
+  {
+   "id": "relatifs",
+   "title": "Qui, que, dont, où, lequel",
+   "blurb": "Относительные слова: le livre que je lis, l'homme qui parle, le film dont je parle, la ville où j'habite, la raison pour laquelle, ce qui / ce que.",
+   "ref": {
+    "label": "Раздел 28",
+    "url": "https://french.f-y.name/28.html"
+   },
+   "count": 27,
+   "slug": "relatifs"
+  },
+  {
+   "id": "comparatifs",
+   "title": "Сравнения",
+   "blurb": "Plus … que, moins, aussi … que, autant de; meilleur или mieux, pire, le plus beau; plus de / plus que.",
+   "ref": {
+    "label": "Раздел 30",
+    "url": "https://french.f-y.name/30.html"
+   },
+   "count": 26,
+   "slug": "comparatifs"
+  },
+  {
+   "id": "prepositions",
+   "title": "Предлоги и глагол + предлог",
+   "blurb": "À, de, en, dans, chez, pour, par, depuis, il y a; commencer à, finir de, penser à, avoir besoin de, essayer de.",
+   "ref": {
+    "label": "Разделы 33–34",
+    "url": "https://french.f-y.name/33.html"
+   },
+   "count": 34,
+   "slug": "prepositions"
+  },
+  {
+   "id": "faux-amis",
+   "title": "Ложные друзья",
+   "blurb": "Слова, похожие на русские или английские, но с другим значением: magazine, cabinet, caution, cave, actuellement, librairie, location, supporter, attendre.",
+   "ref": {
+    "label": "Раздел 40",
+    "url": "https://french.f-y.name/40.html"
+   },
+   "count": 28,
+   "slug": "faux-amis"
+  },
+  {
+   "id": "orthographe",
+   "title": "Акценты и омофоны",
+   "blurb": "Où / ou, a / à, ces / ses, c'est / s'est, é / er / ez, акценты и апостроф: где ставить знак и как выбрать правильное написание. Проверка строгая.",
+   "ref": {
+    "label": "Разделы 43–44",
+    "url": "https://french.f-y.name/43.html"
+   },
+   "count": 30,
+   "slug": "orthographe"
+  },
+  {
+   "id": "nombres",
+   "title": "Числа и даты",
+   "blurb": "Числительные (soixante-dix, quatre-vingts, quatre-vingt-dix), их написание, порядковые (premier, deuxième), даты (le 1er mai) и время.",
+   "ref": {
+    "label": "Разделы 45–46",
+    "url": "https://french.f-y.name/45.html"
+   },
+   "count": 29,
+   "slug": "nombres"
+  }
+ ]
+}

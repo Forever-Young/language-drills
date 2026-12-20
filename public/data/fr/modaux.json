@@ -1,0 +1,365 @@
+{
+ "id": "modaux",
+ "title": "Модальные глаголы",
+ "blurb": "Pouvoir, vouloir, devoir, savoir, falloir: «мочь» и «уметь», savoir или connaître, il faut, вежливые формы и предположение (il doit être).",
+ "ref": {
+  "label": "Раздел 9",
+  "url": "https://french.f-y.name/09.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Tu ___ nager ?",
+   "opts": [
+    "peux",
+    "sais",
+    "connais"
+   ],
+   "a": [
+    "sais"
+   ],
+   "ru": "Ты умеешь плавать?",
+   "why": "Умение — savoir."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Je ne ___ pas nager aujourd'hui, j'ai mal au dos.",
+   "opts": [
+    "peux",
+    "sais",
+    "dois"
+   ],
+   "a": [
+    "peux"
+   ],
+   "ru": "Сегодня я не могу плавать: болит спина.",
+   "why": "Возможность в данной ситуации — pouvoir."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Tu ___ Paris ?",
+   "opts": [
+    "connais",
+    "peux",
+    "sais"
+   ],
+   "a": [
+    "connais"
+   ],
+   "ru": "Ты знаешь Париж?",
+   "why": "Знать место или человека — connaître."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Tu ___ où il habite ?",
+   "opts": [
+    "peux",
+    "sais",
+    "connais"
+   ],
+   "a": [
+    "sais"
+   ],
+   "ru": "Ты знаешь, где он живёт?",
+   "why": "Знать факт (où, que, si) — savoir."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Je ___ Marie depuis dix ans.",
+   "opts": [
+    "dois",
+    "connais",
+    "sais"
+   ],
+   "a": [
+    "connais"
+   ],
+   "ru": "Я знаю Мари десять лет.",
+   "why": "Знать человека — connaître."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ partir maintenant.",
+   "opts": [
+    "Il peut",
+    "Il faut",
+    "Il doit"
+   ],
+   "a": [
+    "Il faut"
+   ],
+   "ru": "Надо уходить сейчас.",
+   "why": "Обобщённое «надо» — il faut."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Il ___ être fatigué après ce voyage.",
+   "opts": [
+    "faut",
+    "doit",
+    "peut"
+   ],
+   "a": [
+    "doit"
+   ],
+   "ru": "Он, должно быть, устал после поездки.",
+   "why": "Devoir выражает и предположение."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Je lui ___ cent euros.",
+   "opts": [
+    "dois",
+    "peux",
+    "faut"
+   ],
+   "a": [
+    "dois"
+   ],
+   "ru": "Я должен ему сто евро.",
+   "why": "Devoir + сумма — «быть должным»."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___-je ouvrir la fenêtre ?",
+   "opts": [
+    "Peut",
+    "Peux",
+    "Puis"
+   ],
+   "a": [
+    "Puis"
+   ],
+   "ru": "Можно мне открыть окно?",
+   "why": "В инверсии с je — puis-je."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Je ___ bien un thé.",
+   "opts": [
+    "sais",
+    "veux",
+    "dois"
+   ],
+   "a": [
+    "veux"
+   ],
+   "ru": "Я бы не отказался от чая.",
+   "why": "Vouloir bien — «охотно, с удовольствием»."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Tu ___ me passer le sel ?",
+   "opts": [
+    "sais",
+    "dois",
+    "peux"
+   ],
+   "a": [
+    "peux"
+   ],
+   "ru": "Можешь передать мне соль?",
+   "why": "Просьба — pouvoir."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Il ne ___ pas fumer ici.",
+   "opts": [
+    "peut",
+    "faut",
+    "doit"
+   ],
+   "a": [
+    "faut"
+   ],
+   "ru": "Здесь нельзя курить.",
+   "why": "Il ne faut pas — «нельзя»."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Tu ___ venir si tu es fatigué.",
+   "opts": [
+    "ne peux pas",
+    "n'es pas obligé de",
+    "ne dois pas"
+   ],
+   "a": [
+    "n'es pas obligé de"
+   ],
+   "ru": "Ты не обязан приходить, если устал.",
+   "why": "«Не обязательно» — ne pas être obligé de; tu ne dois pas — «тебе нельзя»."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "J'ai ___ partir plus tôt.",
+   "opts": [
+    "du",
+    "dû",
+    "dus"
+   ],
+   "a": [
+    "dû"
+   ],
+   "ru": "Мне пришлось уйти раньше.",
+   "why": "Причастие от devoir — dû, с циркумфлексом."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Hier, je n'ai pas ___ venir.",
+   "opts": [
+    "pu",
+    "pouvoir",
+    "pus"
+   ],
+   "a": [
+    "pu"
+   ],
+   "ru": "Вчера я не смог прийти.",
+   "why": "Причастие от pouvoir — pu."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Vous ___ (pouvoir) répéter, s'il vous plaît ?",
+   "a": [
+    "pouvez",
+    "pourriez"
+   ],
+   "ru": "Можете повторить, пожалуйста?",
+   "why": "Pouvoir: vous pouvez; вежливее — pourriez."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Ils ___ (vouloir) partir.",
+   "a": [
+    "veulent"
+   ],
+   "ru": "Они хотят уехать.",
+   "why": "Vouloir: ils veulent."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Nous ___ (devoir) travailler demain.",
+   "a": [
+    "devons"
+   ],
+   "ru": "Завтра нам нужно работать.",
+   "why": "Devoir: nous devons."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Elle ___ (savoir) parler trois langues.",
+   "a": [
+    "sait"
+   ],
+   "ru": "Она говорит на трёх языках.",
+   "why": "Savoir + инфинитив — умение."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Tu ___ (devoir) me le dire avant !",
+   "a": [
+    "aurais dû"
+   ],
+   "ru": "Тебе следовало сказать мне раньше!",
+   "why": "Упрёк — conditionnel passé: tu aurais dû."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Il ___ (falloir) que tu viennes.",
+   "a": [
+    "faut"
+   ],
+   "ru": "Нужно, чтобы ты пришёл.",
+   "why": "Il faut que + subjonctif."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Je ___ (vouloir) vous poser une question.",
+   "a": [
+    "voudrais"
+   ],
+   "ru": "Я хотел бы задать вам вопрос.",
+   "why": "Вежливо — conditionnel."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Est-ce que je ___ (pouvoir) entrer ?",
+   "a": [
+    "peux"
+   ],
+   "ru": "Можно войти?",
+   "why": "Pouvoir: je peux."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Можно войти?",
+   "a": [
+    "Je peux entrer ?",
+    "Est-ce que je peux entrer ?",
+    "Puis-je entrer ?"
+   ],
+   "why": "Разрешение — pouvoir."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я не умею готовить.",
+   "a": [
+    "Je ne sais pas cuisiner.",
+    "Je sais pas cuisiner.",
+    "Je ne sais pas faire la cuisine."
+   ],
+   "why": "Умение — savoir."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Мне надо идти.",
+   "a": [
+    "Je dois partir.",
+    "Il faut que je parte.",
+    "Je dois y aller.",
+    "Il faut que j'y aille."
+   ],
+   "why": "Devoir или il faut que."
+  }
+ ]
+}

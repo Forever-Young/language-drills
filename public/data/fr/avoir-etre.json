@@ -1,0 +1,390 @@
+{
+ "id": "avoir-etre",
+ "title": "Avoir или être",
+ "blurb": "Вспомогательный глагол в passé composé: глаголы движения и состояния с être, возвратные глаголы, глаголы с двумя вспомогательными (sortir, monter, passer).",
+ "ref": {
+  "label": "Раздел 7",
+  "url": "https://french.f-y.name/07.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Nous ___ allés au cinéma.",
+   "opts": [
+    "avons",
+    "sommes",
+    "allons"
+   ],
+   "a": [
+    "sommes"
+   ],
+   "ru": "Мы ходили в кино.",
+   "why": "Aller — с être."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Tu ___ mangé une pizza ?",
+   "opts": [
+    "es",
+    "as",
+    "t'es"
+   ],
+   "a": [
+    "as"
+   ],
+   "ru": "Ты съел пиццу?",
+   "why": "Большинство глаголов — с avoir."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Elle ___ née en 1990.",
+   "opts": [
+    "est",
+    "a",
+    "s'est"
+   ],
+   "a": [
+    "est"
+   ],
+   "ru": "Она родилась в 1990 году.",
+   "why": "Naître — с être."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Je me ___ levé tard.",
+   "opts": [
+    "suis",
+    "lève",
+    "ai"
+   ],
+   "a": [
+    "suis"
+   ],
+   "ru": "Я поздно встал.",
+   "why": "Возвратные глаголы — с être."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ils ___ restés à la maison.",
+   "opts": [
+    "ont",
+    "se sont",
+    "sont"
+   ],
+   "a": [
+    "sont"
+   ],
+   "ru": "Они остались дома.",
+   "why": "Rester — с être."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Il ___ mort en 2010.",
+   "opts": [
+    "a",
+    "s'est",
+    "est"
+   ],
+   "a": [
+    "est"
+   ],
+   "ru": "Он умер в 2010 году.",
+   "why": "Mourir — с être."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Tu ___ sorti la poubelle ?",
+   "opts": [
+    "as",
+    "t'es",
+    "es"
+   ],
+   "a": [
+    "as"
+   ],
+   "ru": "Ты вынес мусор?",
+   "why": "С прямым дополнением sortir берёт avoir."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Je ___ sorti avec des amis.",
+   "opts": [
+    "me suis",
+    "ai",
+    "suis"
+   ],
+   "a": [
+    "suis"
+   ],
+   "ru": "Я ходил гулять с друзьями.",
+   "why": "Без дополнения sortir — с être."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Elle ___ monté les valises.",
+   "opts": [
+    "s'est",
+    "a",
+    "est"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Она подняла чемоданы наверх.",
+   "why": "Monter + прямое дополнение — avoir."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Elle ___ montée au troisième étage.",
+   "opts": [
+    "a",
+    "s'est",
+    "est"
+   ],
+   "a": [
+    "est"
+   ],
+   "ru": "Она поднялась на четвёртый этаж.",
+   "why": "Monter без дополнения — être. Troisième étage — четвёртый этаж по-русски."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Nous ___ passé une semaine à Nice.",
+   "opts": [
+    "sommes",
+    "avons",
+    "nous sommes"
+   ],
+   "a": [
+    "avons"
+   ],
+   "ru": "Мы провели неделю в Ницце.",
+   "why": "Passer + время (прямое дополнение) — avoir."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Je ___ passé par la boulangerie.",
+   "opts": [
+    "ai",
+    "suis",
+    "me suis"
+   ],
+   "a": [
+    "suis"
+   ],
+   "ru": "Я зашёл в булочную.",
+   "why": "Passer par — движение, être."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Il ___ marché pendant deux heures.",
+   "opts": [
+    "a",
+    "s'est",
+    "est"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Он шёл пешком два часа.",
+   "why": "Marcher — avoir, хотя это движение."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Tu ___ couru ce matin ?",
+   "opts": [
+    "t'es",
+    "es",
+    "as"
+   ],
+   "a": [
+    "as"
+   ],
+   "ru": "Ты бегал сегодня утром?",
+   "why": "Courir — avoir."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Le film ___ commencé à huit heures.",
+   "opts": [
+    "a",
+    "s'est",
+    "est"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Фильм начался в восемь.",
+   "why": "Commencer — всегда avoir."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Elles ___ arrivées hier.",
+   "opts": [
+    "se sont",
+    "sont",
+    "ont"
+   ],
+   "a": [
+    "sont"
+   ],
+   "ru": "Они приехали вчера.",
+   "why": "Arriver — être."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Il ___ tombé dans la rue.",
+   "opts": [
+    "s'est",
+    "est",
+    "a"
+   ],
+   "a": [
+    "est"
+   ],
+   "ru": "Он упал на улице.",
+   "why": "Tomber — être."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ils ___ devenus célèbres.",
+   "opts": [
+    "se sont",
+    "ont",
+    "sont"
+   ],
+   "a": [
+    "sont"
+   ],
+   "ru": "Они стали знаменитыми.",
+   "why": "Devenir — être."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Elle ___ (partir) à six heures.",
+   "a": [
+    "est partie"
+   ],
+   "ru": "Она уехала в шесть.",
+   "why": "Partir — être, причастие согласуется: partie."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Nous ___ (rentrer) tard.",
+   "a": [
+    "sommes rentrés",
+    "sommes rentrées"
+   ],
+   "ru": "Мы вернулись поздно.",
+   "why": "Rentrer без дополнения — être."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "J'___ (rentrer) la voiture au garage.",
+   "a": [
+    "ai rentré"
+   ],
+   "ru": "Я загнал машину в гараж.",
+   "why": "Rentrer + прямое дополнение — avoir."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Ils ___ (venir) me voir.",
+   "a": [
+    "sont venus"
+   ],
+   "ru": "Они пришли ко мне.",
+   "why": "Venir — être."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Elle ___ (se coucher) à minuit.",
+   "a": [
+    "s'est couchée"
+   ],
+   "ru": "Она легла в полночь.",
+   "why": "Возвратный — être, согласование."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "J'___ (descendre) l'escalier.",
+   "a": [
+    "ai descendu"
+   ],
+   "ru": "Я спустился по лестнице.",
+   "why": "Descendre + прямое дополнение — avoir."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Qu'est-ce qui ___ (se passer) ?",
+   "a": [
+    "s'est passé"
+   ],
+   "ru": "Что случилось?",
+   "why": "Se passer — возвратный, être."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Мы приехали вчера.",
+   "a": [
+    "Nous sommes arrivés hier.",
+    "Nous sommes arrivées hier.",
+    "On est arrivés hier.",
+    "Hier, nous sommes arrivés.",
+    "On est arrivé hier."
+   ],
+   "why": "Arriver — être."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я потерял ключи.",
+   "a": [
+    "J'ai perdu mes clés.",
+    "J'ai perdu mes clefs.",
+    "J'ai perdu les clés."
+   ],
+   "why": "Perdre — avoir."
+  }
+ ]
+}

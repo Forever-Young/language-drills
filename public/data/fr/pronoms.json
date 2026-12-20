@@ -1,0 +1,416 @@
+{
+ "id": "pronoms",
+ "title": "Местоимения le, lui, leur",
+ "blurb": "Прямое и косвенное дополнение: je le vois, je lui parle, je leur écris, je le lui donne, me le, ударные moi, toi, lui.",
+ "ref": {
+  "label": "Раздел 25",
+  "url": "https://french.f-y.name/25.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Tu connais Marie ? — Oui, je ___ connais.",
+   "opts": [
+    "le",
+    "la",
+    "lui"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "Ты знаешь Мари? — Да, знаю.",
+   "why": "Connaître quelqu'un — прямое дополнение: la."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Tu vois Paul ? — Oui, je ___ vois.",
+   "opts": [
+    "lui",
+    "la",
+    "le"
+   ],
+   "a": [
+    "le"
+   ],
+   "ru": "Ты видишь Поля? — Да, вижу.",
+   "why": "Прямое м. р. — le."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Tu téléphones à Marie ? — Oui, je ___ téléphone.",
+   "opts": [
+    "lui",
+    "leur",
+    "la"
+   ],
+   "a": [
+    "lui"
+   ],
+   "ru": "Ты звонишь Мари? — Да, звоню ей.",
+   "why": "Téléphoner à — косвенное: lui (и для «ему», и для «ей»)."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Tu écris à tes parents ? — Oui, je ___ écris.",
+   "opts": [
+    "les",
+    "lui",
+    "leur"
+   ],
+   "a": [
+    "leur"
+   ],
+   "ru": "Ты пишешь родителям? — Да, пишу им.",
+   "why": "Косвенное мн. ч. — leur."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Tu as les clés ? — Oui, je ___ ai.",
+   "opts": [
+    "les",
+    "leur",
+    "lui"
+   ],
+   "a": [
+    "les"
+   ],
+   "ru": "Ключи у тебя? — Да.",
+   "why": "Прямое мн. ч. — les."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Le livre, je ___ donne à Paul.",
+   "opts": [
+    "le lui",
+    "le leur",
+    "lui le"
+   ],
+   "a": [
+    "le lui"
+   ],
+   "ru": "Книгу я отдаю Полю.",
+   "why": "Порядок: le / la / les перед lui / leur."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Tu me prêtes ton stylo ? — Oui, je ___ prête.",
+   "opts": [
+    "te lui",
+    "le te",
+    "te le"
+   ],
+   "a": [
+    "te le"
+   ],
+   "ru": "Одолжишь мне ручку? — Да, одолжу.",
+   "why": "Me / te / nous / vous стоят перед le / la / les."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Il ___ a donné les photos.",
+   "opts": [
+    "nous leur",
+    "nous les",
+    "les nous"
+   ],
+   "a": [
+    "nous les"
+   ],
+   "ru": "Он отдал нам фотографии.",
+   "why": "Nous перед les."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "J'aide ma mère. Je ___ aide souvent.",
+   "opts": [
+    "la",
+    "lui",
+    "l'"
+   ],
+   "a": [
+    "l'"
+   ],
+   "ru": "Я помогаю маме. Я часто ей помогаю.",
+   "why": "Aider quelqu'un — прямое дополнение, в отличие от русского «помогать кому»; la перед гласной → l'."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "J'ai demandé à Paul. Je ___ ai demandé.",
+   "opts": [
+    "lui",
+    "le",
+    "l'"
+   ],
+   "a": [
+    "lui"
+   ],
+   "ru": "Я спросил Поля. Я его спросил.",
+   "why": "Demander à quelqu'un — косвенное, в отличие от русского «спросить кого»."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Je ___ attends depuis une heure.",
+   "opts": [
+    "à toi",
+    "t'",
+    "te lui"
+   ],
+   "a": [
+    "t'"
+   ],
+   "ru": "Я жду тебя уже час.",
+   "why": "Attendre quelqu'un — прямое: je t'attends."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Je pense à ___.",
+   "opts": [
+    "tu",
+    "toi",
+    "te"
+   ],
+   "a": [
+    "toi"
+   ],
+   "ru": "Я думаю о тебе.",
+   "why": "Penser à + человек — ударная форма: à toi."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Viens avec ___ !",
+   "opts": [
+    "moi",
+    "me",
+    "je"
+   ],
+   "a": [
+    "moi"
+   ],
+   "ru": "Пойдём со мной!",
+   "why": "После предлога — ударная форма."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "___, je suis d'accord.",
+   "opts": [
+    "Moi",
+    "Je",
+    "Me"
+   ],
+   "a": [
+    "Moi"
+   ],
+   "ru": "Я — согласен.",
+   "why": "Выделение — ударная форма впереди: moi, je…"
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Je vais ___ parler demain.",
+   "opts": [
+    "lui",
+    "leur le",
+    "le"
+   ],
+   "a": [
+    "lui"
+   ],
+   "ru": "Я поговорю с ним завтра.",
+   "why": "Местоимение — перед инфинитивом, к которому относится."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Je ne ___ ai pas vu.",
+   "opts": [
+    "l'",
+    "lui",
+    "le l'"
+   ],
+   "a": [
+    "l'"
+   ],
+   "ru": "Я его не видел.",
+   "why": "Местоимение — перед вспомогательным глаголом, внутри ne … pas."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Ça ___ plaît ?",
+   "opts": [
+    "votre",
+    "vous le",
+    "vous"
+   ],
+   "a": [
+    "vous"
+   ],
+   "ru": "Вам нравится?",
+   "why": "Plaire à quelqu'un — косвенное: vous."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ce gâteau, il ___ plaît beaucoup.",
+   "opts": [
+    "me",
+    "je",
+    "moi"
+   ],
+   "a": [
+    "me"
+   ],
+   "ru": "Этот торт мне очень нравится.",
+   "why": "Plaire à — косвенное, перед глаголом me."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Elle ___ ressemble beaucoup.",
+   "opts": [
+    "lui",
+    "le",
+    "la"
+   ],
+   "a": [
+    "lui"
+   ],
+   "ru": "Она очень на него похожа.",
+   "why": "Ressembler à — косвенное lui."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "C'est ___ qui a appelé.",
+   "opts": [
+    "il",
+    "lui",
+    "le"
+   ],
+   "a": [
+    "lui"
+   ],
+   "ru": "Это он позвонил.",
+   "why": "После c'est — ударная форма."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Tu as vu le film ? — Oui, je ___ (его) ai vu.",
+   "a": [
+    "l'"
+   ],
+   "ru": "Ты смотрел фильм? — Да.",
+   "why": "Le перед гласной → l'."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Tu parles à tes amis ? — Oui, je ___ (им) parle.",
+   "a": [
+    "leur"
+   ],
+   "ru": "Ты говоришь с друзьями? — Да.",
+   "why": "Parler à — косвенное мн. ч. leur."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Tu donnes la lettre à Anne ? — Oui, je ___ (её ей) donne.",
+   "a": [
+    "la lui"
+   ],
+   "ru": "Отдашь письмо Анне? — Да, отдам.",
+   "why": "La перед lui."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Tu me dis la vérité ? — Oui, je ___ (тебе её) dis.",
+   "a": [
+    "te la"
+   ],
+   "ru": "Ты говоришь мне правду? — Да.",
+   "why": "Te перед la."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Elle est partie sans ___ (меня).",
+   "a": [
+    "moi"
+   ],
+   "ru": "Она ушла без меня.",
+   "why": "После предлога — moi."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Montre-___ (мне) !",
+   "a": [
+    "moi"
+   ],
+   "ru": "Покажи мне!",
+   "why": "В утвердительном impératif me → moi."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я тебя люблю.",
+   "a": [
+    "Je t'aime."
+   ],
+   "why": "Прямое te → t' перед гласной."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я ему позвоню.",
+   "a": [
+    "Je vais l'appeler.",
+    "Je l'appellerai.",
+    "Je vais lui téléphoner.",
+    "Je lui téléphonerai.",
+    "Je l'appelle."
+   ],
+   "why": "Appeler — прямое le; téléphoner à — косвенное lui."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Скажи мне.",
+   "a": [
+    "Dis-moi."
+   ],
+   "why": "Impératif: dis-moi."
+  }
+ ]
+}

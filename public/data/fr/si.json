@@ -1,0 +1,350 @@
+{
+ "id": "si",
+ "title": "Условные предложения с si",
+ "blurb": "Si + présent → futur, si + imparfait → conditionnel, si + plus-que-parfait → conditionnel passé; после si не ставят futur и conditionnel.",
+ "ref": {
+  "label": "Раздел 12",
+  "url": "https://french.f-y.name/12.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "S'il ___, je reste à la maison.",
+   "opts": [
+    "pleuvra",
+    "pleut",
+    "pleuvrait"
+   ],
+   "a": [
+    "pleut"
+   ],
+   "ru": "Если пойдёт дождь, я останусь дома.",
+   "why": "Реальное условие: si + présent. Futur после si не ставят."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Si tu viens, on ___ au cinéma.",
+   "opts": [
+    "ira",
+    "irait",
+    "allait"
+   ],
+   "a": [
+    "ira"
+   ],
+   "ru": "Если ты придёшь, мы пойдём в кино.",
+   "why": "Si + présent → futur."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Si j'___ le temps, je viendrais.",
+   "opts": [
+    "aurais",
+    "ai",
+    "avais"
+   ],
+   "a": [
+    "avais"
+   ],
+   "ru": "Если бы у меня было время, я бы пришёл.",
+   "why": "Si + imparfait → conditionnel."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Si j'avais le temps, je ___.",
+   "opts": [
+    "venais",
+    "viendrai",
+    "viendrais"
+   ],
+   "a": [
+    "viendrais"
+   ],
+   "ru": "Если бы у меня было время, я бы пришёл.",
+   "why": "Главное — conditionnel présent."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Si j'avais su, je ___ venu.",
+   "opts": [
+    "serais",
+    "aurais",
+    "étais"
+   ],
+   "a": [
+    "serais"
+   ],
+   "ru": "Если бы я знал, я бы пришёл.",
+   "why": "Si + plus-que-parfait → conditionnel passé; venir — с être."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Si tu ___ plus tôt, tu aurais vu Paul.",
+   "opts": [
+    "serais venu",
+    "es venu",
+    "étais venu"
+   ],
+   "a": [
+    "étais venu"
+   ],
+   "ru": "Если бы ты пришёл раньше, увидел бы Поля.",
+   "why": "Прошлое нереальное: si + plus-que-parfait."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Si j'___ riche, je voyagerais.",
+   "opts": [
+    "suis",
+    "serais",
+    "étais"
+   ],
+   "a": [
+    "étais"
+   ],
+   "ru": "Если бы я был богат, я бы путешествовал.",
+   "why": "После si — imparfait, не conditionnel."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Si tu es fatigué, ___ !",
+   "opts": [
+    "tu te reposais",
+    "tu te reposerais",
+    "repose-toi"
+   ],
+   "a": [
+    "repose-toi"
+   ],
+   "ru": "Если устал — отдохни!",
+   "why": "Si + présent → impératif."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Si j'étais toi, je lui ___.",
+   "opts": [
+    "parlerais",
+    "parlais",
+    "parlerai"
+   ],
+   "a": [
+    "parlerais"
+   ],
+   "ru": "На твоём месте я бы с ним поговорил.",
+   "why": "Si j'étais toi + conditionnel."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Si on ___ au cinéma ?",
+   "opts": [
+    "va",
+    "irait",
+    "allait"
+   ],
+   "a": [
+    "allait"
+   ],
+   "ru": "Может, сходим в кино?",
+   "why": "Si + imparfait в вопросе — предложение «а не…»."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Si j'avais étudié, j'___ un meilleur travail aujourd'hui.",
+   "opts": [
+    "aurais",
+    "aurai",
+    "avais"
+   ],
+   "a": [
+    "aurais"
+   ],
+   "ru": "Если бы я учился, сейчас у меня была бы работа получше.",
+   "why": "Условие в прошлом, следствие сейчас — conditionnel présent."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Je ne sais pas s'il ___ demain.",
+   "opts": [
+    "viendra",
+    "viendrait",
+    "vient"
+   ],
+   "a": [
+    "viendra"
+   ],
+   "ru": "Не знаю, придёт ли он завтра.",
+   "why": "Si «ли» — это не условие: futur после него возможен."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Si tu ___ (vouloir), on peut partir.",
+   "a": [
+    "veux"
+   ],
+   "ru": "Если хочешь, можем уйти.",
+   "why": "Реальное условие: présent."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Si nous ___ (avoir) de l'argent, nous achèterions une maison.",
+   "a": [
+    "avions"
+   ],
+   "ru": "Если бы у нас были деньги, мы купили бы дом.",
+   "why": "Si + imparfait."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Si elle était là, elle ___ (savoir) quoi faire.",
+   "a": [
+    "saurait"
+   ],
+   "ru": "Если бы она была здесь, она знала бы, что делать.",
+   "why": "Conditionnel: saurait."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Si vous ___ (prendre) le train, vous arriverez à l'heure.",
+   "a": [
+    "prenez"
+   ],
+   "ru": "Если поедете поездом, приедете вовремя.",
+   "why": "Si + présent → futur."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Si tu m'avais appelé, je t'___ (aider).",
+   "a": [
+    "aurais aidé"
+   ],
+   "ru": "Если бы ты мне позвонил, я бы тебе помог.",
+   "why": "Conditionnel passé."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "S'il ___ (faire) beau demain, on ira à la plage.",
+   "a": [
+    "fait"
+   ],
+   "ru": "Если завтра будет хорошая погода, пойдём на пляж.",
+   "why": "Si + présent."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Si j'___ (être) à ta place, j'accepterais.",
+   "a": [
+    "étais"
+   ],
+   "ru": "На твоём месте я бы согласился.",
+   "why": "Si + imparfait."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Si nous étions partis plus tôt, nous ___ (ne pas rater) le train.",
+   "a": [
+    "n'aurions pas raté"
+   ],
+   "ru": "Если бы мы выехали раньше, не опоздали бы на поезд.",
+   "why": "Conditionnel passé с отрицанием."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "Qu'est-ce que tu ___ (faire) si tu gagnais au loto ?",
+   "a": [
+    "ferais"
+   ],
+   "ru": "Что бы ты сделал, если бы выиграл в лотерею?",
+   "why": "Conditionnel: ferais."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "Si tu ___ (finir) tôt, appelle-moi.",
+   "a": [
+    "finis"
+   ],
+   "ru": "Если закончишь рано, позвони.",
+   "why": "Si + présent."
+  },
+  {
+   "id": "form-011",
+   "sub": "form",
+   "q": "Si j'___ (savoir), je ne serais pas venu.",
+   "a": [
+    "avais su"
+   ],
+   "ru": "Если бы я знал, я бы не пришёл.",
+   "why": "Si + plus-que-parfait."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Если бы я знал, я бы тебе сказал.",
+   "a": [
+    "Si je savais, je te le dirais.",
+    "Si j'avais su, je te l'aurais dit.",
+    "Si je le savais, je te le dirais."
+   ],
+   "why": "Si + imparfait → conditionnel; о прошлом — plus-que-parfait."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Если пойдёт дождь, мы останемся дома.",
+   "a": [
+    "S'il pleut, nous resterons à la maison.",
+    "S'il pleut, on restera à la maison.",
+    "S'il pleut, nous resterons chez nous.",
+    "S'il pleut, on reste à la maison."
+   ],
+   "why": "Si + présent → futur."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "На твоём месте я бы пошёл.",
+   "a": [
+    "Si j'étais toi, j'irais.",
+    "À ta place, j'irais.",
+    "Si j'étais toi, j'y irais.",
+    "À ta place, j'y irais."
+   ],
+   "why": "Si j'étais toi / à ta place + conditionnel."
+  }
+ ]
+}

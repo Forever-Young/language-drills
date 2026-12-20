@@ -1,0 +1,398 @@
+{
+ "id": "indicatif",
+ "title": "Indicatif: формы",
+ "blurb": "Présent, passé composé и imparfait: три группы глаголов, неправильные формы (vais, fais, peux, prends) и причастия (fait, pris, venu).",
+ "ref": {
+  "label": "Разделы 1, 5",
+  "url": "https://french.f-y.name/01.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Je ___ dans un bureau.",
+   "opts": [
+    "travailles",
+    "travaille",
+    "travaillent"
+   ],
+   "a": [
+    "travaille"
+   ],
+   "ru": "Я работаю в офисе.",
+   "why": "Глаголы на -er: je travaille, окончание -e."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Nous ___ le train.",
+   "opts": [
+    "prenez",
+    "prenons",
+    "prennent"
+   ],
+   "a": [
+    "prenons"
+   ],
+   "ru": "Мы едем на поезде.",
+   "why": "Prendre: je prends, nous prenons, ils prennent."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ils ___ à huit heures.",
+   "opts": [
+    "finit",
+    "finissons",
+    "finissent"
+   ],
+   "a": [
+    "finissent"
+   ],
+   "ru": "Они заканчивают в восемь.",
+   "why": "Вторая группа: ils finissent, с -iss-."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Tu ___ au cinéma ce soir ?",
+   "opts": [
+    "vas",
+    "va",
+    "vais"
+   ],
+   "a": [
+    "vas"
+   ],
+   "ru": "Ты идёшь сегодня в кино?",
+   "why": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Qu'est-ce que vous ___ ?",
+   "opts": [
+    "faisons",
+    "fait",
+    "faites"
+   ],
+   "a": [
+    "faites"
+   ],
+   "ru": "Что вы делаете?",
+   "why": "Faire: vous faites — неправильная форма."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ils ___ fatigués.",
+   "opts": [
+    "sont",
+    "vont",
+    "ont"
+   ],
+   "a": [
+    "sont"
+   ],
+   "ru": "Они устали.",
+   "why": "Être: ils sont."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Elle ___ trois enfants.",
+   "opts": [
+    "est",
+    "a",
+    "as"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "У неё трое детей.",
+   "why": "Avoir: il / elle a."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Je ne ___ pas venir demain.",
+   "opts": [
+    "peux",
+    "peut",
+    "pouvez"
+   ],
+   "a": [
+    "peux"
+   ],
+   "ru": "Я не могу прийти завтра.",
+   "why": "Pouvoir: je peux, tu peux, il peut."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Hier, nous ___ un film.",
+   "opts": [
+    "avons regardé",
+    "regardions",
+    "sommes regardés"
+   ],
+   "a": [
+    "avons regardé"
+   ],
+   "ru": "Вчера мы посмотрели фильм.",
+   "why": "Passé composé с avoir: avons regardé."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Quand j'étais petit, je ___ au football.",
+   "opts": [
+    "jouais",
+    "ai joué",
+    "joue"
+   ],
+   "a": [
+    "jouais"
+   ],
+   "ru": "В детстве я играл в футбол.",
+   "why": "Привычка в прошлом — imparfait."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Vous ___ français ?",
+   "opts": [
+    "parles",
+    "parlez",
+    "parlent"
+   ],
+   "a": [
+    "parlez"
+   ],
+   "ru": "Вы говорите по-французски?",
+   "why": "Vous — окончание -ez."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ils ___ beaucoup.",
+   "opts": [
+    "lient",
+    "lisons",
+    "lisent"
+   ],
+   "a": [
+    "lisent"
+   ],
+   "ru": "Они много читают.",
+   "why": "Lire: je lis, nous lisons, ils lisent."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Je ___ (venir) avec toi.",
+   "a": [
+    "viens"
+   ],
+   "ru": "Я пойду с тобой.",
+   "why": "Venir: je viens, nous venons, ils viennent."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Nous ___ (manger) à midi.",
+   "a": [
+    "mangeons"
+   ],
+   "ru": "Мы обедаем в полдень.",
+   "why": "Перед -ons у глаголов на -ger сохраняется e: mangeons."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Nous ___ (commencer) à neuf heures.",
+   "a": [
+    "commençons"
+   ],
+   "ru": "Мы начинаем в девять.",
+   "why": "-cer → ç перед o: commençons."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Il ___ (acheter) du pain.",
+   "a": [
+    "achète"
+   ],
+   "ru": "Он покупает хлеб.",
+   "why": "Acheter: e → è перед немым окончанием."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Je ___ (s'appeler) Anna.",
+   "a": [
+    "m'appelle"
+   ],
+   "ru": "Меня зовут Анна.",
+   "why": "Appeler удваивает l: je m'appelle."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Tu ___ (vouloir) un café ?",
+   "a": [
+    "veux"
+   ],
+   "ru": "Хочешь кофе?",
+   "why": "Vouloir: je veux, tu veux, il veut."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Ils ___ (devoir) partir.",
+   "a": [
+    "doivent"
+   ],
+   "ru": "Им нужно уезжать.",
+   "why": "Devoir: ils doivent."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Elle ___ (dire) la vérité.",
+   "a": [
+    "dit"
+   ],
+   "ru": "Она говорит правду.",
+   "why": "Dire: il dit, vous dites."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "J'ai ___ (faire) mes devoirs.",
+   "a": [
+    "fait"
+   ],
+   "ru": "Я сделал уроки.",
+   "why": "Faire → fait."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "Tu as ___ (prendre) le métro ?",
+   "a": [
+    "pris"
+   ],
+   "ru": "Ты поехал на метро?",
+   "why": "Prendre → pris."
+  },
+  {
+   "id": "form-011",
+   "sub": "form",
+   "q": "Nous avons ___ (voir) Paul hier.",
+   "a": [
+    "vu"
+   ],
+   "ru": "Мы видели Поля вчера.",
+   "why": "Voir → vu."
+  },
+  {
+   "id": "form-012",
+   "sub": "form",
+   "q": "Elle a ___ (ouvrir) la fenêtre.",
+   "a": [
+    "ouvert"
+   ],
+   "ru": "Она открыла окно.",
+   "why": "Ouvrir → ouvert."
+  },
+  {
+   "id": "form-013",
+   "sub": "form",
+   "q": "Ils ont ___ (écrire) une lettre.",
+   "a": [
+    "écrit"
+   ],
+   "ru": "Они написали письмо.",
+   "why": "Écrire → écrit."
+  },
+  {
+   "id": "form-014",
+   "sub": "form",
+   "q": "J'ai ___ (boire) un café.",
+   "a": [
+    "bu"
+   ],
+   "ru": "Я выпил кофе.",
+   "why": "Boire → bu."
+  },
+  {
+   "id": "form-015",
+   "sub": "form",
+   "q": "Avant, nous ___ (habiter) à Lyon.",
+   "a": [
+    "habitions"
+   ],
+   "ru": "Раньше мы жили в Лионе.",
+   "why": "Imparfait: основа формы nous + -ions."
+  },
+  {
+   "id": "form-016",
+   "sub": "form",
+   "q": "Il ___ (être) tard.",
+   "a": [
+    "était"
+   ],
+   "ru": "Было поздно.",
+   "why": "Imparfait от être — основа ét-."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я не знаю.",
+   "a": [
+    "Je ne sais pas.",
+    "Je sais pas."
+   ],
+   "why": "Savoir: je sais. В разговоре ne часто опускают."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мы идём домой.",
+   "a": [
+    "Nous rentrons à la maison.",
+    "On rentre à la maison.",
+    "Nous rentrons.",
+    "On rentre."
+   ],
+   "why": "Rentrer — возвращаться домой; on = nous в разговоре."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Что ты сказал?",
+   "a": [
+    "Qu'est-ce que tu as dit ?",
+    "Tu as dit quoi ?",
+    "Qu'as-tu dit ?"
+   ],
+   "why": "Dire → dit."
+  }
+ ]
+}

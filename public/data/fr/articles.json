@@ -1,0 +1,476 @@
+{
+ "id": "articles",
+ "title": "Артикли",
+ "blurb": "Le, un, du или без артикля: j'aime le café / je bois du café / je ne bois pas de café, beaucoup de, professions, страны (en France, au Japon), вариант «—».",
+ "ref": {
+  "label": "Раздел 24",
+  "url": "https://french.f-y.name/24.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "J'aime ___ café.",
+   "opts": [
+    "un",
+    "le",
+    "du"
+   ],
+   "a": [
+    "le"
+   ],
+   "ru": "Я люблю кофе.",
+   "why": "Aimer, adorer, détester + предмет «вообще» — le."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Je bois ___ café le matin.",
+   "opts": [
+    "le",
+    "de",
+    "du"
+   ],
+   "a": [
+    "du"
+   ],
+   "ru": "По утрам я пью кофе.",
+   "why": "Неопределённое количество — партитив du."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Je ne bois pas ___ café.",
+   "opts": [
+    "de",
+    "le",
+    "du"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я не пью кофе.",
+   "why": "После отрицания du / de la / des → de."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Tu veux ___ eau ?",
+   "opts": [
+    "l'",
+    "de la",
+    "de l'"
+   ],
+   "a": [
+    "de l'"
+   ],
+   "ru": "Хочешь воды?",
+   "why": "Партитив перед гласной — de l'."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "J'ai acheté ___ pommes.",
+   "opts": [
+    "des",
+    "les",
+    "de"
+   ],
+   "a": [
+    "des"
+   ],
+   "ru": "Я купил яблок.",
+   "why": "Неопределённое множество — des."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "J'ai acheté beaucoup ___ pommes.",
+   "opts": [
+    "les",
+    "des",
+    "de"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я купил много яблок.",
+   "why": "После выражений количества — de."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Il est ___ médecin.",
+   "opts": [
+    "un",
+    "le",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Он врач.",
+   "why": "Профессия после être — без артикля."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "C'est ___ médecin.",
+   "opts": [
+    "le",
+    "un",
+    "—"
+   ],
+   "a": [
+    "un"
+   ],
+   "ru": "Это врач.",
+   "why": "После c'est артикль нужен."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "C'est ___ médecin de ma mère.",
+   "opts": [
+    "—",
+    "un",
+    "le"
+   ],
+   "a": [
+    "le"
+   ],
+   "ru": "Это врач моей мамы.",
+   "why": "Определённый врач — le."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Je vais ___ France.",
+   "opts": [
+    "au",
+    "en",
+    "à la"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Я еду во Францию.",
+   "why": "Страны женского рода — en."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Je vais ___ Japon.",
+   "opts": [
+    "au",
+    "en",
+    "à"
+   ],
+   "a": [
+    "au"
+   ],
+   "ru": "Я еду в Японию.",
+   "why": "Страны мужского рода — au."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "J'habite ___ États-Unis.",
+   "opts": [
+    "à",
+    "aux",
+    "en"
+   ],
+   "a": [
+    "aux"
+   ],
+   "ru": "Я живу в США.",
+   "why": "Страны во мн. ч. — aux."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "J'habite ___ Paris.",
+   "opts": [
+    "en",
+    "au",
+    "à"
+   ],
+   "a": [
+    "à"
+   ],
+   "ru": "Я живу в Париже.",
+   "why": "Города — à."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Je viens ___ France.",
+   "opts": [
+    "de la",
+    "de",
+    "du"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я из Франции.",
+   "why": "Женский род страны: de без артикля."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Je viens ___ Canada.",
+   "opts": [
+    "de",
+    "de le",
+    "du"
+   ],
+   "a": [
+    "du"
+   ],
+   "ru": "Я из Канады.",
+   "why": "Мужской род: de + le → du."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "J'ai mal à ___ tête.",
+   "opts": [
+    "une",
+    "la",
+    "ma"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "У меня болит голова.",
+   "why": "Части тела — с определённым артиклем."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Le magasin est fermé ___ dimanche.",
+   "opts": [
+    "le",
+    "—",
+    "un"
+   ],
+   "a": [
+    "le"
+   ],
+   "ru": "По воскресеньям магазин закрыт.",
+   "why": "Le dimanche — каждое воскресенье."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Je pars ___ lundi.",
+   "opts": [
+    "—",
+    "un",
+    "le"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Я уезжаю в понедельник.",
+   "why": "Конкретный ближайший день — без артикля."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Il fait ___ ski.",
+   "opts": [
+    "le",
+    "de",
+    "du"
+   ],
+   "a": [
+    "du"
+   ],
+   "ru": "Он катается на лыжах.",
+   "why": "Faire + вид спорта — du / de la."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Il joue ___ piano.",
+   "opts": [
+    "du",
+    "au",
+    "le"
+   ],
+   "a": [
+    "du"
+   ],
+   "ru": "Он играет на пианино.",
+   "why": "Jouer de + инструмент: du piano."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Il joue ___ tennis.",
+   "opts": [
+    "du",
+    "le",
+    "au"
+   ],
+   "a": [
+    "au"
+   ],
+   "ru": "Он играет в теннис.",
+   "why": "Jouer à + игра: au tennis."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "J'ai besoin ___ argent.",
+   "opts": [
+    "d'",
+    "l'",
+    "de l'"
+   ],
+   "a": [
+    "d'"
+   ],
+   "ru": "Мне нужны деньги.",
+   "why": "Avoir besoin de + существительное без артикля (неопределённое)."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Il y a ___ monde ici.",
+   "opts": [
+    "du",
+    "le",
+    "de"
+   ],
+   "a": [
+    "du"
+   ],
+   "ru": "Здесь много народу.",
+   "why": "Du monde — «народ, люди» (разговорно)."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "C'est ___ bonne idée.",
+   "opts": [
+    "la",
+    "une",
+    "—"
+   ],
+   "a": [
+    "une"
+   ],
+   "ru": "Это хорошая идея.",
+   "why": "Одна из возможных идей — une."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "Nous avons ___ beaux enfants.",
+   "opts": [
+    "des",
+    "les",
+    "de"
+   ],
+   "a": [
+    "de",
+    "des"
+   ],
+   "ru": "У нас красивые дети.",
+   "why": "Перед прилагательным во мн. ч. по норме — de; в разговоре часто des."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "Il parle ___ français.",
+   "opts": [
+    "—",
+    "le",
+    "un"
+   ],
+   "a": [
+    "—",
+    "le"
+   ],
+   "ru": "Он говорит по-французски.",
+   "why": "После parler можно и без артикля, и с le."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Je ne mange pas ___ (партитив) viande.",
+   "a": [
+    "de"
+   ],
+   "ru": "Я не ем мясо.",
+   "why": "После отрицания — de."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Un kilo ___ (партитив) tomates, s'il vous plaît.",
+   "a": [
+    "de"
+   ],
+   "ru": "Килограмм помидоров, пожалуйста.",
+   "why": "После меры — de."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Il y a ___ (партитив) lait dans le frigo.",
+   "a": [
+    "du"
+   ],
+   "ru": "В холодильнике есть молоко.",
+   "why": "Неопределённое количество, м. р. — du."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Je prends ___ (партитив) confiture.",
+   "a": [
+    "de la"
+   ],
+   "ru": "Я беру варенье.",
+   "why": "Ж. р. — de la."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я люблю шоколад.",
+   "a": [
+    "J'aime le chocolat.",
+    "J'adore le chocolat."
+   ],
+   "why": "Aimer + предмет вообще — le."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я пью воду.",
+   "a": [
+    "Je bois de l'eau."
+   ],
+   "why": "Партитив: de l'eau."
+  }
+ ]
+}

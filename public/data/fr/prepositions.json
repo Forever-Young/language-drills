@@ -1,0 +1,503 @@
+{
+ "id": "prepositions",
+ "title": "Предлоги и глагол + предлог",
+ "blurb": "À, de, en, dans, chez, pour, par, depuis, il y a; commencer à, finir de, penser à, avoir besoin de, essayer de.",
+ "ref": {
+  "label": "Разделы 33–34",
+  "url": "https://french.f-y.name/33.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Je vais ___ médecin.",
+   "opts": [
+    "chez le",
+    "à le",
+    "au"
+   ],
+   "a": [
+    "chez le"
+   ],
+   "ru": "Я иду к врачу.",
+   "why": "К человеку — chez."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Je vais ___ pharmacie.",
+   "opts": [
+    "en",
+    "chez la",
+    "à la"
+   ],
+   "a": [
+    "à la"
+   ],
+   "ru": "Я иду в аптеку.",
+   "why": "В место — à."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Je vais ___ Pierre.",
+   "opts": [
+    "à",
+    "chez",
+    "en"
+   ],
+   "a": [
+    "chez"
+   ],
+   "ru": "Я иду к Пьеру.",
+   "why": "К кому-то домой — chez."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Le livre est ___ la table.",
+   "opts": [
+    "dans",
+    "sur",
+    "à"
+   ],
+   "a": [
+    "sur"
+   ],
+   "ru": "Книга на столе.",
+   "why": "«На поверхности» — sur."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Les clés sont ___ mon sac.",
+   "opts": [
+    "en",
+    "à",
+    "dans"
+   ],
+   "a": [
+    "dans"
+   ],
+   "ru": "Ключи в моей сумке.",
+   "why": "Внутри конкретного предмета — dans."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Je vais au travail ___ vélo.",
+   "opts": [
+    "à",
+    "en",
+    "par"
+   ],
+   "a": [
+    "à"
+   ],
+   "ru": "Я езжу на работу на велосипеде.",
+   "why": "Сидя верхом — à: à vélo, à pied, à cheval."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Je vais à Lyon ___ train.",
+   "opts": [
+    "par",
+    "en",
+    "à"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Я еду в Лион на поезде.",
+   "why": "Транспорт, внутри которого сидишь, — en."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "J'habite ici ___ trois ans.",
+   "opts": [
+    "depuis",
+    "il y a",
+    "pendant"
+   ],
+   "a": [
+    "depuis"
+   ],
+   "ru": "Я живу здесь три года (и сейчас).",
+   "why": "Длится до сих пор — depuis + présent."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Je suis arrivé ___ trois ans.",
+   "opts": [
+    "il y a",
+    "dans",
+    "depuis"
+   ],
+   "a": [
+    "il y a"
+   ],
+   "ru": "Я приехал три года назад.",
+   "why": "«Назад» — il y a."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "J'ai habité à Lyon ___ trois ans.",
+   "opts": [
+    "pendant",
+    "depuis",
+    "il y a"
+   ],
+   "a": [
+    "pendant"
+   ],
+   "ru": "Я прожил в Лионе три года.",
+   "why": "Законченный срок — pendant."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Le train part ___ dix minutes.",
+   "opts": [
+    "en",
+    "depuis",
+    "dans"
+   ],
+   "a": [
+    "dans"
+   ],
+   "ru": "Поезд отправляется через десять минут.",
+   "why": "«Через» — dans."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "J'ai lu ce livre ___ deux jours.",
+   "opts": [
+    "dans",
+    "en",
+    "pendant"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Я прочитал эту книгу за два дня.",
+   "why": "«За» (сколько времени заняло) — en."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "C'est la voiture ___ Paul.",
+   "opts": [
+    "à",
+    "de",
+    "pour"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Это машина Поля.",
+   "why": "Принадлежность — de."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Une tasse ___ café.",
+   "opts": [
+    "en",
+    "de",
+    "à"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Чашка кофе.",
+   "why": "С содержимым — de."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Une tasse ___ café.",
+   "opts": [
+    "en",
+    "de",
+    "à"
+   ],
+   "a": [
+    "à"
+   ],
+   "ru": "Кофейная чашка.",
+   "why": "Назначение — à: une tasse à café."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "J'ai commencé ___ travailler.",
+   "opts": [
+    "—",
+    "de",
+    "à"
+   ],
+   "a": [
+    "à"
+   ],
+   "ru": "Я начал работать.",
+   "why": "Commencer à."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "J'ai fini ___ travailler.",
+   "opts": [
+    "—",
+    "de",
+    "à"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я закончил работать.",
+   "why": "Finir de."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "J'essaie ___ comprendre.",
+   "opts": [
+    "à",
+    "de",
+    "—"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я пытаюсь понять.",
+   "why": "Essayer de."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Je dois ___ partir.",
+   "opts": [
+    "à",
+    "de",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Мне надо уехать.",
+   "why": "После модальных — без предлога."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "J'ai décidé ___ rester.",
+   "opts": [
+    "de",
+    "à",
+    "—"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я решил остаться.",
+   "why": "Décider de."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Il m'a aidé ___ porter la valise.",
+   "opts": [
+    "à",
+    "de",
+    "—"
+   ],
+   "a": [
+    "à"
+   ],
+   "ru": "Он помог мне донести чемодан.",
+   "why": "Aider à."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "J'ai oublié ___ fermer la porte.",
+   "opts": [
+    "—",
+    "à",
+    "de"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я забыл закрыть дверь.",
+   "why": "Oublier de."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Je pense souvent ___ toi.",
+   "opts": [
+    "à",
+    "de",
+    "sur"
+   ],
+   "a": [
+    "à"
+   ],
+   "ru": "Я часто думаю о тебе.",
+   "why": "Penser à — «думать о»."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "Que penses-tu ___ ce film ?",
+   "opts": [
+    "de",
+    "à",
+    "sur"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Что ты думаешь об этом фильме?",
+   "why": "Penser de — мнение."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "J'ai besoin ___ aide.",
+   "opts": [
+    "à",
+    "de l'",
+    "d'"
+   ],
+   "a": [
+    "d'"
+   ],
+   "ru": "Мне нужна помощь.",
+   "why": "Avoir besoin de."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "Il joue ___ guitare.",
+   "opts": [
+    "de la",
+    "à la",
+    "la"
+   ],
+   "a": [
+    "de la"
+   ],
+   "ru": "Он играет на гитаре.",
+   "why": "Jouer de + инструмент."
+  },
+  {
+   "id": "choose-027",
+   "sub": "choose",
+   "q": "Je m'intéresse ___ l'art.",
+   "opts": [
+    "à",
+    "de",
+    "pour"
+   ],
+   "a": [
+    "à"
+   ],
+   "ru": "Я интересуюсь искусством.",
+   "why": "S'intéresser à."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Je viens ___ (из) Russie.",
+   "a": [
+    "de"
+   ],
+   "ru": "Я из России.",
+   "why": "Женский род страны: de без артикля."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Il a arrêté ___ fumer.",
+   "a": [
+    "de"
+   ],
+   "ru": "Он бросил курить.",
+   "why": "Arrêter de."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "J'ai réussi ___ trouver un travail.",
+   "a": [
+    "à"
+   ],
+   "ru": "Мне удалось найти работу.",
+   "why": "Réussir à."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Je rêve ___ voyager.",
+   "a": [
+    "de"
+   ],
+   "ru": "Я мечтаю путешествовать.",
+   "why": "Rêver de."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Je suis content ___ te voir.",
+   "a": [
+    "de"
+   ],
+   "ru": "Рад тебя видеть.",
+   "why": "Être content de."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я живу здесь пять лет.",
+   "a": [
+    "J'habite ici depuis cinq ans.",
+    "Je vis ici depuis cinq ans.",
+    "Ça fait cinq ans que j'habite ici.",
+    "Il y a cinq ans que j'habite ici."
+   ],
+   "why": "Длится до сих пор — depuis + présent."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Увидимся через час.",
+   "a": [
+    "On se voit dans une heure.",
+    "À dans une heure !",
+    "Rendez-vous dans une heure."
+   ],
+   "why": "«Через» — dans."
+  }
+ ]
+}

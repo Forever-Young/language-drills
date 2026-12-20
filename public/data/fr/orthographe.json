@@ -1,0 +1,409 @@
+{
+ "id": "orthographe",
+ "title": "Акценты и омофоны",
+ "blurb": "Où / ou, a / à, ces / ses, c'est / s'est, é / er / ez, акценты и апостроф: где ставить знак и как выбрать правильное написание. Проверка строгая.",
+ "ref": {
+  "label": "Разделы 43–44",
+  "url": "https://french.f-y.name/43.html"
+ },
+ "strict": true,
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ habites-tu ?",
+   "opts": [
+    "Où",
+    "Ou"
+   ],
+   "a": [
+    "Où"
+   ],
+   "ru": "Где ты живёшь?",
+   "why": "Où (где) — с акцентом; ou (или) — без."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Du thé ___ du café ?",
+   "opts": [
+    "ou",
+    "où"
+   ],
+   "a": [
+    "ou"
+   ],
+   "ru": "Чай или кофе?",
+   "why": "«Или» — ou."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Il ___ un chien.",
+   "opts": [
+    "a",
+    "à"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "У него есть собака.",
+   "why": "A — глагол avoir; à — предлог."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Je vais ___ Paris.",
+   "opts": [
+    "a",
+    "à"
+   ],
+   "a": [
+    "à"
+   ],
+   "ru": "Я еду в Париж.",
+   "why": "Предлог — à."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Il a pris ___ affaires.",
+   "opts": [
+    "ses",
+    "ces"
+   ],
+   "a": [
+    "ses"
+   ],
+   "ru": "Он взял свои вещи.",
+   "why": "Ses — его / её; ces — эти."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ livres sont à moi.",
+   "opts": [
+    "Ses",
+    "Ces"
+   ],
+   "a": [
+    "Ces"
+   ],
+   "ru": "Эти книги мои.",
+   "why": "Ces — эти."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ vrai !",
+   "opts": [
+    "S'est",
+    "C'est"
+   ],
+   "a": [
+    "C'est"
+   ],
+   "ru": "Это правда!",
+   "why": "C'est — «это есть»."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Il ___ levé tôt.",
+   "opts": [
+    "s'est",
+    "c'est"
+   ],
+   "a": [
+    "s'est"
+   ],
+   "ru": "Он встал рано.",
+   "why": "S'est — возвратный глагол."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Je vais ___.",
+   "opts": [
+    "manger",
+    "mangez",
+    "mangé"
+   ],
+   "a": [
+    "manger"
+   ],
+   "ru": "Я пойду поесть.",
+   "why": "После aller — инфинитив на -er. Проверка: можно ли сказать prendre? Да → -er."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "J'ai ___.",
+   "opts": [
+    "manger",
+    "mangez",
+    "mangé"
+   ],
+   "a": [
+    "mangé"
+   ],
+   "ru": "Я поел.",
+   "why": "После avoir — причастие на -é. Проверка: pris → -é."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Vous ___ du pain ?",
+   "opts": [
+    "manger",
+    "mangez",
+    "mangé"
+   ],
+   "a": [
+    "mangez"
+   ],
+   "ru": "Вы едите хлеб?",
+   "why": "Vous → -ez."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Il est ___ à huit heures.",
+   "opts": [
+    "arrivez",
+    "arriver",
+    "arrivé"
+   ],
+   "a": [
+    "arrivé"
+   ],
+   "ru": "Он пришёл в восемь.",
+   "why": "После être — причастие."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Il n'y a ___ de place.",
+   "opts": [
+    "plus",
+    "plu"
+   ],
+   "a": [
+    "plus"
+   ],
+   "ru": "Больше нет места.",
+   "why": "Plus — «больше»; plu — причастие pleuvoir / plaire."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Elle ___ son café.",
+   "opts": [
+    "boît",
+    "bois",
+    "boit"
+   ],
+   "a": [
+    "boit"
+   ],
+   "ru": "Она пьёт кофе.",
+   "why": "3-е лицо — -t: elle boit."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "___ le monde est là.",
+   "opts": [
+    "Tout",
+    "Toute",
+    "Tous"
+   ],
+   "a": [
+    "Tout"
+   ],
+   "ru": "Все здесь.",
+   "why": "Tout le monde — «все», ед. ч."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "___ les enfants jouent.",
+   "opts": [
+    "Tout",
+    "Toutes",
+    "Tous"
+   ],
+   "a": [
+    "Tous"
+   ],
+   "ru": "Все дети играют.",
+   "why": "Мужской род мн. ч. — tous."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Il est ___.",
+   "opts": [
+    "là",
+    "la"
+   ],
+   "a": [
+    "là"
+   ],
+   "ru": "Он здесь.",
+   "why": "Là (там, здесь) — с акцентом; la — артикль."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Je ne sais pas ___ il est.",
+   "opts": [
+    "ou",
+    "où"
+   ],
+   "a": [
+    "où"
+   ],
+   "ru": "Не знаю, где он.",
+   "why": "Где — où."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "C'est une ___ idée.",
+   "opts": [
+    "bonne",
+    "bone"
+   ],
+   "a": [
+    "bonne"
+   ],
+   "ru": "Это хорошая идея.",
+   "why": "Женский род bon → bonne, с двумя n."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Ils ___ partis.",
+   "opts": [
+    "son",
+    "sont"
+   ],
+   "a": [
+    "sont"
+   ],
+   "ru": "Они ушли.",
+   "why": "Sont — глагол être; son — «его»."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Mon ___ (frere) habite à Lyon.",
+   "a": [
+    "frère"
+   ],
+   "ru": "Мой брат живёт в Лионе.",
+   "why": "È — открытое «э» перед согласной + немой e: frère."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Il fait ___ (tres) froid.",
+   "a": [
+    "très"
+   ],
+   "ru": "Очень холодно.",
+   "why": "Très — с accent grave."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "J'ai acheté un ___ (gateau).",
+   "a": [
+    "gâteau"
+   ],
+   "ru": "Я купил торт.",
+   "why": "Accent circonflexe: gâteau."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Nous allons à l'___ (ecole).",
+   "a": [
+    "école"
+   ],
+   "ru": "Мы идём в школу.",
+   "why": "Accent aigu: école."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Le ___ (garcon) joue.",
+   "a": [
+    "garçon"
+   ],
+   "ru": "Мальчик играет.",
+   "why": "Ç перед a, o, u даёт звук «с»."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "C'est ___ (deja) fini.",
+   "a": [
+    "déjà"
+   ],
+   "ru": "Уже всё.",
+   "why": "Déjà — два акцента."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "L'___ (hopital) est loin.",
+   "a": [
+    "hôpital"
+   ],
+   "ru": "Больница далеко.",
+   "why": "Ô на месте исчезнувшего s (hospital → hôpital)."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Une ___ (fenetre) ouverte.",
+   "a": [
+    "fenêtre"
+   ],
+   "ru": "Открытое окно.",
+   "why": "Ê — circonflexe на месте старого s."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "Il a ___ (eu) de la chance.",
+   "a": [
+    "eu"
+   ],
+   "ru": "Ему повезло.",
+   "why": "Причастие avoir — eu, без акцента."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "___ (Noel) approche.",
+   "a": [
+    "Noël"
+   ],
+   "ru": "Рождество приближается.",
+   "why": "Ë — tréma: гласная читается отдельно."
+  }
+ ]
+}

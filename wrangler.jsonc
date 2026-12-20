@@ -10,7 +10,7 @@
     "directory": "./public",
     "binding": "ASSETS",
     "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": ["/*", "!/data/*", "!/*.js", "!/*.css", "!/*.png", "!/*.svg", "!/*.ico", "!/*.html"]
   },
   "d1_databases": [
     {

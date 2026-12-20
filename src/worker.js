@@ -2,6 +2,7 @@
 // Guest mode works without any of this; the API is only used after sign-in.
 
 import { mailMode, sendLoginMail } from "./mail.js";
+import { page, sitemap, robots, llms } from "./seo.js";
 import { appleEnabled, appleStart, appleCallback, clearAppleState } from "./apple.js";
 
 const SESSION_COOKIE = "drills_session";
@@ -21,11 +22,30 @@ const EMAIL_RE = /^[^\s@<>",;]{1,64}@[^\s@<>",;]{1,190}\.[a-z]{2,}$/i;
 let publicOrigin = "";
 const siteOrigin = (url) => publicOrigin || url.origin;
 
+// Pages, sitemap and friends; everything else is a static file.
+async function site(request, env, url) {
+  const origin = siteOrigin(url);
+  const p = url.pathname;
+  if (p === "/sitemap.xml") return sitemap(env, url, origin);
+  if (p === "/robots.txt") return robots(origin);
+  if (p === "/llms.txt") return llms(env, url, origin);
+  // App routes: "/", "/es", "/es/<topic>"; static pages such as /privacy stay as they are.
+  const isPage = (request.method === "GET" || request.method === "HEAD") && (p === "/" || /^\/[a-z]{2,3}(\/[^/.]*)?\/?$/.test(p));
+  return isPage ? page(request, env, url, origin) : env.ASSETS.fetch(request);
+}
+
 export default {
   async fetch(request, env) {
     publicOrigin = env.PUBLIC_ORIGIN || "";
     const url = new URL(request.url);
-    if (!url.pathname.startsWith("/api/")) return env.ASSETS.fetch(request);
+    if (!url.pathname.startsWith("/api/")) {
+      try {
+        return await site(request, env, url);
+      } catch (err) {
+        console.error(err);
+        return env.ASSETS.fetch(request);
+      }
+    }
     try {
       return await api(request, env, url);
     } catch (err) {

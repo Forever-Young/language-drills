@@ -1,0 +1,423 @@
+{
+ "id": "zahlen",
+ "title": "Числа, даты и время",
+ "blurb": "Einundzwanzig (единицы перед десятками), сотни и годы, порядковые (am dritten Mai), время (halb drei, Viertel nach vier), Billion.",
+ "ref": {
+  "label": "Разделы 40–42",
+  "url": "https://german.f-y.name/40.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "21 — ___",
+   "opts": [
+    "einundzwanzig",
+    "zwölf",
+    "zweiundzwanzig"
+   ],
+   "a": [
+    "einundzwanzig"
+   ],
+   "ru": "21",
+   "why": "Единицы перед десятками: ein-und-zwanzig."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "1 — eins, но 21 — einundzwanzig, а 101 — ___",
+   "opts": [
+    "hunderteins",
+    "hundertelf",
+    "hundertzehn"
+   ],
+   "a": [
+    "hunderteins"
+   ],
+   "ru": "101",
+   "why": "В конце числа — eins: hunderteins."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Es ist ___ drei.",
+   "opts": [
+    "halbe",
+    "Hälfte",
+    "halb"
+   ],
+   "a": [
+    "halb"
+   ],
+   "ru": "Половина третьего.",
+   "why": "Halb drei — половина до трёх: 2:30."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "4:15 — Es ist Viertel ___ vier.",
+   "opts": [
+    "nach",
+    "vor",
+    "über"
+   ],
+   "a": [
+    "nach"
+   ],
+   "ru": "Четверть пятого.",
+   "why": "Viertel nach vier — 4:15."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "3:45 — Es ist Viertel ___ vier.",
+   "opts": [
+    "vor",
+    "nach",
+    "bis"
+   ],
+   "a": [
+    "vor"
+   ],
+   "ru": "Без четверти четыре.",
+   "why": "Viertel vor vier — 3:45."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ich habe am ___ Mai Geburtstag.",
+   "opts": [
+    "dritte",
+    "dritten",
+    "drei"
+   ],
+   "a": [
+    "dritten"
+   ],
+   "ru": "У меня день рождения третьего мая.",
+   "why": "Am + порядковое с -en: am dritten Mai."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Heute ist der ___ Mai.",
+   "opts": [
+    "dritte",
+    "drei",
+    "dritten"
+   ],
+   "a": [
+    "dritte"
+   ],
+   "ru": "Сегодня третье мая.",
+   "why": "Der + порядковое на -e: der dritte."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "1999 — ___",
+   "opts": [
+    "neunzehnhundertneunzig",
+    "neunhundertneunundneunzig",
+    "neunzehnhundertneunundneunzig"
+   ],
+   "a": [
+    "neunzehnhundertneunundneunzig"
+   ],
+   "ru": "1999",
+   "why": "Годы до 2000 читают сотнями: neunzehnhundert…"
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "2024 — ___",
+   "opts": [
+    "zweitausendzweiundvierzig",
+    "zweitausendvierundzwanzig",
+    "zweihundertvierundzwanzig"
+   ],
+   "a": [
+    "zweitausendvierundzwanzig"
+   ],
+   "ru": "2024",
+   "why": "После 2000 — zweitausend…"
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Er wurde ___ geboren.",
+   "opts": [
+    "im 1990",
+    "in 1990",
+    "1990"
+   ],
+   "a": [
+    "1990"
+   ],
+   "ru": "Он родился в 1990 году.",
+   "why": "Год без предлога (или im Jahr 1990)."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Das ist mein ___ Besuch in Berlin.",
+   "opts": [
+    "eins",
+    "erster",
+    "einer"
+   ],
+   "a": [
+    "erster"
+   ],
+   "ru": "Это мой первый визит в Берлин.",
+   "why": "«Первый» — erst-."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Er wohnt im ___ Stock.",
+   "opts": [
+    "dritte",
+    "dritten",
+    "drei"
+   ],
+   "a": [
+    "dritten"
+   ],
+   "ru": "Он живёт на четвёртом этаже.",
+   "why": "Этажи считают от Erdgeschoss: dritter Stock — русский четвёртый."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Eine ___ ist tausend Milliarden.",
+   "opts": [
+    "Million",
+    "Milliarde",
+    "Billion"
+   ],
+   "a": [
+    "Billion"
+   ],
+   "ru": "Триллион — это тысяча миллиардов.",
+   "why": "Die Billion — 10¹², миллиард — die Milliarde."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Das kostet 3,50 € — drei Euro ___.",
+   "opts": [
+    "fünf",
+    "fünfzig",
+    "halb"
+   ],
+   "a": [
+    "fünfzig"
+   ],
+   "ru": "Это стоит 3,50 евро.",
+   "why": "Цены: drei Euro fünfzig."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ich bin ___ Jahre alt.",
+   "opts": [
+    "dreihundert",
+    "dreizehn",
+    "dreißig"
+   ],
+   "a": [
+    "dreißig"
+   ],
+   "ru": "Мне тридцать лет.",
+   "why": "30 — dreißig, с ß."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Wir sind zu ___.",
+   "opts": [
+    "drei",
+    "dritt",
+    "dritte"
+   ],
+   "a": [
+    "dritt"
+   ],
+   "ru": "Нас трое.",
+   "why": "Zu zweit, zu dritt — «вдвоём, втроём»."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Er kam ___ zweiter ins Ziel.",
+   "opts": [
+    "am",
+    "als",
+    "wie"
+   ],
+   "a": [
+    "als"
+   ],
+   "ru": "Он пришёл к финишу вторым.",
+   "why": "Als + порядковое."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Um ___ Uhr beginnt der Film.",
+   "opts": [
+    "acht",
+    "achten",
+    "achte"
+   ],
+   "a": [
+    "acht"
+   ],
+   "ru": "Фильм начинается в восемь.",
+   "why": "Um + количественное."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Ein ___ Liter Milch.",
+   "opts": [
+    "Hälfte",
+    "halb",
+    "halber"
+   ],
+   "a": [
+    "halber"
+   ],
+   "ru": "Пол-литра молока.",
+   "why": "Halb как прилагательное: ein halber Liter."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Die ___ der Leute ist schon da.",
+   "opts": [
+    "halbe",
+    "halb",
+    "Hälfte"
+   ],
+   "a": [
+    "Hälfte"
+   ],
+   "ru": "Половина людей уже здесь.",
+   "why": "Существительное — die Hälfte."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "17 — ___",
+   "a": [
+    "siebzehn"
+   ],
+   "ru": "17",
+   "why": "Sieben теряет -en: siebzehn."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "16 — ___",
+   "a": [
+    "sechzehn"
+   ],
+   "ru": "16",
+   "why": "Sechs теряет -s: sechzehn."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "70 — ___",
+   "a": [
+    "siebzig"
+   ],
+   "ru": "70",
+   "why": "Siebzig — без -en."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "35 — ___",
+   "a": [
+    "fünfunddreißig"
+   ],
+   "ru": "35",
+   "why": "Единицы перед десятками."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "99 — ___",
+   "a": [
+    "neunundneunzig"
+   ],
+   "ru": "99",
+   "why": "Neun-und-neunzig."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "1. — der ___ (первый)",
+   "a": [
+    "erste"
+   ],
+   "ru": "первый",
+   "why": "Erste."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "3. — der ___ (третий)",
+   "a": [
+    "dritte"
+   ],
+   "ru": "третий",
+   "why": "Dritte — неправильное."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "7. — der ___ (седьмой)",
+   "a": [
+    "siebte"
+   ],
+   "ru": "седьмой",
+   "why": "Siebte (siebente — устаревшее)."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Сколько тебе лет?",
+   "a": [
+    "Wie alt bist du?"
+   ],
+   "why": "Возраст — wie alt."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Сейчас половина восьмого.",
+   "a": [
+    "Es ist halb acht."
+   ],
+   "why": "Halb acht — 7:30."
+  }
+ ]
+}

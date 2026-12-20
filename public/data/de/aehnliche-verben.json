@@ -1,0 +1,423 @@
+{
+ "id": "aehnliche-verben",
+ "title": "Похожие глаголы",
+ "blurb": "Stellen / stehen, legen / liegen, setzen / sitzen, hängen; wissen / kennen / können; lernen / lehren / studieren; sagen / sprechen / erzählen; fragen / bitten.",
+ "ref": {
+  "label": "Разделы 12–13",
+  "url": "https://german.f-y.name/12.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ich ___ die Flasche auf den Tisch.",
+   "opts": [
+    "liege",
+    "stehe",
+    "stelle"
+   ],
+   "a": [
+    "stelle"
+   ],
+   "ru": "Я ставлю бутылку на стол.",
+   "why": "Действие «поставить» — stellen + Akkusativ."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Die Flasche ___ auf dem Tisch.",
+   "opts": [
+    "legt",
+    "stellt",
+    "steht"
+   ],
+   "a": [
+    "steht"
+   ],
+   "ru": "Бутылка стоит на столе.",
+   "why": "Положение «стоять» — stehen + Dativ."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ich ___ das Buch auf das Regal.",
+   "opts": [
+    "stehe",
+    "lege",
+    "liege"
+   ],
+   "a": [
+    "lege"
+   ],
+   "ru": "Я кладу книгу на полку.",
+   "why": "«Класть» — legen."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Das Buch ___ auf dem Regal.",
+   "opts": [
+    "legt",
+    "liegt",
+    "stellt"
+   ],
+   "a": [
+    "liegt"
+   ],
+   "ru": "Книга лежит на полке.",
+   "why": "«Лежать» — liegen."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Das Kind ___ auf dem Stuhl.",
+   "opts": [
+    "setzt",
+    "sitzt",
+    "stellt"
+   ],
+   "a": [
+    "sitzt"
+   ],
+   "ru": "Ребёнок сидит на стуле.",
+   "why": "«Сидеть» — sitzen."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ich ___ mich auf das Sofa.",
+   "opts": [
+    "lege",
+    "setze",
+    "sitze"
+   ],
+   "a": [
+    "setze"
+   ],
+   "ru": "Я сажусь на диван.",
+   "why": "«Садиться» — sich setzen."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ du, wo er wohnt?",
+   "opts": [
+    "Weißt",
+    "Kannst",
+    "Kennst"
+   ],
+   "a": [
+    "Weißt"
+   ],
+   "ru": "Ты знаешь, где он живёт?",
+   "why": "Знать факт — wissen."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "___ du meinen Bruder?",
+   "opts": [
+    "Weißt",
+    "Kannst",
+    "Kennst"
+   ],
+   "a": [
+    "Kennst"
+   ],
+   "ru": "Ты знаешь моего брата?",
+   "why": "Знать человека или место — kennen."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Er ___ gut Englisch.",
+   "opts": [
+    "weiß",
+    "kann",
+    "kennt"
+   ],
+   "a": [
+    "kann"
+   ],
+   "ru": "Он хорошо знает английский.",
+   "why": "Владеть языком — können."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ich ___ Deutsch an der Volkshochschule.",
+   "opts": [
+    "lerne",
+    "studiere",
+    "lehre"
+   ],
+   "a": [
+    "lerne"
+   ],
+   "ru": "Я учу немецкий на курсах.",
+   "why": "Учить что-то самому — lernen."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Sie ___ Mathematik an der Schule.",
+   "opts": [
+    "lernt",
+    "studiert",
+    "unterrichtet"
+   ],
+   "a": [
+    "unterrichtet"
+   ],
+   "ru": "Она преподаёт математику в школе.",
+   "why": "Преподавать — unterrichten (книжно lehren)."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Er ___ Medizin in Wien.",
+   "opts": [
+    "studiert",
+    "lernt",
+    "lehrt"
+   ],
+   "a": [
+    "studiert"
+   ],
+   "ru": "Он изучает медицину в Вене.",
+   "why": "Учиться в вузе — studieren."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Er hat ___, dass er morgen kommt.",
+   "opts": [
+    "geredet",
+    "gesagt",
+    "gesprochen"
+   ],
+   "a": [
+    "gesagt"
+   ],
+   "ru": "Он сказал, что придёт завтра.",
+   "why": "Сказать что-то — sagen."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Wir haben lange ___.",
+   "opts": [
+    "gesprochen",
+    "erzählt",
+    "gesagt"
+   ],
+   "a": [
+    "gesprochen"
+   ],
+   "ru": "Мы долго разговаривали.",
+   "why": "Говорить, разговаривать — sprechen."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Er hat mir eine Geschichte ___.",
+   "opts": [
+    "gesprochen",
+    "gesagt",
+    "erzählt"
+   ],
+   "a": [
+    "erzählt"
+   ],
+   "ru": "Он рассказал мне историю.",
+   "why": "Рассказывать — erzählen."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Kann ich dich etwas ___?",
+   "opts": [
+    "fragen",
+    "bitten",
+    "fordern"
+   ],
+   "a": [
+    "fragen"
+   ],
+   "ru": "Можно тебя кое о чём спросить?",
+   "why": "Спросить — fragen."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Ich ___ dich um Hilfe.",
+   "opts": [
+    "frage",
+    "bitte",
+    "danke"
+   ],
+   "a": [
+    "bitte"
+   ],
+   "ru": "Я прошу тебя о помощи.",
+   "why": "Просить — bitten um."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ich ___ das Bild an die Wand.",
+   "opts": [
+    "hänge",
+    "hängt",
+    "hing"
+   ],
+   "a": [
+    "hänge"
+   ],
+   "ru": "Я вешаю картину на стену.",
+   "why": "Hängen — и «вешать», и «висеть»; различаются формы прошедшего (hängte / hing)."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Ich habe meine Schlüssel ___.",
+   "opts": [
+    "verloren",
+    "verpasst",
+    "verlassen"
+   ],
+   "a": [
+    "verloren"
+   ],
+   "ru": "Я потерял ключи.",
+   "why": "Потерять — verlieren."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Ich habe den Zug ___.",
+   "opts": [
+    "verloren",
+    "vermisst",
+    "verpasst"
+   ],
+   "a": [
+    "verpasst"
+   ],
+   "ru": "Я опоздал на поезд.",
+   "why": "Пропустить, не успеть — verpassen."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Ich ___ dich.",
+   "opts": [
+    "verliere",
+    "verpasse",
+    "vermisse"
+   ],
+   "a": [
+    "vermisse"
+   ],
+   "ru": "Я скучаю по тебе.",
+   "why": "Скучать по кому-то — vermissen."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Wir ___ uns um acht.",
+   "opts": [
+    "begegnen",
+    "treffen",
+    "kennen"
+   ],
+   "a": [
+    "treffen"
+   ],
+   "ru": "Встречаемся в восемь.",
+   "why": "Встречаться по договорённости — sich treffen."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Die Jacke ___ (hängen, Präteritum) an der Tür.",
+   "a": [
+    "hing"
+   ],
+   "ru": "Куртка висела на двери.",
+   "why": "Висеть: hängen — hing — gehangen."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Ich habe die Jacke an die Tür ___ (hängen).",
+   "a": [
+    "gehängt"
+   ],
+   "ru": "Я повесил куртку на дверь.",
+   "why": "Повесить: hängen — hängte — gehängt."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Das Glas hat auf dem Tisch ___ (stehen).",
+   "a": [
+    "gestanden"
+   ],
+   "ru": "Стакан стоял на столе.",
+   "why": "Stehen — gestanden."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Wohin hast du mein Handy ___ (legen)?",
+   "a": [
+    "gelegt"
+   ],
+   "ru": "Куда ты положил мой телефон?",
+   "why": "Legen — gelegt."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ich ___ (wissen) es nicht.",
+   "a": [
+    "weiß"
+   ],
+   "ru": "Я не знаю.",
+   "why": "Wissen: ich weiß."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я не знаю его.",
+   "a": [
+    "Ich kenne ihn nicht."
+   ],
+   "why": "Человек — kennen."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я не знаю, где он.",
+   "a": [
+    "Ich weiß nicht, wo er ist."
+   ],
+   "why": "Факт — wissen."
+  }
+ ]
+}

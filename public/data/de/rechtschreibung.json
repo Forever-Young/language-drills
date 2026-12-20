@@ -1,0 +1,386 @@
+{
+ "id": "rechtschreibung",
+ "title": "Правописание",
+ "blurb": "Заглавные буквы у существительных, ß или ss, das или dass, seid / seit, умлауты, слитно или раздельно. Проверка строгая.",
+ "ref": {
+  "label": "Раздел 39",
+  "url": "https://german.f-y.name/39.html"
+ },
+ "strict": true,
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ich weiß, ___ du kommst.",
+   "opts": [
+    "dass",
+    "das"
+   ],
+   "a": [
+    "dass"
+   ],
+   "ru": "Я знаю, что ты придёшь.",
+   "why": "Союз — dass. Проверка: можно заменить на «что», а не на «который / это»."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___ ist mein Auto.",
+   "opts": [
+    "Dass",
+    "Das"
+   ],
+   "a": [
+    "Das"
+   ],
+   "ru": "Это моя машина.",
+   "why": "Местоимение «это» — das."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Das Buch, ___ ich lese, ist gut.",
+   "opts": [
+    "das",
+    "dass"
+   ],
+   "a": [
+    "das"
+   ],
+   "ru": "Книга, которую я читаю, хорошая.",
+   "why": "Относительное местоимение — das (можно заменить на welches)."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ich wohne hier ___ drei Jahren.",
+   "opts": [
+    "seit",
+    "seid"
+   ],
+   "a": [
+    "seit"
+   ],
+   "ru": "Я живу здесь три года.",
+   "why": "Предлог «с, уже» — seit."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Wo ___ ihr?",
+   "opts": [
+    "seid",
+    "seit"
+   ],
+   "a": [
+    "seid"
+   ],
+   "ru": "Где вы?",
+   "why": "Форма sein: ihr seid."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Die ___ ist lang.",
+   "opts": [
+    "Strase",
+    "Straße",
+    "Strasse"
+   ],
+   "a": [
+    "Straße"
+   ],
+   "ru": "Улица длинная.",
+   "why": "После долгой гласной — ß: Straße. (В Швейцарии ß не пишут.)"
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ich ___ das nicht.",
+   "opts": [
+    "weiss",
+    "weis",
+    "weiß"
+   ],
+   "a": [
+    "weiß"
+   ],
+   "ru": "Я этого не знаю.",
+   "why": "После дифтонга ei — ß: weiß."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Das ___ ist kalt.",
+   "opts": [
+    "Wasser",
+    "Waßer",
+    "Waser"
+   ],
+   "a": [
+    "Wasser"
+   ],
+   "ru": "Вода холодная.",
+   "why": "После краткой гласной — ss: Wasser."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Wir ___ jetzt.",
+   "opts": [
+    "müssen",
+    "müsen",
+    "müßen"
+   ],
+   "a": [
+    "müssen"
+   ],
+   "ru": "Нам пора.",
+   "why": "Краткая гласная — ss: müssen."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ich habe ___.",
+   "opts": [
+    "Hunger",
+    "hunger"
+   ],
+   "a": [
+    "Hunger"
+   ],
+   "ru": "Я голоден.",
+   "why": "Существительные — с заглавной."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Wir gehen ___ einkaufen.",
+   "opts": [
+    "Heute",
+    "heute"
+   ],
+   "a": [
+    "heute"
+   ],
+   "ru": "Мы сегодня идём за покупками.",
+   "why": "Наречие — со строчной."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ich wünsche dir alles ___!",
+   "opts": [
+    "Gute",
+    "gute"
+   ],
+   "a": [
+    "Gute"
+   ],
+   "ru": "Желаю тебе всего хорошего!",
+   "why": "Прилагательное в роли существительного — с заглавной: alles Gute."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Wir treffen uns am ___.",
+   "opts": [
+    "Montag",
+    "montag"
+   ],
+   "a": [
+    "Montag"
+   ],
+   "ru": "Встречаемся в понедельник.",
+   "why": "Дни недели — существительные: Montag."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Wir treffen uns ___.",
+   "opts": [
+    "montags",
+    "Montags"
+   ],
+   "a": [
+    "montags"
+   ],
+   "ru": "Мы встречаемся по понедельникам.",
+   "why": "Наречие montags — со строчной."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Haben ___ Zeit? (вежливо)",
+   "opts": [
+    "Sie",
+    "sie"
+   ],
+   "a": [
+    "Sie"
+   ],
+   "ru": "У вас есть время?",
+   "why": "Вежливое Sie — всегда с заглавной."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Er spricht gut ___.",
+   "opts": [
+    "deutsch",
+    "Deutsch"
+   ],
+   "a": [
+    "Deutsch"
+   ],
+   "ru": "Он хорошо говорит по-немецки.",
+   "why": "Название языка — существительное: Deutsch."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Das ist ein ___ Auto.",
+   "opts": [
+    "deutsches",
+    "Deutsches"
+   ],
+   "a": [
+    "deutsches"
+   ],
+   "ru": "Это немецкая машина.",
+   "why": "Прилагательное — со строчной."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ich gehe ___.",
+   "opts": [
+    "spazieren",
+    "Spazieren"
+   ],
+   "a": [
+    "spazieren"
+   ],
+   "ru": "Я иду гулять.",
+   "why": "Глагол — со строчной."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Beim ___ höre ich Musik.",
+   "opts": [
+    "Laufen",
+    "laufen"
+   ],
+   "a": [
+    "Laufen"
+   ],
+   "ru": "Во время бега я слушаю музыку.",
+   "why": "Инфинитив после артикля (beim) — существительное."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Ich fahre ___.",
+   "opts": [
+    "rad",
+    "Rad"
+   ],
+   "a": [
+    "Rad"
+   ],
+   "ru": "Я езжу на велосипеде.",
+   "why": "Rad fahren — раздельно, Rad с заглавной."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Heute bin ich ___ (müde) als gestern.",
+   "a": [
+    "müder"
+   ],
+   "ru": "Сегодня я устал сильнее, чем вчера.",
+   "why": "Умлаут сохраняется: müder."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Der ___ (Fluss) ist breit.",
+   "a": [
+    "Fluss"
+   ],
+   "ru": "Река широкая.",
+   "why": "Краткая гласная — ss: Fluss."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Mir tut der ___ (Fuss) weh.",
+   "a": [
+    "Fuß"
+   ],
+   "ru": "У меня болит нога.",
+   "why": "Долгая гласная — ß: Fuß."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Ich habe ___ (dass / das) nicht gewusst.",
+   "a": [
+    "das"
+   ],
+   "ru": "Я этого не знал.",
+   "why": "Местоимение — das."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ihr ___ (seid / seit) spät dran.",
+   "a": [
+    "seid"
+   ],
+   "ru": "Вы опаздываете.",
+   "why": "Форма sein для ihr — seid."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Ich trinke gern ___ (kaffee).",
+   "a": [
+    "Kaffee"
+   ],
+   "ru": "Я люблю кофе.",
+   "why": "Существительное — с заглавной."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Es ist ___ (gross).",
+   "a": [
+    "groß"
+   ],
+   "ru": "Это большое.",
+   "why": "Долгая o — ß: groß."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Er ___ (essen) gern Fisch.",
+   "a": [
+    "isst"
+   ],
+   "ru": "Он любит рыбу.",
+   "why": "Краткая гласная — ss: isst."
+  }
+ ]
+}

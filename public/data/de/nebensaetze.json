@@ -1,0 +1,397 @@
+{
+ "id": "nebensaetze",
+ "title": "Придаточные и союзы",
+ "blurb": "Dass или das, weil / denn / da, wenn / als / wann, ob, obwohl, damit / um … zu, bevor, nachdem, sondern или aber.",
+ "ref": {
+  "label": "Раздел 15",
+  "url": "https://german.f-y.name/15.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ich weiß, ___ du recht hast.",
+   "opts": [
+    "das",
+    "ob",
+    "dass"
+   ],
+   "a": [
+    "dass"
+   ],
+   "ru": "Я знаю, что ты прав.",
+   "why": "Союз «что» — dass (с двумя s)."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Das Buch, ___ ich lese, ist spannend.",
+   "opts": [
+    "was",
+    "das",
+    "dass"
+   ],
+   "a": [
+    "das"
+   ],
+   "ru": "Книга, которую я читаю, интересная.",
+   "why": "Относительное местоимение — das."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___ ich ein Kind war, wohnten wir in Köln.",
+   "opts": [
+    "Als",
+    "Wenn",
+    "Wann"
+   ],
+   "a": [
+    "Als"
+   ],
+   "ru": "Когда я был ребёнком, мы жили в Кёльне.",
+   "why": "Однократное (один период) в прошлом — als."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ ich nach Hause kam, war die Tür immer offen.",
+   "opts": [
+    "Wann",
+    "Wenn",
+    "Als"
+   ],
+   "a": [
+    "Wenn"
+   ],
+   "ru": "Когда (всякий раз, как) я приходил домой, дверь была открыта.",
+   "why": "Повторяющееся в прошлом — wenn."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "___ es regnet, bleibe ich zu Hause.",
+   "opts": [
+    "Wann",
+    "Wenn",
+    "Als"
+   ],
+   "a": [
+    "Wenn"
+   ],
+   "ru": "Если пойдёт дождь, я останусь дома.",
+   "why": "Условие и настоящее / будущее — wenn."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ich weiß nicht, ___ der Film beginnt.",
+   "opts": [
+    "wenn",
+    "wann",
+    "als"
+   ],
+   "a": [
+    "wann"
+   ],
+   "ru": "Не знаю, когда начинается фильм.",
+   "why": "Вопрос «когда?» — wann."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ich weiß nicht, ___ er kommt.",
+   "opts": [
+    "ob",
+    "wenn",
+    "dass"
+   ],
+   "a": [
+    "ob"
+   ],
+   "ru": "Не знаю, придёт ли он.",
+   "why": "«Ли» — ob."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ich gehe spazieren, ___ es regnet.",
+   "opts": [
+    "weil",
+    "deshalb",
+    "obwohl"
+   ],
+   "a": [
+    "obwohl"
+   ],
+   "ru": "Я иду гулять, хотя идёт дождь.",
+   "why": "«Хотя» — obwohl."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Ich bleibe zu Hause, ___ ich krank bin.",
+   "opts": [
+    "deshalb",
+    "weil",
+    "denn"
+   ],
+   "a": [
+    "weil"
+   ],
+   "ru": "Я остаюсь дома, потому что болею.",
+   "why": "Weil — глагол в конце."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ich bleibe zu Hause, ___ ich bin krank.",
+   "opts": [
+    "obwohl",
+    "denn",
+    "weil"
+   ],
+   "a": [
+    "denn"
+   ],
+   "ru": "Я остаюсь дома, ведь я болен.",
+   "why": "Denn — прямой порядок слов."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ich lerne Deutsch, ___ in Berlin zu arbeiten.",
+   "opts": [
+    "damit",
+    "um",
+    "dass"
+   ],
+   "a": [
+    "um"
+   ],
+   "ru": "Я учу немецкий, чтобы работать в Берлине.",
+   "why": "Одно подлежащее — um … zu."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ich erkläre es dir, ___ du es verstehst.",
+   "opts": [
+    "damit",
+    "dass zu",
+    "um"
+   ],
+   "a": [
+    "damit"
+   ],
+   "ru": "Я объясняю тебе, чтобы ты понял.",
+   "why": "Разные подлежащие — damit."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "___ wir essen, waschen wir die Hände.",
+   "opts": [
+    "Nachdem",
+    "Bevor",
+    "Als ob"
+   ],
+   "a": [
+    "Bevor"
+   ],
+   "ru": "Перед едой мы моем руки.",
+   "why": "«Перед тем как» — bevor."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "___ er gegessen hatte, ging er spazieren.",
+   "opts": [
+    "Seit",
+    "Bevor",
+    "Nachdem"
+   ],
+   "a": [
+    "Nachdem"
+   ],
+   "ru": "Поев, он пошёл гулять.",
+   "why": "«После того как» — nachdem."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Das ist nicht rot, ___ blau.",
+   "opts": [
+    "oder",
+    "aber",
+    "sondern"
+   ],
+   "a": [
+    "sondern"
+   ],
+   "ru": "Это не красное, а синее.",
+   "why": "После отрицания «не… а» — sondern."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Das ist teuer, ___ gut.",
+   "opts": [
+    "sondern",
+    "aber",
+    "denn"
+   ],
+   "a": [
+    "aber"
+   ],
+   "ru": "Это дорого, но хорошо.",
+   "why": "«Но» без замены — aber."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "___ ich ihn kenne, ist er so.",
+   "opts": [
+    "Seitdem dass",
+    "Bis",
+    "Seit"
+   ],
+   "a": [
+    "Seit"
+   ],
+   "ru": "С тех пор как я его знаю, он такой.",
+   "why": "«С тех пор как» — seit (seitdem)."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Warte hier, ___ ich zurückkomme.",
+   "opts": [
+    "seit",
+    "bis",
+    "bevor"
+   ],
+   "a": [
+    "bis"
+   ],
+   "ru": "Жди здесь, пока я не вернусь.",
+   "why": "«Пока не, до тех пор как» — bis."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Ich bin so müde, ___ ich sofort einschlafe.",
+   "opts": [
+    "dass",
+    "um",
+    "damit"
+   ],
+   "a": [
+    "dass"
+   ],
+   "ru": "Я так устал, что сразу засыпаю.",
+   "why": "So … dass — следствие."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Er tut so, ___ er nichts wüsste.",
+   "opts": [
+    "als ob",
+    "wie",
+    "dass"
+   ],
+   "a": [
+    "als ob"
+   ],
+   "ru": "Он делает вид, будто ничего не знает.",
+   "why": "Als ob + Konjunktiv II."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Ich hoffe, ___ (что) du bald kommst.",
+   "a": [
+    "dass"
+   ],
+   "ru": "Надеюсь, ты скоро придёшь.",
+   "why": "Dass."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Ruf mich an, ___ (когда) du angekommen bist.",
+   "a": [
+    "wenn"
+   ],
+   "ru": "Позвони, когда приедешь.",
+   "why": "Будущее — wenn."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "___ (Когда) hast du Geburtstag?",
+   "a": [
+    "Wann"
+   ],
+   "ru": "Когда у тебя день рождения?",
+   "why": "Вопрос — wann."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Er fragt, ___ (ли) wir Zeit haben.",
+   "a": [
+    "ob"
+   ],
+   "ru": "Он спрашивает, есть ли у нас время.",
+   "why": "Ob."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "___ (Хотя) es kalt war, gingen wir baden.",
+   "a": [
+    "Obwohl"
+   ],
+   "ru": "Хотя было холодно, мы пошли купаться.",
+   "why": "Obwohl."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я знаю, что он прав.",
+   "a": [
+    "Ich weiß, dass er recht hat.",
+    "Ich weiß, dass er Recht hat."
+   ],
+   "why": "Dass — глагол в конце."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Когда я был маленьким, я жил в Мюнхене.",
+   "a": [
+    "Als ich klein war, wohnte ich in München.",
+    "Als ich klein war, habe ich in München gewohnt.",
+    "Als ich ein Kind war, wohnte ich in München.",
+    "Als ich klein war, lebte ich in München."
+   ],
+   "why": "Один период в прошлом — als."
+  }
+ ]
+}

@@ -1,0 +1,366 @@
+{
+ "id": "wortstellung",
+ "title": "Порядок слов",
+ "blurb": "Глагол на втором месте, рамка (ich habe … gemacht), вопрос, придаточное с глаголом в конце, место nicht, Dativ перед Akkusativ.",
+ "ref": {
+  "label": "Раздел 14",
+  "url": "https://german.f-y.name/14.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Heute ___ ins Kino.",
+   "opts": [
+    "ich gehe",
+    "gehe ich",
+    "gehe"
+   ],
+   "a": [
+    "gehe ich"
+   ],
+   "ru": "Сегодня я иду в кино.",
+   "why": "Глагол — на втором месте; подлежащее уходит за него."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Morgen ___ nach Berlin.",
+   "opts": [
+    "wir fahren",
+    "fahren",
+    "fahren wir"
+   ],
+   "a": [
+    "fahren wir"
+   ],
+   "ru": "Завтра мы едем в Берлин.",
+   "why": "Первое место занято (morgen) — подлежащее после глагола."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ich habe gestern einen Film ___.",
+   "opts": [
+    "sah",
+    "gesehen",
+    "sehe"
+   ],
+   "a": [
+    "gesehen"
+   ],
+   "ru": "Вчера я посмотрел фильм.",
+   "why": "Рамка: вспомогательный глагол на втором месте, причастие в конце."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ich weiß, dass er krank ___.",
+   "opts": [
+    "sei",
+    "ist",
+    "war ist"
+   ],
+   "a": [
+    "ist"
+   ],
+   "ru": "Я знаю, что он болен.",
+   "why": "В придаточном глагол — в конце."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ich bleibe zu Hause, weil ich müde ___.",
+   "opts": [
+    "bin",
+    "sei",
+    "war bin"
+   ],
+   "a": [
+    "bin"
+   ],
+   "ru": "Я остаюсь дома, потому что устал.",
+   "why": "Weil — глагол в конце."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Weil ich müde bin, ___ zu Hause.",
+   "opts": [
+    "bleibe ich",
+    "ich bleibe",
+    "bleibe"
+   ],
+   "a": [
+    "bleibe ich"
+   ],
+   "ru": "Так как я устал, я остаюсь дома.",
+   "why": "Придаточное занимает первое место — глагол сразу за ним."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ du heute Zeit?",
+   "opts": [
+    "Du hast",
+    "Hat",
+    "Hast"
+   ],
+   "a": [
+    "Hast"
+   ],
+   "ru": "У тебя сегодня есть время?",
+   "why": "Вопрос без вопросительного слова — глагол первым."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Wann ___ der Zug an?",
+   "opts": [
+    "kommt er",
+    "kommt",
+    "ankommt"
+   ],
+   "a": [
+    "kommt"
+   ],
+   "ru": "Когда прибывает поезд?",
+   "why": "Вопросительное слово, потом глагол."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Ich gebe ___.",
+   "opts": [
+    "dem Kind es",
+    "es dem Kind",
+    "es das Kind"
+   ],
+   "a": [
+    "es dem Kind"
+   ],
+   "ru": "Я даю это ребёнку.",
+   "why": "Местоимение в Akkusativ — перед существительным в Dativ."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ich komme heute ___.",
+   "opts": [
+    "kein",
+    "nicht",
+    "nicht heute"
+   ],
+   "a": [
+    "nicht"
+   ],
+   "ru": "Сегодня я не приду.",
+   "why": "Nicht — в конце, если отрицается весь глагол."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ich habe ___ gesehen.",
+   "opts": [
+    "kein ihn",
+    "ihn nicht",
+    "nicht ihn"
+   ],
+   "a": [
+    "ihn nicht"
+   ],
+   "ru": "Я его не видел.",
+   "why": "Nicht — после местоимения-дополнения."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ich kann heute nicht ___.",
+   "opts": [
+    "komme",
+    "kommen",
+    "gekommen"
+   ],
+   "a": [
+    "kommen"
+   ],
+   "ru": "Сегодня я не могу прийти.",
+   "why": "После модального — инфинитив в конце."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Ich glaube, er ___ morgen.",
+   "opts": [
+    "kommen",
+    "kommt",
+    "komme"
+   ],
+   "a": [
+    "kommt"
+   ],
+   "ru": "Думаю, он придёт завтра.",
+   "why": "Без dass — обычный порядок: глагол на втором месте."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Ich glaube, dass er morgen ___.",
+   "opts": [
+    "kommen",
+    "kommt",
+    "kommt er"
+   ],
+   "a": [
+    "kommt"
+   ],
+   "ru": "Думаю, что он придёт завтра.",
+   "why": "С dass — глагол в конце."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ich weiß nicht, ob er ___.",
+   "opts": [
+    "komme",
+    "kommt",
+    "kommt er"
+   ],
+   "a": [
+    "kommt"
+   ],
+   "ru": "Не знаю, придёт ли он.",
+   "why": "Ob — глагол в конце."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Kannst du mir sagen, wo der Bahnhof ___?",
+   "opts": [
+    "ist",
+    "ist er",
+    "sei"
+   ],
+   "a": [
+    "ist"
+   ],
+   "ru": "Можешь сказать, где вокзал?",
+   "why": "Косвенный вопрос — глагол в конце."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Ich gehe nach Hause, ___ ich müde bin.",
+   "opts": [
+    "weil",
+    "deshalb",
+    "denn"
+   ],
+   "a": [
+    "weil"
+   ],
+   "ru": "Я иду домой, потому что устал.",
+   "why": "Weil + глагол в конце; denn требовал бы прямого порядка (denn ich bin müde)."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ich bin müde, ___ gehe ich nach Hause.",
+   "opts": [
+    "deshalb",
+    "denn",
+    "weil"
+   ],
+   "a": [
+    "deshalb"
+   ],
+   "ru": "Я устал, поэтому иду домой.",
+   "why": "Deshalb занимает первое место — дальше глагол."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Ich weiß, dass du Recht ___ (haben).",
+   "a": [
+    "hast"
+   ],
+   "ru": "Я знаю, что ты прав.",
+   "why": "Dass — глагол в конце: hast."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Gestern ___ (sein) ich im Kino.",
+   "a": [
+    "war"
+   ],
+   "ru": "Вчера я был в кино.",
+   "why": "Глагол на втором месте."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ich hoffe, dass wir uns bald ___ (sehen).",
+   "a": [
+    "sehen"
+   ],
+   "ru": "Надеюсь, мы скоро увидимся.",
+   "why": "Глагол в конце."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Wenn du Zeit ___ (haben), ruf mich an.",
+   "a": [
+    "hast"
+   ],
+   "ru": "Если будет время, позвони мне.",
+   "why": "Wenn — глагол в конце."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Завтра я работаю.",
+   "a": [
+    "Morgen arbeite ich.",
+    "Ich arbeite morgen."
+   ],
+   "why": "Глагол на втором месте."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я не знаю, где он живёт.",
+   "a": [
+    "Ich weiß nicht, wo er wohnt."
+   ],
+   "why": "Косвенный вопрос — глагол в конце."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Вчера я видел Анну.",
+   "a": [
+    "Gestern habe ich Anna gesehen.",
+    "Ich habe gestern Anna gesehen.",
+    "Ich habe Anna gestern gesehen.",
+    "Gestern sah ich Anna."
+   ],
+   "why": "Рамка: habe … gesehen."
+  }
+ ]
+}

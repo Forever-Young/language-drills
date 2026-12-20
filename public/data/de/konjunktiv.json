@@ -1,0 +1,370 @@
+{
+ "id": "konjunktiv",
+ "title": "Konjunktiv II и условные предложения",
+ "blurb": "Würde + инфинитив, hätte, wäre, könnte; вежливые просьбы, желания (wenn ich doch…), нереальные условия в настоящем и прошлом.",
+ "ref": {
+  "label": "Разделы 3, 16",
+  "url": "https://german.f-y.name/03.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Wenn ich Zeit ___, käme ich mit.",
+   "opts": [
+    "hätte",
+    "hatte",
+    "habe"
+   ],
+   "a": [
+    "hätte"
+   ],
+   "ru": "Если бы у меня было время, я бы пошёл с вами.",
+   "why": "Нереальное условие — Konjunktiv II: hätte."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Wenn ich reich ___, würde ich reisen.",
+   "opts": [
+    "bin",
+    "wäre",
+    "war"
+   ],
+   "a": [
+    "wäre"
+   ],
+   "ru": "Если бы я был богат, я бы путешествовал.",
+   "why": "Sein в Konjunktiv II — wäre."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___ Sie mir bitte helfen?",
+   "opts": [
+    "Könnt",
+    "Konnten",
+    "Könnten"
+   ],
+   "a": [
+    "Könnten"
+   ],
+   "ru": "Не могли бы вы мне помочь?",
+   "why": "Вежливая просьба — könnten."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ich ___ gern einen Kaffee.",
+   "opts": [
+    "hatte",
+    "hätte",
+    "würde"
+   ],
+   "a": [
+    "hätte"
+   ],
+   "ru": "Я бы выпил кофе.",
+   "why": "Вежливый заказ — ich hätte gern."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ich ___ gern ein Zimmer reservieren.",
+   "opts": [
+    "möchte",
+    "mochte",
+    "mag"
+   ],
+   "a": [
+    "möchte"
+   ],
+   "ru": "Я хотел бы забронировать номер.",
+   "why": "Möchte — Konjunktiv II от mögen, вежливое «хотел бы»."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "An deiner Stelle ___ ich zum Arzt gehen.",
+   "opts": [
+    "würde",
+    "wurde",
+    "werde"
+   ],
+   "a": [
+    "würde"
+   ],
+   "ru": "На твоём месте я бы пошёл к врачу.",
+   "why": "Совет — würde + инфинитив."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Wenn es nicht regnen ___, gingen wir spazieren.",
+   "opts": [
+    "würde",
+    "wurde",
+    "wird"
+   ],
+   "a": [
+    "würde"
+   ],
+   "ru": "Если бы не дождь, мы бы пошли гулять.",
+   "why": "У большинства глаголов — würde + инфинитив."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Wenn ich das gewusst ___, wäre ich gekommen.",
+   "opts": [
+    "wäre",
+    "habe",
+    "hätte"
+   ],
+   "a": [
+    "hätte"
+   ],
+   "ru": "Если бы я это знал, я бы пришёл.",
+   "why": "Прошлое: hätte / wäre + Partizip II."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Wenn ich das gewusst hätte, ___ ich gekommen.",
+   "opts": [
+    "hätte",
+    "wäre",
+    "würde"
+   ],
+   "a": [
+    "wäre"
+   ],
+   "ru": "Если бы я это знал, я бы пришёл.",
+   "why": "Kommen — с sein: wäre gekommen."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Du ___ früher kommen sollen.",
+   "opts": [
+    "würdest",
+    "hattest",
+    "hättest"
+   ],
+   "a": [
+    "hättest"
+   ],
+   "ru": "Тебе следовало прийти раньше.",
+   "why": "Упрёк: hätte + инфинитив + sollen."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Wenn ich doch mehr Zeit ___!",
+   "opts": [
+    "hätte",
+    "hatte",
+    "habe"
+   ],
+   "a": [
+    "hätte"
+   ],
+   "ru": "Если бы у меня было больше времени!",
+   "why": "Желание — Konjunktiv II."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Er tut so, als ___ er krank.",
+   "opts": [
+    "ist",
+    "wäre",
+    "war"
+   ],
+   "a": [
+    "wäre"
+   ],
+   "ru": "Он делает вид, будто болен.",
+   "why": "Als ob / als — Konjunktiv II."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Wenn es morgen regnet, ___ wir zu Hause.",
+   "opts": [
+    "bleiben",
+    "blieben",
+    "würden bleiben"
+   ],
+   "a": [
+    "bleiben"
+   ],
+   "ru": "Если завтра пойдёт дождь, мы останемся дома.",
+   "why": "Реальное условие — индикатив."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Es ___ schön, wenn du mitkommen würdest.",
+   "opts": [
+    "ist",
+    "wäre",
+    "war"
+   ],
+   "a": [
+    "wäre"
+   ],
+   "ru": "Было бы здорово, если бы ты пошёл с нами.",
+   "why": "«Было бы» — wäre."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Wenn ich du ___ (sein), würde ich das nicht machen.",
+   "a": [
+    "wäre"
+   ],
+   "ru": "Будь я на твоём месте, я бы этого не делал.",
+   "why": "Sein → wäre."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "___ (können) du mir das Salz geben?",
+   "a": [
+    "Könntest"
+   ],
+   "ru": "Не мог бы ты дать мне соль?",
+   "why": "Können → könntest."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Wir ___ (werden) gern kommen.",
+   "a": [
+    "würden"
+   ],
+   "ru": "Мы бы с удовольствием пришли.",
+   "why": "Würden + инфинитив."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Wenn er Geld ___ (haben), würde er ein Auto kaufen.",
+   "a": [
+    "hätte"
+   ],
+   "ru": "Если бы у него были деньги, он купил бы машину.",
+   "why": "Haben → hätte."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Du ___ (sollen) weniger arbeiten.",
+   "a": [
+    "solltest"
+   ],
+   "ru": "Тебе следовало бы меньше работать.",
+   "why": "Совет — solltest."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Wenn ich das ___ (wissen), würde ich es dir sagen.",
+   "a": [
+    "wüsste"
+   ],
+   "ru": "Если бы я это знал, я бы тебе сказал.",
+   "why": "Wissen → wüsste."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Wenn wir früher losgefahren ___ (sein), hätten wir den Zug erreicht.",
+   "a": [
+    "wären"
+   ],
+   "ru": "Если бы мы выехали раньше, успели бы на поезд.",
+   "why": "Losfahren — с sein: wären losgefahren."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Ich ___ (haben) das nicht gemacht.",
+   "a": [
+    "hätte"
+   ],
+   "ru": "Я бы этого не сделал.",
+   "why": "Прошлое: hätte + Partizip II."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "___ (dürfen) ich kurz stören?",
+   "a": [
+    "Dürfte"
+   ],
+   "ru": "Можно на минутку вас побеспокоить?",
+   "why": "Очень вежливо — dürfte."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "Es ___ (geben) noch eine Möglichkeit.",
+   "a": [
+    "gäbe"
+   ],
+   "ru": "Была бы ещё одна возможность.",
+   "why": "Geben → gäbe."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Если бы я знал, я бы тебе сказал.",
+   "a": [
+    "Wenn ich es wüsste, würde ich es dir sagen.",
+    "Wenn ich das gewusst hätte, hätte ich es dir gesagt.",
+    "Wenn ich es gewusst hätte, hätte ich es dir gesagt.",
+    "Wenn ich das wüsste, würde ich es dir sagen."
+   ],
+   "why": "Настоящее: wüsste … würde; прошлое: hätte gewusst … hätte gesagt."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я бы хотел кофе.",
+   "a": [
+    "Ich hätte gern einen Kaffee.",
+    "Ich möchte einen Kaffee.",
+    "Ich hätte gerne einen Kaffee.",
+    "Ich möchte gern einen Kaffee."
+   ],
+   "why": "Вежливо — hätte gern или möchte."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Не могли бы вы повторить?",
+   "a": [
+    "Könnten Sie das wiederholen?",
+    "Könnten Sie das bitte wiederholen?",
+    "Könnten Sie bitte wiederholen?"
+   ],
+   "why": "Könnten — вежливая просьба."
+  }
+ ]
+}

@@ -1,0 +1,407 @@
+{
+ "id": "negation",
+ "title": "Nicht или kein",
+ "blurb": "Отрицание: kein перед существительным без артикля или с ein, nicht в остальных случаях; место nicht; nie, niemand, nichts; doch в ответе.",
+ "ref": {
+  "label": "Раздел 18",
+  "url": "https://german.f-y.name/18.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ich habe ___ Zeit.",
+   "opts": [
+    "keine",
+    "kein",
+    "nicht"
+   ],
+   "a": [
+    "keine"
+   ],
+   "ru": "У меня нет времени.",
+   "why": "Существительное без артикля — kein; Zeit женского рода: keine."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ich habe ___ Auto.",
+   "opts": [
+    "keine",
+    "nicht",
+    "kein"
+   ],
+   "a": [
+    "kein"
+   ],
+   "ru": "У меня нет машины.",
+   "why": "Das Auto → kein Auto."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Das ist ___ mein Auto.",
+   "opts": [
+    "kein",
+    "keine",
+    "nicht"
+   ],
+   "a": [
+    "nicht"
+   ],
+   "ru": "Это не моя машина.",
+   "why": "Перед притяжательным — nicht."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ich habe ___ Bruder.",
+   "opts": [
+    "keinen",
+    "nicht",
+    "kein"
+   ],
+   "a": [
+    "keinen"
+   ],
+   "ru": "У меня нет брата.",
+   "why": "Akkusativ м. р.: keinen."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Er ist ___ Arzt.",
+   "opts": [
+    "nicht",
+    "keinen",
+    "kein"
+   ],
+   "a": [
+    "kein"
+   ],
+   "ru": "Он не врач.",
+   "why": "Профессия без артикля — kein."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ich bin ___ müde.",
+   "opts": [
+    "kein",
+    "nicht",
+    "keine"
+   ],
+   "a": [
+    "nicht"
+   ],
+   "ru": "Я не устал.",
+   "why": "Прилагательное — nicht."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ich komme heute ___.",
+   "opts": [
+    "keine",
+    "kein",
+    "nicht"
+   ],
+   "a": [
+    "nicht"
+   ],
+   "ru": "Сегодня я не приду.",
+   "why": "Глагол — nicht."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ich trinke ___ Kaffee.",
+   "opts": [
+    "kein",
+    "nicht",
+    "keinen"
+   ],
+   "a": [
+    "keinen"
+   ],
+   "ru": "Я не пью кофе.",
+   "why": "Der Kaffee → keinen Kaffee."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Ich trinke den Kaffee ___.",
+   "opts": [
+    "keinen",
+    "nicht",
+    "kein"
+   ],
+   "a": [
+    "nicht"
+   ],
+   "ru": "Я не пью этот кофе.",
+   "why": "С определённым артиклем — nicht."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Hast du keinen Hunger? — ___, ich habe Hunger.",
+   "opts": [
+    "Doch",
+    "Nein",
+    "Ja"
+   ],
+   "a": [
+    "Doch"
+   ],
+   "ru": "Ты не голоден? — Нет, голоден.",
+   "why": "Возражение на отрицательный вопрос — doch."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Hast du keinen Hunger? — ___, ich habe keinen Hunger.",
+   "opts": [
+    "Ja",
+    "Doch",
+    "Nein"
+   ],
+   "a": [
+    "Nein"
+   ],
+   "ru": "Ты не голоден? — Нет, не голоден.",
+   "why": "Согласие с отрицанием — nein."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ich habe ___ gesehen.",
+   "opts": [
+    "niemanden",
+    "nirgends",
+    "niemals"
+   ],
+   "a": [
+    "niemanden"
+   ],
+   "ru": "Я никого не видел.",
+   "why": "«Никого» — niemand(en)."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Ich habe ___ gehört.",
+   "opts": [
+    "kein",
+    "nicht",
+    "nichts"
+   ],
+   "a": [
+    "nichts"
+   ],
+   "ru": "Я ничего не слышал.",
+   "why": "«Ничего» — nichts."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Ich war ___ in Japan.",
+   "opts": [
+    "kein",
+    "nicht noch",
+    "noch nie"
+   ],
+   "a": [
+    "noch nie"
+   ],
+   "ru": "Я никогда не был в Японии.",
+   "why": "«Ещё никогда» — noch nie."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ich rauche ___.",
+   "opts": [
+    "kein mehr",
+    "nicht noch",
+    "nicht mehr"
+   ],
+   "a": [
+    "nicht mehr"
+   ],
+   "ru": "Я больше не курю.",
+   "why": "«Больше не» — nicht mehr."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Ich habe kein Geld ___.",
+   "opts": [
+    "mehr",
+    "nicht",
+    "noch"
+   ],
+   "a": [
+    "mehr"
+   ],
+   "ru": "У меня больше нет денег.",
+   "why": "С существительным «больше не» — kein … mehr: kein Geld mehr."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Das ist ___ schlecht.",
+   "opts": [
+    "nicht",
+    "kein",
+    "keine"
+   ],
+   "a": [
+    "nicht"
+   ],
+   "ru": "Это неплохо.",
+   "why": "Прилагательное — nicht."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ich spreche ___ Spanisch.",
+   "opts": [
+    "keinen",
+    "nicht",
+    "kein"
+   ],
+   "a": [
+    "kein",
+    "nicht"
+   ],
+   "ru": "Я не говорю по-испански.",
+   "why": "С языками возможно и kein, и nicht."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Er wohnt ___ in Berlin.",
+   "opts": [
+    "kein",
+    "nicht",
+    "keine"
+   ],
+   "a": [
+    "nicht"
+   ],
+   "ru": "Он не живёт в Берлине.",
+   "why": "Обстоятельство с предлогом — nicht перед ним."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Ich gebe dir das Buch ___.",
+   "opts": [
+    "nicht",
+    "keines",
+    "kein"
+   ],
+   "a": [
+    "nicht"
+   ],
+   "ru": "Я не дам тебе книгу.",
+   "why": "Nicht — в конце предложения."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Wir haben ___ (нет) Kinder.",
+   "a": [
+    "keine"
+   ],
+   "ru": "У нас нет детей.",
+   "why": "Мн. ч. — keine."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Das ist ___ (не) richtig.",
+   "a": [
+    "nicht"
+   ],
+   "ru": "Это неправильно.",
+   "why": "Прилагательное — nicht."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ich habe ___ (никакого) Problem.",
+   "a": [
+    "kein"
+   ],
+   "ru": "У меня нет проблем.",
+   "why": "Das Problem → kein Problem."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Ich kenne hier ___ (никого).",
+   "a": [
+    "niemanden"
+   ],
+   "ru": "Я никого здесь не знаю.",
+   "why": "Niemanden (Akkusativ)."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Er hat ___ (никогда) Zeit.",
+   "a": [
+    "nie",
+    "niemals"
+   ],
+   "ru": "У него никогда нет времени.",
+   "why": "Nie / niemals."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "У меня нет машины.",
+   "a": [
+    "Ich habe kein Auto."
+   ],
+   "why": "Kein + существительное."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я не знаю.",
+   "a": [
+    "Ich weiß es nicht.",
+    "Ich weiß nicht.",
+    "Das weiß ich nicht."
+   ],
+   "why": "Nicht — в конце."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Я ничего не понимаю.",
+   "a": [
+    "Ich verstehe nichts.",
+    "Ich verstehe gar nichts."
+   ],
+   "why": "Nichts."
+  }
+ ]
+}

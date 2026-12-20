@@ -1,0 +1,425 @@
+{
+ "id": "praepositionen",
+ "title": "Предлоги и падеж",
+ "blurb": "Предлоги с Akkusativ (für, durch, ohne), с Dativ (mit, bei, aus, zu, von, nach), двойные (in, auf, an: wohin / wo) и с Genitiv (wegen, während).",
+ "ref": {
+  "label": "Раздел 29",
+  "url": "https://german.f-y.name/29.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Das Geschenk ist für ___.",
+   "opts": [
+    "dir",
+    "du",
+    "dich"
+   ],
+   "a": [
+    "dich"
+   ],
+   "ru": "Подарок для тебя.",
+   "why": "Für + Akkusativ."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ich gehe ohne ___ Freund.",
+   "opts": [
+    "meinen",
+    "meinem",
+    "mein"
+   ],
+   "a": [
+    "meinen"
+   ],
+   "ru": "Я иду без своего друга.",
+   "why": "Ohne + Akkusativ."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ich fahre mit ___ Fahrrad.",
+   "opts": [
+    "dem",
+    "den",
+    "das"
+   ],
+   "a": [
+    "dem"
+   ],
+   "ru": "Я еду на велосипеде.",
+   "why": "Mit + Dativ."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ich wohne bei ___ Eltern.",
+   "opts": [
+    "meinen",
+    "meiner",
+    "meine"
+   ],
+   "a": [
+    "meinen"
+   ],
+   "ru": "Я живу у родителей.",
+   "why": "Bei + Dativ мн. ч."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ich gehe ___ Arzt.",
+   "opts": [
+    "zu den",
+    "nach dem",
+    "zum"
+   ],
+   "a": [
+    "zum"
+   ],
+   "ru": "Я иду к врачу.",
+   "why": "К человеку — zu + Dativ: zum."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ich fahre ___ Berlin.",
+   "opts": [
+    "zu",
+    "nach",
+    "in"
+   ],
+   "a": [
+    "nach"
+   ],
+   "ru": "Я еду в Берлин.",
+   "why": "Города и страны без артикля — nach."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ich gehe ___ Hause.",
+   "opts": [
+    "in",
+    "zu",
+    "nach"
+   ],
+   "a": [
+    "nach"
+   ],
+   "ru": "Я иду домой.",
+   "why": "Устойчиво: nach Hause — домой, zu Hause — дома."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ich bin ___ Hause.",
+   "opts": [
+    "in",
+    "nach",
+    "zu"
+   ],
+   "a": [
+    "zu"
+   ],
+   "ru": "Я дома.",
+   "why": "Zu Hause — дома."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Ich hänge das Bild an ___ Wand.",
+   "opts": [
+    "die",
+    "der",
+    "den"
+   ],
+   "a": [
+    "die"
+   ],
+   "ru": "Я вешаю картину на стену.",
+   "why": "Куда? — Akkusativ: an die Wand."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Das Bild hängt an ___ Wand.",
+   "opts": [
+    "der",
+    "die",
+    "den"
+   ],
+   "a": [
+    "der"
+   ],
+   "ru": "Картина висит на стене.",
+   "why": "Где? — Dativ: an der Wand."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ich lege das Buch auf ___ Tisch.",
+   "opts": [
+    "den",
+    "dem",
+    "der"
+   ],
+   "a": [
+    "den"
+   ],
+   "ru": "Я кладу книгу на стол.",
+   "why": "Куда? — Akkusativ."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Das Buch liegt auf ___ Tisch.",
+   "opts": [
+    "den",
+    "dem",
+    "der"
+   ],
+   "a": [
+    "dem"
+   ],
+   "ru": "Книга лежит на столе.",
+   "why": "Где? — Dativ."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Wir gehen in ___ Kino.",
+   "opts": [
+    "den",
+    "dem",
+    "das"
+   ],
+   "a": [
+    "das"
+   ],
+   "ru": "Мы идём в кино.",
+   "why": "Куда? — Akkusativ (ins Kino)."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Wir sind ___ Kino.",
+   "opts": [
+    "im",
+    "ins",
+    "in das"
+   ],
+   "a": [
+    "im"
+   ],
+   "ru": "Мы в кино.",
+   "why": "Где? — Dativ: in dem → im."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ich komme ___ Russland.",
+   "opts": [
+    "aus",
+    "nach",
+    "von"
+   ],
+   "a": [
+    "aus"
+   ],
+   "ru": "Я из России.",
+   "why": "Откуда (страна) — aus."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Ich komme ___ Arzt.",
+   "opts": [
+    "vom",
+    "zum",
+    "aus dem"
+   ],
+   "a": [
+    "vom"
+   ],
+   "ru": "Я иду от врача.",
+   "why": "От человека — von: vom Arzt."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "___ des Regens bleiben wir hier.",
+   "opts": [
+    "Trotz dem",
+    "Mit",
+    "Wegen"
+   ],
+   "a": [
+    "Wegen"
+   ],
+   "ru": "Из-за дождя мы остаёмся здесь.",
+   "why": "Wegen + Genitiv."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "___ des Films habe ich geschlafen.",
+   "opts": [
+    "Seit",
+    "Bis",
+    "Während"
+   ],
+   "a": [
+    "Während"
+   ],
+   "ru": "Во время фильма я спал.",
+   "why": "Während + Genitiv."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Ich lerne Deutsch ___ zwei Jahren.",
+   "opts": [
+    "seit",
+    "vor",
+    "für"
+   ],
+   "a": [
+    "seit"
+   ],
+   "ru": "Я учу немецкий два года.",
+   "why": "Длится до сих пор — seit + Dativ."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Ich war ___ zwei Jahren in Berlin.",
+   "opts": [
+    "seit",
+    "für",
+    "vor"
+   ],
+   "a": [
+    "vor"
+   ],
+   "ru": "Я был в Берлине два года назад.",
+   "why": "«Назад» — vor + Dativ."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Wir gehen ___ den Park.",
+   "opts": [
+    "durch",
+    "über",
+    "bei"
+   ],
+   "a": [
+    "durch"
+   ],
+   "ru": "Мы идём через парк.",
+   "why": "Durch + Akkusativ — сквозь."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Wir fahren ___ das Wochenende weg.",
+   "opts": [
+    "während",
+    "durch",
+    "über"
+   ],
+   "a": [
+    "über"
+   ],
+   "ru": "Мы уезжаем на выходные.",
+   "why": "Über das Wochenende — на выходные (на всё время)."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Ich gehe ___ (в, + das) Bett.",
+   "a": [
+    "ins"
+   ],
+   "ru": "Я иду спать.",
+   "why": "Куда? — ins Bett."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Ich warte ___ (у) der Tür.",
+   "a": [
+    "an",
+    "bei"
+   ],
+   "ru": "Я жду у двери.",
+   "why": "An der Tür — у двери (где?)."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Das Handy liegt ___ (под) dem Sofa.",
+   "a": [
+    "unter"
+   ],
+   "ru": "Телефон лежит под диваном.",
+   "why": "Unter + Dativ (где?)."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Stell die Flasche ___ (в) den Kühlschrank.",
+   "a": [
+    "in"
+   ],
+   "ru": "Поставь бутылку в холодильник.",
+   "why": "Куда? — in + Akkusativ."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ich fahre ___ (с) meiner Frau.",
+   "a": [
+    "mit"
+   ],
+   "ru": "Я еду с женой.",
+   "why": "Mit + Dativ."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я иду домой.",
+   "a": [
+    "Ich gehe nach Hause."
+   ],
+   "why": "Nach Hause — домой."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мы живём в Германии.",
+   "a": [
+    "Wir wohnen in Deutschland.",
+    "Wir leben in Deutschland."
+   ],
+   "why": "Где? — in."
+  }
+ ]
+}

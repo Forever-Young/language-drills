@@ -1,0 +1,406 @@
+{
+ "id": "adjektive",
+ "title": "Склонение прилагательных",
+ "blurb": "Окончания прилагательных после der, ein и без артикля: der neue Tisch, ein neuer Tisch, mit neuem Auto, guten Morgen.",
+ "ref": {
+  "label": "Раздел 25",
+  "url": "https://german.f-y.name/25.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Der ___ Tisch ist teuer.",
+   "opts": [
+    "neuer",
+    "neue",
+    "neuen"
+   ],
+   "a": [
+    "neue"
+   ],
+   "ru": "Новый стол дорогой.",
+   "why": "После der в Nominativ — -e."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ein ___ Tisch ist teuer.",
+   "opts": [
+    "neuen",
+    "neuer",
+    "neue"
+   ],
+   "a": [
+    "neuer"
+   ],
+   "ru": "Новый стол дорогой.",
+   "why": "После ein окончание показывает род: -er (м. р.)."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ich kaufe einen ___ Tisch.",
+   "opts": [
+    "neuer",
+    "neue",
+    "neuen"
+   ],
+   "a": [
+    "neuen"
+   ],
+   "ru": "Я покупаю новый стол.",
+   "why": "Akkusativ м. р. — -en."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Das ist ein ___ Auto.",
+   "opts": [
+    "schönes",
+    "schöne",
+    "schönen"
+   ],
+   "a": [
+    "schönes"
+   ],
+   "ru": "Это красивая машина.",
+   "why": "После ein в среднем роде — -es."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Das ___ Auto gehört mir.",
+   "opts": [
+    "rote",
+    "roten",
+    "rotes"
+   ],
+   "a": [
+    "rote"
+   ],
+   "ru": "Красная машина моя.",
+   "why": "После das — -e."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ich fahre mit dem ___ Auto.",
+   "opts": [
+    "roten",
+    "rote",
+    "rotem"
+   ],
+   "a": [
+    "roten"
+   ],
+   "ru": "Я еду на красной машине.",
+   "why": "Dativ после артикля — -en."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Sie trägt eine ___ Jacke.",
+   "opts": [
+    "blauer",
+    "blaue",
+    "blauen"
+   ],
+   "a": [
+    "blaue"
+   ],
+   "ru": "Она в синей куртке.",
+   "why": "Akkusativ ж. р. после eine — -e."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ich trinke ___ Kaffee.",
+   "opts": [
+    "schwarzen",
+    "schwarzer",
+    "schwarze"
+   ],
+   "a": [
+    "schwarzen"
+   ],
+   "ru": "Я пью чёрный кофе.",
+   "why": "Без артикля прилагательное берёт окончание артикля: den → schwarzen."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___ Morgen!",
+   "opts": [
+    "Guten",
+    "Guter",
+    "Gute"
+   ],
+   "a": [
+    "Guten"
+   ],
+   "ru": "Доброе утро!",
+   "why": "Akkusativ без артикля: (ich wünsche) guten Morgen."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Mit ___ Grüßen",
+   "opts": [
+    "freundlicher",
+    "freundliche",
+    "freundlichen"
+   ],
+   "a": [
+    "freundlichen"
+   ],
+   "ru": "С дружеским приветом",
+   "why": "Dativ мн. ч. без артикля — -en."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ich mag ___ Wetter.",
+   "opts": [
+    "schönen",
+    "schöne",
+    "schönes"
+   ],
+   "a": [
+    "schönes"
+   ],
+   "ru": "Я люблю хорошую погоду.",
+   "why": "Без артикля, ср. р., Akkusativ — -es."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Die ___ Kinder spielen.",
+   "opts": [
+    "kleiner",
+    "kleine",
+    "kleinen"
+   ],
+   "a": [
+    "kleinen"
+   ],
+   "ru": "Маленькие дети играют.",
+   "why": "После die во мн. ч. — -en."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "___ Kinder spielen draußen.",
+   "opts": [
+    "Kleiner",
+    "Kleinen",
+    "Kleine"
+   ],
+   "a": [
+    "Kleine"
+   ],
+   "ru": "Маленькие дети играют на улице.",
+   "why": "Мн. ч. без артикля — -e."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Das ist mein ___ Freund.",
+   "opts": [
+    "beste",
+    "besten",
+    "bester"
+   ],
+   "a": [
+    "bester"
+   ],
+   "ru": "Это мой лучший друг.",
+   "why": "Mein как ein: м. р. Nominativ — -er."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ich wohne in einem ___ Haus.",
+   "opts": [
+    "altem",
+    "altes",
+    "alten"
+   ],
+   "a": [
+    "alten"
+   ],
+   "ru": "Я живу в старом доме.",
+   "why": "Dativ после einem — -en."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Das ist der Wagen meines ___ Bruders.",
+   "opts": [
+    "älterer",
+    "älteren",
+    "älteres"
+   ],
+   "a": [
+    "älteren"
+   ],
+   "ru": "Это машина моего старшего брата.",
+   "why": "Genitiv — -en."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Bei ___ Wetter bleiben wir zu Hause.",
+   "opts": [
+    "schlechtem",
+    "schlechtes",
+    "schlechten"
+   ],
+   "a": [
+    "schlechtem"
+   ],
+   "ru": "В плохую погоду мы сидим дома.",
+   "why": "Dativ без артикля, ср. р. — -em."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ich suche eine ___ Wohnung.",
+   "opts": [
+    "günstige",
+    "günstiger",
+    "günstigen"
+   ],
+   "a": [
+    "günstige"
+   ],
+   "ru": "Я ищу недорогую квартиру.",
+   "why": "Akkusativ ж. р. — -e."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Er hat ___ Augen.",
+   "opts": [
+    "blauer",
+    "blauen",
+    "blaue"
+   ],
+   "a": [
+    "blaue"
+   ],
+   "ru": "У него голубые глаза.",
+   "why": "Мн. ч. без артикля, Akkusativ — -e."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Der Kaffee ist ___.",
+   "opts": [
+    "heiße",
+    "heiß",
+    "heißer"
+   ],
+   "a": [
+    "heiß"
+   ],
+   "ru": "Кофе горячий.",
+   "why": "После sein (сказуемое) прилагательное не склоняется."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Das ist ein ___ (интересное) Buch.",
+   "a": [
+    "interessantes"
+   ],
+   "ru": "Это интересная книга.",
+   "why": "Ein + ср. р. — -es."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Wir wohnen in der ___ (новой) Wohnung.",
+   "a": [
+    "neuen"
+   ],
+   "ru": "Мы живём в новой квартире.",
+   "why": "Dativ после der — -en."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ich habe einen ___ (большой) Hund.",
+   "a": [
+    "großen"
+   ],
+   "ru": "У меня большая собака.",
+   "why": "Akkusativ м. р. — -en."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Sie hat ___ (длинные) Haare.",
+   "a": [
+    "lange"
+   ],
+   "ru": "У неё длинные волосы.",
+   "why": "Мн. ч. без артикля — -e."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ich trinke gern ___ (холодное) Bier.",
+   "a": [
+    "kaltes"
+   ],
+   "ru": "Я люблю холодное пиво.",
+   "why": "Ср. р. без артикля — -es."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Das ist die ___ (старая) Kirche.",
+   "a": [
+    "alte"
+   ],
+   "ru": "Это старая церковь.",
+   "why": "После die — -e."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Хорошего дня!",
+   "a": [
+    "Schönen Tag!",
+    "Einen schönen Tag!",
+    "Schönen Tag noch!",
+    "Einen schönen Tag noch!"
+   ],
+   "why": "Akkusativ м. р.: schönen."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "У меня новая машина.",
+   "a": [
+    "Ich habe ein neues Auto."
+   ],
+   "why": "Ein + ср. р. — -es."
+  }
+ ]
+}

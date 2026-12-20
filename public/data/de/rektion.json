@@ -1,0 +1,416 @@
+{
+ "id": "rektion",
+ "title": "Управление глаголов",
+ "blurb": "Глаголы с Dativ (helfen, danken, gefallen), с Akkusativ (fragen, anrufen), с двумя дополнениями и с предлогом (warten auf, denken an); darauf, worauf.",
+ "ref": {
+  "label": "Раздел 11",
+  "url": "https://german.f-y.name/11.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ich helfe ___.",
+   "opts": [
+    "dir",
+    "dich",
+    "du"
+   ],
+   "a": [
+    "dir"
+   ],
+   "ru": "Я тебе помогаю.",
+   "why": "Helfen — с Dativ."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ich frage ___.",
+   "opts": [
+    "du",
+    "dir",
+    "dich"
+   ],
+   "a": [
+    "dich"
+   ],
+   "ru": "Я спрашиваю тебя.",
+   "why": "Fragen — с Akkusativ."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ruf ___ morgen an!",
+   "opts": [
+    "mir",
+    "ich",
+    "mich"
+   ],
+   "a": [
+    "mich"
+   ],
+   "ru": "Позвони мне завтра!",
+   "why": "Anrufen — с Akkusativ, в отличие от русского «звонить кому»."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Das Kleid gefällt ___.",
+   "opts": [
+    "ich",
+    "mich",
+    "mir"
+   ],
+   "a": [
+    "mir"
+   ],
+   "ru": "Мне нравится это платье.",
+   "why": "Gefallen — с Dativ, подлежащее — то, что нравится."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ich danke ___ für die Hilfe.",
+   "opts": [
+    "Sie",
+    "Ihnen",
+    "Ihr"
+   ],
+   "a": [
+    "Ihnen"
+   ],
+   "ru": "Благодарю вас за помощь.",
+   "why": "Danken — с Dativ."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Er gratuliert ___ zum Geburtstag.",
+   "opts": [
+    "seiner Mutter",
+    "seine Mutter",
+    "seinen Mutter"
+   ],
+   "a": [
+    "seiner Mutter"
+   ],
+   "ru": "Он поздравляет маму с днём рождения.",
+   "why": "Gratulieren — с Dativ."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ich warte ___ den Bus.",
+   "opts": [
+    "auf",
+    "für",
+    "an"
+   ],
+   "a": [
+    "auf"
+   ],
+   "ru": "Я жду автобус.",
+   "why": "Warten auf + Akkusativ."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ich denke oft ___ dich.",
+   "opts": [
+    "über",
+    "von",
+    "an"
+   ],
+   "a": [
+    "an"
+   ],
+   "ru": "Я часто думаю о тебе.",
+   "why": "Denken an + Akkusativ."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Wir sprechen ___ das Problem.",
+   "opts": [
+    "von",
+    "über",
+    "an"
+   ],
+   "a": [
+    "über"
+   ],
+   "ru": "Мы говорим о проблеме.",
+   "why": "Sprechen über + Akkusativ."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ich freue mich ___ den Urlaub.",
+   "opts": [
+    "an",
+    "auf",
+    "über"
+   ],
+   "a": [
+    "auf"
+   ],
+   "ru": "Я радуюсь предстоящему отпуску.",
+   "why": "Sich freuen auf — о будущем."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ich freue mich ___ dein Geschenk.",
+   "opts": [
+    "über",
+    "auf",
+    "an"
+   ],
+   "a": [
+    "über"
+   ],
+   "ru": "Я радуюсь твоему подарку.",
+   "why": "Sich freuen über — о том, что уже есть."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ich interessiere mich ___ Musik.",
+   "opts": [
+    "über",
+    "an",
+    "für"
+   ],
+   "a": [
+    "für"
+   ],
+   "ru": "Я интересуюсь музыкой.",
+   "why": "Sich interessieren für."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Er hat Angst ___ Hunden.",
+   "opts": [
+    "vor",
+    "für",
+    "von"
+   ],
+   "a": [
+    "vor"
+   ],
+   "ru": "Он боится собак.",
+   "why": "Angst haben vor + Dativ."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Das hängt ___ dir ab.",
+   "opts": [
+    "von",
+    "an",
+    "auf"
+   ],
+   "a": [
+    "von"
+   ],
+   "ru": "Это зависит от тебя.",
+   "why": "Abhängen von."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ich gebe ___ das Buch.",
+   "opts": [
+    "dich",
+    "du",
+    "dir"
+   ],
+   "a": [
+    "dir"
+   ],
+   "ru": "Я даю тебе книгу.",
+   "why": "Geben: кому — Dativ, что — Akkusativ."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Kannst du ___ das erklären?",
+   "opts": [
+    "ich",
+    "mich",
+    "mir"
+   ],
+   "a": [
+    "mir"
+   ],
+   "ru": "Можешь мне это объяснить?",
+   "why": "Erklären: кому — Dativ."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "___ wartest du?",
+   "opts": [
+    "Worauf",
+    "Wofür",
+    "Auf was"
+   ],
+   "a": [
+    "Worauf",
+    "Auf was"
+   ],
+   "ru": "Чего ты ждёшь?",
+   "why": "Вопрос к вещи с предлогом — wo(r)- + предлог; разговорно auf was."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ich warte ___.",
+   "opts": [
+    "darauf",
+    "dafür",
+    "auf es"
+   ],
+   "a": [
+    "darauf"
+   ],
+   "ru": "Я этого жду.",
+   "why": "О вещи — da(r)- + предлог."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "___ denkst du? — An meine Mutter.",
+   "opts": [
+    "Wofür",
+    "An wen",
+    "Woran"
+   ],
+   "a": [
+    "An wen"
+   ],
+   "ru": "О ком ты думаешь? — О маме.",
+   "why": "О человеке — предлог + wen / wem, не wo-."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Er ist ___ seiner Arbeit zufrieden.",
+   "opts": [
+    "mit",
+    "von",
+    "über"
+   ],
+   "a": [
+    "mit"
+   ],
+   "ru": "Он доволен своей работой.",
+   "why": "Zufrieden mit + Dativ."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Ich gratuliere ___ (тебе) zum Geburtstag.",
+   "a": [
+    "dir"
+   ],
+   "ru": "Поздравляю тебя с днём рождения.",
+   "why": "Gratulieren — Dativ."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Das gehört ___ (мне).",
+   "a": [
+    "mir"
+   ],
+   "ru": "Это моё.",
+   "why": "Gehören — Dativ."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ich habe ___ (тебя) gestern gesehen.",
+   "a": [
+    "dich"
+   ],
+   "ru": "Я тебя вчера видел.",
+   "why": "Sehen — Akkusativ."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Wir warten ___ (на) dich.",
+   "a": [
+    "auf"
+   ],
+   "ru": "Мы ждём тебя.",
+   "why": "Warten auf."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ich glaube ___ (тебе).",
+   "a": [
+    "dir"
+   ],
+   "ru": "Я тебе верю.",
+   "why": "Glauben + человек — Dativ."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Sie erinnert sich ___ (о) den Urlaub.",
+   "a": [
+    "an"
+   ],
+   "ru": "Она вспоминает отпуск.",
+   "why": "Sich erinnern an + Akkusativ."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я тебе помогу.",
+   "a": [
+    "Ich helfe dir.",
+    "Ich werde dir helfen."
+   ],
+   "why": "Helfen — Dativ."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мне нравится Берлин.",
+   "a": [
+    "Mir gefällt Berlin.",
+    "Berlin gefällt mir.",
+    "Ich mag Berlin."
+   ],
+   "why": "Gefallen — Dativ; mögen — Akkusativ."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Я жду тебя.",
+   "a": [
+    "Ich warte auf dich."
+   ],
+   "why": "Warten auf + Akkusativ."
+  }
+ ]
+}

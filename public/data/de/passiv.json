@@ -1,0 +1,352 @@
+{
+ "id": "passiv",
+ "title": "Пассив",
+ "blurb": "Vorgangspassiv (wird gebaut, wurde gebaut, ist gebaut worden), Zustandspassiv (ist geschlossen), von / durch и замена через man.",
+ "ref": {
+  "label": "Раздел 9",
+  "url": "https://german.f-y.name/09.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Das Haus ___ gerade gebaut.",
+   "opts": [
+    "ist",
+    "hat",
+    "wird"
+   ],
+   "a": [
+    "wird"
+   ],
+   "ru": "Дом сейчас строится.",
+   "why": "Процесс — werden + Partizip II."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Das Haus ___ 1900 gebaut.",
+   "opts": [
+    "wurde",
+    "war",
+    "wird"
+   ],
+   "a": [
+    "wurde"
+   ],
+   "ru": "Дом построили в 1900 году.",
+   "why": "Прошлое — wurde + Partizip II."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Das Haus ist 1900 gebaut ___.",
+   "opts": [
+    "werden",
+    "worden",
+    "geworden"
+   ],
+   "a": [
+    "worden"
+   ],
+   "ru": "Дом был построен в 1900 году.",
+   "why": "В Perfekt Passiv — worden без ge-."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Der Laden ___ schon geschlossen.",
+   "opts": [
+    "wird",
+    "ist",
+    "wurde gerade"
+   ],
+   "a": [
+    "ist"
+   ],
+   "ru": "Магазин уже закрыт.",
+   "why": "Состояние — sein + Partizip II."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Der Laden ___ um 20 Uhr geschlossen.",
+   "opts": [
+    "hat",
+    "wird",
+    "ist"
+   ],
+   "a": [
+    "wird"
+   ],
+   "ru": "Магазин закрывают в 20 часов.",
+   "why": "Действие — werden."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Das Buch wurde ___ einem bekannten Autor geschrieben.",
+   "opts": [
+    "durch",
+    "von",
+    "mit"
+   ],
+   "a": [
+    "von"
+   ],
+   "ru": "Книгу написал известный автор.",
+   "why": "Исполнитель-человек — von + Dativ."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Die Stadt wurde ___ ein Erdbeben zerstört.",
+   "opts": [
+    "mit",
+    "durch",
+    "von"
+   ],
+   "a": [
+    "durch"
+   ],
+   "ru": "Город разрушило землетрясение.",
+   "why": "Причина или средство — durch + Akkusativ (von потребовало бы Dativ: von einem)."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Hier ___ Deutsch gesprochen.",
+   "opts": [
+    "werden",
+    "ist",
+    "wird"
+   ],
+   "a": [
+    "wird"
+   ],
+   "ru": "Здесь говорят по-немецки.",
+   "why": "Безличный пассив — wird."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "In Deutschland ___ viel Bier getrunken.",
+   "opts": [
+    "ist",
+    "wird",
+    "werden"
+   ],
+   "a": [
+    "wird"
+   ],
+   "ru": "В Германии пьют много пива.",
+   "why": "Подлежащее Bier — ед. ч.: wird."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Die Briefe ___ morgen verschickt.",
+   "opts": [
+    "sind",
+    "wird",
+    "werden"
+   ],
+   "a": [
+    "werden"
+   ],
+   "ru": "Письма отправят завтра.",
+   "why": "Подлежащее мн. ч.: werden."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Hier spricht ___ Deutsch.",
+   "opts": [
+    "es",
+    "man",
+    "wird"
+   ],
+   "a": [
+    "man"
+   ],
+   "ru": "Здесь говорят по-немецки.",
+   "why": "Вместо пассива часто man."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Das Problem muss gelöst ___.",
+   "opts": [
+    "wird",
+    "werden",
+    "worden"
+   ],
+   "a": [
+    "werden"
+   ],
+   "ru": "Проблему нужно решить.",
+   "why": "С модальным — Partizip II + werden в конце."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Mir ___ das Fahrrad gestohlen.",
+   "opts": [
+    "wurde",
+    "wird",
+    "hat"
+   ],
+   "a": [
+    "wurde"
+   ],
+   "ru": "У меня украли велосипед.",
+   "why": "Прошлое — wurde; mir — у кого."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Die Tür ___ offen.",
+   "opts": [
+    "wurde",
+    "ist",
+    "wird"
+   ],
+   "a": [
+    "ist"
+   ],
+   "ru": "Дверь открыта.",
+   "why": "Состояние — ist."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Der Patient ___ gerade operiert.",
+   "opts": [
+    "wird",
+    "hat",
+    "ist"
+   ],
+   "a": [
+    "wird"
+   ],
+   "ru": "Пациента сейчас оперируют.",
+   "why": "Процесс — wird."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Das Auto ___ (werden, Präteritum) repariert.",
+   "a": [
+    "wurde"
+   ],
+   "ru": "Машину отремонтировали.",
+   "why": "Präteritum: wurde."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Die Fenster ___ (werden) jeden Tag geputzt.",
+   "a": [
+    "werden"
+   ],
+   "ru": "Окна моют каждый день.",
+   "why": "Мн. ч. — werden."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Das Essen ist schon ___ (bestellen).",
+   "a": [
+    "bestellt"
+   ],
+   "ru": "Еда уже заказана.",
+   "why": "Zustandspassiv: ist bestellt."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Der Brief ist gestern geschrieben ___ (werden).",
+   "a": [
+    "worden"
+   ],
+   "ru": "Письмо было написано вчера.",
+   "why": "Perfekt Passiv: ist … worden."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Er ___ (werden, Präteritum) zum Präsidenten gewählt.",
+   "a": [
+    "wurde"
+   ],
+   "ru": "Его избрали президентом.",
+   "why": "Wurde + Partizip II."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Die Arbeit muss heute ___ (machen) werden.",
+   "a": [
+    "gemacht"
+   ],
+   "ru": "Работу нужно сделать сегодня.",
+   "why": "Partizip II + werden."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Hier ___ (werden) nicht geraucht.",
+   "a": [
+    "wird"
+   ],
+   "ru": "Здесь не курят.",
+   "why": "Безличный пассив."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Дом был построен в 1990 году.",
+   "a": [
+    "Das Haus wurde 1990 gebaut.",
+    "Das Haus ist 1990 gebaut worden."
+   ],
+   "why": "Wurde gebaut / ist gebaut worden."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Магазин закрыт.",
+   "a": [
+    "Der Laden ist geschlossen.",
+    "Das Geschäft ist geschlossen.",
+    "Der Laden ist zu."
+   ],
+   "why": "Состояние — sein."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Здесь говорят по-английски.",
+   "a": [
+    "Hier wird Englisch gesprochen.",
+    "Hier spricht man Englisch.",
+    "Man spricht hier Englisch."
+   ],
+   "why": "Пассив или man."
+  }
+ ]
+}

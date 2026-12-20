@@ -1,0 +1,381 @@
+{
+ "id": "modalverben",
+ "title": "Модальные глаголы",
+ "blurb": "Können, müssen, dürfen, sollen, wollen, mögen: формы, nicht müssen и nicht dürfen, möchte, Präteritum (konnte, musste) и порядок слов.",
+ "ref": {
+  "label": "Раздел 5",
+  "url": "https://german.f-y.name/05.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ du schwimmen?",
+   "opts": [
+    "Könnt",
+    "Kann",
+    "Kannst"
+   ],
+   "a": [
+    "Kannst"
+   ],
+   "ru": "Ты умеешь плавать?",
+   "why": "Können: ich kann, du kannst, er kann — без -t в 1-м и 3-м лице."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Er ___ heute arbeiten.",
+   "opts": [
+    "musst",
+    "müsst",
+    "muss"
+   ],
+   "a": [
+    "muss"
+   ],
+   "ru": "Ему сегодня нужно работать.",
+   "why": "Müssen: ich muss, du musst, er muss."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Hier ___ man nicht rauchen.",
+   "opts": [
+    "darf",
+    "muss",
+    "will"
+   ],
+   "a": [
+    "darf"
+   ],
+   "ru": "Здесь нельзя курить.",
+   "why": "Запрет — nicht dürfen."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Du ___ nicht kommen, wenn du keine Zeit hast.",
+   "opts": [
+    "darfst",
+    "magst",
+    "musst"
+   ],
+   "a": [
+    "musst"
+   ],
+   "ru": "Тебе не обязательно приходить, если нет времени.",
+   "why": "Nicht müssen — «не обязательно»; nicht dürfen — «нельзя»."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ich ___ einen Kaffee, bitte.",
+   "opts": [
+    "will",
+    "möchte",
+    "mag"
+   ],
+   "a": [
+    "möchte"
+   ],
+   "ru": "Мне кофе, пожалуйста.",
+   "why": "Вежливое желание — möchte."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ich ___ keinen Kaffee.",
+   "opts": [
+    "kann",
+    "möchte gern",
+    "mag"
+   ],
+   "a": [
+    "mag"
+   ],
+   "ru": "Я не люблю кофе.",
+   "why": "Mögen + существительное — «любить, нравиться»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Der Arzt sagt, ich ___ mehr schlafen.",
+   "opts": [
+    "mag",
+    "soll",
+    "will"
+   ],
+   "a": [
+    "soll"
+   ],
+   "ru": "Врач говорит, что мне надо больше спать.",
+   "why": "Sollen — чужое требование или совет."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Was ___ du werden?",
+   "opts": [
+    "willst",
+    "magst",
+    "sollst"
+   ],
+   "a": [
+    "willst"
+   ],
+   "ru": "Кем ты хочешь стать?",
+   "why": "Wollen — собственное желание, намерение."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Gestern ___ ich nicht kommen.",
+   "opts": [
+    "konnte",
+    "kann",
+    "könnte"
+   ],
+   "a": [
+    "konnte"
+   ],
+   "ru": "Вчера я не смог прийти.",
+   "why": "Präteritum: konnte — без умлаута."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Wir ___ lange warten.",
+   "opts": [
+    "mussten",
+    "müssen",
+    "müssten"
+   ],
+   "a": [
+    "mussten"
+   ],
+   "ru": "Нам пришлось долго ждать.",
+   "why": "Präteritum: mussten."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ich habe gestern arbeiten ___.",
+   "opts": [
+    "musste",
+    "müssen",
+    "gemusst"
+   ],
+   "a": [
+    "müssen"
+   ],
+   "ru": "Вчера мне пришлось работать.",
+   "why": "Perfekt с инфинитивом: haben … arbeiten müssen (двойной инфинитив)."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ich weiß, dass er Deutsch sprechen ___.",
+   "opts": [
+    "konnte sprechen",
+    "kann",
+    "können"
+   ],
+   "a": [
+    "kann"
+   ],
+   "ru": "Я знаю, что он умеет говорить по-немецки.",
+   "why": "В придаточном модальный глагол — в конце."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Er ___ morgen kommen.",
+   "opts": [
+    "willst",
+    "wollt",
+    "will"
+   ],
+   "a": [
+    "will"
+   ],
+   "ru": "Он хочет прийти завтра.",
+   "why": "Wollen: ich will, du willst, er will."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "___ ich das Fenster öffnen?",
+   "opts": [
+    "Muss",
+    "Soll",
+    "Darf"
+   ],
+   "a": [
+    "Darf",
+    "Soll"
+   ],
+   "ru": "Можно мне открыть окно? / Мне открыть окно?",
+   "why": "Darf ich — просьба о разрешении; soll ich — «мне (не) сделать ли»."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Das ___ nicht sein!",
+   "opts": [
+    "will",
+    "möchte",
+    "kann"
+   ],
+   "a": [
+    "kann"
+   ],
+   "ru": "Не может быть!",
+   "why": "Das kann nicht sein — невозможно."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Er ___ krank sein, er hustet.",
+   "opts": [
+    "muss",
+    "darf",
+    "möchte"
+   ],
+   "a": [
+    "muss"
+   ],
+   "ru": "Он, должно быть, болен — кашляет.",
+   "why": "Müssen — уверенное предположение."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Du ___ (müssen) mehr trinken.",
+   "a": [
+    "musst"
+   ],
+   "ru": "Тебе нужно больше пить.",
+   "why": "Müssen: du musst."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "___ (können) Sie mir helfen?",
+   "a": [
+    "Können"
+   ],
+   "ru": "Вы можете мне помочь?",
+   "why": "Können: Sie können."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ihr ___ (dürfen) hier nicht parken.",
+   "a": [
+    "dürft"
+   ],
+   "ru": "Вам здесь нельзя парковаться.",
+   "why": "Dürfen: ihr dürft."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Sie ___ (wollen) nach Spanien fahren.",
+   "a": [
+    "will",
+    "wollen"
+   ],
+   "ru": "Она хочет (они хотят) поехать в Испанию.",
+   "why": "Wollen: sie will (она), sie wollen (они)."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Als Kind ___ (dürfen) ich nicht fernsehen.",
+   "a": [
+    "durfte"
+   ],
+   "ru": "В детстве мне не разрешали смотреть телевизор.",
+   "why": "Präteritum: durfte."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "___ (sollen) ich dir helfen?",
+   "a": [
+    "Soll"
+   ],
+   "ru": "Тебе помочь?",
+   "why": "Предложение помощи — soll ich."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Ich ___ (mögen) keine Katzen.",
+   "a": [
+    "mag"
+   ],
+   "ru": "Я не люблю кошек.",
+   "why": "Mögen: ich mag."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Wir ___ (wollen) gestern ins Kino, aber es war zu spät.",
+   "a": [
+    "wollten"
+   ],
+   "ru": "Вчера мы хотели в кино, но было слишком поздно.",
+   "why": "Präteritum: wollten."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Мне надо идти.",
+   "a": [
+    "Ich muss gehen.",
+    "Ich muss los."
+   ],
+   "why": "Müssen; разговорно — ich muss los."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Здесь нельзя фотографировать.",
+   "a": [
+    "Hier darf man nicht fotografieren.",
+    "Man darf hier nicht fotografieren.",
+    "Fotografieren ist hier verboten."
+   ],
+   "why": "Запрет — nicht dürfen."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Тебе не обязательно это делать.",
+   "a": [
+    "Du musst das nicht machen.",
+    "Du musst das nicht tun.",
+    "Das musst du nicht machen.",
+    "Du brauchst das nicht zu machen.",
+    "Du brauchst das nicht zu tun."
+   ],
+   "why": "Nicht müssen или nicht brauchen zu."
+  }
+ ]
+}

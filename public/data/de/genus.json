@@ -1,0 +1,443 @@
+{
+ "id": "genus",
+ "title": "Род: der, die, das",
+ "blurb": "Род существительных по значению и окончанию: die Zeitung, das Mädchen, der Lehrer, die Freiheit, das Fenster; слова, где род не совпадает с русским.",
+ "ref": {
+  "label": "Раздел 21",
+  "url": "https://german.f-y.name/21.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ Zeitung liegt auf dem Tisch.",
+   "opts": [
+    "Die",
+    "Das",
+    "Der"
+   ],
+   "a": [
+    "Die"
+   ],
+   "ru": "Газета лежит на столе.",
+   "why": "-ung — всегда женский род."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___ Mädchen spielt im Garten.",
+   "opts": [
+    "Der",
+    "Die",
+    "Das"
+   ],
+   "a": [
+    "Das"
+   ],
+   "ru": "Девочка играет в саду.",
+   "why": "-chen — всегда средний род, даже о людях."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___ Freiheit ist wichtig.",
+   "opts": [
+    "Der",
+    "Das",
+    "Die"
+   ],
+   "a": [
+    "Die"
+   ],
+   "ru": "Свобода важна.",
+   "why": "-heit, -keit — женский род."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ Lehrer ist nett.",
+   "opts": [
+    "Der",
+    "Das",
+    "Die"
+   ],
+   "a": [
+    "Der"
+   ],
+   "ru": "Учитель приятный.",
+   "why": "-er для людей — мужской род."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "___ Montag ist mein Lieblingstag.",
+   "opts": [
+    "Der",
+    "Das",
+    "Die"
+   ],
+   "a": [
+    "Der"
+   ],
+   "ru": "Понедельник — мой любимый день.",
+   "why": "Дни недели, месяцы, времена года — мужской род."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ Information ist falsch.",
+   "opts": [
+    "Das",
+    "Die",
+    "Der"
+   ],
+   "a": [
+    "Die"
+   ],
+   "ru": "Информация неверная.",
+   "why": "-ion — женский род."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ Auto ist neu.",
+   "opts": [
+    "Das",
+    "Der",
+    "Die"
+   ],
+   "a": [
+    "Das"
+   ],
+   "ru": "Машина новая.",
+   "why": "Das Auto — средний род, хотя в русском женский."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "___ Tisch ist alt.",
+   "opts": [
+    "Die",
+    "Das",
+    "Der"
+   ],
+   "a": [
+    "Der"
+   ],
+   "ru": "Стол старый.",
+   "why": "Der Tisch."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___ Sonne scheint.",
+   "opts": [
+    "Die",
+    "Das",
+    "Der"
+   ],
+   "a": [
+    "Die"
+   ],
+   "ru": "Светит солнце.",
+   "why": "Die Sonne — женский род, в отличие от русского."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "___ Mond ist hell.",
+   "opts": [
+    "Die",
+    "Der",
+    "Das"
+   ],
+   "a": [
+    "Der"
+   ],
+   "ru": "Луна яркая.",
+   "why": "Der Mond — мужской род."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ Wetter ist schön.",
+   "opts": [
+    "Die",
+    "Der",
+    "Das"
+   ],
+   "a": [
+    "Das"
+   ],
+   "ru": "Погода хорошая.",
+   "why": "Das Wetter."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ Universität ist groß.",
+   "opts": [
+    "Das",
+    "Der",
+    "Die"
+   ],
+   "a": [
+    "Die"
+   ],
+   "ru": "Университет большой.",
+   "why": "-tät — женский род."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "___ Bier ist kalt.",
+   "opts": [
+    "Das",
+    "Der",
+    "Die"
+   ],
+   "a": [
+    "Das"
+   ],
+   "ru": "Пиво холодное.",
+   "why": "Das Bier."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "___ Wein ist rot.",
+   "opts": [
+    "Die",
+    "Das",
+    "Der"
+   ],
+   "a": [
+    "Der"
+   ],
+   "ru": "Вино красное.",
+   "why": "Алкогольные напитки, кроме пива, — мужской род."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "___ Kaffee ist heiß.",
+   "opts": [
+    "Die",
+    "Das",
+    "Der"
+   ],
+   "a": [
+    "Der"
+   ],
+   "ru": "Кофе горячий.",
+   "why": "Der Kaffee."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "___ Messer ist scharf.",
+   "opts": [
+    "Das",
+    "Der",
+    "Die"
+   ],
+   "a": [
+    "Das"
+   ],
+   "ru": "Нож острый.",
+   "why": "Das Messer, в отличие от русского."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "___ Gabel ist schmutzig.",
+   "opts": [
+    "Das",
+    "Der",
+    "Die"
+   ],
+   "a": [
+    "Die"
+   ],
+   "ru": "Вилка грязная.",
+   "why": "Die Gabel."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "___ Löffel ist sauber.",
+   "opts": [
+    "Die",
+    "Das",
+    "Der"
+   ],
+   "a": [
+    "Der"
+   ],
+   "ru": "Ложка чистая.",
+   "why": "Der Löffel — мужской род."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "___ Museum ist geschlossen.",
+   "opts": [
+    "Die",
+    "Das",
+    "Der"
+   ],
+   "a": [
+    "Das"
+   ],
+   "ru": "Музей закрыт.",
+   "why": "-um — средний род."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "___ Frühling kommt.",
+   "opts": [
+    "Die",
+    "Der",
+    "Das"
+   ],
+   "a": [
+    "Der"
+   ],
+   "ru": "Наступает весна.",
+   "why": "Времена года — мужской род."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "___ Freundschaft ist wichtig.",
+   "opts": [
+    "Der",
+    "Die",
+    "Das"
+   ],
+   "a": [
+    "Die"
+   ],
+   "ru": "Дружба важна.",
+   "why": "-schaft — женский род."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "___ Haus ist groß.",
+   "opts": [
+    "Die",
+    "Das",
+    "Der"
+   ],
+   "a": [
+    "Das"
+   ],
+   "ru": "Дом большой.",
+   "why": "Das Haus."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "___ Hand tut weh.",
+   "opts": [
+    "Der",
+    "Das",
+    "Die"
+   ],
+   "a": [
+    "Die"
+   ],
+   "ru": "Рука болит.",
+   "why": "Die Hand."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "___ Kind schläft.",
+   "opts": [
+    "Das",
+    "Die",
+    "Der"
+   ],
+   "a": [
+    "Das"
+   ],
+   "ru": "Ребёнок спит.",
+   "why": "Das Kind."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Ich lese ___ (определённый артикль, Akk.) Zeitung.",
+   "a": [
+    "die"
+   ],
+   "ru": "Я читаю газету.",
+   "why": "Die Zeitung — Akkusativ ж. р. тоже die."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Ich kaufe ___ (неопределённый, Akk.) Tisch.",
+   "a": [
+    "einen"
+   ],
+   "ru": "Я покупаю стол.",
+   "why": "Der Tisch → einen."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ich habe ___ (неопределённый, Akk.) Auto.",
+   "a": [
+    "ein"
+   ],
+   "ru": "У меня есть машина.",
+   "why": "Das Auto → ein."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Wo ist ___ (определённый) Toilette?",
+   "a": [
+    "die"
+   ],
+   "ru": "Где туалет?",
+   "why": "Die Toilette."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Солнце светит.",
+   "a": [
+    "Die Sonne scheint."
+   ],
+   "why": "Die Sonne."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Где нож?",
+   "a": [
+    "Wo ist das Messer?"
+   ],
+   "why": "Das Messer."
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "id": "trennbare-verben",
+ "title": "Отделяемые и неотделяемые приставки",
+ "blurb": "Ich stehe um sieben auf, ich bin aufgestanden, weil ich früh aufstehe; неотделяемые be-, ver-, er- без ge- (verstanden, bekommen).",
+ "ref": {
+  "label": "Раздел 6",
+  "url": "https://german.f-y.name/06.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ich stehe um sieben Uhr ___.",
+   "opts": [
+    "an",
+    "auf",
+    "aus"
+   ],
+   "a": [
+    "auf"
+   ],
+   "ru": "Я встаю в семь.",
+   "why": "Aufstehen: приставка auf уходит в конец предложения."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Wann kommt der Zug ___?",
+   "opts": [
+    "auf",
+    "an",
+    "mit"
+   ],
+   "a": [
+    "an"
+   ],
+   "ru": "Когда прибывает поезд?",
+   "why": "Ankommen: der Zug kommt an."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ich bin heute früh ___.",
+   "opts": [
+    "aufgestanden",
+    "aufstehen",
+    "aufstand"
+   ],
+   "a": [
+    "aufgestanden"
+   ],
+   "ru": "Сегодня я встал рано.",
+   "why": "Ge- встаёт между приставкой и корнем: auf-ge-standen."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Hast du ihn ___?",
+   "opts": [
+    "anrufen",
+    "angerufen",
+    "anruft"
+   ],
+   "a": [
+    "angerufen"
+   ],
+   "ru": "Ты ему позвонил?",
+   "why": "Anrufen — angerufen."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ich habe das nicht ___.",
+   "opts": [
+    "gestanden",
+    "verstehen",
+    "verstanden"
+   ],
+   "a": [
+    "verstanden"
+   ],
+   "ru": "Я этого не понял.",
+   "why": "Неотделяемая ver- — без ge-: verstanden."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Hast du meine Nachricht ___?",
+   "opts": [
+    "bekommt",
+    "bekommen",
+    "gekommen"
+   ],
+   "a": [
+    "bekommen"
+   ],
+   "ru": "Ты получил моё сообщение?",
+   "why": "Be- неотделяемая: bekommen. Gekommen — от kommen «прийти»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Er hat mir alles ___.",
+   "opts": [
+    "erzählen",
+    "erzählt",
+    "gezählt"
+   ],
+   "a": [
+    "erzählt"
+   ],
+   "ru": "Он мне всё рассказал.",
+   "why": "Er- неотделяемая: erzählt. Gezählt — от zählen «считать»."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ich weiß nicht, wann der Film ___.",
+   "opts": [
+    "anfangen",
+    "fängt an",
+    "anfängt"
+   ],
+   "a": [
+    "anfängt"
+   ],
+   "ru": "Не знаю, когда начинается фильм.",
+   "why": "В придаточном глагол в конце, и приставка не отделяется."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Mach bitte die Tür ___!",
+   "opts": [
+    "zu",
+    "ab",
+    "aus"
+   ],
+   "a": [
+    "zu"
+   ],
+   "ru": "Закрой, пожалуйста, дверь!",
+   "why": "Zumachen — закрывать; императив: mach … zu."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ich möchte heute ___.",
+   "opts": [
+    "kaufe ein",
+    "eingekauft",
+    "einkaufen"
+   ],
+   "a": [
+    "einkaufen"
+   ],
+   "ru": "Я хочу сегодня сходить за покупками.",
+   "why": "После модального — инфинитив целиком."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ich habe vergessen, dich ___.",
+   "opts": [
+    "anrufen",
+    "zu anrufen",
+    "anzurufen"
+   ],
+   "a": [
+    "anzurufen"
+   ],
+   "ru": "Я забыл тебе позвонить.",
+   "why": "Zu встаёт между приставкой и корнем: anzurufen."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ich bringe dir ein Geschenk ___.",
+   "opts": [
+    "mit",
+    "an",
+    "zu"
+   ],
+   "a": [
+    "mit"
+   ],
+   "ru": "Я принесу тебе подарок.",
+   "why": "Mitbringen — отделяемая mit-."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Er sieht sehr gut ___.",
+   "opts": [
+    "an",
+    "aus",
+    "zu"
+   ],
+   "a": [
+    "aus"
+   ],
+   "ru": "Он очень хорошо выглядит.",
+   "why": "Aussehen — выглядеть; ansehen — смотреть на."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Wir ziehen morgen ___.",
+   "opts": [
+    "um",
+    "an",
+    "vor"
+   ],
+   "a": [
+    "um"
+   ],
+   "ru": "Мы завтра переезжаем.",
+   "why": "Umziehen — переезжать; anziehen — одеваться."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Er hat das Essen ___.",
+   "opts": [
+    "bezahlt",
+    "bezahlen",
+    "bezahlte"
+   ],
+   "a": [
+    "bezahlt"
+   ],
+   "ru": "Он заплатил за еду.",
+   "why": "Be- — без ge-: bezahlt."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Ich habe gestern ___.",
+   "opts": [
+    "sah fern",
+    "fernsehen",
+    "ferngesehen"
+   ],
+   "a": [
+    "ferngesehen"
+   ],
+   "ru": "Вчера я смотрел телевизор.",
+   "why": "Fernsehen — отделяемая fern-: ferngesehen."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Der Unterricht hört um drei ___.",
+   "opts": [
+    "auf",
+    "ab",
+    "an"
+   ],
+   "a": [
+    "auf"
+   ],
+   "ru": "Занятия заканчиваются в три.",
+   "why": "Aufhören — заканчиваться, прекращать."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ich lade dich zum Essen ___.",
+   "opts": [
+    "ein",
+    "auf",
+    "an"
+   ],
+   "a": [
+    "ein"
+   ],
+   "ru": "Приглашаю тебя на ужин.",
+   "why": "Einladen — приглашать."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Der Bus ___ (abfahren) um 8 Uhr ab.",
+   "a": [
+    "fährt"
+   ],
+   "ru": "Автобус отправляется в 8.",
+   "why": "Abfahren: fährt … ab."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Wir haben gestern Abend ___ (fernsehen).",
+   "a": [
+    "ferngesehen"
+   ],
+   "ru": "Вчера вечером мы смотрели телевизор.",
+   "why": "Fern-ge-sehen."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Hast du die Hausaufgaben ___ (vergessen)?",
+   "a": [
+    "vergessen"
+   ],
+   "ru": "Ты забыл домашнее задание?",
+   "why": "Ver- без ge-: vergessen."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Er ist um 10 Uhr ___ (ankommen).",
+   "a": [
+    "angekommen"
+   ],
+   "ru": "Он прибыл в 10.",
+   "why": "An-ge-kommen."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Sie hat mir ___ (zuhören).",
+   "a": [
+    "zugehört"
+   ],
+   "ru": "Она меня выслушала.",
+   "why": "Zu-ge-hört."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Ich habe das Problem ___ (erklären).",
+   "a": [
+    "erklärt"
+   ],
+   "ru": "Я объяснил проблему.",
+   "why": "Er- без ge-: erklärt."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Ich hoffe, dich bald ___ (wiedersehen).",
+   "a": [
+    "wiederzusehen"
+   ],
+   "ru": "Надеюсь скоро тебя снова увидеть.",
+   "why": "Zu внутри: wiederzusehen."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Hast du schon ___ (einkaufen)?",
+   "a": [
+    "eingekauft"
+   ],
+   "ru": "Ты уже сходил за покупками?",
+   "why": "Ein-ge-kauft."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я встаю в шесть.",
+   "a": [
+    "Ich stehe um sechs auf.",
+    "Ich stehe um sechs Uhr auf."
+   ],
+   "why": "Aufstehen: приставка в конце."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Позвони мне!",
+   "a": [
+    "Ruf mich an!"
+   ],
+   "why": "Императив: ruf … an."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Я не понял.",
+   "a": [
+    "Ich habe das nicht verstanden.",
+    "Ich habe nicht verstanden.",
+    "Das habe ich nicht verstanden."
+   ],
+   "why": "Verstehen — без ge-."
+  }
+ ]
+}

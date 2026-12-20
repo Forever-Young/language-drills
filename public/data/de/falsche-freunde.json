@@ -1,0 +1,432 @@
+{
+ "id": "falsche-freunde",
+ "title": "Ложные друзья",
+ "blurb": "Слова, похожие на русские или английские, но с другим значением: der Dom, der Rock, das Gift, die Mappe, bekommen, also, eventuell, der Chef, das Menü.",
+ "ref": {
+  "label": "Раздел 36",
+  "url": "https://german.f-y.name/36.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Wir besichtigen den Kölner ___.",
+   "opts": [
+    "Dom",
+    "Hof",
+    "Haus"
+   ],
+   "a": [
+    "Dom"
+   ],
+   "ru": "Мы осматриваем Кёльнский собор.",
+   "why": "Der Dom — собор; дом — das Haus."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Sie trägt einen kurzen ___.",
+   "opts": [
+    "Rock",
+    "Hut",
+    "Mantel"
+   ],
+   "a": [
+    "Rock"
+   ],
+   "ru": "На ней короткая юбка.",
+   "why": "Der Rock — юбка."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Danke für das schöne ___!",
+   "opts": [
+    "Gift",
+    "Gast",
+    "Geschenk"
+   ],
+   "a": [
+    "Geschenk"
+   ],
+   "ru": "Спасибо за чудесный подарок!",
+   "why": "Подарок — das Geschenk; das Gift — яд."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Die Unterlagen sind in der ___.",
+   "opts": [
+    "Mappe",
+    "Karte",
+    "Tasse"
+   ],
+   "a": [
+    "Mappe"
+   ],
+   "ru": "Документы в папке.",
+   "why": "Die Mappe — папка, портфель."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ich habe zwei ___ für das Konzert.",
+   "opts": [
+    "Mappen",
+    "Karten",
+    "Zettel"
+   ],
+   "a": [
+    "Karten"
+   ],
+   "ru": "У меня два билета на концерт.",
+   "why": "Die Karte — билет, открытка, карточка."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ich ___ morgen mein Visum.",
+   "opts": [
+    "werde",
+    "bekomme",
+    "komme"
+   ],
+   "a": [
+    "bekomme"
+   ],
+   "ru": "Завтра я получаю визу.",
+   "why": "Bekommen — получать, а не «становиться» (это werden)."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Er will Arzt ___.",
+   "opts": [
+    "wachsen",
+    "werden",
+    "bekommen"
+   ],
+   "a": [
+    "werden"
+   ],
+   "ru": "Он хочет стать врачом.",
+   "why": "Стать — werden."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "___, gehen wir!",
+   "opts": [
+    "Ebenso",
+    "Auch",
+    "Also"
+   ],
+   "a": [
+    "Also"
+   ],
+   "ru": "Ну что, пойдём!",
+   "why": "Also — итак, значит; «тоже» — auch."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Ich komme ___ später.",
+   "opts": [
+    "eventuell",
+    "endlich",
+    "schließlich"
+   ],
+   "a": [
+    "eventuell"
+   ],
+   "ru": "Я, возможно, приду позже.",
+   "why": "Eventuell — возможно; «в итоге» — schließlich."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Mein ___ ist sehr streng.",
+   "opts": [
+    "Chef",
+    "Kollege",
+    "Koch"
+   ],
+   "a": [
+    "Chef"
+   ],
+   "ru": "Мой начальник очень строгий.",
+   "why": "Der Chef — начальник; повар — der Koch."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Die Suppe hat der ___ selbst gemacht.",
+   "opts": [
+    "Koch",
+    "Kellner",
+    "Chef"
+   ],
+   "a": [
+    "Koch"
+   ],
+   "ru": "Суп повар приготовил сам.",
+   "why": "Повар — der Koch."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Das Essen ist ___ fertig.",
+   "opts": [
+    "schnell",
+    "bald",
+    "fast"
+   ],
+   "a": [
+    "fast"
+   ],
+   "ru": "Еда почти готова.",
+   "why": "Fast — почти."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Ein Kilo ___, bitte.",
+   "opts": [
+    "Kreide",
+    "Milch",
+    "Mehl"
+   ],
+   "a": [
+    "Mehl"
+   ],
+   "ru": "Килограмм муки, пожалуйста.",
+   "why": "Das Mehl — мука; мел — die Kreide."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Ich nehme das ___ 2 für 9 Euro.",
+   "opts": [
+    "Menü",
+    "Rezept",
+    "Speisekarte"
+   ],
+   "a": [
+    "Menü"
+   ],
+   "ru": "Я возьму комплексный обед № 2 за 9 евро.",
+   "why": "Das Menü — комплексный обед; меню — die Speisekarte."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Bringen Sie mir bitte die ___.",
+   "opts": [
+    "Speisekarte",
+    "Menü",
+    "Rechnung"
+   ],
+   "a": [
+    "Speisekarte"
+   ],
+   "ru": "Принесите, пожалуйста, меню.",
+   "why": "Меню — die Speisekarte."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Mein Opa ist seit zwei Jahren in ___.",
+   "opts": [
+    "Pension",
+    "Rente",
+    "Urlaub"
+   ],
+   "a": [
+    "Rente"
+   ],
+   "ru": "Мой дедушка два года на пенсии.",
+   "why": "Пенсия в Германии — die Rente."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Ein ___ Kind räumt sein Zimmer auf.",
+   "opts": [
+    "tapferes",
+    "mutiges",
+    "braves"
+   ],
+   "a": [
+    "braves"
+   ],
+   "ru": "Послушный ребёнок убирает свою комнату.",
+   "why": "Brav — послушный; храбрый — mutig."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Er ist sehr ___, er weint oft.",
+   "opts": [
+    "sensibel",
+    "sinnvoll",
+    "vernünftig"
+   ],
+   "a": [
+    "sensibel"
+   ],
+   "ru": "Он очень чувствительный, часто плачет.",
+   "why": "Sensibel — чувствительный; разумный — vernünftig."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Meine Tochter geht aufs ___.",
+   "opts": [
+    "Gymnasium",
+    "Stadion",
+    "Fitnessstudio"
+   ],
+   "a": [
+    "Gymnasium"
+   ],
+   "ru": "Моя дочь учится в гимназии.",
+   "why": "Das Gymnasium — школа; спортзал — die Turnhalle, das Fitnessstudio."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "So ein ___!",
+   "opts": [
+    "Mist",
+    "Dunst",
+    "Nebel"
+   ],
+   "a": [
+    "Mist"
+   ],
+   "ru": "Вот чёрт!",
+   "why": "Der Mist [разг.] — навоз, ерунда; туман — der Nebel."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Die Firma ging ___.",
+   "opts": [
+    "Kurs",
+    "Konkurs",
+    "Wettbewerb"
+   ],
+   "a": [
+    "Konkurs"
+   ],
+   "ru": "Фирма обанкротилась.",
+   "why": "Der Konkurs — банкротство; конкурс — der Wettbewerb."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Er arbeitet in einer ___.",
+   "opts": [
+    "Fabrik",
+    "Stoff",
+    "Werkstoff"
+   ],
+   "a": [
+    "Fabrik"
+   ],
+   "ru": "Он работает на фабрике.",
+   "why": "Die Fabrik — фабрика."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Ich nehme eine ___ gegen Kopfschmerzen.",
+   "opts": [
+    "Tafel",
+    "Tablette",
+    "Tablet"
+   ],
+   "a": [
+    "Tablette"
+   ],
+   "ru": "Я принимаю таблетку от головной боли.",
+   "why": "Die Tablette — таблетка; планшет — das Tablet."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "Mein Sohn ist ___ in der fünften Klasse.",
+   "opts": [
+    "Student",
+    "Studierender",
+    "Schüler"
+   ],
+   "a": [
+    "Schüler"
+   ],
+   "ru": "Мой сын — школьник, учится в пятом классе.",
+   "why": "Школьник — der Schüler; der Student — только студент вуза."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "Wir schwimmen im ___.",
+   "opts": [
+    "See",
+    "Meer",
+    "Fluss"
+   ],
+   "a": [
+    "See"
+   ],
+   "ru": "Мы плаваем в озере.",
+   "why": "Der See — озеро; die See — море."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "Ich wohne in einer kleinen ___ am Meer.",
+   "opts": [
+    "Pension",
+    "Rente",
+    "Pensionierung"
+   ],
+   "a": [
+    "Pension"
+   ],
+   "ru": "Я живу в маленьком пансионе у моря.",
+   "why": "Die Pension — небольшая гостиница."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я получил письмо.",
+   "a": [
+    "Ich habe einen Brief bekommen.",
+    "Ich habe einen Brief erhalten.",
+    "Ich bekam einen Brief."
+   ],
+   "why": "Получать — bekommen."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мой начальник в отпуске.",
+   "a": [
+    "Mein Chef ist im Urlaub.",
+    "Meine Chefin ist im Urlaub."
+   ],
+   "why": "Начальник — der Chef."
+  }
+ ]
+}

@@ -2,6 +2,7 @@
  "languages": [
   { "code": "es", "name": "Испанский", "native": "Español", "reference": "https://spanish.f-y.name/" },
   { "code": "it", "name": "Итальянский", "native": "Italiano", "reference": "https://italian.f-y.name/" },
-  { "code": "fr", "name": "Французский", "native": "Français", "reference": "https://french.f-y.name/" }
+  { "code": "fr", "name": "Французский", "native": "Français", "reference": "https://french.f-y.name/" },
+  { "code": "de", "name": "Немецкий", "native": "Deutsch", "reference": "https://german.f-y.name/" }
  ]
 }

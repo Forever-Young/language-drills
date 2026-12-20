@@ -1,0 +1,377 @@
+{
+ "id": "relativsaetze",
+ "title": "Относительные придаточные",
+ "blurb": "Der, die, das, den, dem, dessen: род и число — от слова, к которому относится, падеж — по роли в придаточном; с предлогом (mit dem), was и wo.",
+ "ref": {
+  "label": "Раздел 28",
+  "url": "https://german.f-y.name/28.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Der Mann, ___ dort steht, ist mein Vater.",
+   "opts": [
+    "den",
+    "dem",
+    "der"
+   ],
+   "a": [
+    "der"
+   ],
+   "ru": "Мужчина, который там стоит, — мой отец.",
+   "why": "Подлежащее, м. р. — der."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Der Mann, ___ ich gestern gesehen habe, ist Arzt.",
+   "opts": [
+    "den",
+    "dem",
+    "der"
+   ],
+   "a": [
+    "den"
+   ],
+   "ru": "Мужчина, которого я вчера видел, — врач.",
+   "why": "Akkusativ м. р. — den."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Der Mann, ___ ich geholfen habe, ist nett.",
+   "opts": [
+    "der",
+    "dem",
+    "den"
+   ],
+   "a": [
+    "dem"
+   ],
+   "ru": "Мужчина, которому я помог, приятный.",
+   "why": "Helfen + Dativ — dem."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Die Frau, ___ dort wohnt, ist Lehrerin.",
+   "opts": [
+    "den",
+    "der",
+    "die"
+   ],
+   "a": [
+    "die"
+   ],
+   "ru": "Женщина, которая там живёт, — учительница.",
+   "why": "Ж. р. Nominativ — die."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Die Frau, ___ ich das Buch gegeben habe, ist meine Nachbarin.",
+   "opts": [
+    "dem",
+    "die",
+    "der"
+   ],
+   "a": [
+    "der"
+   ],
+   "ru": "Женщина, которой я дал книгу, — моя соседка.",
+   "why": "Dativ ж. р. — der."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Das Kind, ___ dort spielt, ist mein Sohn.",
+   "opts": [
+    "der",
+    "das",
+    "dass"
+   ],
+   "a": [
+    "das"
+   ],
+   "ru": "Ребёнок, который там играет, — мой сын.",
+   "why": "Ср. р. — das (с одним s)."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Die Leute, ___ hier arbeiten, sind nett.",
+   "opts": [
+    "denen",
+    "der",
+    "die"
+   ],
+   "a": [
+    "die"
+   ],
+   "ru": "Люди, которые здесь работают, приятные.",
+   "why": "Мн. ч. Nominativ — die."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Die Leute, mit ___ ich arbeite, sind nett.",
+   "opts": [
+    "die",
+    "denen",
+    "den"
+   ],
+   "a": [
+    "denen"
+   ],
+   "ru": "Люди, с которыми я работаю, приятные.",
+   "why": "Dativ мн. ч. — denen."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Der Freund, mit ___ ich reise, heißt Max.",
+   "opts": [
+    "dem",
+    "der",
+    "den"
+   ],
+   "a": [
+    "dem"
+   ],
+   "ru": "Друг, с которым я путешествую, — Макс.",
+   "why": "Mit + Dativ м. р. — dem."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Die Stadt, in ___ ich wohne, ist klein.",
+   "opts": [
+    "die",
+    "der",
+    "dem"
+   ],
+   "a": [
+    "der"
+   ],
+   "ru": "Город, в котором я живу, маленький.",
+   "why": "In + Dativ ж. р. — der."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Der Mann, ___ Auto kaputt ist, wartet.",
+   "opts": [
+    "dessen",
+    "deren",
+    "dem"
+   ],
+   "a": [
+    "dessen"
+   ],
+   "ru": "Мужчина, у которого сломалась машина, ждёт.",
+   "why": "«Чей» для м. и ср. р. — dessen."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Die Frau, ___ Sohn krank ist, ist traurig.",
+   "opts": [
+    "der",
+    "dessen",
+    "deren"
+   ],
+   "a": [
+    "deren"
+   ],
+   "ru": "Женщина, у которой болеет сын, грустит.",
+   "why": "«Чей» для ж. р. и мн. ч. — deren."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Alles, ___ du sagst, ist richtig.",
+   "opts": [
+    "dass",
+    "das",
+    "was"
+   ],
+   "a": [
+    "was"
+   ],
+   "ru": "Всё, что ты говоришь, правильно.",
+   "why": "После alles, nichts, etwas — was."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Das ist das Beste, ___ ich je gegessen habe.",
+   "opts": [
+    "was",
+    "dass",
+    "das"
+   ],
+   "a": [
+    "was"
+   ],
+   "ru": "Это лучшее, что я когда-либо ел.",
+   "why": "После превосходной степени (среднего рода) — was."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Die Stadt, ___ ich geboren bin, ist schön.",
+   "opts": [
+    "die",
+    "was",
+    "wo"
+   ],
+   "a": [
+    "wo"
+   ],
+   "ru": "Город, где я родился, красивый.",
+   "why": "О месте можно wo вместо in der."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Der Film, ___ wir gesehen haben, war gut.",
+   "opts": [
+    "dem",
+    "der",
+    "den"
+   ],
+   "a": [
+    "den"
+   ],
+   "ru": "Фильм, который мы посмотрели, был хороший.",
+   "why": "Akkusativ м. р. — den."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Das Haus, ___ Dach rot ist, gehört uns.",
+   "opts": [
+    "deren",
+    "dessen",
+    "das"
+   ],
+   "a": [
+    "dessen"
+   ],
+   "ru": "Дом с красной крышей наш.",
+   "why": "Ср. р. — dessen."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Er hat die Prüfung bestanden, ___ mich freut.",
+   "opts": [
+    "das",
+    "dass",
+    "was"
+   ],
+   "a": [
+    "was"
+   ],
+   "ru": "Он сдал экзамен, что меня радует.",
+   "why": "Относится ко всему предложению — was."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Das ist die Frau, ___ (которую) ich liebe.",
+   "a": [
+    "die"
+   ],
+   "ru": "Это женщина, которую я люблю.",
+   "why": "Akkusativ ж. р. — die."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Das ist der Kollege, ___ (с которым) ich arbeite.",
+   "a": [
+    "mit dem"
+   ],
+   "ru": "Это коллега, с которым я работаю.",
+   "why": "Mit + Dativ."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Die Kinder, ___ (которым) ich helfe, sind klein.",
+   "a": [
+    "denen"
+   ],
+   "ru": "Дети, которым я помогаю, маленькие.",
+   "why": "Dativ мн. ч. — denen."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Das Buch, ___ (которое) du mir gegeben hast, ist super.",
+   "a": [
+    "das"
+   ],
+   "ru": "Книга, которую ты мне дал, отличная.",
+   "why": "Ср. р. Akkusativ — das."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ich habe nichts, ___ (что) dir hilft.",
+   "a": [
+    "was"
+   ],
+   "ru": "У меня нет ничего, что тебе поможет.",
+   "why": "После nichts — was."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Der Freund, ___ (чья) Schwester hier wohnt, kommt morgen.",
+   "a": [
+    "dessen"
+   ],
+   "ru": "Друг, чья сестра здесь живёт, приедет завтра.",
+   "why": "М. р. — dessen."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Человек, которого я жду, опаздывает.",
+   "a": [
+    "Der Mann, auf den ich warte, kommt zu spät.",
+    "Die Person, auf die ich warte, kommt zu spät.",
+    "Der Mann, auf den ich warte, ist zu spät.",
+    "Die Person, auf die ich warte, ist zu spät.",
+    "Der Mensch, auf den ich warte, kommt zu spät."
+   ],
+   "why": "Warten auf + Akkusativ: auf den / auf die."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Это всё, что я знаю.",
+   "a": [
+    "Das ist alles, was ich weiß."
+   ],
+   "why": "После alles — was."
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "id": "plural",
+ "title": "Множественное число и n-склонение",
+ "blurb": "Пять типов множественного числа (Tische, Kinder, Frauen, Autos, Lehrer), умлаут (Väter, Hände), слабые существительные (den Studenten, dem Kollegen).",
+ "ref": {
+  "label": "Раздел 22",
+  "url": "https://german.f-y.name/22.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ich habe zwei ___.",
+   "opts": [
+    "Kind",
+    "Kinder",
+    "Kindern"
+   ],
+   "a": [
+    "Kinder"
+   ],
+   "ru": "У меня двое детей.",
+   "why": "Das Kind → die Kinder."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Auf dem Tisch liegen drei ___.",
+   "opts": [
+    "Büchern",
+    "Buch",
+    "Bücher"
+   ],
+   "a": [
+    "Bücher"
+   ],
+   "ru": "На столе лежат три книги.",
+   "why": "Das Buch → die Bücher, с умлаутом."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Die ___ sind teuer.",
+   "opts": [
+    "Autoren",
+    "Autos",
+    "Auto"
+   ],
+   "a": [
+    "Autos"
+   ],
+   "ru": "Машины дорогие.",
+   "why": "Заимствования на гласную — -s."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Meine ___ sind kalt.",
+   "opts": [
+    "Händen",
+    "Hände",
+    "Hand"
+   ],
+   "a": [
+    "Hände"
+   ],
+   "ru": "У меня холодные руки.",
+   "why": "Die Hand → die Hände."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Die ___ arbeiten viel.",
+   "opts": [
+    "Frauen",
+    "Frau",
+    "Fräulein"
+   ],
+   "a": [
+    "Frauen"
+   ],
+   "ru": "Женщины много работают.",
+   "why": "Die Frau → die Frauen."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Die ___ sind nett.",
+   "opts": [
+    "Lehrern",
+    "Lehrers",
+    "Lehrer"
+   ],
+   "a": [
+    "Lehrer"
+   ],
+   "ru": "Учителя приятные.",
+   "why": "Der Lehrer → die Lehrer, без окончания."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ich habe zwei ___.",
+   "opts": [
+    "Brüder",
+    "Brüdern",
+    "Bruder"
+   ],
+   "a": [
+    "Brüder"
+   ],
+   "ru": "У меня два брата.",
+   "why": "Der Bruder → die Brüder, только умлаут."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Die ___ blühen.",
+   "opts": [
+    "Blume",
+    "Blumenladen",
+    "Blumen"
+   ],
+   "a": [
+    "Blumen"
+   ],
+   "ru": "Цветы цветут.",
+   "why": "Die Blume → die Blumen."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Ich spiele mit den ___.",
+   "opts": [
+    "Kind",
+    "Kindern",
+    "Kinder"
+   ],
+   "a": [
+    "Kindern"
+   ],
+   "ru": "Я играю с детьми.",
+   "why": "Dativ мн. ч. — -n: den Kindern."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Wir fahren in die ___.",
+   "opts": [
+    "Bergen",
+    "Berg",
+    "Berge"
+   ],
+   "a": [
+    "Berge"
+   ],
+   "ru": "Мы едем в горы.",
+   "why": "Der Berg → die Berge."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ich kenne den ___ nicht.",
+   "opts": [
+    "Studenten",
+    "Studentin",
+    "Student"
+   ],
+   "a": [
+    "Studenten"
+   ],
+   "ru": "Я не знаю этого студента.",
+   "why": "Слабое существительное: во всех падежах, кроме Nominativ, — -en."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ich spreche mit dem ___.",
+   "opts": [
+    "Kollege",
+    "Kollegen",
+    "Kollegin"
+   ],
+   "a": [
+    "Kollegen"
+   ],
+   "ru": "Я говорю с коллегой.",
+   "why": "Der Kollege — слабое: dem Kollegen."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Das ist das Auto des ___.",
+   "opts": [
+    "Nachbar",
+    "Nachbarn",
+    "Nachbars"
+   ],
+   "a": [
+    "Nachbarn"
+   ],
+   "ru": "Это машина соседа.",
+   "why": "Der Nachbar — слабое: des Nachbarn."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Hast du den ___ gesehen?",
+   "opts": [
+    "Jungens",
+    "Junge",
+    "Jungen"
+   ],
+   "a": [
+    "Jungen"
+   ],
+   "ru": "Ты видел мальчика?",
+   "why": "Der Junge — слабое: den Jungen."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ich habe einen ___ gefragt.",
+   "opts": [
+    "Polizisten",
+    "Polizist",
+    "Polizei"
+   ],
+   "a": [
+    "Polizisten"
+   ],
+   "ru": "Я спросил полицейского.",
+   "why": "-ist — слабое: einen Polizisten."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Die ___ sind geschlossen.",
+   "opts": [
+    "Geschäften",
+    "Geschäfte",
+    "Geschäft"
+   ],
+   "a": [
+    "Geschäfte"
+   ],
+   "ru": "Магазины закрыты.",
+   "why": "Das Geschäft → die Geschäfte."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Die ___ sind wichtig.",
+   "opts": [
+    "Information",
+    "Informationen",
+    "Informatik"
+   ],
+   "a": [
+    "Informationen"
+   ],
+   "ru": "Сведения важны.",
+   "why": "-ion → -ionen."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Wir haben drei ___.",
+   "opts": [
+    "Zimmers",
+    "Zimmer",
+    "Zimmern"
+   ],
+   "a": [
+    "Zimmer"
+   ],
+   "ru": "У нас три комнаты.",
+   "why": "Das Zimmer → die Zimmer."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Der Apfel → die ___",
+   "a": [
+    "Äpfel"
+   ],
+   "ru": "яблоки",
+   "why": "Умлаут без окончания: Äpfel."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Die Stadt → die ___",
+   "a": [
+    "Städte"
+   ],
+   "ru": "города",
+   "why": "Умлаут + -e: Städte."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Das Haus → die ___",
+   "a": [
+    "Häuser"
+   ],
+   "ru": "дома",
+   "why": "Умлаут + -er: Häuser."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Die Zeitung → die ___",
+   "a": [
+    "Zeitungen"
+   ],
+   "ru": "газеты",
+   "why": "-ung → -ungen."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Der Tag → die ___",
+   "a": [
+    "Tage"
+   ],
+   "ru": "дни",
+   "why": "-e: Tage."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Die Mutter → die ___",
+   "a": [
+    "Mütter"
+   ],
+   "ru": "матери",
+   "why": "Только умлаут: Mütter."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Das Handy → die ___",
+   "a": [
+    "Handys"
+   ],
+   "ru": "мобильные телефоны",
+   "why": "-s."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Der Mensch → die ___",
+   "a": [
+    "Menschen"
+   ],
+   "ru": "люди",
+   "why": "Слабое: Menschen."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "У меня две сестры.",
+   "a": [
+    "Ich habe zwei Schwestern."
+   ],
+   "why": "Die Schwester → Schwestern."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я помогаю студенту.",
+   "a": [
+    "Ich helfe dem Studenten."
+   ],
+   "why": "Слабое: dem Studenten."
+  }
+ ]
+}

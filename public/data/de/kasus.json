@@ -1,0 +1,424 @@
+{
+ "id": "kasus",
+ "title": "Падежи и артикли",
+ "blurb": "Артикли в четырёх падежах: der / den / dem / des, ein / einen / einem; когда нужен определённый, неопределённый артикль или никакой (вариант «—»).",
+ "ref": {
+  "label": "Разделы 23–24",
+  "url": "https://german.f-y.name/23.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ich sehe ___ Mann.",
+   "opts": [
+    "der",
+    "den",
+    "dem"
+   ],
+   "a": [
+    "den"
+   ],
+   "ru": "Я вижу мужчину.",
+   "why": "Sehen + Akkusativ; der → den."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ich helfe ___ Mann.",
+   "opts": [
+    "dem",
+    "den",
+    "der"
+   ],
+   "a": [
+    "dem"
+   ],
+   "ru": "Я помогаю мужчине.",
+   "why": "Helfen + Dativ: dem."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Das ist das Auto ___ Mannes.",
+   "opts": [
+    "den",
+    "dem",
+    "des"
+   ],
+   "a": [
+    "des"
+   ],
+   "ru": "Это машина мужчины.",
+   "why": "Genitiv м. р.: des Mannes."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ich gebe ___ Frau das Buch.",
+   "opts": [
+    "die",
+    "der",
+    "den"
+   ],
+   "a": [
+    "der"
+   ],
+   "ru": "Я даю женщине книгу.",
+   "why": "Dativ ж. р.: der."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ich kaufe ___ Tisch.",
+   "opts": [
+    "einen",
+    "einem",
+    "ein"
+   ],
+   "a": [
+    "einen"
+   ],
+   "ru": "Я покупаю стол.",
+   "why": "Akkusativ м. р.: einen."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ich wohne in ___ Stadt.",
+   "opts": [
+    "einen",
+    "einer",
+    "eine"
+   ],
+   "a": [
+    "einer"
+   ],
+   "ru": "Я живу в городе.",
+   "why": "In + Dativ (где?): einer Stadt."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ich gehe in ___ Stadt.",
+   "opts": [
+    "die",
+    "den",
+    "der"
+   ],
+   "a": [
+    "die"
+   ],
+   "ru": "Я иду в город.",
+   "why": "In + Akkusativ (куда?): die Stadt."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Er wohnt bei ___ Eltern.",
+   "opts": [
+    "seine",
+    "seinen",
+    "seiner"
+   ],
+   "a": [
+    "seinen"
+   ],
+   "ru": "Он живёт у родителей.",
+   "why": "Bei + Dativ мн. ч.: seinen Eltern."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Ich fahre mit ___ Bus.",
+   "opts": [
+    "dem",
+    "den",
+    "der"
+   ],
+   "a": [
+    "dem"
+   ],
+   "ru": "Я еду на автобусе.",
+   "why": "Mit + Dativ: dem Bus."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Das ist für ___ Bruder.",
+   "opts": [
+    "meinem",
+    "mein",
+    "meinen"
+   ],
+   "a": [
+    "meinen"
+   ],
+   "ru": "Это для моего брата.",
+   "why": "Für + Akkusativ: meinen."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Er ist ___ Lehrer.",
+   "opts": [
+    "—",
+    "ein",
+    "der"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Он учитель.",
+   "why": "Профессия после sein — без артикля."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Er ist ___ guter Lehrer.",
+   "opts": [
+    "der",
+    "ein",
+    "—"
+   ],
+   "a": [
+    "ein"
+   ],
+   "ru": "Он хороший учитель.",
+   "why": "Профессия с прилагательным — ein."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Ich trinke gern ___ Kaffee.",
+   "opts": [
+    "den",
+    "—",
+    "einen"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Я люблю кофе.",
+   "why": "Вещество «вообще» — без артикля."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "___ Kaffee hier ist sehr gut.",
+   "opts": [
+    "Ein",
+    "—",
+    "Der"
+   ],
+   "a": [
+    "Der"
+   ],
+   "ru": "Кофе здесь очень хороший.",
+   "why": "Конкретный кофе — der."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ich komme aus ___ Schweiz.",
+   "opts": [
+    "die",
+    "—",
+    "der"
+   ],
+   "a": [
+    "der"
+   ],
+   "ru": "Я из Швейцарии.",
+   "why": "Die Schweiz — страна с артиклем; aus + Dativ: der Schweiz."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Ich komme aus ___ Deutschland.",
+   "opts": [
+    "dem",
+    "—",
+    "das"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Я из Германии.",
+   "why": "Большинство стран — без артикля."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Ich fahre in ___ Türkei.",
+   "opts": [
+    "die",
+    "—",
+    "der"
+   ],
+   "a": [
+    "die"
+   ],
+   "ru": "Я еду в Турцию.",
+   "why": "Die Türkei; in + Akkusativ: in die Türkei."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ich habe ___ Hunger.",
+   "opts": [
+    "—",
+    "den",
+    "einen"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Я голоден.",
+   "why": "Hunger haben — без артикля."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Sie spielt ___ Klavier.",
+   "opts": [
+    "ein",
+    "dem",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Она играет на пианино.",
+   "why": "Инструмент после spielen — обычно без артикля."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Ich wasche mir ___ Hände.",
+   "opts": [
+    "meinen",
+    "—",
+    "die"
+   ],
+   "a": [
+    "die"
+   ],
+   "ru": "Я мою руки.",
+   "why": "Части тела — с определённым артиклем, «себе» — mir."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Wegen ___ Regens bleiben wir zu Hause.",
+   "opts": [
+    "den",
+    "des",
+    "dem"
+   ],
+   "a": [
+    "des"
+   ],
+   "ru": "Из-за дождя мы остаёмся дома.",
+   "why": "Wegen — с Genitiv: des Regens (в разговоре и wegen dem Regen)."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Ich danke ___ Kindern.",
+   "opts": [
+    "den",
+    "der",
+    "die"
+   ],
+   "a": [
+    "den"
+   ],
+   "ru": "Я благодарю детей.",
+   "why": "Danken + Dativ мн. ч.: den Kindern."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Ich schenke ___ (моему) Vater ein Buch.",
+   "a": [
+    "meinem"
+   ],
+   "ru": "Я дарю отцу книгу.",
+   "why": "Кому — Dativ: meinem."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Wir besuchen ___ (нашу) Oma.",
+   "a": [
+    "unsere"
+   ],
+   "ru": "Мы навещаем бабушку.",
+   "why": "Akkusativ ж. р.: unsere."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Das ist das Haus ___ (моей) Tante.",
+   "a": [
+    "meiner"
+   ],
+   "ru": "Это дом моей тёти.",
+   "why": "Genitiv ж. р.: meiner."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Ich warte auf ___ (определённый) Zug.",
+   "a": [
+    "den"
+   ],
+   "ru": "Я жду поезд.",
+   "why": "Auf + Akkusativ: den."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ich komme aus ___ (определённый) Büro.",
+   "a": [
+    "dem"
+   ],
+   "ru": "Я иду из офиса.",
+   "why": "Aus + Dativ: dem."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я вижу собаку.",
+   "a": [
+    "Ich sehe einen Hund.",
+    "Ich sehe den Hund."
+   ],
+   "why": "Akkusativ м. р.: einen / den."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я еду на поезде.",
+   "a": [
+    "Ich fahre mit dem Zug."
+   ],
+   "why": "Mit + Dativ."
+  }
+ ]
+}

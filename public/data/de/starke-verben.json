@@ -1,0 +1,382 @@
+{
+ "id": "starke-verben",
+ "title": "Сильные глаголы: три формы",
+ "blurb": "Präsens с умлаутом (fährt, liest, nimmt), Präteritum и Partizip II сильных и неправильных глаголов: ging — gegangen, nahm — genommen, brachte — gebracht.",
+ "ref": {
+  "label": "Раздел 2",
+  "url": "https://german.f-y.name/02.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Er ___ jeden Tag mit dem Bus.",
+   "opts": [
+    "fährt",
+    "fuhr",
+    "fahrt"
+   ],
+   "a": [
+    "fährt"
+   ],
+   "ru": "Он каждый день ездит на автобусе.",
+   "why": "Fahren: du fährst, er fährt — умлаут во 2-м и 3-м лице ед. ч."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Sie ___ gern Romane.",
+   "opts": [
+    "las",
+    "lest",
+    "liest"
+   ],
+   "a": [
+    "liest"
+   ],
+   "ru": "Она любит читать романы.",
+   "why": "Lesen: e → ie: du liest, sie liest."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___ du den Bus oder die U-Bahn?",
+   "opts": [
+    "Nimmst",
+    "Nahmst",
+    "Nehmt"
+   ],
+   "a": [
+    "Nimmst"
+   ],
+   "ru": "Ты поедешь на автобусе или на метро?",
+   "why": "Nehmen: du nimmst, er nimmt."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Gestern ___ ich ins Kino.",
+   "opts": [
+    "gingen",
+    "geht",
+    "ging"
+   ],
+   "a": [
+    "ging"
+   ],
+   "ru": "Вчера я пошёл в кино.",
+   "why": "Gehen — ging — gegangen."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Wir sind nach Berlin ___.",
+   "opts": [
+    "fuhren",
+    "gefahren",
+    "fahren"
+   ],
+   "a": [
+    "gefahren"
+   ],
+   "ru": "Мы поехали в Берлин.",
+   "why": "Сильный глагол: Partizip II на -en: gefahren."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ich habe das Buch ___.",
+   "opts": [
+    "gelesen",
+    "las",
+    "lesen"
+   ],
+   "a": [
+    "gelesen"
+   ],
+   "ru": "Я прочитал книгу.",
+   "why": "Lesen — las — gelesen."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Hast du ihm das Geld ___?",
+   "opts": [
+    "geben",
+    "gegeben",
+    "gab"
+   ],
+   "a": [
+    "gegeben"
+   ],
+   "ru": "Ты дал ему деньги?",
+   "why": "Geben — gab — gegeben."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Er hat mir Blumen ___.",
+   "opts": [
+    "brachte",
+    "gebracht",
+    "bringen"
+   ],
+   "a": [
+    "gebracht"
+   ],
+   "ru": "Он принёс мне цветы.",
+   "why": "Смешанный глагол: bringen — brachte — gebracht."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Ich ___ das nicht.",
+   "opts": [
+    "wissen",
+    "weißt",
+    "weiß"
+   ],
+   "a": [
+    "weiß"
+   ],
+   "ru": "Я этого не знаю.",
+   "why": "Wissen: ich weiß, du weißt, er weiß."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Als Kind ___ ich viel.",
+   "opts": [
+    "schläft",
+    "schliefen",
+    "schlief"
+   ],
+   "a": [
+    "schlief"
+   ],
+   "ru": "В детстве я много спал.",
+   "why": "Schlafen — schlief — geschlafen."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Wir haben lange ___.",
+   "opts": [
+    "geschlafen",
+    "schlafen",
+    "schliefen"
+   ],
+   "a": [
+    "geschlafen"
+   ],
+   "ru": "Мы долго спали.",
+   "why": "Partizip II: geschlafen."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Hast du schon ___?",
+   "opts": [
+    "gegessen",
+    "aßen",
+    "essen"
+   ],
+   "a": [
+    "gegessen"
+   ],
+   "ru": "Ты уже поел?",
+   "why": "Essen — aß — gegessen (с -g-)."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Sie hat mir nicht ___.",
+   "opts": [
+    "geholfen",
+    "hilft",
+    "half"
+   ],
+   "a": [
+    "geholfen"
+   ],
+   "ru": "Она мне не помогла.",
+   "why": "Helfen — half — geholfen."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Was ___ du da?",
+   "opts": [
+    "esst",
+    "aßt",
+    "isst"
+   ],
+   "a": [
+    "isst"
+   ],
+   "ru": "Что ты там ешь?",
+   "why": "Essen: du isst, er isst."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Er ___ (sprechen) drei Sprachen.",
+   "a": [
+    "spricht"
+   ],
+   "ru": "Он говорит на трёх языках.",
+   "why": "Sprechen: e → i: er spricht."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Du ___ (sehen) müde aus.",
+   "a": [
+    "siehst"
+   ],
+   "ru": "Ты выглядишь усталым.",
+   "why": "Sehen: du siehst."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ich habe dich nicht ___ (verstehen).",
+   "a": [
+    "verstanden"
+   ],
+   "ru": "Я тебя не понял.",
+   "why": "Verstehen — verstand — verstanden."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Wir haben lange ___ (warten).",
+   "a": [
+    "gewartet"
+   ],
+   "ru": "Мы долго ждали.",
+   "why": "Слабый глагол: ge- + основа + -t."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Er hat den Brief ___ (schreiben).",
+   "a": [
+    "geschrieben"
+   ],
+   "ru": "Он написал письмо.",
+   "why": "Schreiben — schrieb — geschrieben."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Ich habe an dich ___ (denken).",
+   "a": [
+    "gedacht"
+   ],
+   "ru": "Я думал о тебе.",
+   "why": "Смешанный: denken — dachte — gedacht."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Sie ___ (kommen, Präteritum) spät nach Hause.",
+   "a": [
+    "kam"
+   ],
+   "ru": "Она поздно пришла домой.",
+   "why": "Kommen — kam — gekommen."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Wir ___ (sein, Präteritum) im Urlaub.",
+   "a": [
+    "waren"
+   ],
+   "ru": "Мы были в отпуске.",
+   "why": "Sein — war — gewesen."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "Er ___ (haben, Präteritum) keine Zeit.",
+   "a": [
+    "hatte"
+   ],
+   "ru": "У него не было времени.",
+   "why": "Haben — hatte — gehabt."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "Ich habe den Schlüssel ___ (finden).",
+   "a": [
+    "gefunden"
+   ],
+   "ru": "Я нашёл ключ.",
+   "why": "Finden — fand — gefunden."
+  },
+  {
+   "id": "form-011",
+   "sub": "form",
+   "q": "Hast du gut ___ (schlafen)?",
+   "a": [
+    "geschlafen"
+   ],
+   "ru": "Ты хорошо спал?",
+   "why": "Schlafen — geschlafen."
+  },
+  {
+   "id": "form-012",
+   "sub": "form",
+   "q": "Er hat das Fenster ___ (schließen).",
+   "a": [
+    "geschlossen"
+   ],
+   "ru": "Он закрыл окно.",
+   "why": "Schließen — schloss — geschlossen."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я тебя не понял.",
+   "a": [
+    "Ich habe dich nicht verstanden."
+   ],
+   "why": "Verstehen — verstanden."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Он говорит по-немецки.",
+   "a": [
+    "Er spricht Deutsch."
+   ],
+   "why": "Sprechen: er spricht."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Что ты сказал?",
+   "a": [
+    "Was hast du gesagt?"
+   ],
+   "why": "Sagen — слабый: gesagt."
+  }
+ ]
+}

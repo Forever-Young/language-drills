@@ -1,0 +1,227 @@
+{
+ "lang": "de",
+ "name": "Немецкий",
+ "reference": "https://german.f-y.name/",
+ "topics": [
+  {
+   "id": "starke-verben",
+   "title": "Сильные глаголы: три формы",
+   "blurb": "Präsens с умлаутом (fährt, liest, nimmt), Präteritum и Partizip II сильных и неправильных глаголов: ging — gegangen, nahm — genommen, brachte — gebracht.",
+   "ref": {
+    "label": "Раздел 2",
+    "url": "https://german.f-y.name/02.html"
+   },
+   "count": 29,
+   "slug": "starke-verben"
+  },
+  {
+   "id": "konjunktiv",
+   "title": "Konjunktiv II и условные предложения",
+   "blurb": "Würde + инфинитив, hätte, wäre, könnte; вежливые просьбы, желания (wenn ich doch…), нереальные условия в настоящем и прошлом.",
+   "ref": {
+    "label": "Разделы 3, 16",
+    "url": "https://german.f-y.name/03.html"
+   },
+   "count": 27,
+   "slug": "konjunktiv"
+  },
+  {
+   "id": "modalverben",
+   "title": "Модальные глаголы",
+   "blurb": "Können, müssen, dürfen, sollen, wollen, mögen: формы, nicht müssen и nicht dürfen, möchte, Präteritum (konnte, musste) и порядок слов.",
+   "ref": {
+    "label": "Раздел 5",
+    "url": "https://german.f-y.name/05.html"
+   },
+   "count": 27,
+   "slug": "modalverben"
+  },
+  {
+   "id": "trennbare-verben",
+   "title": "Отделяемые и неотделяемые приставки",
+   "blurb": "Ich stehe um sieben auf, ich bin aufgestanden, weil ich früh aufstehe; неотделяемые be-, ver-, er- без ge- (verstanden, bekommen).",
+   "ref": {
+    "label": "Раздел 6",
+    "url": "https://german.f-y.name/06.html"
+   },
+   "count": 29,
+   "slug": "trennbare"
+  },
+  {
+   "id": "perfekt",
+   "title": "Perfekt: haben или sein",
+   "blurb": "Вспомогательный глагол в Perfekt: движение и смена состояния с sein (ich bin gefahren, er ist eingeschlafen), остальное с haben; Perfekt или Präteritum.",
+   "ref": {
+    "label": "Раздел 8",
+    "url": "https://german.f-y.name/08.html"
+   },
+   "count": 28,
+   "slug": "perfekt"
+  },
+  {
+   "id": "passiv",
+   "title": "Пассив",
+   "blurb": "Vorgangspassiv (wird gebaut, wurde gebaut, ist gebaut worden), Zustandspassiv (ist geschlossen), von / durch и замена через man.",
+   "ref": {
+    "label": "Раздел 9",
+    "url": "https://german.f-y.name/09.html"
+   },
+   "count": 25,
+   "slug": "passiv"
+  },
+  {
+   "id": "rektion",
+   "title": "Управление глаголов",
+   "blurb": "Глаголы с Dativ (helfen, danken, gefallen), с Akkusativ (fragen, anrufen), с двумя дополнениями и с предлогом (warten auf, denken an); darauf, worauf.",
+   "ref": {
+    "label": "Раздел 11",
+    "url": "https://german.f-y.name/11.html"
+   },
+   "count": 29,
+   "slug": "rektion"
+  },
+  {
+   "id": "aehnliche-verben",
+   "title": "Похожие глаголы",
+   "blurb": "Stellen / stehen, legen / liegen, setzen / sitzen, hängen; wissen / kennen / können; lernen / lehren / studieren; sagen / sprechen / erzählen; fragen / bitten.",
+   "ref": {
+    "label": "Разделы 12–13",
+    "url": "https://german.f-y.name/12.html"
+   },
+   "count": 29,
+   "slug": "verben"
+  },
+  {
+   "id": "wortstellung",
+   "title": "Порядок слов",
+   "blurb": "Глагол на втором месте, рамка (ich habe … gemacht), вопрос, придаточное с глаголом в конце, место nicht, Dativ перед Akkusativ.",
+   "ref": {
+    "label": "Раздел 14",
+    "url": "https://german.f-y.name/14.html"
+   },
+   "count": 25,
+   "slug": "wortstellung"
+  },
+  {
+   "id": "nebensaetze",
+   "title": "Придаточные и союзы",
+   "blurb": "Dass или das, weil / denn / da, wenn / als / wann, ob, obwohl, damit / um … zu, bevor, nachdem, sondern или aber.",
+   "ref": {
+    "label": "Раздел 15",
+    "url": "https://german.f-y.name/15.html"
+   },
+   "count": 27,
+   "slug": "nebensaetze"
+  },
+  {
+   "id": "negation",
+   "title": "Nicht или kein",
+   "blurb": "Отрицание: kein перед существительным без артикля или с ein, nicht в остальных случаях; место nicht; nie, niemand, nichts; doch в ответе.",
+   "ref": {
+    "label": "Раздел 18",
+    "url": "https://german.f-y.name/18.html"
+   },
+   "count": 28,
+   "slug": "nicht-kein"
+  },
+  {
+   "id": "genus",
+   "title": "Род: der, die, das",
+   "blurb": "Род существительных по значению и окончанию: die Zeitung, das Mädchen, der Lehrer, die Freiheit, das Fenster; слова, где род не совпадает с русским.",
+   "ref": {
+    "label": "Раздел 21",
+    "url": "https://german.f-y.name/21.html"
+   },
+   "count": 30,
+   "slug": "genus"
+  },
+  {
+   "id": "plural",
+   "title": "Множественное число и n-склонение",
+   "blurb": "Пять типов множественного числа (Tische, Kinder, Frauen, Autos, Lehrer), умлаут (Väter, Hände), слабые существительные (den Studenten, dem Kollegen).",
+   "ref": {
+    "label": "Раздел 22",
+    "url": "https://german.f-y.name/22.html"
+   },
+   "count": 28,
+   "slug": "plural"
+  },
+  {
+   "id": "kasus",
+   "title": "Падежи и артикли",
+   "blurb": "Артикли в четырёх падежах: der / den / dem / des, ein / einen / einem; когда нужен определённый, неопределённый артикль или никакой (вариант «—»).",
+   "ref": {
+    "label": "Разделы 23–24",
+    "url": "https://german.f-y.name/23.html"
+   },
+   "count": 29,
+   "slug": "kasus"
+  },
+  {
+   "id": "adjektive",
+   "title": "Склонение прилагательных",
+   "blurb": "Окончания прилагательных после der, ein и без артикля: der neue Tisch, ein neuer Tisch, mit neuem Auto, guten Morgen.",
+   "ref": {
+    "label": "Раздел 25",
+    "url": "https://german.f-y.name/25.html"
+   },
+   "count": 28,
+   "slug": "adjektive"
+  },
+  {
+   "id": "relativsaetze",
+   "title": "Относительные придаточные",
+   "blurb": "Der, die, das, den, dem, dessen: род и число — от слова, к которому относится, падеж — по роли в придаточном; с предлогом (mit dem), was и wo.",
+   "ref": {
+    "label": "Раздел 28",
+    "url": "https://german.f-y.name/28.html"
+   },
+   "count": 26,
+   "slug": "relativ"
+  },
+  {
+   "id": "praepositionen",
+   "title": "Предлоги и падеж",
+   "blurb": "Предлоги с Akkusativ (für, durch, ohne), с Dativ (mit, bei, aus, zu, von, nach), двойные (in, auf, an: wohin / wo) и с Genitiv (wegen, während).",
+   "ref": {
+    "label": "Раздел 29",
+    "url": "https://german.f-y.name/29.html"
+   },
+   "count": 29,
+   "slug": "praepositionen"
+  },
+  {
+   "id": "falsche-freunde",
+   "title": "Ложные друзья",
+   "blurb": "Слова, похожие на русские или английские, но с другим значением: der Dom, der Rock, das Gift, die Mappe, bekommen, also, eventuell, der Chef, das Menü.",
+   "ref": {
+    "label": "Раздел 36",
+    "url": "https://german.f-y.name/36.html"
+   },
+   "count": 28,
+   "slug": "falsche-freunde"
+  },
+  {
+   "id": "rechtschreibung",
+   "title": "Правописание",
+   "blurb": "Заглавные буквы у существительных, ß или ss, das или dass, seid / seit, умлауты, слитно или раздельно. Проверка строгая.",
+   "ref": {
+    "label": "Раздел 39",
+    "url": "https://german.f-y.name/39.html"
+   },
+   "count": 28,
+   "slug": "rechtschreibung"
+  },
+  {
+   "id": "zahlen",
+   "title": "Числа, даты и время",
+   "blurb": "Einundzwanzig (единицы перед десятками), сотни и годы, порядковые (am dritten Mai), время (halb drei, Viertel nach vier), Billion.",
+   "ref": {
+    "label": "Разделы 40–42",
+    "url": "https://german.f-y.name/40.html"
+   },
+   "count": 30,
+   "slug": "zahlen"
+  }
+ ]
+}

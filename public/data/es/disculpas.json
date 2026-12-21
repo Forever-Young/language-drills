@@ -1,0 +1,364 @@
+{
+ "id": "disculpas",
+ "title": "Извиниться и пожалеть о сделанном",
+ "blurb": "Perdón, lo siento или lo lamento; siento haber…, me arrepiento de…, ojalá no hubiera…: извинения и сожаление о прошлом.",
+ "ref": {
+  "label": "Раздел 49",
+  "url": "https://spanish.f-y.name/49.html#извинения-и-сожаление"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать ответ"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___, no quedan plazas. (вежливый ответ фирмы)",
+   "opts": [
+    "Me arrepiento",
+    "Lo lamento",
+    "Perdona"
+   ],
+   "a": [
+    "Lo lamento"
+   ],
+   "ru": "Сожалеем, мест не осталось.",
+   "why": "Lo lamento — официальный отказ. Perdona говорят на «ты», me arrepiento — о собственном решении."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___, ¿sabe dónde está la parada? (незнакомому человеку)",
+   "opts": [
+    "Disculpe",
+    "Lo siento",
+    "Lo lamento"
+   ],
+   "a": [
+    "Disculpe"
+   ],
+   "ru": "Извините, вы не знаете, где остановка?",
+   "why": "Чтобы обратиться к незнакомому, говорят disculpe или perdone. Lo siento — «мне жаль»."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "—Mi abuelo murió la semana pasada. —___ mucho.",
+   "opts": [
+    "Lo siento",
+    "Me arrepiento",
+    "Perdón"
+   ],
+   "a": [
+    "Lo siento"
+   ],
+   "ru": "— Мой дедушка умер на прошлой неделе. — Мне очень жаль.",
+   "why": "Чужая беда, вины говорящего нет: lo siento."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ mucho tu pérdida.",
+   "opts": [
+    "Siento",
+    "Lo siento",
+    "Me siento"
+   ],
+   "a": [
+    "Siento"
+   ],
+   "ru": "Соболезную твоей утрате.",
+   "why": "Причина названа существительным, поэтому lo не нужно: siento tu pérdida."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Me arrepiento ___ haber vendido la bici.",
+   "opts": [
+    "por",
+    "de",
+    "en"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я жалею, что продал велосипед.",
+   "why": "Arrepentirse de — предлог всегда de."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Perdón ___ no contestar antes.",
+   "opts": [
+    "de",
+    "por",
+    "para"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Извини, что не ответил раньше.",
+   "why": "Perdón por + инфинитив: за что извиняемся."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Siento que no ___ venir mañana. (мне жаль)",
+   "opts": [
+    "puedes",
+    "puedas",
+    "poder"
+   ],
+   "a": [
+    "puedas"
+   ],
+   "ru": "Жаль, что ты не можешь завтра прийти.",
+   "why": "Siento que в значении «жаль» требует Subjuntivo."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Siento que algo no ___ bien. (я чувствую)",
+   "opts": [
+    "va",
+    "vaya",
+    "ir"
+   ],
+   "a": [
+    "va"
+   ],
+   "ru": "Я чувствую, что что-то не так.",
+   "why": "Siento que в значении «чувствую» — Indicativo."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Llegas tarde y acabas de entrar: «Siento ___ tarde».",
+   "opts": [
+    "llegar",
+    "que llego",
+    "llegado"
+   ],
+   "a": [
+    "llegar"
+   ],
+   "ru": "Прости, что опоздал.",
+   "why": "Подлежащее одно и то же, поэтому инфинитив: siento llegar tarde."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Me fui de la fiesta, pero no ___.",
+   "opts": [
+    "me arrepiento",
+    "lo lamento de",
+    "arrepiento"
+   ],
+   "a": [
+    "me arrepiento"
+   ],
+   "ru": "Я ушёл с праздника, но не жалею об этом.",
+   "why": "О собственном решении — arrepentirse, всегда с me, te, se."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Siento ___ (gritarte) ayer.",
+   "a": [
+    "haberte gritado"
+   ],
+   "ru": "Прости, что я вчера на тебя накричал.",
+   "why": "Уже случилось: haber + причастие. Местоимение присоединяется к haber."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Lamentamos no ___ (avisar) antes.",
+   "a": [
+    "haber avisado"
+   ],
+   "ru": "Сожалеем, что не предупредили раньше.",
+   "why": "Lamentar + haber + причастие — о том, что уже сделано или не сделано."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ella ___ (arrepentirse) de todo.",
+   "a": [
+    "se arrepiente"
+   ],
+   "ru": "Она обо всём жалеет.",
+   "why": "В настоящем времени e → ie: se arrepiente."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Nosotros no ___ (arrepentirse) de nada.",
+   "a": [
+    "nos arrepentimos"
+   ],
+   "ru": "Мы ни о чём не жалеем.",
+   "why": "В форме nosotros гласная не меняется: nos arrepentimos."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Siento que ayer ___ (perderse, tú) la fiesta.",
+   "a": [
+    "te perdieras",
+    "te perdieses",
+    "te hayas perdido"
+   ],
+   "ru": "Жаль, что ты вчера пропустил праздник.",
+   "why": "Siento que + Subjuntivo; о прошлом — te perdieras или te hayas perdido."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Ojalá no ___ (comprar, yo) ese coche.",
+   "a": [
+    "hubiera comprado",
+    "hubiese comprado"
+   ],
+   "ru": "Лучше бы я не покупал ту машину.",
+   "why": "Сожаление о прошлом: ojalá + Pluscuamperfecto de Subjuntivo."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Ojalá le ___ (hacer, yo) caso.",
+   "a": [
+    "hubiera hecho",
+    "hubiese hecho"
+   ],
+   "ru": "Надо было мне его послушать.",
+   "why": "Причастие от hacer — hecho: hubiera hecho."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Debería ___ (llamarte) ayer.",
+   "a": [
+    "haberte llamado"
+   ],
+   "ru": "Мне следовало вчера тебе позвонить.",
+   "why": "Debería + haber + причастие — «следовало, но не сделал»."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "No tendría que ___ (decir) eso.",
+   "a": [
+    "haber dicho"
+   ],
+   "ru": "Зря я это сказал.",
+   "why": "Tendría que + haber + причастие. Причастие от decir — dicho."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Мне очень жаль.",
+   "a": [
+    "Lo siento mucho.",
+    "Lo lamento mucho.",
+    "Lo siento muchísimo.",
+    "Lo siento de verdad."
+   ],
+   "why": "Причина не названа, поэтому нужно lo."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я ни о чём не жалею.",
+   "a": [
+    "No me arrepiento de nada.",
+    "Yo no me arrepiento de nada."
+   ],
+   "why": "Arrepentirse de; при nada после глагола нужно no."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Прости за вчерашнее.",
+   "a": [
+    "Siento lo de ayer.",
+    "Perdón por lo de ayer.",
+    "Perdona por lo de ayer.",
+    "Perdóname por lo de ayer.",
+    "Disculpa por lo de ayer.",
+    "Lamento lo de ayer."
+   ],
+   "why": "Lo de ayer — «вчерашнее»: siento lo de… или perdón por lo de…"
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Извините за беспокойство. (на «вы»)",
+   "a": [
+    "Disculpe la molestia.",
+    "Disculpe las molestias.",
+    "Perdone la molestia.",
+    "Perdone las molestias.",
+    "Perdón por la molestia.",
+    "Perdón por las molestias.",
+    "Siento la molestia.",
+    "Siento las molestias.",
+    "Siento molestarle.",
+    "Siento molestarla.",
+    "Siento molestarlo.",
+    "Disculpe por la molestia.",
+    "Disculpe que le moleste.",
+    "Perdone que le moleste.",
+    "Lamento la molestia.",
+    "Lamento las molestias.",
+    "Lamento molestarle."
+   ],
+   "why": "Готовая формула: disculpe la molestia."
+  },
+  {
+   "id": "translate-005",
+   "sub": "translate",
+   "q": "Ты пожалеешь об этом.",
+   "a": [
+    "Te arrepentirás.",
+    "Te vas a arrepentir.",
+    "Te arrepentirás de esto.",
+    "Te arrepentirás de eso.",
+    "Te vas a arrepentir de esto.",
+    "Te vas a arrepentir de eso."
+   ],
+   "why": "Arrepentirse в будущем: te arrepentirás или te vas a arrepentir."
+  },
+  {
+   "id": "translate-006",
+   "sub": "translate",
+   "q": "Зря я это сказал. (начните с No)",
+   "a": [
+    "No tendría que haber dicho eso.",
+    "No debería haber dicho eso.",
+    "No tenía que haber dicho eso.",
+    "No debí decir eso.",
+    "No debí haber dicho eso.",
+    "No tendría que haberlo dicho.",
+    "No debería haberlo dicho.",
+    "No tenía que haberlo dicho.",
+    "No debí decirlo.",
+    "No debí haberlo dicho.",
+    "No tendría que haber dicho esto.",
+    "No debería haber dicho esto."
+   ],
+   "why": "No tendría que / no debería + haber + причастие."
+  }
+ ]
+}

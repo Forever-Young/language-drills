@@ -233,6 +233,17 @@
    },
    "count": 35,
    "slug": "numeros"
+  },
+  {
+   "id": "disculpas",
+   "title": "Извиниться и пожалеть о сделанном",
+   "blurb": "Perdón, lo siento или lo lamento; siento haber…, me arrepiento de…, ojalá no hubiera…: извинения и сожаление о прошлом.",
+   "ref": {
+    "label": "Раздел 49",
+    "url": "https://spanish.f-y.name/49.html#извинения-и-сожаление"
+   },
+   "slug": "disculpas",
+   "count": 25
   }
  ]
 }

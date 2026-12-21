@@ -5,6 +5,7 @@ const langs = JSON.parse(fs.readFileSync(new URL("languages.json", root))).langu
 let errors = 0;
 const fail = (m) => { console.error(m); errors++; };
 for (const { code } of langs) {
+  if (!fs.existsSync(new URL(`../og/${code}.png`, root))) fail(`${code}: no link-preview image public/og/${code}.png (scripts/og-images.mjs)`);
   const index = JSON.parse(fs.readFileSync(new URL(`${code}/index.json`, root)));
   for (const meta of index.topics) {
     if (meta.slug === "stats" || !/^[a-z0-9-]+$/.test(meta.slug || "")) fail(`${code}/${meta.id}: bad or missing slug`);

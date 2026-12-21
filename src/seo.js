@@ -38,7 +38,7 @@ async function describe(env, origin, path) {
   if (parts.length === 1) {
     const names = index.topics.slice(0, 6).map((t) => t.title).join(", ");
     return {
-      status: 200, canonical: `/${lang.code}/`,
+      status: 200, lang: lang.code, canonical: `/${lang.code}/`,
       title: `${lang.name}: упражнения · ${SITE}`,
       description: `${index.topics.length} тем с проверкой ответа: ${names} и другие. Объяснение после каждого ответа и ссылка на правило в справочнике.`,
       heading: `${lang.name}: упражнения`,
@@ -46,12 +46,12 @@ async function describe(env, origin, path) {
     };
   }
   if (parts[1] === "stats") {
-    return { status: 200, noindex: true, title: `Статистика · ${lang.name} · ${SITE}`, description: "Ваш прогресс по темам.", heading: "Статистика" };
+    return { status: 200, lang: lang.code, noindex: true, title: `Статистика · ${lang.name} · ${SITE}`, description: "Ваш прогресс по темам.", heading: "Статистика" };
   }
   const topic = index.topics.find((t) => (t.slug || t.id) === parts[1] || t.id === parts[1]);
   if (!topic) return notFound();
   return {
-    status: 200, canonical: `/${lang.code}/${topic.slug || topic.id}`,
+    status: 200, lang: lang.code, canonical: `/${lang.code}/${topic.slug || topic.id}`,
     title: `${topic.title}: упражнения · ${lang.name} · ${SITE}`,
     description: `${topic.blurb} ${topic.count} упражнений с проверкой ответа и объяснением.`,
     heading: topic.title,
@@ -66,6 +66,7 @@ export async function page(request, env, url, origin) {
   if (!shell) return new Response("Not found", { status: 404 });
   const info = await describe(env, url.origin, url.pathname);
   const canonical = info.canonical ? origin + info.canonical : origin + url.pathname;
+  const image = info.lang ? `${origin}/og/${info.lang}.png` : `${origin}/og-image.png`;
   const head = [
     `<meta name="description" content="${esc(info.description)}">`,
     info.noindex ? `<meta name="robots" content="noindex">` : `<link rel="canonical" href="${esc(canonical)}">`,
@@ -75,7 +76,7 @@ export async function page(request, env, url, origin) {
     `<meta property="og:description" content="${esc(info.description)}">`,
     `<meta property="og:url" content="${esc(canonical)}">`,
     `<meta property="og:locale" content="ru_RU">`,
-    `<meta property="og:image" content="${origin}/og-image.png">`,
+    `<meta property="og:image" content="${image}">`,
     `<meta property="og:image:width" content="1200">`,
     `<meta property="og:image:height" content="630">`,
     `<meta name="twitter:card" content="summary_large_image">`,

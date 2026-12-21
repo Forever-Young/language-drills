@@ -1,0 +1,188 @@
+{
+ "id": "temps",
+ "title": "Время: depuis, il y a, pendant, dans",
+ "blurb": "Живу здесь пять лет, два года назад, через час: какой вариант выбрать.",
+ "ref": {
+  "label": "Раздел 36",
+  "url": "https://french.f-y.name/36.html#время-и-срок"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "J'habite ici ___ cinq ans.",
+   "opts": [
+    "depuis",
+    "pendant",
+    "il y a"
+   ],
+   "a": [
+    "depuis"
+   ],
+   "ru": "Живу здесь пять лет.",
+   "why": "Действие продолжается: depuis + présent."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "J'ai habité à Nice ___ deux ans, puis j'ai déménagé.",
+   "opts": [
+    "pendant",
+    "depuis",
+    "il y a"
+   ],
+   "a": [
+    "pendant"
+   ],
+   "ru": "Я прожил в Ницце два года, потом переехал.",
+   "why": "Законченный срок — pendant."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Je l'ai vu ___ deux jours.",
+   "opts": [
+    "il y a",
+    "depuis",
+    "dans"
+   ],
+   "a": [
+    "il y a"
+   ],
+   "ru": "Я видел его два дня назад.",
+   "why": "«Назад» — il y a перед сроком."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Je reviens ___ une heure.",
+   "opts": [
+    "dans",
+    "en",
+    "après"
+   ],
+   "a": [
+    "dans"
+   ],
+   "ru": "Вернусь через час.",
+   "why": "«Через» от сейчас — dans."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "J'ai tout fini ___ une heure.",
+   "opts": [
+    "en",
+    "dans",
+    "pendant"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Я всё закончил за час.",
+   "why": "За какой срок — en."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Je l'attends ___ lundi.",
+   "opts": [
+    "depuis",
+    "pendant",
+    "dès que"
+   ],
+   "a": [
+    "depuis"
+   ],
+   "ru": "Жду его с понедельника.",
+   "why": "Начальная точка — depuis."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Je travaille ___ neuf heures à dix-huit heures.",
+   "opts": [
+    "de",
+    "depuis que",
+    "dans"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Работаю с девяти до шести.",
+   "why": "De… à… — «с… до…»."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Je pars à Rome ___ une semaine.",
+   "opts": [
+    "pour",
+    "pendant que",
+    "en"
+   ],
+   "a": [
+    "pour"
+   ],
+   "ru": "Уезжаю в Рим на неделю.",
+   "why": "Запланированный срок — pour."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___ combien de temps apprends-tu le français ?",
+   "opts": [
+    "Depuis",
+    "Il y a",
+    "Pendant que"
+   ],
+   "a": [
+    "Depuis"
+   ],
+   "ru": "Как давно ты учишь французский?",
+   "why": "Depuis combien de temps + présent."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Жду уже час.",
+   "a": [
+    "J'attends depuis une heure.",
+    "Ça fait une heure que j'attends.",
+    "Il y a une heure que j'attends.",
+    "J'attends déjà depuis une heure."
+   ],
+   "why": "Продолжается: depuis."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Он уехал год назад.",
+   "a": [
+    "Il est parti il y a un an."
+   ],
+   "why": "Il y a + срок."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Увидимся через неделю.",
+   "a": [
+    "On se voit dans une semaine.",
+    "On se verra dans une semaine.",
+    "À dans une semaine !"
+   ],
+   "why": "Dans + срок от сейчас."
+  }
+ ]
+}

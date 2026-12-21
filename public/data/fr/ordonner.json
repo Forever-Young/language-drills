@@ -1,0 +1,146 @@
+{
+ "id": "ordonner",
+ "title": "Собери фразу",
+ "blurb": "Расставить слова по порядку: местоимения, отрицание, наречия и вопросы.",
+ "ref": {
+  "label": "Раздел 19",
+  "url": "https://french.f-y.name/19.html#пассив-и-порядок-слов"
+ },
+ "subs": [
+  {
+   "id": "build",
+   "label": "Собрать из слов",
+   "kind": "build"
+  }
+ ],
+ "items": [
+  {
+   "id": "build-001",
+   "sub": "build",
+   "a": [
+    "Tu ne me l'as jamais dit."
+   ],
+   "ru": "Ты мне никогда этого не говорил.",
+   "why": "Ne me l'as jamais dit: местоимения между ne и глаголом."
+  },
+  {
+   "id": "build-002",
+   "sub": "build",
+   "a": [
+    "Ne le dis à personne."
+   ],
+   "ru": "Никому этого не говори.",
+   "why": "В запрете местоимение — перед глаголом."
+  },
+  {
+   "id": "build-003",
+   "sub": "build",
+   "a": [
+    "Je voudrais réserver une table pour deux."
+   ],
+   "ru": "Я бы хотел забронировать столик на двоих.",
+   "why": "Je voudrais + инфинитив."
+  },
+  {
+   "id": "build-004",
+   "sub": "build",
+   "a": [
+    "Je ne travaille plus dans cette entreprise."
+   ],
+   "ru": "Я больше не работаю в этой фирме.",
+   "why": "Ne… plus — больше не."
+  },
+  {
+   "id": "build-005",
+   "sub": "build",
+   "a": [
+    "Je n'ai pas encore fini ce livre."
+   ],
+   "ru": "Я ещё не дочитал эту книгу.",
+   "why": "Pas encore — между ai и причастием."
+  },
+  {
+   "id": "build-006",
+   "sub": "build",
+   "a": [
+    "Le livre que tu m'as prêté est excellent."
+   ],
+   "ru": "Книга, которую ты мне одолжил, отличная.",
+   "why": "Que вводит придаточное сразу после le livre."
+  },
+  {
+   "id": "build-007",
+   "sub": "build",
+   "a": [
+    "Je ne pense pas qu'il vienne ce soir."
+   ],
+   "ru": "Не думаю, что он сегодня придёт.",
+   "why": "Ne pas penser que + subjonctif."
+  },
+  {
+   "id": "build-008",
+   "sub": "build",
+   "a": [
+    "Si j'avais su je ne serais pas venu.",
+    "Je ne serais pas venu si j'avais su."
+   ],
+   "ru": "Если бы я знал, я бы не пришёл.",
+   "why": "Упущенное условие."
+  },
+  {
+   "id": "build-009",
+   "sub": "build",
+   "a": [
+    "C'est le meilleur film que j'aie jamais vu."
+   ],
+   "ru": "Это лучший фильм, который я видел.",
+   "why": "После превосходной степени — subjonctif."
+  },
+  {
+   "id": "build-010",
+   "sub": "build",
+   "a": [
+    "Plus je dors plus je suis fatigué."
+   ],
+   "ru": "Чем больше сплю, тем больше устаю.",
+   "why": "Plus…, plus…"
+  },
+  {
+   "id": "build-011",
+   "sub": "build",
+   "a": [
+    "Ça fait longtemps qu'on ne s'est pas vus."
+   ],
+   "ru": "Мы давно не виделись.",
+   "why": "Ça fait… que."
+  },
+  {
+   "id": "build-012",
+   "sub": "build",
+   "a": [
+    "Je vais te le montrer demain.",
+    "Demain je vais te le montrer."
+   ],
+   "ru": "Завтра я тебе это покажу.",
+   "why": "Местоимения — перед инфинитивом: te le montrer."
+  },
+  {
+   "id": "build-013",
+   "sub": "build",
+   "a": [
+    "Pourriez-vous me dire où est la gare ?"
+   ],
+   "ru": "Не могли бы вы сказать, где вокзал?",
+   "why": "Pourriez-vous + инфинитив."
+  },
+  {
+   "id": "build-014",
+   "sub": "build",
+   "a": [
+    "C'est moi qui ai préparé le dîner."
+   ],
+   "ru": "Это я приготовил ужин.",
+   "why": "C'est moi qui + ai."
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "emotions",
+ "title": "Эмоции и настроение",
+ "blurb": "Je suis content que, ça m'énerve, j'en ai marre, heureusement: сказать, что чувствуешь.",
+ "ref": {
+  "label": "Раздел 56",
+  "url": "https://french.f-y.name/56.html#эмоции-и-настроение"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Je suis content que tu ___ là.",
+   "opts": [
+    "sois",
+    "es",
+    "seras"
+   ],
+   "a": [
+    "sois"
+   ],
+   "ru": "Рад, что ты здесь.",
+   "why": "Чувство о другом — subjonctif."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Je suis content ___ là.",
+   "opts": [
+    "d'être",
+    "que je sois",
+    "à être"
+   ],
+   "a": [
+    "d'être"
+   ],
+   "ru": "Рад, что я здесь.",
+   "why": "Одно подлежащее — de + инфинитив."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "J'en ai ___ d'attendre.",
+   "opts": [
+    "assez",
+    "beaucoup",
+    "plein que"
+   ],
+   "a": [
+    "assez"
+   ],
+   "ru": "Мне надоело ждать.",
+   "why": "En avoir assez de."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Tu me ___, Claire ! Quand est-ce que tu reviens ?",
+   "opts": [
+    "manques",
+    "manque",
+    "manquez de"
+   ],
+   "a": [
+    "manques"
+   ],
+   "ru": "Я скучаю по тебе, Клер! Когда вернёшься?",
+   "why": "«Ты мне недостаёшь»: подлежащее — tu."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "J'ai peur ___ chiens.",
+   "opts": [
+    "des",
+    "aux",
+    "les"
+   ],
+   "a": [
+    "des"
+   ],
+   "ru": "Я боюсь собак.",
+   "why": "Avoir peur de + les = des."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "J'ai peur qu'il ___ trop tard.",
+   "opts": [
+    "soit",
+    "est",
+    "sera"
+   ],
+   "a": [
+    "soit"
+   ],
+   "ru": "Боюсь, что уже слишком поздно.",
+   "why": "Avoir peur que + subjonctif."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "J'ai ___ de partir !",
+   "opts": [
+    "hâte",
+    "vite",
+    "presse"
+   ],
+   "a": [
+    "hâte"
+   ],
+   "ru": "Не могу дождаться отъезда!",
+   "why": "Avoir hâte de."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Je suis fâché ___ toi.",
+   "opts": [
+    "contre",
+    "sur",
+    "à"
+   ],
+   "a": [
+    "contre"
+   ],
+   "ru": "Я на тебя сержусь.",
+   "why": "Fâché contre + человек."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Друг получил работу мечты.",
+   "opts": [
+    "Génial, je suis content pour toi !",
+    "Quel dommage !",
+    "Ça m'énerve !"
+   ],
+   "a": [
+    "Génial, je suis content pour toi !"
+   ],
+   "why": "Quel dommage — «как жаль», ça m'énerve — «меня это бесит»."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Ключи нашлись, хотя вы уже испугались.",
+   "opts": [
+    "Quel soulagement !",
+    "Quelle déception !",
+    "Ça suffit !"
+   ],
+   "a": [
+    "Quel soulagement !"
+   ],
+   "why": "«Какое облегчение!»"
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Подруга сидит грустная. Спросите, что случилось.",
+   "opts": [
+    "Qu'est-ce que tu as ?",
+    "Qu'est-ce que j'ai ?",
+    "Tu as quel âge ?"
+   ],
+   "a": [
+    "Qu'est-ce que tu as ?"
+   ],
+   "why": "Qu'est-ce que tu as? — «что с тобой?»."
+  }
+ ]
+}

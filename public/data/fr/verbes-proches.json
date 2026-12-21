@@ -1,0 +1,242 @@
+{
+ "id": "verbes-proches",
+ "title": "Похожие глаголы",
+ "blurb": "Aller и venir, amener и apporter, savoir и connaître, rentrer и retourner.",
+ "ref": {
+  "label": "Раздел 21",
+  "url": "https://french.f-y.name/21.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать глагол"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Demain, je ___ chez toi à cinq heures.",
+   "opts": [
+    "viens",
+    "vais",
+    "rentre"
+   ],
+   "a": [
+    "viens"
+   ],
+   "ru": "Завтра приду к тебе в пять.",
+   "why": "Движение к собеседнику — venir."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Tu ___ du vin pour la fête ?",
+   "opts": [
+    "apportes",
+    "amènes",
+    "viens"
+   ],
+   "a": [
+    "apportes"
+   ],
+   "ru": "Ты принесёшь вино на праздник?",
+   "why": "Предмет — apporter, человека — amener."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Je peux ___ ma sœur à la fête ?",
+   "opts": [
+    "amener",
+    "apporter",
+    "porter"
+   ],
+   "a": [
+    "amener"
+   ],
+   "ru": "Можно привести на праздник сестру?",
+   "why": "Человека — amener."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Je ___ Anne depuis cinq ans.",
+   "opts": [
+    "connais",
+    "sais",
+    "reconnais"
+   ],
+   "a": [
+    "connais"
+   ],
+   "ru": "Я знаю Анну пять лет.",
+   "why": "Человека, место — connaître."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Je ne ___ pas où il habite.",
+   "opts": [
+    "sais",
+    "connais",
+    "peux"
+   ],
+   "a": [
+    "sais"
+   ],
+   "ru": "Не знаю, где он живёт.",
+   "why": "Придаточное, факт — savoir."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "J'___ la radio en cuisinant.",
+   "opts": [
+    "écoute",
+    "entends",
+    "regarde"
+   ],
+   "a": [
+    "écoute"
+   ],
+   "ru": "Слушаю радио, пока готовлю.",
+   "why": "Намеренно — écouter."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Tu as ___ ce bruit ?",
+   "opts": [
+    "entendu",
+    "écouté",
+    "regardé"
+   ],
+   "a": [
+    "entendu"
+   ],
+   "ru": "Ты слышал этот шум?",
+   "why": "Услышать — entendre."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Le train ___ à huit heures.",
+   "opts": [
+    "part",
+    "quitte",
+    "laisse"
+   ],
+   "a": [
+    "part"
+   ],
+   "ru": "Поезд отправляется в восемь.",
+   "why": "Отправиться — partir; quitter требует дополнения."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Elle a ___ Paris en 2020.",
+   "opts": [
+    "quitté",
+    "parti",
+    "sorti"
+   ],
+   "a": [
+    "quitté"
+   ],
+   "ru": "Она уехала из Парижа в 2020 году.",
+   "why": "Quitter + место."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "J'ai ___ mes clés au bureau.",
+   "opts": [
+    "laissé",
+    "quitté",
+    "parti"
+   ],
+   "a": [
+    "laissé"
+   ],
+   "ru": "Я оставил ключи на работе.",
+   "why": "Оставить предмет — laisser."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Je ___ chez moi vers sept heures.",
+   "opts": [
+    "rentre",
+    "retourne à",
+    "reviens de"
+   ],
+   "a": [
+    "rentre"
+   ],
+   "ru": "Я возвращаюсь домой около семи.",
+   "why": "Домой — rentrer."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Tu peux me ___ ton stylo ?",
+   "opts": [
+    "prêter",
+    "emprunter",
+    "louer"
+   ],
+   "a": [
+    "prêter"
+   ],
+   "ru": "Можешь одолжить мне ручку?",
+   "why": "Дать на время — prêter, взять — emprunter."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "On a ___ le musée.",
+   "opts": [
+    "visité",
+    "rendu visite",
+    "vu à"
+   ],
+   "a": [
+    "visité"
+   ],
+   "ru": "Мы посетили музей.",
+   "why": "Место — visiter, человека — rendre visite à."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "J'ai ___ le bus.",
+   "opts": [
+    "raté",
+    "perdu",
+    "manqué de"
+   ],
+   "a": [
+    "raté"
+   ],
+   "ru": "Я опоздал на автобус.",
+   "why": "Не успеть на транспорт — rater, manquer."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Qu'est-ce qu'il a ___ ?",
+   "opts": [
+    "dit",
+    "parlé",
+    "raconté de"
+   ],
+   "a": [
+    "dit"
+   ],
+   "ru": "Что он сказал?",
+   "why": "Сказать что-то — dire."
+  }
+ ]
+}

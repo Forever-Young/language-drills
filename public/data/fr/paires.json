@@ -1,0 +1,270 @@
+{
+ "id": "paires",
+ "title": "Похоже на слух",
+ "blurb": "Dessus или dessous, vin или vent, poisson или poison: одно слово звучит, два на экране.",
+ "ref": {
+  "label": "Раздел 42",
+  "url": "https://french.f-y.name/42.html#чтение-и-произношение"
+ },
+ "subs": [
+  {
+   "id": "voyelles",
+   "label": "Гласные",
+   "kind": "hear"
+  },
+  {
+   "id": "consonnes",
+   "label": "Согласные",
+   "kind": "hear"
+  }
+ ],
+ "items": [
+  {
+   "id": "voyelles-001",
+   "sub": "voyelles",
+   "opts": [
+    "tu",
+    "tout"
+   ],
+   "a": [
+    "tu"
+   ],
+   "ru": "ты",
+   "why": "Tu — губы как для «у», язык как для «и». Tout — «всё», обычное «у»."
+  },
+  {
+   "id": "voyelles-002",
+   "sub": "voyelles",
+   "opts": [
+    "tu",
+    "tout"
+   ],
+   "a": [
+    "tout"
+   ],
+   "ru": "всё",
+   "why": "Tout — «у». Tu — «ты»."
+  },
+  {
+   "id": "voyelles-003",
+   "sub": "voyelles",
+   "opts": [
+    "dessus",
+    "dessous"
+   ],
+   "a": [
+    "dessus"
+   ],
+   "ru": "сверху",
+   "why": "Dessus — звук [y]. Dessous — «снизу», с «у»."
+  },
+  {
+   "id": "voyelles-004",
+   "sub": "voyelles",
+   "opts": [
+    "dessus",
+    "dessous"
+   ],
+   "a": [
+    "dessous"
+   ],
+   "ru": "снизу",
+   "why": "Dessous — с «у». Dessus — «сверху»."
+  },
+  {
+   "id": "voyelles-005",
+   "sub": "voyelles",
+   "opts": [
+    "rue",
+    "roue"
+   ],
+   "a": [
+    "rue"
+   ],
+   "ru": "улица",
+   "why": "Rue — [y], roue — «колесо», с «у»."
+  },
+  {
+   "id": "voyelles-006",
+   "sub": "voyelles",
+   "opts": [
+    "vin",
+    "vent"
+   ],
+   "a": [
+    "vin"
+   ],
+   "ru": "вино",
+   "why": "Vin — носовое «э», vent — «ветер», носовое «а»."
+  },
+  {
+   "id": "voyelles-007",
+   "sub": "voyelles",
+   "opts": [
+    "vin",
+    "vent"
+   ],
+   "a": [
+    "vent"
+   ],
+   "ru": "ветер",
+   "why": "Vent — носовое «а»."
+  },
+  {
+   "id": "voyelles-008",
+   "sub": "voyelles",
+   "opts": [
+    "blond",
+    "blanc"
+   ],
+   "a": [
+    "blanc"
+   ],
+   "ru": "белый",
+   "why": "Blanc — носовое «а», blond — «светловолосый», носовое «о»."
+  },
+  {
+   "id": "voyelles-009",
+   "sub": "voyelles",
+   "opts": [
+    "bon",
+    "bonne"
+   ],
+   "a": [
+    "bon"
+   ],
+   "ru": "хороший",
+   "why": "Bon — носовой гласный без «н». Bonne — «хорошая», с ясным «н»."
+  },
+  {
+   "id": "voyelles-010",
+   "sub": "voyelles",
+   "opts": [
+    "bon",
+    "bonne"
+   ],
+   "a": [
+    "bonne"
+   ],
+   "ru": "хорошая",
+   "why": "Bonne — «н» произносится."
+  },
+  {
+   "id": "voyelles-011",
+   "sub": "voyelles",
+   "opts": [
+    "peu",
+    "peur"
+   ],
+   "a": [
+    "peur"
+   ],
+   "ru": "страх",
+   "why": "Peur — открытый звук и r на конце. Peu — «мало»."
+  },
+  {
+   "id": "voyelles-012",
+   "sub": "voyelles",
+   "opts": [
+    "le",
+    "les"
+   ],
+   "a": [
+    "les"
+   ],
+   "ru": "(артикль мн. числа)",
+   "why": "Les — «ле» с [e], le — нейтральный звук. Разница между «книга» и «книги» слышна здесь."
+  },
+  {
+   "id": "voyelles-013",
+   "sub": "voyelles",
+   "opts": [
+    "jeune",
+    "jaune"
+   ],
+   "a": [
+    "jaune"
+   ],
+   "ru": "жёлтый",
+   "why": "Jaune — «о», jeune — «молодой», с открытым [œ]."
+  },
+  {
+   "id": "consonnes-001",
+   "sub": "consonnes",
+   "opts": [
+    "poisson",
+    "poison"
+   ],
+   "a": [
+    "poisson"
+   ],
+   "ru": "рыба",
+   "why": "Poisson — ss = «с». Poison — «яд», одна s между гласными = «з»."
+  },
+  {
+   "id": "consonnes-002",
+   "sub": "consonnes",
+   "opts": [
+    "poisson",
+    "poison"
+   ],
+   "a": [
+    "poison"
+   ],
+   "ru": "яд",
+   "why": "Poison — «з»."
+  },
+  {
+   "id": "consonnes-003",
+   "sub": "consonnes",
+   "opts": [
+    "dessert",
+    "désert"
+   ],
+   "a": [
+    "dessert"
+   ],
+   "ru": "десерт",
+   "why": "Dessert — «с». Désert — «пустыня», «з»."
+  },
+  {
+   "id": "consonnes-004",
+   "sub": "consonnes",
+   "opts": [
+    "dessert",
+    "désert"
+   ],
+   "a": [
+    "désert"
+   ],
+   "ru": "пустыня",
+   "why": "Désert — «з»."
+  },
+  {
+   "id": "consonnes-005",
+   "sub": "consonnes",
+   "opts": [
+    "ils ont",
+    "ils sont"
+   ],
+   "a": [
+    "ils ont"
+   ],
+   "ru": "у них есть",
+   "why": "Ils ont — связка с «з». Ils sont — «они есть», с «с»."
+  },
+  {
+   "id": "consonnes-006",
+   "sub": "consonnes",
+   "opts": [
+    "ils ont",
+    "ils sont"
+   ],
+   "a": [
+    "ils sont"
+   ],
+   "ru": "они (есть)",
+   "why": "Ils sont — «с»."
+  }
+ ]
+}

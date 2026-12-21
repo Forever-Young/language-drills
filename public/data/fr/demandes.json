@@ -1,0 +1,198 @@
+{
+ "id": "demandes",
+ "title": "Просьбы, советы, обещания",
+ "blurb": "Ça vous dérange si…?, à ta place, je m'en occupe, tu aurais pu prévenir: попросить, посоветовать, упрекнуть.",
+ "ref": {
+  "label": "Раздел 55",
+  "url": "https://french.f-y.name/55.html#просьбы-и-советы"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ça vous dérangerait ___ baisser le son ?",
+   "opts": [
+    "de",
+    "à",
+    "que"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Вас не затруднит сделать потише?",
+   "why": "Ça vous dérange de + инфинитив, если действует собеседник."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ça vous dérange si j'___ la fenêtre ?",
+   "opts": [
+    "ouvre",
+    "ouvrir",
+    "ouvrirai"
+   ],
+   "a": [
+    "ouvre"
+   ],
+   "ru": "Вы не против, если я открою окно?",
+   "why": "После si — présent."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "À ta place, je ne ___ pas.",
+   "opts": [
+    "signerais",
+    "signerai",
+    "signe"
+   ],
+   "a": [
+    "signerais"
+   ],
+   "ru": "На твоём месте я бы не подписывал.",
+   "why": "À ta place + conditionnel."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Je te conseille ___ réserver.",
+   "opts": [
+    "de",
+    "à",
+    "pour"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Советую забронировать.",
+   "why": "Conseiller de."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Tu ___ te reposer un peu.",
+   "opts": [
+    "devrais",
+    "devrait",
+    "dois de"
+   ],
+   "a": [
+    "devrais"
+   ],
+   "ru": "Тебе бы немного отдохнуть.",
+   "why": "Conditionnel смягчает совет."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Et si on ___ le train ?",
+   "opts": [
+    "prenait",
+    "prendrait",
+    "prenne"
+   ],
+   "a": [
+    "prenait"
+   ],
+   "ru": "А что, если поехать поездом?",
+   "why": "Et si + imparfait — предложение."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Je te promets ___ ça n'arrivera plus.",
+   "opts": [
+    "que",
+    "de",
+    "si"
+   ],
+   "a": [
+    "que"
+   ],
+   "ru": "Обещаю, это больше не повторится.",
+   "why": "Разные подлежащие: promettre que."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Tu ___ pu prévenir !",
+   "opts": [
+    "aurais",
+    "avais",
+    "as"
+   ],
+   "a": [
+    "aurais"
+   ],
+   "ru": "Мог бы и предупредить!",
+   "why": "Conditionnel passé — упрёк."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Вы хотите попросить прохожего вас сфотографировать.",
+   "opts": [
+    "Excusez-moi, vous pourriez nous prendre en photo ?",
+    "Prends-nous en photo !",
+    "On peut vous prendre en photo ?"
+   ],
+   "a": [
+    "Excusez-moi, vous pourriez nous prendre en photo ?"
+   ],
+   "why": "Незнакомому — vous и conditionnel. В третьем варианте фотографируете вы."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Коллега расстроен из-за ошибки. Утешьте.",
+   "opts": [
+    "Ça arrive à tout le monde.",
+    "Je te l'avais bien dit.",
+    "Tant pis pour toi."
+   ],
+   "a": [
+    "Ça arrive à tout le monde."
+   ],
+   "why": "«Со всеми бывает». Je te l'avais bien dit — «я же говорил», tant pis pour toi — «тем хуже для тебя»."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Друг просит помочь с переездом. Согласитесь.",
+   "opts": [
+    "Bien sûr, tu peux compter sur moi !",
+    "Je compte sur toi !",
+    "Ne compte pas sur moi."
+   ],
+   "a": [
+    "Bien sûr, tu peux compter sur moi !"
+   ],
+   "why": "«Можешь на меня рассчитывать»."
+  },
+  {
+   "id": "reply-004",
+   "sub": "reply",
+   "q": "Никто не знает, кто закажет пиццу. Возьмите это на себя.",
+   "opts": [
+    "Je m'en occupe.",
+    "Occupe-toi de tes affaires.",
+    "Je m'en fiche."
+   ],
+   "a": [
+    "Je m'en occupe."
+   ],
+   "why": "Je m'en occupe — «я этим займусь», je m'en fiche — «мне плевать»."
+  }
+ ]
+}

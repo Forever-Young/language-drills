@@ -1,0 +1,191 @@
+{
+ "id": "excuses",
+ "title": "Извиниться и пожалеть о сделанном",
+ "blurb": "Pardon, excusez-moi, désolé; j'aurais dû, je regrette: извинения и сожаление.",
+ "ref": {
+  "label": "Раздел 54",
+  "url": "https://french.f-y.name/54.html#извинения-и-сожаление"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать слово"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___, vous savez où est la gare ?",
+   "opts": [
+    "Excusez-moi",
+    "Excuse-moi",
+    "Désolés"
+   ],
+   "a": [
+    "Excusez-moi"
+   ],
+   "ru": "Извините, вы не знаете, где вокзал?",
+   "why": "Vous → excusez-moi."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___, il n'y a plus de billets.",
+   "opts": [
+    "Désolé",
+    "S'il vous plaît",
+    "Je t'en prie"
+   ],
+   "a": [
+    "Désolé"
+   ],
+   "ru": "Мне жаль, билетов больше нет.",
+   "why": "Отказ и сочувствие — désolé."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Désolé ___ le retard.",
+   "opts": [
+    "pour",
+    "à",
+    "par"
+   ],
+   "a": [
+    "pour"
+   ],
+   "ru": "Извини за опоздание.",
+   "why": "Désolé pour + существительное."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Désolé ___ vous déranger.",
+   "opts": [
+    "de",
+    "à",
+    "pour que"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Извините, что беспокою.",
+   "why": "Désolé de + инфинитив."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Je suis désolé que tu ne ___ pas venir.",
+   "opts": [
+    "puisses",
+    "peux",
+    "pourras"
+   ],
+   "a": [
+    "puisses"
+   ],
+   "ru": "Жаль, что ты не сможешь прийти.",
+   "why": "Désolé que + subjonctif."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Je ___ de l'avoir vendu.",
+   "opts": [
+    "regrette",
+    "désole",
+    "pardonne"
+   ],
+   "a": [
+    "regrette"
+   ],
+   "ru": "Я жалею, что продал его.",
+   "why": "Regretter de + прошедший инфинитив."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Oh, pardon ! — ___ !",
+   "opts": [
+    "Il n'y a pas de mal",
+    "De rien",
+    "Avec plaisir"
+   ],
+   "a": [
+    "Il n'y a pas de mal"
+   ],
+   "ru": "Ой, простите! — Ничего страшного!",
+   "why": "De rien отвечает на спасибо, а не на извинение."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "J'aurais ___ (devoir) t'écouter.",
+   "a": [
+    "dû"
+   ],
+   "ru": "Надо было тебя послушать.",
+   "why": "J'aurais dû + инфинитив — упрёк себе."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Si seulement j'___ (avoir) su !",
+   "a": [
+    "avais"
+   ],
+   "ru": "Если бы я только знал!",
+   "why": "Si + plus-que-parfait."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Je n'___ (avoir) pas dû lui dire ça.",
+   "a": [
+    "aurais"
+   ],
+   "ru": "Зря я ему это сказал.",
+   "why": "Conditionnel passé: je n'aurais pas dû."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Прости за вчерашнее.",
+   "a": [
+    "Désolé pour hier.",
+    "Désolée pour hier.",
+    "Excuse-moi pour hier.",
+    "Pardon pour hier.",
+    "Pardonne-moi pour hier.",
+    "Je suis désolé pour hier.",
+    "Je suis désolée pour hier."
+   ],
+   "why": "Désolé pour + существительное или наречие."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мне очень жаль.",
+   "a": [
+    "Je suis vraiment désolé.",
+    "Je suis vraiment désolée.",
+    "Je suis désolé.",
+    "Je suis désolée.",
+    "Je suis très désolé.",
+    "Je suis navré.",
+    "Je suis navrée.",
+    "Je suis vraiment navré."
+   ],
+   "why": "Искреннее сожаление — désolé, сильнее navré."
+  }
+ ]
+}

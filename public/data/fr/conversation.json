@@ -1,0 +1,168 @@
+{
+ "id": "conversation",
+ "title": "Как вести разговор",
+ "blurb": "Dis, au fait, enfin, tu vois?: начать, перебить, сменить тему и попрощаться.",
+ "ref": {
+  "label": "Раздел 57",
+  "url": "https://french.f-y.name/57.html#вести-разговор"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___, Claire, tu as une minute ?",
+   "opts": [
+    "Dis",
+    "Dites",
+    "Dire"
+   ],
+   "a": [
+    "Dis"
+   ],
+   "ru": "Слушай, Клер, есть минутка?",
+   "why": "Другу — dis, на vous — dites."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Au ___, comment va ta mère ?",
+   "opts": [
+    "fait",
+    "coup",
+    "cas"
+   ],
+   "a": [
+    "fait"
+   ],
+   "ru": "Кстати, как твоя мама?",
+   "why": "Au fait — кстати; en fait — на самом деле."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Tu vois ce que je veux ___ ?",
+   "opts": [
+    "dire",
+    "parler",
+    "raconter"
+   ],
+   "a": [
+    "dire"
+   ],
+   "ru": "Понимаешь, о чём я?",
+   "why": "Vouloir dire — иметь в виду."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Désolé de te ___, mais il y a un problème.",
+   "opts": [
+    "couper",
+    "coupe",
+    "coupant"
+   ],
+   "a": [
+    "couper"
+   ],
+   "ru": "Извини, что перебиваю, но есть проблема.",
+   "why": "Désolé de + инфинитив."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Je l'ai sur le bout de la ___.",
+   "opts": [
+    "langue",
+    "plume",
+    "tête"
+   ],
+   "a": [
+    "langue"
+   ],
+   "ru": "Вертится на языке.",
+   "why": "Sur le bout de la langue."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Bon, il faut que j'y ___.",
+   "opts": [
+    "aille",
+    "vais",
+    "aller"
+   ],
+   "a": [
+    "aille"
+   ],
+   "ru": "Ладно, мне пора.",
+   "why": "Il faut que + subjonctif."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Вы не расслышали собеседника.",
+   "opts": [
+    "Pardon ? Vous pouvez répéter ?",
+    "Comment allez-vous ?",
+    "Pourquoi pas ?"
+   ],
+   "a": [
+    "Pardon ? Vous pouvez répéter ?"
+   ],
+   "why": "Pardon? — «как, простите?»."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Друг рассказывает удивительную новость. Покажите интерес.",
+   "opts": [
+    "C'est vrai ? Et alors ?",
+    "Ça m'est égal.",
+    "Bon, je te laisse."
+   ],
+   "a": [
+    "C'est vrai ? Et alors ?"
+   ],
+   "why": "«Правда? И что?» Ça m'est égal — «мне всё равно»."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Нужна пара секунд, чтобы подумать.",
+   "opts": [
+    "Alors, voyons…",
+    "Et voilà !",
+    "Tant pis."
+   ],
+   "a": [
+    "Alors, voyons…"
+   ],
+   "why": "Voyons — «посмотрим»."
+  },
+  {
+   "id": "reply-004",
+   "sub": "reply",
+   "q": "Закончите разговор и договоритесь созвониться.",
+   "opts": [
+    "Allez, on s'appelle !",
+    "Dis donc !",
+    "Et du coup ?"
+   ],
+   "a": [
+    "Allez, on s'appelle !"
+   ],
+   "why": "On s'appelle — «созвонимся»."
+  }
+ ]
+}

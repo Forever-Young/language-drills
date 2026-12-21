@@ -1,0 +1,151 @@
+{
+ "id": "politesse",
+ "title": "Tu или vous, вежливость",
+ "blurb": "Как обратиться, как смягчить просьбу, как начать и закончить письмо.",
+ "ref": {
+  "label": "Раздел 41",
+  "url": "https://french.f-y.name/41.html#вежливость"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать форму"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Bonjour, madame. Comment ___-vous ?",
+   "opts": [
+    "allez",
+    "va",
+    "vas"
+   ],
+   "a": [
+    "allez"
+   ],
+   "ru": "Добрый день, мадам. Как поживаете?",
+   "why": "К незнакомому человеку — vous."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Monsieur, c'est ___ parapluie ?",
+   "opts": [
+    "votre",
+    "ton",
+    "vos"
+   ],
+   "a": [
+    "votre"
+   ],
+   "ru": "Месье, это ваш зонт?",
+   "why": "К vous относится votre."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___, je voudrais un croissant, s'il vous plaît.",
+   "opts": [
+    "Bonjour",
+    "Dis",
+    "Écoute"
+   ],
+   "a": [
+    "Bonjour"
+   ],
+   "ru": "Здравствуйте, мне круассан, пожалуйста.",
+   "why": "В магазине разговор начинают с bonjour."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "On peut se ___ ?",
+   "opts": [
+    "tutoyer",
+    "vouvoyer tu",
+    "dire toi"
+   ],
+   "a": [
+    "tutoyer"
+   ],
+   "ru": "Может, перейдём на «ты»?",
+   "why": "Se tutoyer — быть на «ты»."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "___, Votre annonce a retenu mon attention.",
+   "opts": [
+    "Madame, Monsieur",
+    "Salut",
+    "Chers amis"
+   ],
+   "a": [
+    "Madame, Monsieur"
+   ],
+   "ru": "Здравствуйте! Меня заинтересовало ваше объявление. (Начало официального письма)",
+   "why": "Имя неизвестно — Madame, Monsieur."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___, Irina Sokolova",
+   "opts": [
+    "Cordialement",
+    "Bisous",
+    "À plus"
+   ],
+   "a": [
+    "Cordialement"
+   ],
+   "ru": "С уважением, Ирина Соколова. (Конец делового письма)",
+   "why": "Cordialement."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Je ___ (vouloir, conditionnel) un café, s'il vous plaît.",
+   "a": [
+    "voudrais"
+   ],
+   "ru": "Я бы хотел кофе, пожалуйста.",
+   "why": "Conditionnel вежливее, чем je veux."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "___ (pouvoir, vous, conditionnel)-vous répéter ?",
+   "a": [
+    "pourriez"
+   ],
+   "ru": "Не могли бы вы повторить?",
+   "why": "Pourriez-vous… — вежливая просьба."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "___ (entrer, vous), je vous en prie !",
+   "a": [
+    "entrez"
+   ],
+   "ru": "Входите, пожалуйста!",
+   "why": "Императив на vous."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "___ (vouloir, vous, impératif) patienter un instant.",
+   "a": [
+    "veuillez"
+   ],
+   "ru": "Подождите, пожалуйста, минуту. (Официально)",
+   "why": "Veuillez + инфинитив — официальная просьба."
+  }
+ ]
+}

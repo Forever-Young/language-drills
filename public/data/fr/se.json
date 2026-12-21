@@ -1,0 +1,230 @@
+{
+ "id": "se",
+ "title": "Возвратные глаголы и значения se",
+ "blurb": "Je me lève, on se voit, ça se vend bien, je m'en vais: одна форма, разные значения.",
+ "ref": {
+  "label": "Раздел 17",
+  "url": "https://french.f-y.name/17.html#значения-se"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "meaning",
+   "label": "Что значит se",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Hier, je me ___ réveillé tard.",
+   "opts": [
+    "suis",
+    "ai",
+    "étais"
+   ],
+   "a": [
+    "suis"
+   ],
+   "ru": "Вчера я проснулся поздно.",
+   "why": "Возвратные глаголы берут être."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Elle s'est ___ les mains.",
+   "opts": [
+    "lavé",
+    "lavée",
+    "lavés"
+   ],
+   "a": [
+    "lavé"
+   ],
+   "ru": "Она помыла руки.",
+   "why": "Дополнение les mains стоит после глагола: согласования нет."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Elle s'est ___ à sept heures.",
+   "opts": [
+    "levée",
+    "levé",
+    "lever"
+   ],
+   "a": [
+    "levée"
+   ],
+   "ru": "Она встала в семь.",
+   "why": "Se — прямое дополнение, причастие согласуется."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Il faut ___ tôt demain.",
+   "opts": [
+    "nous lever",
+    "se lever nous",
+    "nous levons"
+   ],
+   "a": [
+    "nous lever"
+   ],
+   "ru": "Завтра нам надо рано встать.",
+   "why": "В инфинитиве местоимение согласуется с лицом: nous lever."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "J'ai oublié de ___ les dents.",
+   "opts": [
+    "me brosser",
+    "se brosser",
+    "brosser me"
+   ],
+   "a": [
+    "me brosser"
+   ],
+   "ru": "Я забыл почистить зубы.",
+   "why": "Je — me brosser."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Bon, je ___ vais.",
+   "opts": [
+    "m'en",
+    "me",
+    "en"
+   ],
+   "a": [
+    "m'en"
+   ],
+   "ru": "Ну, я пошёл.",
+   "why": "S'en aller: je m'en vais."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ce livre ___ bien.",
+   "opts": [
+    "se vend",
+    "vend",
+    "est vendu se"
+   ],
+   "a": [
+    "se vend"
+   ],
+   "ru": "Эта книга хорошо продаётся.",
+   "why": "Se vendre — «продаваться»."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "___-toi, on est en retard !",
+   "opts": [
+    "Dépêche",
+    "Dépêches",
+    "Te dépêche"
+   ],
+   "a": [
+    "Dépêche"
+   ],
+   "ru": "Поторопись, мы опаздываем!",
+   "why": "В приказе te → toi после глагола; у -er нет -s."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Ne ___ pas !",
+   "opts": [
+    "t'inquiète",
+    "inquiète-toi",
+    "inquiètes-te"
+   ],
+   "a": [
+    "t'inquiète"
+   ],
+   "ru": "Не беспокойся!",
+   "why": "В запрете местоимение стоит перед глаголом."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "Il se lève à sept heures.",
+   "opts": [
+    "действие на себя",
+    "друг друга",
+    "«это делают», пассивное значение"
+   ],
+   "a": [
+    "действие на себя"
+   ],
+   "ru": "Он встаёт в семь.",
+   "why": "Se lever — буквально «поднимать себя»."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Ils s'écrivent tous les jours.",
+   "opts": [
+    "действие на себя",
+    "друг друга",
+    "«это делают», пассивное значение"
+   ],
+   "a": [
+    "друг друга"
+   ],
+   "ru": "Они переписываются каждый день.",
+   "why": "Взаимное se."
+  },
+  {
+   "id": "meaning-003",
+   "sub": "meaning",
+   "q": "Ça se mange froid.",
+   "opts": [
+    "действие на себя",
+    "друг друга",
+    "«это делают», пассивное значение"
+   ],
+   "a": [
+    "«это делают», пассивное значение"
+   ],
+   "ru": "Это едят холодным.",
+   "why": "Пассивное se: подлежащее — предмет."
+  },
+  {
+   "id": "meaning-004",
+   "sub": "meaning",
+   "q": "Je me demande s'il viendra.",
+   "opts": [
+    "Мне интересно, придёт ли он.",
+    "Я прошу его прийти.",
+    "Меня спросили, придёт ли он."
+   ],
+   "a": [
+    "Мне интересно, придёт ли он."
+   ],
+   "why": "Se demander — «задаваться вопросом»."
+  },
+  {
+   "id": "meaning-005",
+   "sub": "meaning",
+   "q": "Il s'appelle Marc.",
+   "opts": [
+    "Его зовут Марк.",
+    "Он звонит Марку.",
+    "Они перезваниваются."
+   ],
+   "a": [
+    "Его зовут Марк."
+   ],
+   "why": "S'appeler — «зваться»."
+  }
+ ]
+}

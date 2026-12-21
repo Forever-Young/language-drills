@@ -1,0 +1,211 @@
+{
+ "id": "erreurs",
+ "title": "Найди ошибку",
+ "blurb": "Фразы с типичными ошибками русскоязычных: исправьте прямо в строке.",
+ "ref": {
+  "label": "Раздел 65",
+  "url": "https://french.f-y.name/65.html#ошибки-русскоязычных"
+ },
+ "subs": [
+  {
+   "id": "error",
+   "label": "Исправить фразу",
+   "kind": "error"
+  }
+ ],
+ "items": [
+  {
+   "id": "error-001",
+   "sub": "error",
+   "q": "Hier, j'ai allé au marché.",
+   "a": [
+    "Hier, je suis allé au marché.",
+    "Hier, je suis allée au marché."
+   ],
+   "ru": "Вчера я ходил на рынок.",
+   "why": "Aller — с être."
+  },
+  {
+   "id": "error-002",
+   "sub": "error",
+   "q": "Marie est parti ce matin.",
+   "a": [
+    "Marie est partie ce matin."
+   ],
+   "ru": "Мари уехала сегодня утром.",
+   "why": "С être причастие согласуется."
+  },
+  {
+   "id": "error-003",
+   "sub": "error",
+   "q": "Je suis trente ans.",
+   "a": [
+    "J'ai trente ans."
+   ],
+   "ru": "Мне тридцать лет.",
+   "why": "Возраст — avoir."
+  },
+  {
+   "id": "error-004",
+   "sub": "error",
+   "q": "Je manque ma sœur.",
+   "a": [
+    "Ma sœur me manque."
+   ],
+   "ru": "Я скучаю по сестре.",
+   "why": "Скучают «наоборот»: ma sœur me manque."
+  },
+  {
+   "id": "error-005",
+   "sub": "error",
+   "q": "Si j'aurais le temps, je viendrais.",
+   "a": [
+    "Si j'avais le temps, je viendrais."
+   ],
+   "ru": "Если бы у меня было время, я бы пришёл.",
+   "why": "После si не ставят conditionnel."
+  },
+  {
+   "id": "error-006",
+   "sub": "error",
+   "q": "Je veux que tu viens avec moi.",
+   "a": [
+    "Je veux que tu viennes avec moi."
+   ],
+   "ru": "Хочу, чтобы ты пошёл со мной.",
+   "why": "Vouloir que + subjonctif."
+  },
+  {
+   "id": "error-007",
+   "sub": "error",
+   "q": "J'espère que tu viennes demain.",
+   "a": [
+    "J'espère que tu viendras demain.",
+    "J'espère que tu viens demain."
+   ],
+   "ru": "Надеюсь, ты завтра придёшь.",
+   "why": "Espérer que + indicatif."
+  },
+  {
+   "id": "error-008",
+   "sub": "error",
+   "q": "J'habite ici pour cinq ans et je ne veux pas partir.",
+   "a": [
+    "J'habite ici depuis cinq ans et je ne veux pas partir."
+   ],
+   "ru": "Живу здесь пять лет и не хочу уезжать.",
+   "why": "Действие продолжается — depuis."
+  },
+  {
+   "id": "error-009",
+   "sub": "error",
+   "q": "J'aime musique française.",
+   "a": [
+    "J'aime la musique française."
+   ],
+   "ru": "Я люблю французскую музыку.",
+   "why": "Предмет в целом — с артиклем."
+  },
+  {
+   "id": "error-010",
+   "sub": "error",
+   "q": "Je n'ai pas une voiture.",
+   "a": [
+    "Je n'ai pas de voiture."
+   ],
+   "ru": "У меня нет машины.",
+   "why": "После отрицания — de."
+  },
+  {
+   "id": "error-011",
+   "sub": "error",
+   "q": "Il y a beaucoup des gens dans la rue.",
+   "a": [
+    "Il y a beaucoup de gens dans la rue."
+   ],
+   "ru": "На улице много людей.",
+   "why": "Beaucoup de."
+  },
+  {
+   "id": "error-012",
+   "sub": "error",
+   "q": "Je lave mes mains.",
+   "a": [
+    "Je me lave les mains."
+   ],
+   "ru": "Я мою руки.",
+   "why": "Чьи руки, показывает me."
+  },
+  {
+   "id": "error-013",
+   "sub": "error",
+   "q": "Je lui aide souvent.",
+   "a": [
+    "Je l'aide souvent."
+   ],
+   "ru": "Я часто ему помогаю.",
+   "why": "Aider quelqu'un — прямое дополнение."
+  },
+  {
+   "id": "error-014",
+   "sub": "error",
+   "q": "Combien de frères as-tu ? — J'ai deux.",
+   "a": [
+    "Combien de frères as-tu ? — J'en ai deux."
+   ],
+   "ru": "Сколько у тебя братьев? — Двое.",
+   "why": "Количество без существительного — en."
+  },
+  {
+   "id": "error-015",
+   "sub": "error",
+   "q": "C'est le livre que j'ai besoin.",
+   "a": [
+    "C'est le livre dont j'ai besoin."
+   ],
+   "ru": "Это книга, которая мне нужна.",
+   "why": "Avoir besoin de → dont."
+  },
+  {
+   "id": "error-016",
+   "sub": "error",
+   "q": "Il parle français meilleur que moi.",
+   "a": [
+    "Il parle français mieux que moi.",
+    "Il parle mieux français que moi."
+   ],
+   "ru": "Он говорит по-французски лучше меня.",
+   "why": "К глаголу — mieux."
+  },
+  {
+   "id": "error-017",
+   "sub": "error",
+   "q": "J'attends pour le bus.",
+   "a": [
+    "J'attends le bus."
+   ],
+   "ru": "Жду автобус.",
+   "why": "Attendre — без предлога."
+  },
+  {
+   "id": "error-018",
+   "sub": "error",
+   "q": "Demain, je vais au médecin.",
+   "a": [
+    "Demain, je vais chez le médecin."
+   ],
+   "ru": "Завтра иду к врачу.",
+   "why": "К человеку — chez."
+  },
+  {
+   "id": "error-019",
+   "sub": "error",
+   "q": "Personne vient ce soir.",
+   "a": [
+    "Personne ne vient ce soir."
+   ],
+   "ru": "Сегодня вечером никто не придёт.",
+   "why": "Со словом personne нужно ne."
+  }
+ ]
+}

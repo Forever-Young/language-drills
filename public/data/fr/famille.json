@@ -1,0 +1,181 @@
+{
+ "id": "famille",
+ "title": "Семья и родство",
+ "blurb": "Belle-mère, beau-frère, gendre, neveu: кто кому кем приходится.",
+ "ref": {
+  "label": "Раздел 59",
+  "url": "https://french.f-y.name/59.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать слово"
+  },
+  {
+   "id": "form",
+   "label": "Вписать слово"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Le frère de ma mère est mon ___.",
+   "opts": [
+    "oncle",
+    "cousin",
+    "neveu"
+   ],
+   "a": [
+    "oncle"
+   ],
+   "ru": "Брат моей мамы — мой дядя.",
+   "why": "Oncle."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "La fille de mon oncle est ma ___.",
+   "opts": [
+    "cousine",
+    "nièce",
+    "belle-sœur"
+   ],
+   "a": [
+    "cousine"
+   ],
+   "ru": "Дочь моего дяди — моя двоюродная сестра.",
+   "why": "Cousine."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Le fils de ma sœur est mon ___.",
+   "opts": [
+    "neveu",
+    "cousin",
+    "gendre"
+   ],
+   "a": [
+    "neveu"
+   ],
+   "ru": "Сын моей сестры — мой племянник.",
+   "why": "Neveu; внук — petit-fils."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "La mère de ma femme est ma ___.",
+   "opts": [
+    "belle-mère",
+    "belle-fille",
+    "grand-mère"
+   ],
+   "a": [
+    "belle-mère"
+   ],
+   "ru": "Мать моей жены — моя тёща.",
+   "why": "Belle-mère — тёща, свекровь и мачеха."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Le mari de ma fille est mon ___.",
+   "opts": [
+    "gendre",
+    "beau-père",
+    "neveu"
+   ],
+   "a": [
+    "gendre"
+   ],
+   "ru": "Муж моей дочери — мой зять.",
+   "why": "Gendre, также beau-fils."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "La femme de mon fils est ma ___.",
+   "opts": [
+    "belle-fille",
+    "belle-mère",
+    "nièce"
+   ],
+   "a": [
+    "belle-fille"
+   ],
+   "ru": "Жена моего сына — моя невестка.",
+   "why": "Belle-fille — невестка и падчерица."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Le frère de mon mari est mon ___.",
+   "opts": [
+    "beau-frère",
+    "gendre",
+    "oncle"
+   ],
+   "a": [
+    "beau-frère"
+   ],
+   "ru": "Брат моего мужа — мой деверь.",
+   "why": "Beau-frère."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "___ sont à la retraite : mon père a 70 ans.",
+   "opts": [
+    "Mes parents",
+    "Mon parent",
+    "Mes pères"
+   ],
+   "a": [
+    "Mes parents"
+   ],
+   "ru": "Мои родители на пенсии: отцу 70 лет.",
+   "why": "Parents — родители, а в другом контексте и родственники."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Le père de mon père est mon ___.",
+   "a": [
+    "grand-père"
+   ],
+   "ru": "Отец моего отца — мой дедушка.",
+   "why": "Grand-père."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "La sœur de mon père est ma ___.",
+   "a": [
+    "tante"
+   ],
+   "ru": "Сестра моего отца — моя тётя.",
+   "why": "Tante."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "La fille de mon frère est ma ___.",
+   "a": [
+    "nièce"
+   ],
+   "ru": "Дочь моего брата — моя племянница.",
+   "why": "Nièce."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Le fils de mon fils est mon ___.",
+   "a": [
+    "petit-fils"
+   ],
+   "ru": "Сын моего сына — мой внук.",
+   "why": "Petit-fils; внучка — petite-fille."
+  }
+ ]
+}

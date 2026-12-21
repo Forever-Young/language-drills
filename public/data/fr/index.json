@@ -22,6 +22,14 @@
   {
    "id": "chisla",
    "title": "Написание и числа"
+  },
+  {
+   "id": "rech",
+   "title": "Живая речь"
+  },
+  {
+   "id": "practica",
+   "title": "Слух, порядок слов, ошибки"
   }
  ],
  "topics": [
@@ -264,6 +272,251 @@
    "count": 29,
    "slug": "nombres",
    "group": "chisla"
+  },
+  {
+   "id": "etait-a-ete",
+   "title": "Était или a été: одна ситуация, две фразы",
+   "blurb": "Фон или событие: чем je savais отличается от j'ai su, а il était от il a été.",
+   "ref": {
+    "label": "Раздел 6",
+    "url": "https://french.f-y.name/06.html#выбор-времён"
+   },
+   "count": 14,
+   "slug": "etait-ou-a-ete",
+   "group": "vybor"
+  },
+  {
+   "id": "discours-indirect",
+   "title": "Косвенная речь",
+   "blurb": "Il dit que, il a dit que, il m'a demandé de: как передать чужие слова, вопрос и просьбу.",
+   "ref": {
+    "label": "Раздел 11",
+    "url": "https://french.f-y.name/11.html#согласование-времён"
+   },
+   "count": 14,
+   "slug": "discours-indirect",
+   "group": "vybor"
+  },
+  {
+   "id": "se",
+   "title": "Возвратные глаголы и значения se",
+   "blurb": "Je me lève, on se voit, ça se vend bien, je m'en vais: одна форма, разные значения.",
+   "ref": {
+    "label": "Раздел 17",
+    "url": "https://french.f-y.name/17.html#значения-se"
+   },
+   "count": 14,
+   "slug": "se",
+   "group": "vybor"
+  },
+  {
+   "id": "devenir",
+   "title": "«Стать»: devenir, se faire, se mettre à",
+   "blurb": "Elle est devenue médecin, il se fait tard, il s'est mis à pleuvoir: один русский глагол, несколько французских.",
+   "ref": {
+    "label": "Раздел 18",
+    "url": "https://french.f-y.name/18.html"
+   },
+   "count": 11,
+   "slug": "devenir",
+   "group": "vybor"
+  },
+  {
+   "id": "periphrases",
+   "title": "Перифразы: venir de, être en train de, faillir",
+   "blurb": "Вот-вот, только что, как раз сейчас, чуть не: глагол плюс инфинитив.",
+   "ref": {
+    "label": "Раздел 13",
+    "url": "https://french.f-y.name/13.html#перифразы"
+   },
+   "count": 14,
+   "slug": "periphrases",
+   "group": "vybor"
+  },
+  {
+   "id": "verbes-proches",
+   "title": "Похожие глаголы",
+   "blurb": "Aller и venir, amener и apporter, savoir и connaître, rentrer и retourner.",
+   "ref": {
+    "label": "Раздел 21",
+    "url": "https://french.f-y.name/21.html"
+   },
+   "count": 15,
+   "slug": "verbes-proches",
+   "group": "vybor"
+  },
+  {
+   "id": "temps",
+   "title": "Время: depuis, il y a, pendant, dans",
+   "blurb": "Живу здесь пять лет, два года назад, через час: какой вариант выбрать.",
+   "ref": {
+    "label": "Раздел 36",
+    "url": "https://french.f-y.name/36.html#время-и-срок"
+   },
+   "count": 12,
+   "slug": "depuis-il-y-a",
+   "group": "slova"
+  },
+  {
+   "id": "famille",
+   "title": "Семья и родство",
+   "blurb": "Belle-mère, beau-frère, gendre, neveu: кто кому кем приходится.",
+   "ref": {
+    "label": "Раздел 59",
+    "url": "https://french.f-y.name/59.html"
+   },
+   "count": 12,
+   "slug": "famille",
+   "group": "slova"
+  },
+  {
+   "id": "excuses",
+   "title": "Извиниться и пожалеть о сделанном",
+   "blurb": "Pardon, excusez-moi, désolé; j'aurais dû, je regrette: извинения и сожаление.",
+   "ref": {
+    "label": "Раздел 54",
+    "url": "https://french.f-y.name/54.html#извинения-и-сожаление"
+   },
+   "count": 12,
+   "slug": "excuses",
+   "group": "rech"
+  },
+  {
+   "id": "demandes",
+   "title": "Просьбы, советы, обещания",
+   "blurb": "Ça vous dérange si…?, à ta place, je m'en occupe, tu aurais pu prévenir: попросить, посоветовать, упрекнуть.",
+   "ref": {
+    "label": "Раздел 55",
+    "url": "https://french.f-y.name/55.html#просьбы-и-советы"
+   },
+   "count": 12,
+   "slug": "demandes",
+   "group": "rech"
+  },
+  {
+   "id": "emotions",
+   "title": "Эмоции и настроение",
+   "blurb": "Je suis content que, ça m'énerve, j'en ai marre, heureusement: сказать, что чувствуешь.",
+   "ref": {
+    "label": "Раздел 56",
+    "url": "https://french.f-y.name/56.html#эмоции-и-настроение"
+   },
+   "count": 11,
+   "slug": "emotions",
+   "group": "rech"
+  },
+  {
+   "id": "conversation",
+   "title": "Как вести разговор",
+   "blurb": "Dis, au fait, enfin, tu vois?: начать, перебить, сменить тему и попрощаться.",
+   "ref": {
+    "label": "Раздел 57",
+    "url": "https://french.f-y.name/57.html#вести-разговор"
+   },
+   "count": 10,
+   "slug": "conversation",
+   "group": "rech"
+  },
+  {
+   "id": "politesse",
+   "title": "Tu или vous, вежливость",
+   "blurb": "Как обратиться, как смягчить просьбу, как начать и закончить письмо.",
+   "ref": {
+    "label": "Раздел 41",
+    "url": "https://french.f-y.name/41.html#вежливость"
+   },
+   "count": 10,
+   "slug": "tu-vous",
+   "group": "rech"
+  },
+  {
+   "id": "idiomes",
+   "title": "Идиомы",
+   "blurb": "Tomber dans les pommes, coûter les yeux de la tête, poser un lapin: узнать и вставить.",
+   "ref": {
+    "label": "Раздел 51",
+    "url": "https://french.f-y.name/51.html#идиомы"
+   },
+   "count": 12,
+   "slug": "idiomes",
+   "group": "rech"
+  },
+  {
+   "id": "dialogues",
+   "title": "Диалоги по ситуациям",
+   "blurb": "В кафе, у врача, в магазине, по телефону: выберите уместный ответ.",
+   "ref": {
+    "label": "Раздел 53",
+    "url": "https://french.f-y.name/53.html#живая-речь"
+   },
+   "count": 14,
+   "slug": "dialogues",
+   "group": "rech"
+  },
+  {
+   "id": "dictee",
+   "title": "Диктант",
+   "blurb": "Фраза звучит вслух, вы её записываете: немые буквы, акценты, омофоны.",
+   "ref": {
+    "label": "Раздел 42",
+    "url": "https://french.f-y.name/42.html#чтение-и-произношение"
+   },
+   "count": 15,
+   "slug": "dictee",
+   "group": "practica"
+  },
+  {
+   "id": "erreurs",
+   "title": "Найди ошибку",
+   "blurb": "Фразы с типичными ошибками русскоязычных: исправьте прямо в строке.",
+   "ref": {
+    "label": "Раздел 65",
+    "url": "https://french.f-y.name/65.html#ошибки-русскоязычных"
+   },
+   "count": 19,
+   "slug": "erreurs",
+   "group": "practica"
+  },
+  {
+   "id": "transformer",
+   "title": "Преобразуй фразу",
+   "blurb": "Другое время, местоимения вместо слов, отрицание, вежливая просьба.",
+   "ref": {
+    "label": "Раздел 6",
+    "url": "https://french.f-y.name/06.html#выбор-времён"
+   },
+   "count": 17,
+   "slug": "transformer",
+   "group": "practica"
+  },
+  {
+   "id": "ordonner",
+   "title": "Собери фразу",
+   "blurb": "Расставить слова по порядку: местоимения, отрицание, наречия и вопросы.",
+   "ref": {
+    "label": "Раздел 19",
+    "url": "https://french.f-y.name/19.html#пассив-и-порядок-слов"
+   },
+   "count": 14,
+   "slug": "ordonner",
+   "group": "practica"
+  },
+  {
+   "id": "paires",
+   "title": "Похоже на слух",
+   "blurb": "Dessus или dessous, vin или vent, poisson или poison: одно слово звучит, два на экране.",
+   "ref": {
+    "label": "Раздел 42",
+    "url": "https://french.f-y.name/42.html#чтение-и-произношение"
+   },
+   "count": 19,
+   "slug": "paires",
+   "group": "practica"
   }
- ]
+ ],
+ "speed": {
+  "file": "verbes",
+  "title": "Спряжения на время",
+  "text": "Сколько форм вы назовёте за минуту"
+ }
 }

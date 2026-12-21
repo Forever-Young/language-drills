@@ -1,0 +1,236 @@
+{
+ "id": "dialogues",
+ "title": "Диалоги по ситуациям",
+ "blurb": "В кафе, у врача, в магазине, по телефону: выберите уместный ответ.",
+ "ref": {
+  "label": "Раздел 53",
+  "url": "https://french.f-y.name/53.html#живая-речь"
+ },
+ "subs": [
+  {
+   "id": "cafe",
+   "label": "Кафе и магазин",
+   "kind": "reply"
+  },
+  {
+   "id": "medecin",
+   "label": "Врач, учреждения, жильё",
+   "kind": "reply"
+  },
+  {
+   "id": "amis",
+   "label": "Телефон и друзья",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "cafe-001",
+   "sub": "cafe",
+   "q": "Serveuse : Vous avez choisi ?",
+   "opts": [
+    "Oui, je vais prendre le plat du jour.",
+    "Oui, je suis le plat du jour.",
+    "Oui, j'ai mangé."
+   ],
+   "a": [
+    "Oui, je vais prendre le plat du jour."
+   ],
+   "ru": "Официантка: Вы выбрали?",
+   "why": "Je vais prendre — обычная формула заказа."
+  },
+  {
+   "id": "cafe-002",
+   "sub": "cafe",
+   "q": "Serveur : Vous désirez autre chose ?",
+   "opts": [
+    "Non merci, ce sera tout.",
+    "Non, ça suffit !",
+    "Oui, je désire."
+   ],
+   "a": [
+    "Non merci, ce sera tout."
+   ],
+   "ru": "Официант: Что-нибудь ещё?",
+   "why": "Ce sera tout — «это всё». Ça suffit! — «хватит!», резко."
+  },
+  {
+   "id": "cafe-003",
+   "sub": "cafe",
+   "q": "Вы закончили есть и хотите заплатить.",
+   "opts": [
+    "L'addition, s'il vous plaît.",
+    "Le compte, s'il vous plaît.",
+    "La note de musique, s'il vous plaît."
+   ],
+   "a": [
+    "L'addition, s'il vous plaît."
+   ],
+   "why": "Счёт в ресторане — l'addition. Compte — счёт в банке."
+  },
+  {
+   "id": "cafe-004",
+   "sub": "cafe",
+   "q": "Vendeuse: Je peux vous aider? — Вы просто смотрите.",
+   "opts": [
+    "Non merci, je regarde seulement.",
+    "Oui, regardez-moi.",
+    "Non, je suis en regardant."
+   ],
+   "a": [
+    "Non merci, je regarde seulement."
+   ],
+   "ru": "Продавщица: Вам помочь?",
+   "why": "Je regarde seulement — «я просто смотрю»."
+  },
+  {
+   "id": "cafe-005",
+   "sub": "cafe",
+   "q": "Рубашка мала, нужен размер больше.",
+   "opts": [
+    "Vous l'avez en plus grand ?",
+    "Vous êtes plus grand ?",
+    "C'est quelle pointure de chemise ?"
+   ],
+   "a": [
+    "Vous l'avez en plus grand ?"
+   ],
+   "why": "Pointure — размер обуви, taille — одежды."
+  },
+  {
+   "id": "medecin-001",
+   "sub": "medecin",
+   "q": "Médecin : Qu'est-ce qui ne va pas ?",
+   "opts": [
+    "J'ai mal à la gorge depuis hier.",
+    "Je suis mal de gorge.",
+    "Ma gorge est malade hier."
+   ],
+   "a": [
+    "J'ai mal à la gorge depuis hier."
+   ],
+   "ru": "Врач: Что вас беспокоит?",
+   "why": "Avoir mal à + часть тела."
+  },
+  {
+   "id": "medecin-002",
+   "sub": "medecin",
+   "q": "Médecin : Vous êtes allergique à quelque chose ?",
+   "opts": [
+    "Oui, à la pénicilline.",
+    "Oui, de pénicilline.",
+    "Oui, sur la pénicilline."
+   ],
+   "a": [
+    "Oui, à la pénicilline."
+   ],
+   "ru": "Врач: У вас есть на что-нибудь аллергия?",
+   "why": "Allergique à."
+  },
+  {
+   "id": "medecin-003",
+   "sub": "medecin",
+   "q": "Employé : Vous avez rendez-vous ?",
+   "opts": [
+    "Oui, à dix heures et demie.",
+    "Oui, j'ai une copine.",
+    "Non, j'ai déjà mangé."
+   ],
+   "a": [
+    "Oui, à dix heures et demie."
+   ],
+   "ru": "Служащий: Вы записаны?",
+   "why": "Rendez-vous — и приём, и свидание."
+  },
+  {
+   "id": "medecin-004",
+   "sub": "medecin",
+   "q": "Propriétaire: Il y a un problème avec l'appartement? — Не работает отопление.",
+   "opts": [
+    "Oui, le chauffage ne marche pas.",
+    "Oui, le chauffage ne travaille pas.",
+    "Oui, le chaud est fermé."
+   ],
+   "a": [
+    "Oui, le chauffage ne marche pas."
+   ],
+   "ru": "Хозяин: Проблема с квартирой?",
+   "why": "О технике — marcher, fonctionner; travailler — о людях."
+  },
+  {
+   "id": "amis-001",
+   "sub": "amis",
+   "q": "Allô ?",
+   "opts": [
+    "Allô, bonjour, c'est Pavel. Je peux parler à Claire ?",
+    "Allô, je suis Pavel ici Claire ?",
+    "Allô, merci."
+   ],
+   "a": [
+    "Allô, bonjour, c'est Pavel. Je peux parler à Claire ?"
+   ],
+   "ru": "Алло?",
+   "why": "По телефону представляются: c'est…"
+  },
+  {
+   "id": "amis-002",
+   "sub": "amis",
+   "q": "On se voit samedi? — Вы заняты, предложите другой день.",
+   "opts": [
+    "Samedi, je ne peux pas. Dimanche, ça te va ?",
+    "Samedi, je me vois.",
+    "Samedi, ça va bien, merci."
+   ],
+   "a": [
+    "Samedi, je ne peux pas. Dimanche, ça te va ?"
+   ],
+   "ru": "Увидимся в субботу?",
+   "why": "Ça te va? — «тебе подходит?»."
+  },
+  {
+   "id": "amis-003",
+   "sub": "amis",
+   "q": "Ça te dit d'aller au cinéma ?",
+   "opts": [
+    "Avec plaisir ! À quelle heure ?",
+    "Je le dis.",
+    "Oui, il me l'a dit."
+   ],
+   "a": [
+    "Avec plaisir ! À quelle heure ?"
+   ],
+   "ru": "Не хочешь сходить в кино?",
+   "why": "Ça te dit? — «хочешь?», буквально «это тебе говорит»."
+  },
+  {
+   "id": "amis-004",
+   "sub": "amis",
+   "q": "Tu ne viens pas ce soir? — Вы придёте.",
+   "opts": [
+    "Si, je viens !",
+    "Oui, je viens !",
+    "Non, je viens !"
+   ],
+   "a": [
+    "Si, je viens !"
+   ],
+   "ru": "Ты сегодня не придёшь?",
+   "why": "Возразить на отрицание — si."
+  },
+  {
+   "id": "amis-005",
+   "sub": "amis",
+   "q": "Merci beaucoup pour tout !",
+   "opts": [
+    "Je t'en prie !",
+    "S'il te plaît !",
+    "Merci de rien pas !"
+   ],
+   "a": [
+    "Je t'en prie !"
+   ],
+   "ru": "Большое спасибо за всё!",
+   "why": "S'il te plaît — «пожалуйста» только в просьбе."
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "id": "discours-indirect",
+ "title": "Косвенная речь",
+ "blurb": "Il dit que, il a dit que, il m'a demandé de: как передать чужие слова, вопрос и просьбу.",
+ "ref": {
+  "label": "Раздел 11",
+  "url": "https://french.f-y.name/11.html#согласование-времён"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать форму"
+  },
+  {
+   "id": "transform",
+   "label": "Передать чужие слова",
+   "kind": "transform"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Anne a dit qu'elle ___ fatiguée.",
+   "opts": [
+    "était",
+    "est été",
+    "sera"
+   ],
+   "a": [
+    "était"
+   ],
+   "ru": "Анна сказала, что устала. Сказано было: «Je suis fatiguée.»",
+   "why": "После a dit настоящее становится imparfait."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Il a dit qu'il ___ le lendemain.",
+   "opts": [
+    "viendrait",
+    "viendra",
+    "vient"
+   ],
+   "a": [
+    "viendrait"
+   ],
+   "ru": "Он сказал, что придёт на следующий день. Сказано было: «Je viendrai demain.»",
+   "why": "Будущее в прошлом — conditionnel présent."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Il m'a demandé ___ l'aider.",
+   "opts": [
+    "de",
+    "que",
+    "à"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Он попросил меня помочь ему. Сказано было: «Aide-moi!»",
+   "why": "Просьба: demander à quelqu'un de + инфинитив."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Il m'a demandé ___ j'avais faim.",
+   "opts": [
+    "si",
+    "que",
+    "est-ce que"
+   ],
+   "a": [
+    "si"
+   ],
+   "ru": "Он спросил, голоден ли я. Сказано было: «Tu as faim?»",
+   "why": "Вопрос без вопросительного слова вводит si."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Il m'a demandé ___ je faisais.",
+   "opts": [
+    "ce que",
+    "qu'est-ce que",
+    "que"
+   ],
+   "a": [
+    "ce que"
+   ],
+   "ru": "Он спросил, что я делаю. Сказано было: «Qu'est-ce que tu fais?»",
+   "why": "Qu'est-ce que в косвенном вопросе становится ce que."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Elle a dit qu'elle l'___ déjà vu.",
+   "opts": [
+    "avait",
+    "a",
+    "aurait"
+   ],
+   "a": [
+    "avait"
+   ],
+   "ru": "Она сказала, что уже видела это. Сказано было: «Je l'ai déjà vu.»",
+   "why": "Passé composé становится plus-que-parfait."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Léa dit qu'elle ___ sommeil.",
+   "opts": [
+    "a",
+    "ait",
+    "avait eu"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Леа говорит, что хочет спать. Сказано было: «J'ai sommeil.»",
+   "why": "После dit время не меняется, меняется лицо."
+  },
+  {
+   "id": "transform-001",
+   "sub": "transform",
+   "q": "Je suis à la maison.",
+   "a": [
+    "Luc a dit qu'il était à la maison."
+   ],
+   "ru": "Я дома.",
+   "task": "Начните: Luc a dit que…",
+   "why": "Suis → était."
+  },
+  {
+   "id": "transform-002",
+   "sub": "transform",
+   "q": "Je n'ai pas d'argent.",
+   "a": [
+    "Luc a dit qu'il n'avait pas d'argent."
+   ],
+   "ru": "У меня нет денег.",
+   "task": "Начните: Luc a dit que…",
+   "why": "Ai → avait."
+  },
+  {
+   "id": "transform-003",
+   "sub": "transform",
+   "q": "J'ai perdu mes clés.",
+   "a": [
+    "Luc a dit qu'il avait perdu ses clés."
+   ],
+   "ru": "Я потерял ключи.",
+   "task": "Начните: Luc a dit que…",
+   "why": "Ai perdu → avait perdu, mes → ses."
+  },
+  {
+   "id": "transform-004",
+   "sub": "transform",
+   "q": "Je viendrai.",
+   "a": [
+    "Luc a dit qu'il viendrait."
+   ],
+   "ru": "Я приду.",
+   "task": "Начните: Luc a dit que…",
+   "why": "Viendrai → viendrait."
+  },
+  {
+   "id": "transform-005",
+   "sub": "transform",
+   "q": "Tu veux un café ?",
+   "a": [
+    "Luc m'a demandé si je voulais un café."
+   ],
+   "ru": "Хочешь кофе?",
+   "task": "Начните: Luc m'a demandé…",
+   "why": "Вопрос без вопросительного слова: si."
+  },
+  {
+   "id": "transform-006",
+   "sub": "transform",
+   "q": "Ferme la porte.",
+   "a": [
+    "Luc m'a dit de fermer la porte."
+   ],
+   "ru": "Закрой дверь.",
+   "task": "Начните: Luc m'a dit de…",
+   "why": "Приказ: de + инфинитив."
+  },
+  {
+   "id": "transform-007",
+   "sub": "transform",
+   "q": "Ne t'inquiète pas.",
+   "a": [
+    "Luc m'a dit de ne pas m'inquiéter."
+   ],
+   "ru": "Не беспокойся.",
+   "task": "Начните: Luc m'a dit de…",
+   "why": "Запрет: de ne pas + инфинитив; t' → m'."
+  }
+ ]
+}

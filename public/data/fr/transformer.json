@@ -1,0 +1,216 @@
+{
+ "id": "transformer",
+ "title": "Преобразуй фразу",
+ "blurb": "Другое время, местоимения вместо слов, отрицание, вежливая просьба.",
+ "ref": {
+  "label": "Раздел 6",
+  "url": "https://french.f-y.name/06.html#выбор-времён"
+ },
+ "subs": [
+  {
+   "id": "time",
+   "label": "Другое время",
+   "kind": "transform"
+  },
+  {
+   "id": "pron",
+   "label": "Местоимения вместо слов",
+   "kind": "transform"
+  },
+  {
+   "id": "order",
+   "label": "Отрицание, приказ, просьба",
+   "kind": "transform"
+  }
+ ],
+ "items": [
+  {
+   "id": "time-001",
+   "sub": "time",
+   "q": "Je vais au marché.",
+   "a": [
+    "Hier, je suis allé au marché.",
+    "Hier, je suis allée au marché."
+   ],
+   "ru": "Иду на рынок.",
+   "task": "Начните с hier.",
+   "why": "Aller — с être."
+  },
+  {
+   "id": "time-002",
+   "sub": "time",
+   "q": "On fait la cuisine ensemble.",
+   "a": [
+    "Hier, on a fait la cuisine ensemble."
+   ],
+   "ru": "Готовим вместе.",
+   "task": "Начните с hier.",
+   "why": "Faire → fait."
+  },
+  {
+   "id": "time-003",
+   "sub": "time",
+   "q": "Claire me dit la vérité.",
+   "a": [
+    "Hier, Claire m'a dit la vérité."
+   ],
+   "ru": "Клер говорит мне правду.",
+   "task": "Начните с hier.",
+   "why": "Dire → dit; me → m'."
+  },
+  {
+   "id": "time-004",
+   "sub": "time",
+   "q": "Je joue au foot tous les jours.",
+   "a": [
+    "Avant, je jouais au foot tous les jours."
+   ],
+   "ru": "Играю в футбол каждый день.",
+   "task": "Начните с avant.",
+   "why": "Привычка в прошлом — imparfait."
+  },
+  {
+   "id": "time-005",
+   "sub": "time",
+   "q": "Nous habitons au centre.",
+   "a": [
+    "Avant, nous habitions au centre."
+   ],
+   "ru": "Живём в центре.",
+   "task": "Начните с avant.",
+   "why": "Прежнее положение дел — imparfait."
+  },
+  {
+   "id": "time-006",
+   "sub": "time",
+   "q": "J'ai le temps.",
+   "a": [
+    "Demain, j'aurai le temps."
+   ],
+   "ru": "У меня есть время.",
+   "task": "Начните с demain, используйте futur simple.",
+   "why": "Основа futur у avoir — aur-."
+  },
+  {
+   "id": "pron-001",
+   "sub": "pron",
+   "q": "Je donne le livre à Pierre.",
+   "a": [
+    "Je le lui donne."
+   ],
+   "ru": "Даю книгу Пьеру.",
+   "task": "Замените оба дополнения местоимениями.",
+   "why": "Le перед lui."
+  },
+  {
+   "id": "pron-002",
+   "sub": "pron",
+   "q": "J'achète les fleurs.",
+   "a": [
+    "Je les achète."
+   ],
+   "ru": "Покупаю цветы.",
+   "task": "Замените дополнение местоимением.",
+   "why": "Les fleurs → les."
+  },
+  {
+   "id": "pron-003",
+   "sub": "pron",
+   "q": "J'ai acheté les chaussures.",
+   "a": [
+    "Je les ai achetées."
+   ],
+   "ru": "Я купил туфли.",
+   "task": "Замените дополнение местоимением.",
+   "why": "Les стоит перед глаголом: achetées."
+  },
+  {
+   "id": "pron-004",
+   "sub": "pron",
+   "q": "Je veux deux pommes.",
+   "a": [
+    "J'en veux deux."
+   ],
+   "ru": "Хочу два яблока.",
+   "task": "Замените pommes местоимением.",
+   "why": "Количество остаётся, существительное заменяет en."
+  },
+  {
+   "id": "pron-005",
+   "sub": "pron",
+   "q": "Je vais à Lyon demain.",
+   "a": [
+    "J'y vais demain."
+   ],
+   "ru": "Завтра еду в Лион.",
+   "task": "Замените à Lyon.",
+   "why": "Место заменяет y."
+  },
+  {
+   "id": "pron-006",
+   "sub": "pron",
+   "q": "Je téléphone à ma mère.",
+   "a": [
+    "Je lui téléphone."
+   ],
+   "ru": "Звоню маме.",
+   "task": "Замените дополнение местоимением.",
+   "why": "Téléphoner à → lui."
+  },
+  {
+   "id": "order-001",
+   "sub": "order",
+   "q": "J'ai une voiture.",
+   "a": [
+    "Je n'ai pas de voiture."
+   ],
+   "ru": "У меня есть машина.",
+   "task": "Сделайте фразу отрицательной.",
+   "why": "После отрицания une → de."
+  },
+  {
+   "id": "order-002",
+   "sub": "order",
+   "q": "Donne-moi la clé.",
+   "a": [
+    "Ne me donne pas la clé."
+   ],
+   "ru": "Дай мне ключ.",
+   "task": "Превратите в запрет.",
+   "why": "В запрете местоимение — перед глаголом."
+  },
+  {
+   "id": "order-003",
+   "sub": "order",
+   "q": "Attends un instant.",
+   "a": [
+    "Attendez un instant."
+   ],
+   "ru": "Подожди минуту.",
+   "task": "Скажите то же на vous.",
+   "why": "Форма vous: attendez."
+  },
+  {
+   "id": "order-004",
+   "sub": "order",
+   "q": "Je veux un café.",
+   "a": [
+    "Je voudrais un café."
+   ],
+   "ru": "Хочу кофе.",
+   "task": "Сделайте просьбу вежливее, изменив только глагол.",
+   "why": "Je voudrais — вежливая просьба."
+  },
+  {
+   "id": "order-005",
+   "sub": "order",
+   "q": "Tu dois partir.",
+   "a": [
+    "Il faut que tu partes."
+   ],
+   "ru": "Ты должен уйти.",
+   "task": "Начните с il faut que.",
+   "why": "Il faut que + subjonctif."
+  }
+ ]
+}

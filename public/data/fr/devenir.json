@@ -1,0 +1,176 @@
+{
+ "id": "devenir",
+ "title": "«Стать»: devenir, se faire, se mettre à",
+ "blurb": "Elle est devenue médecin, il se fait tard, il s'est mis à pleuvoir: один русский глагол, несколько французских.",
+ "ref": {
+  "label": "Раздел 18",
+  "url": "https://french.f-y.name/18.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать глагол"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ma sœur est ___ médecin.",
+   "opts": [
+    "devenue",
+    "faite",
+    "mise"
+   ],
+   "a": [
+    "devenue"
+   ],
+   "ru": "Моя сестра стала врачом.",
+   "why": "Профессия — devenir."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "On y va, il ___ tard.",
+   "opts": [
+    "se fait",
+    "devient le",
+    "se met"
+   ],
+   "a": [
+    "se fait"
+   ],
+   "ru": "Пойдём, становится поздно.",
+   "why": "Il se fait tard — «становится поздно»."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Il s'est ___ à pleuvoir.",
+   "opts": [
+    "mis",
+    "fait",
+    "devenu"
+   ],
+   "a": [
+    "mis"
+   ],
+   "ru": "Пошёл дождь.",
+   "why": "«Стать» + действие — se mettre à."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Je suis ___ sans voix.",
+   "opts": [
+    "resté",
+    "fait",
+    "mis"
+   ],
+   "a": [
+    "resté"
+   ],
+   "ru": "Я потерял дар речи.",
+   "why": "Rester — оказаться в состоянии и замереть."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Il est ___ tout rouge.",
+   "opts": [
+    "devenu",
+    "fait",
+    "mis"
+   ],
+   "a": [
+    "devenu"
+   ],
+   "ru": "Он весь покраснел.",
+   "why": "Цвет лица — devenir rouge."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Cette nouvelle l'a ___ triste.",
+   "opts": [
+    "rendue",
+    "faite",
+    "devenue"
+   ],
+   "a": [
+    "rendue"
+   ],
+   "ru": "Эта новость её расстроила.",
+   "why": "Сделать каким-то — rendre + прилагательное."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ça m'a ___ faim.",
+   "opts": [
+    "donné",
+    "rendu",
+    "fait"
+   ],
+   "a": [
+    "donné"
+   ],
+   "ru": "Мне от этого захотелось есть.",
+   "why": "Donner faim — вызвать голод."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Il a ___ par accepter.",
+   "opts": [
+    "fini",
+    "devenu",
+    "mis"
+   ],
+   "a": [
+    "fini"
+   ],
+   "ru": "В конце концов он согласился.",
+   "why": "Finir par + инфинитив."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Он стал учителем.",
+   "a": [
+    "Il est devenu professeur.",
+    "Il est devenu prof.",
+    "Il est devenu enseignant.",
+    "Il est devenu instituteur.",
+    "Il est devenu maître."
+   ],
+   "why": "Профессия — devenir, без артикля."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Становится холодно.",
+   "a": [
+    "Il commence à faire froid.",
+    "Il se met à faire froid.",
+    "Ça se rafraîchit.",
+    "Il fait de plus en plus froid."
+   ],
+   "why": "О погоде: il commence à faire froid."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Она стала плакать.",
+   "a": [
+    "Elle s'est mise à pleurer.",
+    "Elle a commencé à pleurer."
+   ],
+   "why": "Se mettre à, commencer à."
+  }
+ ]
+}

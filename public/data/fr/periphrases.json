@@ -1,0 +1,211 @@
+{
+ "id": "periphrases",
+ "title": "Перифразы: venir de, être en train de, faillir",
+ "blurb": "Вот-вот, только что, как раз сейчас, чуть не: глагол плюс инфинитив.",
+ "ref": {
+  "label": "Раздел 13",
+  "url": "https://french.f-y.name/13.html#перифразы"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать слово"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Je suis sur le point ___ sortir, je te rappelle.",
+   "opts": [
+    "de",
+    "à",
+    "pour"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я уже выхожу, перезвоню.",
+   "why": "Être sur le point de — «вот-вот»."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "J'ai arrêté ___ fumer.",
+   "opts": [
+    "de",
+    "à",
+    "pour"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я бросил курить.",
+   "why": "Arrêter de."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Il a commencé ___ pleuvoir.",
+   "opts": [
+    "à",
+    "pour",
+    "en"
+   ],
+   "a": [
+    "à"
+   ],
+   "ru": "Начался дождь.",
+   "why": "Commencer à."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Il continue ___ travailler tard.",
+   "opts": [
+    "à",
+    "pour",
+    "en"
+   ],
+   "a": [
+    "à"
+   ],
+   "ru": "Он продолжает работать допоздна.",
+   "why": "Continuer à (встречается и de)."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Je ___ de le voir.",
+   "opts": [
+    "viens",
+    "vais",
+    "suis"
+   ],
+   "a": [
+    "viens"
+   ],
+   "ru": "Я его только что видел.",
+   "why": "Venir de + инфинитив — «только что»."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Je suis en train ___ conduire.",
+   "opts": [
+    "de",
+    "à",
+    "en"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я как раз за рулём.",
+   "why": "Être en train de — действие сейчас."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "J'ai ___ tomber.",
+   "opts": [
+    "failli",
+    "presque",
+    "raté"
+   ],
+   "a": [
+    "failli"
+   ],
+   "ru": "Я чуть не упал.",
+   "why": "Faillir + инфинитив — «чуть не»."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "J'essaie ___ ouvrir la fenêtre.",
+   "opts": [
+    "d'",
+    "à",
+    "pour"
+   ],
+   "a": [
+    "d'"
+   ],
+   "ru": "Пробую открыть окно.",
+   "why": "Essayer de."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "J'ai fait ___ la voiture.",
+   "opts": [
+    "réparer",
+    "réparé",
+    "à réparer"
+   ],
+   "a": [
+    "réparer"
+   ],
+   "ru": "Я отдал машину в ремонт.",
+   "why": "Faire + инфинитив — сделать чужими руками."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Laisse-moi ___ !",
+   "opts": [
+    "parler",
+    "à parler",
+    "parlé"
+   ],
+   "a": [
+    "parler"
+   ],
+   "ru": "Дай мне сказать!",
+   "why": "Laisser + инфинитив без предлога."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Je n'arrive pas ___ dormir.",
+   "a": [
+    "à"
+   ],
+   "ru": "Не получается уснуть.",
+   "why": "Arriver à — удаваться."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "J'ai fini ___ lire ce livre.",
+   "a": [
+    "de"
+   ],
+   "ru": "Я дочитал эту книгу.",
+   "why": "Finir de."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "On ___ (aller) partir dans une heure.",
+   "a": [
+    "va"
+   ],
+   "ru": "Мы уедем через час.",
+   "why": "Futur proche: aller + инфинитив."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Il ___ (venir) de sortir.",
+   "a": [
+    "vient"
+   ],
+   "ru": "Он только что вышел.",
+   "why": "Venir de в настоящем времени."
+  }
+ ]
+}

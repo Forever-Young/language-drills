@@ -1,0 +1,154 @@
+{
+ "id": "dictee",
+ "title": "Диктант",
+ "blurb": "Фраза звучит вслух, вы её записываете: немые буквы, акценты, омофоны.",
+ "ref": {
+  "label": "Раздел 42",
+  "url": "https://french.f-y.name/42.html#чтение-и-произношение"
+ },
+ "subs": [
+  {
+   "id": "dictation",
+   "label": "Записать на слух",
+   "kind": "dictation"
+  }
+ ],
+ "items": [
+  {
+   "id": "dictation-001",
+   "sub": "dictation",
+   "a": [
+    "J'ai perdu mes clés.",
+    "J'ai perdu mes clefs."
+   ],
+   "ru": "Я потерял ключи.",
+   "why": "J'ai — с апострофом; clés (пишут и clefs) — с é."
+  },
+  {
+   "id": "dictation-002",
+   "sub": "dictation",
+   "a": [
+    "Elle est allée au marché."
+   ],
+   "ru": "Она пошла на рынок.",
+   "why": "Allée согласуется с elle; marché — на -é."
+  },
+  {
+   "id": "dictation-003",
+   "sub": "dictation",
+   "a": [
+    "Je voudrais un verre d'eau."
+   ],
+   "ru": "Я хотел бы стакан воды.",
+   "why": "Voudrais — немая -s; d'eau — с апострофом."
+  },
+  {
+   "id": "dictation-004",
+   "sub": "dictation",
+   "a": [
+    "Il fait trop chaud aujourd'hui."
+   ],
+   "ru": "Сегодня слишком жарко.",
+   "why": "Trop, chaud — немые согласные на конце."
+  },
+  {
+   "id": "dictation-005",
+   "sub": "dictation",
+   "a": [
+    "Où est-ce que tu habites ?"
+   ],
+   "ru": "Где ты живёшь?",
+   "why": "Où — с акцентом (ou — «или»); habites — немая -s."
+  },
+  {
+   "id": "dictation-006",
+   "sub": "dictation",
+   "a": [
+    "Mon frère a deux enfants."
+   ],
+   "ru": "У моего брата двое детей.",
+   "why": "Frère — è; a — без акцента; deux enfants звучит слитно, с «з»."
+  },
+  {
+   "id": "dictation-007",
+   "sub": "dictation",
+   "a": [
+    "C'est la première fois."
+   ],
+   "ru": "Это в первый раз.",
+   "why": "Première — è; fois — с немой -s."
+  },
+  {
+   "id": "dictation-008",
+   "sub": "dictation",
+   "a": [
+    "Nous avons mangé des pâtes."
+   ],
+   "ru": "Мы ели макароны.",
+   "why": "Pâtes — с â."
+  },
+  {
+   "id": "dictation-009",
+   "sub": "dictation",
+   "a": [
+    "Je ne sais pas où il est."
+   ],
+   "ru": "Я не знаю, где он.",
+   "why": "Sais — с -s; où — с акцентом."
+  },
+  {
+   "id": "dictation-010",
+   "sub": "dictation",
+   "a": [
+    "Quelle belle journée !"
+   ],
+   "ru": "Какой чудесный день!",
+   "why": "Quelle belle — женский род, двойные l."
+  },
+  {
+   "id": "dictation-011",
+   "sub": "dictation",
+   "a": [
+    "Il pleut depuis hier soir."
+   ],
+   "ru": "Дождь идёт со вчерашнего вечера.",
+   "why": "Pleut, depuis — немые буквы на конце."
+  },
+  {
+   "id": "dictation-012",
+   "sub": "dictation",
+   "a": [
+    "Cet été, on ira à la mer."
+   ],
+   "ru": "Летом мы поедем на море.",
+   "why": "Cet — перед гласной; à — с акцентом; mer — море, mère — мать."
+  },
+  {
+   "id": "dictation-013",
+   "sub": "dictation",
+   "a": [
+    "Tu peux fermer la fenêtre ?"
+   ],
+   "ru": "Можешь закрыть окно?",
+   "why": "Fermer — инфинитив на -er; fenêtre — ê."
+  },
+  {
+   "id": "dictation-014",
+   "sub": "dictation",
+   "a": [
+    "Ma sœur travaille à l'hôpital."
+   ],
+   "ru": "Моя сестра работает в больнице.",
+   "why": "Sœur — œ; hôpital — ô."
+  },
+  {
+   "id": "dictation-015",
+   "sub": "dictation",
+   "a": [
+    "Le café est déjà prêt."
+   ],
+   "ru": "Кофе уже готов.",
+   "why": "Déjà — é и à; prêt — ê и немая -t."
+  }
+ ]
+}

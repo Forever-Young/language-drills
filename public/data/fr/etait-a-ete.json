@@ -1,0 +1,212 @@
+{
+ "id": "etait-a-ete",
+ "title": "Était или a été: одна ситуация, две фразы",
+ "blurb": "Фон или событие: чем je savais отличается от j'ai su, а il était от il a été.",
+ "ref": {
+  "label": "Раздел 6",
+  "url": "https://french.f-y.name/06.html#выбор-времён"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать по смыслу"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Le film ___ ennuyeux, alors on est partis au milieu.",
+   "opts": [
+    "était",
+    "a été"
+   ],
+   "a": [
+    "était"
+   ],
+   "ru": "Фильм был скучный, и мы ушли с середины.",
+   "why": "Описываем фильм по ходу просмотра: imparfait."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Le concert ___ un succès : on a applaudi dix minutes.",
+   "opts": [
+    "était",
+    "a été"
+   ],
+   "a": [
+    "a été"
+   ],
+   "ru": "Концерт имел успех: аплодировали десять минут.",
+   "why": "Итог всего события — passé composé."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Quand on est arrivés, il ___ déjà nuit.",
+   "opts": [
+    "faisait",
+    "a fait"
+   ],
+   "a": [
+    "faisait"
+   ],
+   "ru": "Когда мы приехали, было уже темно.",
+   "why": "Фон — imparfait."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Petite, Anne ___ très timide.",
+   "opts": [
+    "était",
+    "a été"
+   ],
+   "a": [
+    "était"
+   ],
+   "ru": "В детстве Анна была очень застенчивой.",
+   "why": "Описание в прошлом — imparfait."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Il ___ malade trois jours, puis il est retourné au travail.",
+   "opts": [
+    "était",
+    "a été"
+   ],
+   "a": [
+    "a été"
+   ],
+   "ru": "Он проболел три дня, потом вернулся на работу.",
+   "why": "Срок назван, состояние кончилось: passé composé."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Pendant qu'on ___, le téléphone a sonné.",
+   "opts": [
+    "dînait",
+    "a dîné"
+   ],
+   "a": [
+    "dînait"
+   ],
+   "ru": "Пока мы ужинали, зазвонил телефон.",
+   "why": "Действие, внутри которого произошло другое, — imparfait."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Il y avait des bouchons, alors on ___ deux heures.",
+   "opts": [
+    "mettait",
+    "a mis"
+   ],
+   "a": [
+    "a mis"
+   ],
+   "ru": "Были пробки, поэтому мы добирались два часа.",
+   "why": "Длительность подсчитана до конца — passé composé."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Tous les étés, on ___ chez ma grand-mère.",
+   "opts": [
+    "allait",
+    "est allés"
+   ],
+   "a": [
+    "allait"
+   ],
+   "ru": "Каждое лето мы ездили к бабушке.",
+   "why": "Привычка — imparfait."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "J'ai su la vérité en mars.",
+   "opts": [
+    "Я узнал правду в марте.",
+    "Я знал правду в марте."
+   ],
+   "a": [
+    "Я узнал правду в марте."
+   ],
+   "why": "Savoir в passé composé — момент, когда узнали."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Je savais déjà la vérité.",
+   "opts": [
+    "Я уже знал правду.",
+    "Я уже узнал правду."
+   ],
+   "a": [
+    "Я уже знал правду."
+   ],
+   "why": "Imparfait: знание уже было."
+  },
+  {
+   "id": "meaning-003",
+   "sub": "meaning",
+   "q": "Il n'a pas voulu venir.",
+   "opts": [
+    "Он отказался прийти.",
+    "Он не хотел приходить, а чем кончилось, не сказано."
+   ],
+   "a": [
+    "Он отказался прийти."
+   ],
+   "why": "Passé composé: решил и не пришёл."
+  },
+  {
+   "id": "meaning-004",
+   "sub": "meaning",
+   "q": "Il ne voulait pas venir.",
+   "opts": [
+    "Он отказался прийти.",
+    "Он не хотел приходить, а чем кончилось, не сказано."
+   ],
+   "a": [
+    "Он не хотел приходить, а чем кончилось, не сказано."
+   ],
+   "why": "Imparfait описывает только нежелание."
+  },
+  {
+   "id": "meaning-005",
+   "sub": "meaning",
+   "q": "On a pu entrer.",
+   "opts": [
+    "Нам удалось войти.",
+    "Мы могли бы войти, если бы захотели."
+   ],
+   "a": [
+    "Нам удалось войти."
+   ],
+   "why": "Возможность была и осуществилась."
+  },
+  {
+   "id": "meaning-006",
+   "sub": "meaning",
+   "q": "J'ai connu ton frère à Lille.",
+   "opts": [
+    "Я познакомился с твоим братом в Лилле.",
+    "Мой брат живёт в Лилле."
+   ],
+   "a": [
+    "Я познакомился с твоим братом в Лилле."
+   ],
+   "why": "Connaître в passé composé часто значит «познакомиться»."
+  }
+ ]
+}

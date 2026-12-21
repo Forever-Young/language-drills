@@ -1,0 +1,197 @@
+{
+ "id": "idiomes",
+ "title": "Идиомы",
+ "blurb": "Tomber dans les pommes, coûter les yeux de la tête, poser un lapin: узнать и вставить.",
+ "ref": {
+  "label": "Раздел 51",
+  "url": "https://french.f-y.name/51.html#идиомы"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Вставить слово"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ce sac coûte les ___ de la tête.",
+   "opts": [
+    "yeux",
+    "cheveux",
+    "dents"
+   ],
+   "a": [
+    "yeux"
+   ],
+   "ru": "Эта сумка стоит бешеных денег.",
+   "why": "Coûter les yeux de la tête."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Il pleut des ___.",
+   "opts": [
+    "cordes",
+    "verres",
+    "rivières"
+   ],
+   "a": [
+    "cordes"
+   ],
+   "ru": "Льёт как из ведра.",
+   "why": "Дословно «дождь верёвками»."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "J'ai dormi comme un ___.",
+   "opts": [
+    "loir",
+    "chien",
+    "poisson"
+   ],
+   "a": [
+    "loir"
+   ],
+   "ru": "Я спал как сурок.",
+   "why": "Loir — соня, лесной зверёк."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Il m'a posé un ___ : j'ai attendu une heure.",
+   "opts": [
+    "lapin",
+    "chat",
+    "pied"
+   ],
+   "a": [
+    "lapin"
+   ],
+   "ru": "Он не пришёл на встречу: я ждал час.",
+   "why": "Poser un lapin — не прийти на свидание."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "J'ai un ___ dans la gorge.",
+   "opts": [
+    "chat",
+    "chien",
+    "lapin"
+   ],
+   "a": [
+    "chat"
+   ],
+   "ru": "У меня в горле першит.",
+   "why": "Дословно «кот в горле»."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Elle a toujours la tête dans les ___.",
+   "opts": [
+    "nuages",
+    "étoiles",
+    "mains"
+   ],
+   "a": [
+    "nuages"
+   ],
+   "ru": "Она вечно витает в облаках.",
+   "why": "Avoir la tête dans les nuages."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Je te dis ___ pour ton examen !",
+   "opts": [
+    "merde",
+    "merci",
+    "zut"
+   ],
+   "a": [
+    "merde"
+   ],
+   "ru": "Ни пуха ни пера на экзамене!",
+   "why": "[разг.] Пожелание удачи; отвечать «спасибо» не принято."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "Il est tombé dans les pommes.",
+   "opts": [
+    "Он упал в обморок.",
+    "Он упал с яблони.",
+    "Он разбогател."
+   ],
+   "a": [
+    "Он упал в обморок."
+   ],
+   "why": "Дословно «упал в яблоки»."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Je suis à sec.",
+   "opts": [
+    "Я на мели.",
+    "Мне жарко.",
+    "Я не промок."
+   ],
+   "a": [
+    "Я на мели."
+   ],
+   "why": "Être à sec — остаться без денег."
+  },
+  {
+   "id": "meaning-003",
+   "sub": "meaning",
+   "q": "Ce n'est pas la mer à boire.",
+   "opts": [
+    "Это не так уж трудно.",
+    "Это невкусно.",
+    "До моря далеко."
+   ],
+   "a": [
+    "Это не так уж трудно."
+   ],
+   "why": "Дословно «это не море выпить»."
+  },
+  {
+   "id": "meaning-004",
+   "sub": "meaning",
+   "q": "Il a un poil dans la main.",
+   "opts": [
+    "Он лентяй.",
+    "Он неуклюжий.",
+    "Он жадный."
+   ],
+   "a": [
+    "Он лентяй."
+   ],
+   "why": "Дословно «волос в ладони»."
+  },
+  {
+   "id": "meaning-005",
+   "sub": "meaning",
+   "q": "Mieux vaut tard que jamais.",
+   "opts": [
+    "Лучше поздно, чем никогда.",
+    "Поздно уже не нужно.",
+    "Утро вечера мудренее."
+   ],
+   "a": [
+    "Лучше поздно, чем никогда."
+   ],
+   "why": "Mieux vaut… que… — «лучше…, чем…»."
+  }
+ ]
+}

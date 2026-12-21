@@ -1,0 +1,211 @@
+{
+ "id": "perifrasi",
+ "title": "Перифразы: stare per, smettere di, appena",
+ "blurb": "Начать, продолжить, перестать, вот-вот, только что: глагол плюс инфинитив или gerundio.",
+ "ref": {
+  "label": "Раздел 12",
+  "url": "https://italian.f-y.name/12.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать слово"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Sto ___ uscire, ti richiamo.",
+   "opts": [
+    "per",
+    "a",
+    "di"
+   ],
+   "a": [
+    "per"
+   ],
+   "ru": "Я уже выхожу, перезвоню.",
+   "why": "Stare per + infinito — «вот-вот»."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ho smesso ___ fumare.",
+   "opts": [
+    "di",
+    "a",
+    "per"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Я бросил курить.",
+   "why": "Smettere di."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ha cominciato ___ piovere.",
+   "opts": [
+    "a",
+    "di",
+    "per"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Начался дождь.",
+   "why": "Cominciare a."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Continua ___ lavorare fino a tardi.",
+   "opts": [
+    "a",
+    "di",
+    "per"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Он продолжает работать допоздна.",
+   "why": "Continuare a."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Sto ___, non posso parlare.",
+   "opts": [
+    "guidando",
+    "guidare",
+    "a guidare"
+   ],
+   "a": [
+    "guidando"
+   ],
+   "ru": "Я за рулём, не могу говорить.",
+   "why": "Stare + gerundio — действие сейчас."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "È ___ uscito.",
+   "opts": [
+    "appena",
+    "subito",
+    "solo"
+   ],
+   "a": [
+    "appena"
+   ],
+   "ru": "Он только что вышел.",
+   "why": "Essere / avere appena + причастие — «только что»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ho finito ___ leggere il libro.",
+   "opts": [
+    "di",
+    "a",
+    "per"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Я дочитал книгу.",
+   "why": "Finire di."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Provo ___ aprire la finestra.",
+   "opts": [
+    "ad",
+    "di",
+    "per"
+   ],
+   "a": [
+    "ad"
+   ],
+   "ru": "Попробую открыть окно.",
+   "why": "Provare a; перед гласной a — ad."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Ho fatto ___ la macchina.",
+   "opts": [
+    "riparare",
+    "riparato",
+    "a riparare"
+   ],
+   "a": [
+    "riparare"
+   ],
+   "ru": "Я отдал машину в ремонт.",
+   "why": "Fare + infinito — сделать чужими руками."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Lasciami ___!",
+   "opts": [
+    "parlare",
+    "a parlare",
+    "parlando"
+   ],
+   "a": [
+    "parlare"
+   ],
+   "ru": "Дай мне сказать!",
+   "why": "Lasciare + infinito без предлога."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Stavo ___ (dormire, gerundio) quando hai chiamato.",
+   "a": [
+    "dormendo"
+   ],
+   "ru": "Я спал, когда ты позвонил.",
+   "why": "Глаголы на -ere и -ire: -endo."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Che cosa stai ___ (fare, gerundio)?",
+   "a": [
+    "facendo"
+   ],
+   "ru": "Что ты делаешь?",
+   "why": "Fare → facendo."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Non riesco ___ dormire.",
+   "a": [
+    "a"
+   ],
+   "ru": "Не получается уснуть.",
+   "why": "Riuscire a."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Cerca ___ capirmi.",
+   "a": [
+    "di"
+   ],
+   "ru": "Постарайся меня понять.",
+   "why": "Cercare di — стараться."
+  }
+ ]
+}

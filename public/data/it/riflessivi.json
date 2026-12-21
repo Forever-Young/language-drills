@@ -1,0 +1,230 @@
+{
+ "id": "riflessivi",
+ "title": "Возвратные глаголы и si",
+ "blurb": "Mi lavo, ci vediamo, si mangia bene, si vendono case, me ne vado: одна форма, разные конструкции.",
+ "ref": {
+  "label": "Раздел 14",
+  "url": "https://italian.f-y.name/14.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "meaning",
+   "label": "Что значит si",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ieri mi ___ svegliato tardi.",
+   "opts": [
+    "sono",
+    "ho",
+    "sto"
+   ],
+   "a": [
+    "sono"
+   ],
+   "ru": "Вчера я проснулся поздно.",
+   "why": "Возвратные глаголы берут essere."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Le ragazze si sono ___ in fretta.",
+   "opts": [
+    "vestite",
+    "vestito",
+    "vestiti"
+   ],
+   "a": [
+    "vestite"
+   ],
+   "ru": "Девушки быстро оделись.",
+   "why": "С essere причастие согласуется с подлежащим."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Qui si ___ molto bene.",
+   "opts": [
+    "mangia",
+    "mangiano",
+    "mangiare"
+   ],
+   "a": [
+    "mangia"
+   ],
+   "ru": "Здесь очень вкусно кормят.",
+   "why": "Безличное si без дополнения — единственное число."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ appartamenti in centro.",
+   "opts": [
+    "Si vende",
+    "Si vendono"
+   ],
+   "a": [
+    "Si vendono"
+   ],
+   "ru": "Продаются квартиры в центре.",
+   "why": "Пассивное si согласуется с appartamenti."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Marta e Paolo si ___ sposati a giugno.",
+   "opts": [
+    "sono",
+    "hanno",
+    "erano stati"
+   ],
+   "a": [
+    "sono"
+   ],
+   "ru": "Марта и Паоло поженились в июне.",
+   "why": "Sposarsi — с essere."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "È tardi, me ne ___.",
+   "opts": [
+    "vado",
+    "vai",
+    "andare"
+   ],
+   "a": [
+    "vado"
+   ],
+   "ru": "Поздно, я пошёл.",
+   "why": "Andarsene: me ne vado — «ухожу»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Dobbiamo ___ presto domani.",
+   "opts": [
+    "alzarci",
+    "alzarsi",
+    "ci alzare"
+   ],
+   "a": [
+    "alzarci"
+   ],
+   "ru": "Завтра нам надо рано встать.",
+   "why": "В инфинитиве местоимение согласуется с лицом: noi — alzarci."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ho dimenticato di ___ i denti.",
+   "opts": [
+    "lavarmi",
+    "lavarsi",
+    "lavare mi"
+   ],
+   "a": [
+    "lavarmi"
+   ],
+   "ru": "Я забыл почистить зубы.",
+   "why": "Io — lavarmi."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Paolo ___ la giacca ed è uscito.",
+   "opts": [
+    "si è messo",
+    "si ha messo",
+    "ha messo si"
+   ],
+   "a": [
+    "si è messo"
+   ],
+   "ru": "Паоло надел куртку и вышел.",
+   "why": "Mettersi — с essere: si è messo."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "Si alza alle sette.",
+   "opts": [
+    "действие на себя",
+    "друг друга",
+    "безличное «люди, все»"
+   ],
+   "a": [
+    "действие на себя"
+   ],
+   "ru": "Он встаёт в семь.",
+   "why": "Alzarsi — вставать, буквально «поднимать себя»."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Si scrivono ogni giorno.",
+   "opts": [
+    "действие на себя",
+    "друг друга",
+    "безличное «люди, все»"
+   ],
+   "a": [
+    "друг друга"
+   ],
+   "ru": "Они переписываются каждый день.",
+   "why": "Взаимное si."
+  },
+  {
+   "id": "meaning-003",
+   "sub": "meaning",
+   "q": "In Italia si cena tardi.",
+   "opts": [
+    "действие на себя",
+    "друг друга",
+    "безличное «люди, все»"
+   ],
+   "a": [
+    "безличное «люди, все»"
+   ],
+   "ru": "В Италии ужинают поздно.",
+   "why": "Безличное si: так делают вообще."
+  },
+  {
+   "id": "meaning-004",
+   "sub": "meaning",
+   "q": "Si è mangiato tutta la torta.",
+   "opts": [
+    "съел целиком, с удовольствием",
+    "съели друг друга",
+    "безличное «люди, все»"
+   ],
+   "a": [
+    "съел целиком, с удовольствием"
+   ],
+   "ru": "Он съел весь торт.",
+   "why": "«Добавочное» si подчёркивает, что действие для себя и до конца."
+  },
+  {
+   "id": "meaning-005",
+   "sub": "meaning",
+   "q": "Ce ne andiamo.",
+   "opts": [
+    "Мы уходим.",
+    "Мы туда идём.",
+    "Нам этого хватает."
+   ],
+   "a": [
+    "Мы уходим."
+   ],
+   "why": "Andarsene — уходить."
+  }
+ ]
+}

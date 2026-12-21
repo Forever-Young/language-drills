@@ -15,9 +15,12 @@ for (const { code } of langs) {
     if (!index.topics.some((t) => t.group === g.id)) fail(`${code}: empty group ${g.id}`);
   }
   if (index.speed) {
-    const d = JSON.parse(fs.readFileSync(new URL(`${code}/${index.speed}.json`, root)));
+    const d = JSON.parse(fs.readFileSync(new URL(`${code}/${index.speed.file}.json`, root)));
+    if (!index.speed.title || !index.speed.text) fail(`${code}: speed needs a title and a text`);
     for (const v of d.verbs) for (const t of d.tenses) {
-      if (v.forms[t.id]?.length !== d.persons.length || v.forms[t.id].some((f) => !f)) fail(`${code}/${index.speed}: ${v.inf} ${t.id}`);
+      const f = v.forms[t.id];
+      if (d.persons.length ? f?.length !== d.persons.length : f && f.length !== 1) fail(`${code}/${index.speed.file}: ${v.inf} ${t.id}`);
+      if (f && f.some((x) => !x)) fail(`${code}/${index.speed.file}: empty form, ${v.inf} ${t.id}`);
     }
   }
   for (const meta of index.topics) {

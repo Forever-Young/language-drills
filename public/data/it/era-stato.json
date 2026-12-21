@@ -1,0 +1,212 @@
+{
+ "id": "era-stato",
+ "title": "Era или è stato: одна ситуация, две фразы",
+ "blurb": "Фон или событие: чем sapevo отличается от ho saputo, а era от è stato.",
+ "ref": {
+  "label": "Раздел 6",
+  "url": "https://italian.f-y.name/06.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать по смыслу"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Il film ___ noioso, così siamo usciti a metà.",
+   "opts": [
+    "era",
+    "è stato"
+   ],
+   "a": [
+    "era"
+   ],
+   "ru": "Фильм был скучный, и мы ушли с середины.",
+   "why": "Описываем фильм по ходу просмотра: imperfetto."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Il concerto ___ un successo: hanno applaudito dieci minuti.",
+   "opts": [
+    "era",
+    "è stato"
+   ],
+   "a": [
+    "è stato"
+   ],
+   "ru": "Концерт имел успех: аплодировали десять минут.",
+   "why": "Итог всего события — passato prossimo."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Quando siamo arrivati, ___ già buio.",
+   "opts": [
+    "era",
+    "è stato"
+   ],
+   "a": [
+    "era"
+   ],
+   "ru": "Когда мы приехали, было уже темно.",
+   "why": "Фон — imperfetto."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Da piccola Anna ___ molto timida.",
+   "opts": [
+    "era",
+    "è stata"
+   ],
+   "a": [
+    "era"
+   ],
+   "ru": "В детстве Анна была очень застенчивой.",
+   "why": "Описание в прошлом — imperfetto."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ha telefonato Luca: ___ malato e non poteva venire.",
+   "opts": [
+    "era",
+    "è stato"
+   ],
+   "a": [
+    "era"
+   ],
+   "ru": "Звонил Лука: он болел и не мог прийти.",
+   "why": "Состояние в момент звонка — imperfetto."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ malato tre giorni, poi è tornato al lavoro.",
+   "opts": [
+    "Era",
+    "È stato"
+   ],
+   "a": [
+    "È stato"
+   ],
+   "ru": "Он проболел три дня, потом вернулся на работу.",
+   "why": "Срок назван, состояние кончилось: passato prossimo."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Mentre ___, è squillato il telefono.",
+   "opts": [
+    "cenavamo",
+    "abbiamo cenato"
+   ],
+   "a": [
+    "cenavamo"
+   ],
+   "ru": "Пока мы ужинали, зазвонил телефон.",
+   "why": "Действие, внутри которого произошло другое, — imperfetto."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "C'era traffico, perciò ___ due ore ad arrivare.",
+   "opts": [
+    "ci mettevamo",
+    "ci abbiamo messo"
+   ],
+   "a": [
+    "ci abbiamo messo"
+   ],
+   "ru": "Были пробки, поэтому мы добирались два часа.",
+   "why": "Длительность подсчитана до конца — passato prossimo."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "Ho saputo la verità a marzo.",
+   "opts": [
+    "Я узнал правду в марте.",
+    "Я знал правду в марте."
+   ],
+   "a": [
+    "Я узнал правду в марте."
+   ],
+   "why": "Sapere в passato prossimo — момент, когда узнали."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Sapevo già la verità.",
+   "opts": [
+    "Я уже знал правду.",
+    "Я уже узнал правду."
+   ],
+   "a": [
+    "Я уже знал правду."
+   ],
+   "why": "Sapevo — состояние: знание уже было."
+  },
+  {
+   "id": "meaning-003",
+   "sub": "meaning",
+   "q": "Non è voluto venire.",
+   "opts": [
+    "Он отказался прийти.",
+    "Он не хотел приходить, а чем кончилось, не сказано."
+   ],
+   "a": [
+    "Он отказался прийти."
+   ],
+   "why": "Passato prossimo: решил и не пришёл."
+  },
+  {
+   "id": "meaning-004",
+   "sub": "meaning",
+   "q": "Non voleva venire.",
+   "opts": [
+    "Он отказался прийти.",
+    "Он не хотел приходить, а чем кончилось, не сказано."
+   ],
+   "a": [
+    "Он не хотел приходить, а чем кончилось, не сказано."
+   ],
+   "why": "Imperfetto описывает только нежелание."
+  },
+  {
+   "id": "meaning-005",
+   "sub": "meaning",
+   "q": "Ho conosciuto tuo fratello a Lecce.",
+   "opts": [
+    "Я познакомился с твоим братом в Лечче.",
+    "Я был знаком с твоим братом в Лечче."
+   ],
+   "a": [
+    "Я познакомился с твоим братом в Лечче."
+   ],
+   "why": "Conoscere в passato prossimo — момент знакомства."
+  },
+  {
+   "id": "meaning-006",
+   "sub": "meaning",
+   "q": "Siamo potuti entrare.",
+   "opts": [
+    "Нам удалось войти.",
+    "Мы могли бы войти, если бы захотели."
+   ],
+   "a": [
+    "Нам удалось войти."
+   ],
+   "why": "Возможность была и осуществилась."
+  }
+ ]
+}

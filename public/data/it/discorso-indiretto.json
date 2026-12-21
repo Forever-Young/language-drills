@@ -1,0 +1,205 @@
+{
+ "id": "discorso-indiretto",
+ "title": "Косвенная речь",
+ "blurb": "Dice che, ha detto che, mi ha chiesto di: как передать чужие слова, вопрос и просьбу.",
+ "ref": {
+  "label": "Раздел 10",
+  "url": "https://italian.f-y.name/10.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать форму"
+  },
+  {
+   "id": "transform",
+   "label": "Передать чужие слова",
+   "kind": "transform"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Anna ha detto che ___ stanca.",
+   "opts": [
+    "era",
+    "sia",
+    "sarà stata"
+   ],
+   "a": [
+    "era"
+   ],
+   "ru": "Анна сказала, что устала. Сказано было: «Sono stanca.»",
+   "why": "После ha detto настоящее обычно становится imperfetto."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ha detto che ___ il giorno dopo.",
+   "opts": [
+    "sarebbe venuto",
+    "verrebbe",
+    "viene"
+   ],
+   "a": [
+    "sarebbe venuto"
+   ],
+   "ru": "Он сказал, что придёт на следующий день. Сказано было: «Verrò domani.»",
+   "why": "Будущее в прошлом — condizionale composto."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Mi ha chiesto ___ aiutarlo.",
+   "opts": [
+    "di",
+    "che",
+    "a"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Он попросил меня помочь ему. Сказано было: «Aiutami!»",
+   "why": "Просьба: chiedere a qualcuno di + инфинитив."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Mi ha chiesto ___ avevo fame.",
+   "opts": [
+    "se",
+    "che",
+    "di"
+   ],
+   "a": [
+    "se"
+   ],
+   "ru": "Он спросил, голоден ли я. Сказано было: «Hai fame?»",
+   "why": "Вопрос без вопросительного слова вводит se."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ha detto che l'___ già visto.",
+   "opts": [
+    "aveva",
+    "ha",
+    "avrebbe"
+   ],
+   "a": [
+    "aveva"
+   ],
+   "ru": "Он сказал, что уже видел это. Сказано было: «L'ho già visto.»",
+   "why": "Passato prossimo становится trapassato prossimo."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Il medico mi ha detto ___ fumare meno.",
+   "opts": [
+    "di",
+    "che",
+    "per"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Врач сказал мне меньше курить. Сказано было: «Fumi meno.»",
+   "why": "Приказ и совет: dire di + инфинитив."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Marta dice che ___ sonno.",
+   "opts": [
+    "ha",
+    "abbia",
+    "aveva avuto"
+   ],
+   "a": [
+    "ha"
+   ],
+   "ru": "Марта говорит, что хочет спать. Сказано было: «Ho sonno.»",
+   "why": "После dice время не меняется, меняется лицо."
+  },
+  {
+   "id": "transform-001",
+   "sub": "transform",
+   "q": "Sono a casa.",
+   "a": [
+    "Luca ha detto che era a casa."
+   ],
+   "ru": "Я дома.",
+   "task": "Начните: Luca ha detto che…",
+   "why": "Sono → era."
+  },
+  {
+   "id": "transform-002",
+   "sub": "transform",
+   "q": "Non ho soldi.",
+   "a": [
+    "Luca ha detto che non aveva soldi."
+   ],
+   "ru": "У меня нет денег.",
+   "task": "Начните: Luca ha detto che…",
+   "why": "Ho → aveva."
+  },
+  {
+   "id": "transform-003",
+   "sub": "transform",
+   "q": "Ho perso le chiavi.",
+   "a": [
+    "Luca ha detto che aveva perso le chiavi."
+   ],
+   "ru": "Я потерял ключи.",
+   "task": "Начните: Luca ha detto che…",
+   "why": "Ho perso → aveva perso."
+  },
+  {
+   "id": "transform-004",
+   "sub": "transform",
+   "q": "Verrò.",
+   "a": [
+    "Luca ha detto che sarebbe venuto."
+   ],
+   "ru": "Я приду.",
+   "task": "Начните: Luca ha detto che…",
+   "why": "Verrò → sarebbe venuto."
+  },
+  {
+   "id": "transform-005",
+   "sub": "transform",
+   "q": "Vuoi un caffè?",
+   "a": [
+    "Luca mi ha chiesto se volevo un caffè."
+   ],
+   "ru": "Хочешь кофе?",
+   "task": "Начните: Luca mi ha chiesto…",
+   "why": "Вопрос без вопросительного слова: se."
+  },
+  {
+   "id": "transform-006",
+   "sub": "transform",
+   "q": "Chiudi la porta.",
+   "a": [
+    "Luca mi ha detto di chiudere la porta."
+   ],
+   "ru": "Закрой дверь.",
+   "task": "Начните: Luca mi ha detto di…",
+   "why": "Приказ: di + инфинитив."
+  },
+  {
+   "id": "transform-007",
+   "sub": "transform",
+   "q": "Non ti preoccupare.",
+   "a": [
+    "Luca mi ha detto di non preoccuparmi.",
+    "Luca mi ha detto di non mi preoccupare."
+   ],
+   "ru": "Не беспокойся.",
+   "task": "Начните: Luca mi ha detto di…",
+   "why": "Запрет: di non + инфинитив; ti → mi."
+  }
+ ]
+}

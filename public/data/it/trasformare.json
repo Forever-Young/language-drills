@@ -1,0 +1,206 @@
+{
+ "id": "trasformare",
+ "title": "Преобразуй фразу",
+ "blurb": "Другое время, местоимения вместо слов, запрет, вежливая просьба.",
+ "ref": {
+  "label": "Раздел 6",
+  "url": "https://italian.f-y.name/06.html"
+ },
+ "subs": [
+  {
+   "id": "time",
+   "label": "Другое время",
+   "kind": "transform"
+  },
+  {
+   "id": "pron",
+   "label": "Местоимения вместо слов",
+   "kind": "transform"
+  },
+  {
+   "id": "order",
+   "label": "Приказ, запрет, просьба",
+   "kind": "transform"
+  }
+ ],
+ "items": [
+  {
+   "id": "time-001",
+   "sub": "time",
+   "q": "Vado al mercato.",
+   "a": [
+    "Ieri sono andato al mercato.",
+    "Ieri sono andata al mercato."
+   ],
+   "ru": "Иду на рынок.",
+   "task": "Начните с ieri.",
+   "why": "Andare — с essere."
+  },
+  {
+   "id": "time-002",
+   "sub": "time",
+   "q": "Facciamo la cena insieme.",
+   "a": [
+    "Ieri abbiamo fatto la cena insieme."
+   ],
+   "ru": "Готовим ужин вместе.",
+   "task": "Начните с ieri.",
+   "why": "Fare → fatto."
+  },
+  {
+   "id": "time-003",
+   "sub": "time",
+   "q": "Marta mi dice la verità.",
+   "a": [
+    "Ieri Marta mi ha detto la verità."
+   ],
+   "ru": "Марта говорит мне правду.",
+   "task": "Начните с ieri.",
+   "why": "Dire → detto."
+  },
+  {
+   "id": "time-004",
+   "sub": "time",
+   "q": "Gioco a calcio ogni giorno.",
+   "a": [
+    "Da piccolo giocavo a calcio ogni giorno."
+   ],
+   "ru": "Играю в футбол каждый день.",
+   "task": "Начните с da piccolo.",
+   "why": "Привычка в прошлом — imperfetto."
+  },
+  {
+   "id": "time-005",
+   "sub": "time",
+   "q": "Abitiamo in centro.",
+   "a": [
+    "Prima abitavamo in centro."
+   ],
+   "ru": "Живём в центре.",
+   "task": "Начните с prima.",
+   "why": "Прежнее положение дел — imperfetto."
+  },
+  {
+   "id": "time-006",
+   "sub": "time",
+   "q": "Ho tempo.",
+   "a": [
+    "Domani avrò tempo."
+   ],
+   "ru": "У меня есть время.",
+   "task": "Начните с domani, используйте futuro.",
+   "why": "Основа futuro у avere — avr-."
+  },
+  {
+   "id": "pron-001",
+   "sub": "pron",
+   "q": "Do il libro a Pietro.",
+   "a": [
+    "Glielo do."
+   ],
+   "ru": "Даю книгу Пьетро.",
+   "task": "Замените оба дополнения местоимениями.",
+   "why": "Gli + lo = glielo."
+  },
+  {
+   "id": "pron-002",
+   "sub": "pron",
+   "q": "Compro i fiori.",
+   "a": [
+    "Li compro."
+   ],
+   "ru": "Покупаю цветы.",
+   "task": "Замените дополнение местоимением.",
+   "why": "I fiori → li."
+  },
+  {
+   "id": "pron-003",
+   "sub": "pron",
+   "q": "Ho comprato le scarpe.",
+   "a": [
+    "Le ho comprate."
+   ],
+   "ru": "Я купил туфли.",
+   "task": "Замените дополнение местоимением.",
+   "why": "С le причастие согласуется: comprate."
+  },
+  {
+   "id": "pron-004",
+   "sub": "pron",
+   "q": "Voglio due mele.",
+   "a": [
+    "Ne voglio due."
+   ],
+   "ru": "Хочу два яблока.",
+   "task": "Замените mele местоимением.",
+   "why": "Количество остаётся, существительное заменяет ne."
+  },
+  {
+   "id": "pron-005",
+   "sub": "pron",
+   "q": "Vado a Milano domani.",
+   "a": [
+    "Ci vado domani."
+   ],
+   "ru": "Завтра еду в Милан.",
+   "task": "Замените a Milano.",
+   "why": "Место заменяет ci."
+  },
+  {
+   "id": "order-001",
+   "sub": "order",
+   "q": "Apri la porta.",
+   "a": [
+    "Non aprire la porta."
+   ],
+   "ru": "Открой дверь.",
+   "task": "Превратите в запрет.",
+   "why": "Запрет на «ты» — non + инфинитив."
+  },
+  {
+   "id": "order-002",
+   "sub": "order",
+   "q": "Dimmi la verità.",
+   "a": [
+    "Non dirmi la verità.",
+    "Non mi dire la verità."
+   ],
+   "ru": "Скажи мне правду.",
+   "task": "Превратите в запрет.",
+   "why": "Местоимение — после инфинитива или перед ним."
+  },
+  {
+   "id": "order-003",
+   "sub": "order",
+   "q": "Aspetta un momento.",
+   "a": [
+    "Aspetti un momento."
+   ],
+   "ru": "Подожди минуту.",
+   "task": "Скажите то же на Lei.",
+   "why": "Форма Lei у глаголов на -are: aspetti."
+  },
+  {
+   "id": "order-004",
+   "sub": "order",
+   "q": "Vieni qui.",
+   "a": [
+    "Venga qui."
+   ],
+   "ru": "Иди сюда.",
+   "task": "Скажите то же на Lei.",
+   "why": "Форма Lei: venga."
+  },
+  {
+   "id": "order-005",
+   "sub": "order",
+   "q": "Voglio un caffè.",
+   "a": [
+    "Vorrei un caffè."
+   ],
+   "ru": "Хочу кофе.",
+   "task": "Сделайте просьбу вежливее, изменив только глагол.",
+   "why": "Vorrei — вежливая просьба."
+  }
+ ]
+}

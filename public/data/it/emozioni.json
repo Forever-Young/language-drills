@@ -1,0 +1,184 @@
+{
+ "id": "emozioni",
+ "title": "Эмоции и настроение",
+ "blurb": "Sono contento che, mi dà fastidio, sono stufo, meno male: сказать, что чувствуешь.",
+ "ref": {
+  "label": "Раздел 50",
+  "url": "https://italian.f-y.name/50.html#эмоции-и-настроение"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Sono contento che tu ___ qui.",
+   "opts": [
+    "sia",
+    "sei",
+    "essere"
+   ],
+   "a": [
+    "sia"
+   ],
+   "ru": "Рад, что ты здесь.",
+   "why": "Чувство о другом — congiuntivo."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Sono contento ___ essere qui.",
+   "opts": [
+    "di",
+    "che",
+    "a"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Рад, что я здесь.",
+   "why": "Одно подлежащее — di + инфинитив."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Mi ___ fastidio il rumore.",
+   "opts": [
+    "dà",
+    "fa",
+    "è"
+   ],
+   "a": [
+    "dà"
+   ],
+   "ru": "Меня раздражает шум.",
+   "why": "Dare fastidio."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Sono ___ di aspettare.",
+   "opts": [
+    "stufo",
+    "pieno",
+    "noioso"
+   ],
+   "a": [
+    "stufo"
+   ],
+   "ru": "Мне надоело ждать.",
+   "why": "Essere stufo di."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ho paura ___ cani.",
+   "opts": [
+    "dei",
+    "ai",
+    "i"
+   ],
+   "a": [
+    "dei"
+   ],
+   "ru": "Я боюсь собак.",
+   "why": "Avere paura di + артикль: dei."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ho paura che ___ tardi.",
+   "opts": [
+    "sia",
+    "è",
+    "essere"
+   ],
+   "a": [
+    "sia"
+   ],
+   "ru": "Боюсь, что уже поздно.",
+   "why": "Avere paura che + congiuntivo."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Non vedo l'ora ___ partire!",
+   "opts": [
+    "di",
+    "a",
+    "per"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Не могу дождаться отъезда!",
+   "why": "Non vedere l'ora di."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Mi ___, Marta! Quando torni?",
+   "opts": [
+    "manchi",
+    "manco",
+    "mancano"
+   ],
+   "a": [
+    "manchi"
+   ],
+   "ru": "Я скучаю по тебе, Марта! Когда вернёшься?",
+   "why": "«Ты мне недостаёшь»: подлежащее — tu."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Друг получил работу мечты.",
+   "opts": [
+    "Che bello, sono contento per te!",
+    "Che peccato!",
+    "Che barba!"
+   ],
+   "a": [
+    "Che bello, sono contento per te!"
+   ],
+   "why": "Che peccato — «как жаль», che barba — «скукотища»."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Ключи нашлись, хотя вы уже испугались.",
+   "opts": [
+    "Meno male!",
+    "Che delusione!",
+    "Basta!"
+   ],
+   "a": [
+    "Meno male!"
+   ],
+   "why": "Meno male — «слава богу»."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Подруга сидит грустная. Спросите, что случилось.",
+   "opts": [
+    "Che hai?",
+    "Che ho?",
+    "Cosa hai comprato?"
+   ],
+   "a": [
+    "Che hai?"
+   ],
+   "why": "Che hai? — «что с тобой?», буквально «что у тебя»."
+  }
+ ]
+}

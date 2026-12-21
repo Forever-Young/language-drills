@@ -22,6 +22,14 @@
   {
    "id": "pisat",
    "title": "Написание"
+  },
+  {
+   "id": "rech",
+   "title": "Живая речь"
+  },
+  {
+   "id": "practica",
+   "title": "Слух, порядок слов, ошибки"
   }
  ],
  "topics": [
@@ -264,6 +272,263 @@
    "count": 28,
    "slug": "ortografia",
    "group": "pisat"
+  },
+  {
+   "id": "era-stato",
+   "title": "Era или è stato: одна ситуация, две фразы",
+   "blurb": "Фон или событие: чем sapevo отличается от ho saputo, а era от è stato.",
+   "ref": {
+    "label": "Раздел 6",
+    "url": "https://italian.f-y.name/06.html"
+   },
+   "count": 14,
+   "slug": "era-e-stato",
+   "group": "vybor"
+  },
+  {
+   "id": "discorso-indiretto",
+   "title": "Косвенная речь",
+   "blurb": "Dice che, ha detto che, mi ha chiesto di: как передать чужие слова, вопрос и просьбу.",
+   "ref": {
+    "label": "Раздел 10",
+    "url": "https://italian.f-y.name/10.html"
+   },
+   "count": 14,
+   "slug": "discorso-indiretto",
+   "group": "vybor"
+  },
+  {
+   "id": "riflessivi",
+   "title": "Возвратные глаголы и si",
+   "blurb": "Mi lavo, ci vediamo, si mangia bene, si vendono case, me ne vado: одна форма, разные конструкции.",
+   "ref": {
+    "label": "Раздел 14",
+    "url": "https://italian.f-y.name/14.html"
+   },
+   "count": 14,
+   "slug": "si",
+   "group": "vybor"
+  },
+  {
+   "id": "diventare",
+   "title": "«Стать»: diventare, farsi, rimanere",
+   "blurb": "È diventato medico, si è fatto tardi, è rimasto sorpreso: один русский глагол, несколько итальянских.",
+   "ref": {
+    "label": "Раздел 15",
+    "url": "https://italian.f-y.name/15.html"
+   },
+   "count": 11,
+   "slug": "diventare",
+   "group": "vybor"
+  },
+  {
+   "id": "perifrasi",
+   "title": "Перифразы: stare per, smettere di, appena",
+   "blurb": "Начать, продолжить, перестать, вот-вот, только что: глагол плюс инфинитив или gerundio.",
+   "ref": {
+    "label": "Раздел 12",
+    "url": "https://italian.f-y.name/12.html"
+   },
+   "count": 14,
+   "slug": "perifrasi",
+   "group": "vybor"
+  },
+  {
+   "id": "verbi-simili",
+   "title": "Похожие глаголы",
+   "blurb": "Andare и venire, portare и prendere, sapere и conoscere, sentire и ascoltare.",
+   "ref": {
+    "label": "Раздел 17",
+    "url": "https://italian.f-y.name/17.html"
+   },
+   "count": 15,
+   "slug": "verbi-simili",
+   "group": "vybor"
+  },
+  {
+   "id": "tempo",
+   "title": "Время: da, fa, per, tra",
+   "blurb": "Живу здесь пять лет, два года назад, через час: какой предлог выбрать.",
+   "ref": {
+    "label": "Раздел 33",
+    "url": "https://italian.f-y.name/33.html"
+   },
+   "count": 12,
+   "slug": "da-fa-per",
+   "group": "slova"
+  },
+  {
+   "id": "numeri",
+   "title": "Числа, даты и время",
+   "blurb": "Ventuno, millenovecento, il primo maggio, le tre e mezza: числительные, даты и часы.",
+   "ref": {
+    "label": "Раздел 41",
+    "url": "https://italian.f-y.name/41.html"
+   },
+   "count": 14,
+   "slug": "numeri",
+   "group": "pisat"
+  },
+  {
+   "id": "famiglia",
+   "title": "Семья и родство",
+   "blurb": "Suocera, cognato, nuora, nipote: кто кому кем приходится.",
+   "ref": {
+    "label": "Раздел 58",
+    "url": "https://italian.f-y.name/58.html"
+   },
+   "count": 14,
+   "slug": "famiglia",
+   "group": "slova"
+  },
+  {
+   "id": "scuse",
+   "title": "Извиниться и пожалеть о сделанном",
+   "blurb": "Scusa, mi dispiace, chiedo scusa; avrei dovuto, mi sono pentito: извинения и сожаление.",
+   "ref": {
+    "label": "Раздел 48",
+    "url": "https://italian.f-y.name/48.html#извинения-и-сожаление"
+   },
+   "count": 13,
+   "slug": "scuse",
+   "group": "rech"
+  },
+  {
+   "id": "richieste",
+   "title": "Просьбы, советы, обещания",
+   "blurb": "Ti dispiace…?, se fossi in te, ci penso io, potevi avvisarmi: попросить, посоветовать, упрекнуть.",
+   "ref": {
+    "label": "Раздел 49",
+    "url": "https://italian.f-y.name/49.html#просьбы-и-советы"
+   },
+   "count": 11,
+   "slug": "richieste",
+   "group": "rech"
+  },
+  {
+   "id": "emozioni",
+   "title": "Эмоции и настроение",
+   "blurb": "Sono contento che, mi dà fastidio, sono stufo, meno male: сказать, что чувствуешь.",
+   "ref": {
+    "label": "Раздел 50",
+    "url": "https://italian.f-y.name/50.html#эмоции-и-настроение"
+   },
+   "count": 11,
+   "slug": "emozioni",
+   "group": "rech"
+  },
+  {
+   "id": "conversazione",
+   "title": "Как вести разговор",
+   "blurb": "Senti, a proposito, cioè, mi spiego?: начать, перебить, сменить тему и попрощаться.",
+   "ref": {
+    "label": "Раздел 51",
+    "url": "https://italian.f-y.name/51.html#вести-разговор"
+   },
+   "count": 10,
+   "slug": "conversazione",
+   "group": "rech"
+  },
+  {
+   "id": "cortesia",
+   "title": "Tu или Lei, вежливость",
+   "blurb": "Как обратиться, как смягчить просьбу, как начать и закончить письмо.",
+   "ref": {
+    "label": "Раздел 38",
+    "url": "https://italian.f-y.name/38.html"
+   },
+   "count": 11,
+   "slug": "tu-lei",
+   "group": "rech"
+  },
+  {
+   "id": "idiomi",
+   "title": "Идиомы",
+   "blurb": "In bocca al lupo, costare un occhio della testa, prendere in giro: узнать и вставить.",
+   "ref": {
+    "label": "Раздел 55",
+    "url": "https://italian.f-y.name/55.html"
+   },
+   "count": 12,
+   "slug": "idiomi",
+   "group": "rech"
+  },
+  {
+   "id": "dialoghi",
+   "title": "Диалоги по ситуациям",
+   "blurb": "В кафе, у врача, в магазине, по телефону: выберите уместный ответ.",
+   "ref": {
+    "label": "Раздел 47",
+    "url": "https://italian.f-y.name/47.html"
+   },
+   "count": 14,
+   "slug": "dialoghi",
+   "group": "rech"
+  },
+  {
+   "id": "dettato",
+   "title": "Диктант",
+   "blurb": "Фраза звучит вслух, вы её записываете: двойные согласные, ударения, апостроф.",
+   "ref": {
+    "label": "Раздел 39",
+    "url": "https://italian.f-y.name/39.html"
+   },
+   "count": 15,
+   "slug": "dettato",
+   "group": "practica"
+  },
+  {
+   "id": "errori",
+   "title": "Найди ошибку",
+   "blurb": "Фразы с типичными ошибками русскоязычных: исправьте прямо в строке.",
+   "ref": {
+    "label": "Раздел 60",
+    "url": "https://italian.f-y.name/60.html#ошибки-русскоязычных"
+   },
+   "count": 19,
+   "slug": "errori",
+   "group": "practica"
+  },
+  {
+   "id": "trasformare",
+   "title": "Преобразуй фразу",
+   "blurb": "Другое время, местоимения вместо слов, запрет, вежливая просьба.",
+   "ref": {
+    "label": "Раздел 6",
+    "url": "https://italian.f-y.name/06.html"
+   },
+   "count": 16,
+   "slug": "trasformare",
+   "group": "practica"
+  },
+  {
+   "id": "ordinare",
+   "title": "Собери фразу",
+   "blurb": "Расставить слова по порядку: местоимения, отрицание, наречия и вопросы.",
+   "ref": {
+    "label": "Раздел 16",
+    "url": "https://italian.f-y.name/16.html"
+   },
+   "count": 14,
+   "slug": "ordinare",
+   "group": "practica"
+  },
+  {
+   "id": "coppie",
+   "title": "Похоже на слух",
+   "blurb": "Pala или palla, nono или nonno, parlo или parlò: одно слово звучит, два на экране.",
+   "ref": {
+    "label": "Раздел 39",
+    "url": "https://italian.f-y.name/39.html"
+   },
+   "count": 17,
+   "slug": "coppie",
+   "group": "practica"
   }
- ]
+ ],
+ "speed": {
+  "file": "verbi",
+  "title": "Спряжения на время",
+  "text": "Сколько форм вы назовёте за минуту"
+ }
 }

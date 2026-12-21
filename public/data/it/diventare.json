@@ -1,0 +1,175 @@
+{
+ "id": "diventare",
+ "title": "«Стать»: diventare, farsi, rimanere",
+ "blurb": "È diventato medico, si è fatto tardi, è rimasto sorpreso: один русский глагол, несколько итальянских.",
+ "ref": {
+  "label": "Раздел 15",
+  "url": "https://italian.f-y.name/15.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать глагол"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Mia sorella è ___ medico.",
+   "opts": [
+    "diventata",
+    "fatta",
+    "venuta"
+   ],
+   "a": [
+    "diventata"
+   ],
+   "ru": "Моя сестра стала врачом.",
+   "why": "Профессия — diventare."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Andiamo, si è ___ tardi.",
+   "opts": [
+    "fatto",
+    "diventato",
+    "rimasto"
+   ],
+   "a": [
+    "fatto"
+   ],
+   "ru": "Пойдём, уже поздно.",
+   "why": "Farsi tardi — «становиться поздно»."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Sono ___ senza parole.",
+   "opts": [
+    "rimasto",
+    "diventato",
+    "fatto"
+   ],
+   "a": [
+    "rimasto"
+   ],
+   "ru": "Я потерял дар речи.",
+   "why": "Rimanere — оказаться в состоянии после события."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "È ___ rosso per la vergogna.",
+   "opts": [
+    "diventato",
+    "rimasto",
+    "fatto"
+   ],
+   "a": [
+    "diventato"
+   ],
+   "ru": "Он покраснел от стыда.",
+   "why": "Цвет лица — diventare rosso."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Con quel film è ___ famosa.",
+   "opts": [
+    "diventata",
+    "rimasta",
+    "stata fatta"
+   ],
+   "a": [
+    "diventata"
+   ],
+   "ru": "С этим фильмом она стала знаменитой.",
+   "why": "Новое качество — diventare."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Mi è ___ fame.",
+   "opts": [
+    "venuta",
+    "diventata",
+    "fatta"
+   ],
+   "a": [
+    "venuta"
+   ],
+   "ru": "Мне захотелось есть.",
+   "why": "Venire fame, sete, sonno — «захотелось»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "È ___ vedova molto giovane.",
+   "opts": [
+    "rimasta",
+    "fatta",
+    "venuta"
+   ],
+   "a": [
+    "rimasta"
+   ],
+   "ru": "Она овдовела совсем молодой.",
+   "why": "Rimanere vedova — овдоветь."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ha ___ a piovere.",
+   "opts": [
+    "cominciato",
+    "diventato",
+    "rimasto"
+   ],
+   "a": [
+    "cominciato"
+   ],
+   "ru": "Стал идти дождь.",
+   "why": "«Стать» + действие — cominciare a."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Он стал учителем.",
+   "a": [
+    "È diventato insegnante.",
+    "Lui è diventato insegnante.",
+    "È diventato un insegnante.",
+    "È diventato professore.",
+    "È diventato maestro."
+   ],
+   "why": "Профессия — diventare."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Становится холодно.",
+   "a": [
+    "Si sta facendo freddo.",
+    "Comincia a fare freddo.",
+    "Sta diventando freddo.",
+    "Fa sempre più freddo."
+   ],
+   "why": "О погоде: comincia a fare freddo."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Мне захотелось спать.",
+   "a": [
+    "Mi è venuto sonno."
+   ],
+   "why": "Venire sonno: сон «приходит»."
+  }
+ ]
+}

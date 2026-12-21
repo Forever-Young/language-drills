@@ -1,0 +1,211 @@
+{
+ "id": "famiglia",
+ "title": "Семья и родство",
+ "blurb": "Suocera, cognato, nuora, nipote: кто кому кем приходится.",
+ "ref": {
+  "label": "Раздел 58",
+  "url": "https://italian.f-y.name/58.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать слово"
+  },
+  {
+   "id": "form",
+   "label": "Вписать слово"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Il fratello di mia madre è mio ___.",
+   "opts": [
+    "zio",
+    "cugino",
+    "nipote"
+   ],
+   "a": [
+    "zio"
+   ],
+   "ru": "Брат моей мамы — мой дядя.",
+   "why": "Zio — дядя, cugino — двоюродный брат."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "La figlia di mio zio è mia ___.",
+   "opts": [
+    "cugina",
+    "nipote",
+    "cognata"
+   ],
+   "a": [
+    "cugina"
+   ],
+   "ru": "Дочь моего дяди — моя двоюродная сестра.",
+   "why": "Cugina."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Il figlio di mia sorella è mio ___.",
+   "opts": [
+    "nipote",
+    "cugino",
+    "genero"
+   ],
+   "a": [
+    "nipote"
+   ],
+   "ru": "Сын моей сестры — мой племянник.",
+   "why": "Nipote — и племянник, и внук."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "La madre di mia moglie è mia ___.",
+   "opts": [
+    "suocera",
+    "nuora",
+    "cognata"
+   ],
+   "a": [
+    "suocera"
+   ],
+   "ru": "Мать моей жены — моя тёща.",
+   "why": "Suocera — и тёща, и свекровь."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Il marito di mia figlia è mio ___.",
+   "opts": [
+    "genero",
+    "cognato",
+    "suocero"
+   ],
+   "a": [
+    "genero"
+   ],
+   "ru": "Муж моей дочери — мой зять.",
+   "why": "Genero — муж дочери."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "La moglie di mio figlio è mia ___.",
+   "opts": [
+    "nuora",
+    "cognata",
+    "nipote"
+   ],
+   "a": [
+    "nuora"
+   ],
+   "ru": "Жена моего сына — моя невестка.",
+   "why": "Nuora."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Il fratello di mio marito è mio ___.",
+   "opts": [
+    "cognato",
+    "genero",
+    "zio"
+   ],
+   "a": [
+    "cognato"
+   ],
+   "ru": "Брат моего мужа — мой деверь.",
+   "why": "Cognato — деверь, шурин, муж сестры."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "I miei ___ vivono a Verona: mio padre non vuole trasferirsi.",
+   "opts": [
+    "genitori",
+    "parenti",
+    "padri"
+   ],
+   "a": [
+    "genitori"
+   ],
+   "ru": "Мои родители живут в Вероне: папа не хочет переезжать.",
+   "why": "Genitori — родители, parenti — родственники."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___ sorella si chiama Giulia.",
+   "opts": [
+    "Mia",
+    "La mia",
+    "Il mio"
+   ],
+   "a": [
+    "Mia"
+   ],
+   "ru": "Мою сестру зовут Джулия.",
+   "why": "Родственник в единственном числе — без артикля."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "___ fratelli abitano a Torino.",
+   "opts": [
+    "I miei",
+    "Miei",
+    "Mie"
+   ],
+   "a": [
+    "I miei"
+   ],
+   "ru": "Мои братья живут в Турине.",
+   "why": "Во множественном числе артикль нужен."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Il padre di mio padre è mio ___.",
+   "a": [
+    "nonno"
+   ],
+   "ru": "Отец моего отца — мой дедушка.",
+   "why": "Nonno."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "La sorella di mio padre è mia ___.",
+   "a": [
+    "zia"
+   ],
+   "ru": "Сестра моего отца — моя тётя.",
+   "why": "Zia."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "I figli dei miei figli sono i miei ___.",
+   "a": [
+    "nipoti"
+   ],
+   "ru": "Дети моих детей — мои внуки.",
+   "why": "Nipoti — внуки и племянники."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "La nuova moglie di mio padre è la mia ___.",
+   "a": [
+    "matrigna"
+   ],
+   "ru": "Новая жена моего отца — моя мачеха.",
+   "why": "Matrigna; отчим — patrigno."
+  }
+ ]
+}

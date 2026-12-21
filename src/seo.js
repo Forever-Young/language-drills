@@ -10,8 +10,9 @@ const SPECIAL = {
   today: ["Задание дня", "Десять вопросов из разных тем, каждый день новые, с проверкой ответа и объяснением."],
   training: ["Общая тренировка", "Вопросы из всех тем сразу; чаще встречаются те, где вы ошибаетесь."],
   test: ["С чего начать", "Короткий тест: 20 вопросов покажут, с каких тем стоит начать."],
-  speed: ["Спряжения на время", "Сколько форм глагола вы назовёте за минуту."],
 };
+
+const specialPages = (index) => (index.speed ? { ...SPECIAL, speed: [index.speed.title, `${index.speed.text}.`] } : SPECIAL);
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
@@ -56,8 +57,9 @@ async function describe(env, origin, path) {
   if (parts[1] === "stats") {
     return { status: 200, lang: lang.code, noindex: true, title: `Статистика · ${lang.name} · ${SITE}`, description: "Ваш прогресс по темам.", heading: "Статистика" };
   }
-  if (Object.hasOwn(SPECIAL, parts[1]) && (parts[1] !== "speed" || index.speed)) {
-    const [title, description] = SPECIAL[parts[1]];
+  const special = specialPages(index);
+  if (Object.hasOwn(special, parts[1])) {
+    const [title, description] = special[parts[1]];
     return {
       status: 200, lang: lang.code, canonical: `/${lang.code}/${parts[1]}`, title: `${title} · ${lang.name} · ${SITE}`, description,
       heading: title, links: [{ href: `/${lang.code}/`, text: `Все темы: ${lang.name}` }],
@@ -113,7 +115,7 @@ export async function sitemap(env, url, origin) {
   for (const l of await languages(env, url.origin)) {
     const index = await assetJSON(env, url.origin, `/data/${l.code}/index.json`);
     if (!index) continue;
-    const special = Object.keys(SPECIAL).filter((k) => k !== "speed" || index.speed);
+    const special = Object.keys(specialPages(index));
     locs.push(`/${l.code}/`, ...special.map((k) => `/${l.code}/${k}`), ...index.topics.map((t) => `/${l.code}/${t.slug || t.id}`));
   }
   const body = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${locs.map((p) => `  <url><loc>${esc(origin + p)}</loc></url>`).join("\n")}\n</urlset>\n`;

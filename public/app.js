@@ -395,9 +395,11 @@ function stripAccents(s) {
 function check(item, answer) {
   const a = norm(answer);
   if (!a) return null;
+  // Options can differ only in a capital letter, so they are compared as they are.
+  if (item.opts) return { ok: item.a.includes(answer), exact: true };
   for (const right of item.a) if (norm(right) === a) return { ok: true, exact: true };
   // An option is clicked, not typed: hablo and habló are different answers there.
-  if (!item.strict && !item.opts) for (const right of item.a) if (stripAccents(norm(right)) === stripAccents(a)) return { ok: true, exact: false, right };
+  if (!item.strict) for (const right of item.a) if (stripAccents(norm(right)) === stripAccents(a)) return { ok: true, exact: false, right };
   return { ok: false };
 }
 
@@ -529,7 +531,7 @@ function renderTopics() {
       ["today", "Задание дня", "10 вопросов из разных тем, каждый день новые"],
       ["training", "Общая тренировка", "Все темы сразу, чаще — где вы ошибаетесь"],
       ["test", "С чего начать", "20 вопросов покажут, какие темы стоит пройти"],
-      ...(t.speed ? [["speed", "Спряжения на время", "Сколько форм вы назовёте за минуту"]] : []),
+      ...(t.speed ? [["speed", t.speed.title, t.speed.text]] : []),
     ].map(([path, title, text]) => `<a class="card" data-link href="/${State.lang}/${path}"><b>${title}</b><small>${text}</small></a>`).join("")}</div>
     <nav class="groups" aria-label="Группы тем">${t.groups.map((g) => `<button type="button" class="link" data-group="${esc(g.id)}">${esc(g.title)}</button>`).join("")}</nav>
     ${t.groups.map((g) => `<h2 id="group-${esc(g.id)}" tabindex="-1">${esc(g.title)}</h2>
@@ -963,13 +965,13 @@ function testResult(S) {
 const SPEED_SECONDS = 60;
 
 async function renderSpeed() {
-  const data = await getJSON(`/data/${State.lang}/${State.topics.speed}.json`);
+  const data = await getJSON(`/data/${State.lang}/${State.topics.speed.file}.json`);
   const bestKey = `drills:speed:${State.lang}`;
   const best = () => { try { return Number(localStorage.getItem(bestKey)) || 0; } catch { return 0; } };
-  const extra = `<fieldset><legend>Времена</legend>${data.tenses.map((t, i) =>
+  const extra = `<fieldset><legend>Что назвать</legend>${data.tenses.map((t, i) =>
     `<label class="check"><input type="checkbox" name="tense" value="${esc(t.id)}" ${i < 3 ? "checked" : ""}> ${esc(t.label)}</label>`).join("")}</fieldset>
     ${best() ? `<p class="muted">Лучший результат: ${best()}</p>` : ""}`;
-  renderIntro("Спряжения на время", "Минута на то, чтобы назвать как можно больше форм. Пишите форму и нажимайте Enter. Без ударения ответ не засчитывается.", extra, (form) => {
+  renderIntro(State.topics.speed.title, "Минута на то, чтобы назвать как можно больше форм. Пишите форму и нажимайте Enter. Форма засчитывается, только если написана точно, со всеми знаками над буквами.", extra, (form) => {
     const tenses = [...form.querySelectorAll("input[name=tense]:checked")].map((x) => x.value);
     if (tenses.length) runSpeed(data, tenses, bestKey, best());
   });
@@ -978,7 +980,8 @@ async function renderSpeed() {
 function runSpeed(data, tenses, bestKey, best) {
   const cards = [];
   for (const v of data.verbs) for (const t of data.tenses) {
-    if (tenses.includes(t.id)) data.persons.forEach((p, i) => cards.push({ verb: v, tense: t, person: p, form: v.forms[t.id][i] }));
+    // Without persons (three forms of a verb, word building) there is one form per task.
+    if (tenses.includes(t.id) && v.forms[t.id]) v.forms[t.id].forEach((form, i) => cards.push({ verb: v, tense: t, person: data.persons[i], form }));
   }
   let deck = shuffle(cards), card, right = 0;
   const missed = [];
@@ -992,12 +995,13 @@ function runSpeed(data, tenses, bestKey, best) {
       <button class="btn" type="submit">Дальше&nbsp;→</button></form>
     <p id="s-last" class="muted" aria-live="polite">&nbsp;</p>`;
   const input = $("s-input");
+  const shown = (c) => `${c.person || ""} ${c.form.replaceAll("/", " / ")}`.trim();
   for (const b of box.querySelectorAll(".accents button")) b.onclick = () => insertAtCursor(input, b.textContent);
   const draw = () => {
     if (!deck.length) deck = shuffle(cards);
     card = deck.pop();
     $("s-tense").textContent = card.tense.label;
-    $("s-q").textContent = `${card.person} · ${card.verb.inf}`;
+    $("s-q").textContent = card.person ? `${card.person} · ${card.verb.inf}` : card.verb.inf;
     $("s-score").textContent = `Верно: ${right}`;
     input.value = ""; input.focus();
   };
@@ -1011,16 +1015,16 @@ function runSpeed(data, tenses, bestKey, best) {
     if (right > best) try { localStorage.setItem(bestKey, String(right)); } catch {}
     box.innerHTML = `<p class="score">${right}</p>
       <p class="lead">${right > best && best ? `Новый рекорд, раньше было ${best}.` : right > best ? "Первый результат записан." : `Лучший результат: ${best}.`}</p>
-      ${missed.length ? `<h2>Что не вышло</h2><ul class="mistakes">${missed.map((m) => `<li><b>${esc(m.person)} ${esc(m.form)}</b> <span class="muted">— ${esc(m.verb.inf)}, ${esc(m.tense.label)}. Ваш ответ: ${esc(m.given || "—")}</span></li>`).join("")}</ul>` : ""}
+      ${missed.length ? `<h2>Что не вышло</h2><ul class="mistakes">${missed.map((m) => `<li><b>${esc(shown(m))}</b> <span class="muted">— ${esc(m.verb.inf)}, ${esc(m.tense.label)}. Ваш ответ: ${esc(m.given || "—")}</span></li>`).join("")}</ul>` : ""}
       <div class="row"><button class="btn" id="s-again">Ещё раз</button><a class="ghost" data-link href="/${State.lang}/">Все темы</a></div>`;
     $("s-again").onclick = renderSpeed;
   };
   $("s-form").onsubmit = (e) => {
     e.preventDefault();
     const given = input.value.trim();
-    const ok = norm(given) === norm(card.form);
+    const ok = card.form.split("/").some((f) => norm(f) === norm(given)); // got/gotten
     if (ok) right++; else missed.push({ ...card, given });
-    $("s-last").textContent = ok ? `✓ ${card.form}` : `✗ ${card.person} ${card.form}`;
+    $("s-last").textContent = ok ? `✓ ${card.form}` : `✗ ${shown(card)}`;
     draw();
   };
   const timer = setInterval(tick, 250);

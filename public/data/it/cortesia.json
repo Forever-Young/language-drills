@@ -1,0 +1,166 @@
+{
+ "id": "cortesia",
+ "title": "Tu или Lei, вежливость",
+ "blurb": "Как обратиться, как смягчить просьбу, как начать и закончить письмо.",
+ "ref": {
+  "label": "Раздел 38",
+  "url": "https://italian.f-y.name/38.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать форму"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Buongiorno, signora. Come ___?",
+   "opts": [
+    "sta",
+    "stai",
+    "state"
+   ],
+   "a": [
+    "sta"
+   ],
+   "ru": "Добрый день, синьора. Как поживаете?",
+   "why": "К одному незнакомому человеку — Lei: sta."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Signor Conti, è ___ questo ombrello?",
+   "opts": [
+    "Suo",
+    "tuo",
+    "vostro"
+   ],
+   "a": [
+    "Suo"
+   ],
+   "ru": "Синьор Конти, это ваш зонт?",
+   "why": "К Lei относится Suo."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Signora, ___ aiuto?",
+   "opts": [
+    "La",
+    "Le",
+    "Ti"
+   ],
+   "a": [
+    "La"
+   ],
+   "ru": "Синьора, вам помочь?",
+   "why": "Aiutare + прямое дополнение: La."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Dottore, ___ telefono domani.",
+   "opts": [
+    "Le",
+    "La",
+    "Lo"
+   ],
+   "a": [
+    "Le"
+   ],
+   "ru": "Доктор, я позвоню вам завтра.",
+   "why": "Telefonare a — косвенное дополнение: Le."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ragazzi, che cosa ___?",
+   "opts": [
+    "prendete",
+    "prende",
+    "prendi"
+   ],
+   "a": [
+    "prendete"
+   ],
+   "ru": "Ребята, что будете?",
+   "why": "К нескольким — voi."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ dottoressa Vitali,",
+   "opts": [
+    "Gentile",
+    "Cara",
+    "Ciao"
+   ],
+   "a": [
+    "Gentile"
+   ],
+   "ru": "Уважаемая госпожа Витали! (Начало официального письма)",
+   "why": "Gentile — нейтрально-официально, cara — близким."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___, Irina Sokolova",
+   "opts": [
+    "Cordiali saluti",
+    "Baci",
+    "A dopo"
+   ],
+   "a": [
+    "Cordiali saluti"
+   ],
+   "ru": "С уважением, Ирина Соколова. (Конец официального письма)",
+   "why": "Cordiali saluti."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Mi ___ (dire, Lei), per favore.",
+   "a": [
+    "dica"
+   ],
+   "ru": "Скажите, пожалуйста.",
+   "why": "Вежливый императив — форма congiuntivo: dica."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "___ (entrare, Lei) pure!",
+   "a": [
+    "Entri"
+   ],
+   "ru": "Входите, пожалуйста!",
+   "why": "Глаголы на -are: entri."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Scusi, ___ (potere, Lei, condizionale) ripetere?",
+   "a": [
+    "potrebbe"
+   ],
+   "ru": "Извините, не могли бы вы повторить?",
+   "why": "Condizionale смягчает просьбу."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Non si ___ (preoccupare, Lei).",
+   "a": [
+    "preoccupi"
+   ],
+   "ru": "Не беспокойтесь.",
+   "why": "Запрет на Lei: non + congiuntivo."
+  }
+ ]
+}

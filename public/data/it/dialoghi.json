@@ -1,0 +1,236 @@
+{
+ "id": "dialoghi",
+ "title": "Диалоги по ситуациям",
+ "blurb": "В кафе, у врача, в магазине, по телефону: выберите уместный ответ.",
+ "ref": {
+  "label": "Раздел 47",
+  "url": "https://italian.f-y.name/47.html"
+ },
+ "subs": [
+  {
+   "id": "caffe",
+   "label": "Кафе и магазин",
+   "kind": "reply"
+  },
+  {
+   "id": "medico",
+   "label": "Врач, учреждения, жильё",
+   "kind": "reply"
+  },
+  {
+   "id": "amici",
+   "label": "Телефон и друзья",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "caffe-001",
+   "sub": "caffe",
+   "q": "Barista: Che cosa prende?",
+   "opts": [
+    "Un cappuccino, grazie.",
+    "Sono un cappuccino.",
+    "Prende un cappuccino."
+   ],
+   "a": [
+    "Un cappuccino, grazie."
+   ],
+   "ru": "Бариста: Что будете?",
+   "why": "Достаточно назвать заказ; grazie или per favore — вежливо."
+  },
+  {
+   "id": "caffe-002",
+   "sub": "caffe",
+   "q": "Cameriere: Desidera altro?",
+   "opts": [
+    "No, grazie, basta così.",
+    "No, grazie, basta!",
+    "Prego, desidero."
+   ],
+   "a": [
+    "No, grazie, basta così."
+   ],
+   "ru": "Официант: Что-нибудь ещё?",
+   "why": "Basta così — «этого достаточно». Резкое basta! — «хватит!»."
+  },
+  {
+   "id": "caffe-003",
+   "sub": "caffe",
+   "q": "Вы закончили есть и хотите заплатить.",
+   "opts": [
+    "Il conto, per favore.",
+    "La fattura del ristorante, prego.",
+    "Il racconto, per favore."
+   ],
+   "a": [
+    "Il conto, per favore."
+   ],
+   "why": "Счёт в ресторане — il conto. Fattura — счёт для фирмы."
+  },
+  {
+   "id": "caffe-004",
+   "sub": "caffe",
+   "q": "Commessa: Posso aiutarLa? — Вы просто смотрите.",
+   "opts": [
+    "Grazie, do solo un'occhiata.",
+    "No, sono guardando.",
+    "Sì, mi guardi."
+   ],
+   "a": [
+    "Grazie, do solo un'occhiata."
+   ],
+   "ru": "Продавщица: Вам помочь?",
+   "why": "Dare un'occhiata — взглянуть."
+  },
+  {
+   "id": "caffe-005",
+   "sub": "caffe",
+   "q": "Рубашка мала, нужен размер больше.",
+   "opts": [
+    "Ha una taglia più grande?",
+    "Ha un numero più alto di telefono?",
+    "Lei è più grande?"
+   ],
+   "a": [
+    "Ha una taglia più grande?"
+   ],
+   "why": "Taglia — размер одежды, numero — обуви."
+  },
+  {
+   "id": "medico-001",
+   "sub": "medico",
+   "q": "Dottoressa: Che cosa si sente?",
+   "opts": [
+    "Ho mal di gola da ieri.",
+    "Sono male di gola.",
+    "La mia gola è dolore."
+   ],
+   "a": [
+    "Ho mal di gola da ieri."
+   ],
+   "ru": "Врач: Что вас беспокоит?",
+   "why": "Avere mal di + часть тела."
+  },
+  {
+   "id": "medico-002",
+   "sub": "medico",
+   "q": "Dottore: È allergico a qualcosa?",
+   "opts": [
+    "Sì, alla penicillina.",
+    "Sì, di penicillina.",
+    "Sì, dalla penicillina."
+   ],
+   "a": [
+    "Sì, alla penicillina."
+   ],
+   "ru": "Врач: У вас есть на что-нибудь аллергия?",
+   "why": "Allergico a."
+  },
+  {
+   "id": "medico-003",
+   "sub": "medico",
+   "q": "Impiegato: Ha un appuntamento?",
+   "opts": [
+    "Sì, alle dieci e mezza.",
+    "Sì, ho un fidanzato.",
+    "No, ho già mangiato."
+   ],
+   "a": [
+    "Sì, alle dieci e mezza."
+   ],
+   "ru": "Служащий: Вы записаны?",
+   "why": "Appuntamento — и запись, и свидание."
+  },
+  {
+   "id": "medico-004",
+   "sub": "medico",
+   "q": "Padrone di casa: Qualche problema con l'appartamento? — Не работает отопление.",
+   "opts": [
+    "Sì, il riscaldamento non funziona.",
+    "Sì, il riscaldamento non lavora.",
+    "Sì, il caldo è chiuso."
+   ],
+   "a": [
+    "Sì, il riscaldamento non funziona."
+   ],
+   "ru": "Хозяин: Какие-то проблемы с квартирой?",
+   "why": "О технике — funzionare, о людях — lavorare."
+  },
+  {
+   "id": "amici-001",
+   "sub": "amici",
+   "q": "Pronto?",
+   "opts": [
+    "Pronto, sono Pavel. C'è Marta?",
+    "Pronto, io Pavel.",
+    "Sono pronto, grazie."
+   ],
+   "a": [
+    "Pronto, sono Pavel. C'è Marta?"
+   ],
+   "ru": "Алло?",
+   "why": "Pronto — «алло», представляются: sono…"
+  },
+  {
+   "id": "amici-002",
+   "sub": "amici",
+   "q": "Ci vediamo sabato? — Вы заняты, предложите другой день.",
+   "opts": [
+    "Sabato non posso. Ti va bene domenica?",
+    "Sabato mi vedo.",
+    "Sabato va via."
+   ],
+   "a": [
+    "Sabato non posso. Ti va bene domenica?"
+   ],
+   "ru": "Увидимся в субботу?",
+   "why": "Ti va bene…? — «тебе подходит?»."
+  },
+  {
+   "id": "amici-003",
+   "sub": "amici",
+   "q": "Ti va di andare al cinema?",
+   "opts": [
+    "Volentieri! A che ora?",
+    "Sì, mi vado.",
+    "Vado bene, grazie."
+   ],
+   "a": [
+    "Volentieri! A che ora?"
+   ],
+   "ru": "Не хочешь сходить в кино?",
+   "why": "Ti va di…? — «хочется ли тебе»."
+  },
+  {
+   "id": "amici-004",
+   "sub": "amici",
+   "q": "Quanto tempo! Come stai?",
+   "opts": [
+    "Bene, e tu? Che mi racconti?",
+    "Due ore.",
+    "Sono le tre."
+   ],
+   "a": [
+    "Bene, e tu? Che mi racconti?"
+   ],
+   "ru": "Сколько лет! Как ты?",
+   "why": "Quanto tempo! — приветствие после долгой разлуки."
+  },
+  {
+   "id": "amici-005",
+   "sub": "amici",
+   "q": "Grazie mille di tutto!",
+   "opts": [
+    "Figurati!",
+    "Per favore.",
+    "Niente grazie."
+   ],
+   "a": [
+    "Figurati!"
+   ],
+   "ru": "Большое спасибо за всё!",
+   "why": "Figurati — «не за что»; per favore — «пожалуйста» только в просьбе."
+  }
+ ]
+}

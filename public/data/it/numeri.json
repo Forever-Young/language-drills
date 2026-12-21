@@ -1,0 +1,196 @@
+{
+ "id": "numeri",
+ "title": "Числа, даты и время",
+ "blurb": "Ventuno, millenovecento, il primo maggio, le tre e mezza: числительные, даты и часы.",
+ "ref": {
+  "label": "Раздел 41",
+  "url": "https://italian.f-y.name/41.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Написать словами"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Sono ___ e mezza.",
+   "opts": [
+    "le tre",
+    "tre",
+    "i tre"
+   ],
+   "a": [
+    "le tre"
+   ],
+   "ru": "Половина четвёртого.",
+   "why": "Часы — с артиклем le."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___ l'una e un quarto.",
+   "opts": [
+    "È",
+    "Sono",
+    "Fa"
+   ],
+   "a": [
+    "È"
+   ],
+   "ru": "Четверть второго.",
+   "why": "С l'una — единственное число: è."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Oggi è il ___ maggio.",
+   "opts": [
+    "primo",
+    "uno",
+    "un"
+   ],
+   "a": [
+    "primo"
+   ],
+   "ru": "Сегодня первое мая.",
+   "why": "Первое число — primo, остальные — обычные числа."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Sono nato ___ 1990.",
+   "opts": [
+    "nel",
+    "in",
+    "al"
+   ],
+   "a": [
+    "nel"
+   ],
+   "ru": "Я родился в 1990 году.",
+   "why": "Год — с артиклем: nel."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Costa due ___ euro.",
+   "opts": [
+    "mila",
+    "mille",
+    "migliaia"
+   ],
+   "a": [
+    "mila"
+   ],
+   "ru": "Стоит две тысячи евро.",
+   "why": "Mille → mila после числа."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ho comprato una ventina ___ uova.",
+   "opts": [
+    "di",
+    "—",
+    "delle"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Я купил десятка два яиц.",
+   "why": "Ventina di + существительное."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ci vediamo ___ lunedì, come sempre: tutte le settimane.",
+   "opts": [
+    "il",
+    "al",
+    "nel"
+   ],
+   "a": [
+    "il"
+   ],
+   "ru": "Встречаемся по понедельникам, как всегда.",
+   "why": "Il lunedì — каждый понедельник."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "21 — ___",
+   "a": [
+    "ventuno"
+   ],
+   "ru": "двадцать один",
+   "why": "Venti теряет -i перед uno: ventuno."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "28 — ___",
+   "a": [
+    "ventotto"
+   ],
+   "ru": "двадцать восемь",
+   "why": "Venti теряет -i перед otto: ventotto."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "33 — ___",
+   "a": [
+    "trentatré"
+   ],
+   "ru": "тридцать три",
+   "why": "Составные с tre на конце пишут с ударением: trentatré."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "100 — ___",
+   "a": [
+    "cento"
+   ],
+   "ru": "сто",
+   "why": "Cento не меняется."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "1900 — ___",
+   "a": [
+    "millenovecento"
+   ],
+   "ru": "тысяча девятьсот",
+   "why": "Пишется в одно слово."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "5º — ___",
+   "a": [
+    "quinto"
+   ],
+   "ru": "пятый",
+   "why": "Quinto."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "11º — ___",
+   "a": [
+    "undicesimo"
+   ],
+   "ru": "одиннадцатый",
+   "why": "С одиннадцати: число без последней гласной + -esimo."
+  }
+ ]
+}

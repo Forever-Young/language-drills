@@ -1,0 +1,168 @@
+{
+ "id": "conversazione",
+ "title": "Как вести разговор",
+ "blurb": "Senti, a proposito, cioè, mi spiego?: начать, перебить, сменить тему и попрощаться.",
+ "ref": {
+  "label": "Раздел 51",
+  "url": "https://italian.f-y.name/51.html#вести-разговор"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___, Marta, hai un minuto?",
+   "opts": [
+    "Senti",
+    "Senta",
+    "Sentire"
+   ],
+   "a": [
+    "Senti"
+   ],
+   "ru": "Слушай, Марта, есть минутка?",
+   "why": "Другу — senti, на Lei — senta."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "A ___, come sta tua madre?",
+   "opts": [
+    "proposito",
+    "posto",
+    "caso"
+   ],
+   "a": [
+    "proposito"
+   ],
+   "ru": "Кстати, как твоя мама?",
+   "why": "A proposito — кстати."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Mi ___? — Sì, ho capito.",
+   "opts": [
+    "spiego",
+    "spieghi",
+    "capisco"
+   ],
+   "a": [
+    "spiego"
+   ],
+   "ru": "Я понятно объясняю? — Да, понял.",
+   "why": "Mi spiego? — вежливая проверка."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Scusa se ti ___, ma c'è un problema.",
+   "opts": [
+    "interrompo",
+    "interrompa",
+    "interrompere"
+   ],
+   "a": [
+    "interrompo"
+   ],
+   "ru": "Извини, что перебиваю, но есть проблема.",
+   "why": "Scusa se + Indicativo."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ce l'ho sulla punta della ___.",
+   "opts": [
+    "lingua",
+    "penna",
+    "testa"
+   ],
+   "a": [
+    "lingua"
+   ],
+   "ru": "Вертится на языке.",
+   "why": "Sulla punta della lingua."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Va be', adesso devo ___.",
+   "opts": [
+    "andare",
+    "venire",
+    "lasciare"
+   ],
+   "a": [
+    "andare"
+   ],
+   "ru": "Ладно, мне пора.",
+   "why": "Devo andare — обычное начало прощания."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Вы не расслышали собеседника.",
+   "opts": [
+    "Come, scusa?",
+    "Come stai?",
+    "Come mai?"
+   ],
+   "a": [
+    "Come, scusa?"
+   ],
+   "why": "Come, scusa? — «как, прости?». Come mai? — «почему это?»."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Друг рассказывает удивительную новость. Покажите интерес.",
+   "opts": [
+    "Ma dai! E poi?",
+    "Fa lo stesso.",
+    "Allora ciao."
+   ],
+   "a": [
+    "Ma dai! E poi?"
+   ],
+   "why": "«Да ну! И что потом?» Fa lo stesso — «всё равно»."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Нужна пара секунд, чтобы подумать.",
+   "opts": [
+    "Allora, vediamo…",
+    "Ecco fatto.",
+    "Non importa."
+   ],
+   "a": [
+    "Allora, vediamo…"
+   ],
+   "why": "Allora, vediamo — «так, посмотрим»."
+  },
+  {
+   "id": "reply-004",
+   "sub": "reply",
+   "q": "Закончите разговор и договоритесь созвониться.",
+   "opts": [
+    "Allora ci sentiamo!",
+    "Senti un po'!",
+    "E quindi?"
+   ],
+   "a": [
+    "Allora ci sentiamo!"
+   ],
+   "why": "Ci sentiamo — «созвонимся»."
+  }
+ ]
+}

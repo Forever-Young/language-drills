@@ -1,0 +1,216 @@
+{
+ "id": "errori",
+ "title": "Найди ошибку",
+ "blurb": "Фразы с типичными ошибками русскоязычных: исправьте прямо в строке.",
+ "ref": {
+  "label": "Раздел 60",
+  "url": "https://italian.f-y.name/60.html#ошибки-русскоязычных"
+ },
+ "subs": [
+  {
+   "id": "error",
+   "label": "Исправить фразу",
+   "kind": "error"
+  }
+ ],
+ "items": [
+  {
+   "id": "error-001",
+   "sub": "error",
+   "q": "Io piaccio il caffè.",
+   "a": [
+    "Mi piace il caffè.",
+    "A me piace il caffè."
+   ],
+   "ru": "Мне нравится кофе.",
+   "why": "Кофе нравится мне: mi piace."
+  },
+  {
+   "id": "error-002",
+   "sub": "error",
+   "q": "Mi piace i gatti.",
+   "a": [
+    "Mi piacciono i gatti.",
+    "A me piacciono i gatti."
+   ],
+   "ru": "Мне нравятся кошки.",
+   "why": "Глагол согласуется с i gatti."
+  },
+  {
+   "id": "error-003",
+   "sub": "error",
+   "q": "Ieri ho andato al mercato.",
+   "a": [
+    "Ieri sono andato al mercato.",
+    "Ieri sono andata al mercato."
+   ],
+   "ru": "Вчера я ходил на рынок.",
+   "why": "Andare — с essere."
+  },
+  {
+   "id": "error-004",
+   "sub": "error",
+   "q": "Maria è partito stamattina.",
+   "a": [
+    "Maria è partita stamattina."
+   ],
+   "ru": "Мария уехала сегодня утром.",
+   "why": "С essere причастие согласуется с подлежащим."
+  },
+  {
+   "id": "error-005",
+   "sub": "error",
+   "q": "Sono trent'anni e lavoro in banca.",
+   "a": [
+    "Ho trent'anni e lavoro in banca."
+   ],
+   "ru": "Мне тридцать лет, я работаю в банке.",
+   "why": "Возраст — avere."
+  },
+  {
+   "id": "error-006",
+   "sub": "error",
+   "q": "C'è due sedie in cucina.",
+   "a": [
+    "Ci sono due sedie in cucina.",
+    "In cucina ci sono due sedie."
+   ],
+   "ru": "На кухне два стула.",
+   "why": "Множественное число — ci sono."
+  },
+  {
+   "id": "error-007",
+   "sub": "error",
+   "q": "Se avrei tempo, verrei.",
+   "a": [
+    "Se avessi tempo, verrei."
+   ],
+   "ru": "Если бы у меня было время, я бы пришёл.",
+   "why": "После se не ставят condizionale."
+  },
+  {
+   "id": "error-008",
+   "sub": "error",
+   "q": "Voglio che tu vieni con me.",
+   "a": [
+    "Voglio che tu venga con me.",
+    "Voglio che venga con me."
+   ],
+   "ru": "Хочу, чтобы ты пошёл со мной.",
+   "why": "Volere che + congiuntivo."
+  },
+  {
+   "id": "error-009",
+   "sub": "error",
+   "q": "Vivo qui per cinque anni e non voglio trasferirmi.",
+   "a": [
+    "Vivo qui da cinque anni e non voglio trasferirmi."
+   ],
+   "ru": "Живу здесь пять лет и не хочу переезжать.",
+   "why": "Действие продолжается — da."
+  },
+  {
+   "id": "error-010",
+   "sub": "error",
+   "q": "Mi piace musica italiana.",
+   "a": [
+    "Mi piace la musica italiana."
+   ],
+   "ru": "Мне нравится итальянская музыка.",
+   "why": "Предмет в целом — с артиклем."
+  },
+  {
+   "id": "error-011",
+   "sub": "error",
+   "q": "Il studente è in ritardo.",
+   "a": [
+    "Lo studente è in ritardo."
+   ],
+   "ru": "Студент опаздывает.",
+   "why": "Перед s + согласный — lo."
+  },
+  {
+   "id": "error-012",
+   "sub": "error",
+   "q": "La mia madre lavora a Roma.",
+   "a": [
+    "Mia madre lavora a Roma."
+   ],
+   "ru": "Моя мама работает в Риме.",
+   "why": "Родственник в единственном числе — без артикля."
+  },
+  {
+   "id": "error-013",
+   "sub": "error",
+   "q": "Quanti fratelli hai? — Ho due.",
+   "a": [
+    "Quanti fratelli hai? — Ne ho due."
+   ],
+   "ru": "Сколько у тебя братьев? — Двое.",
+   "why": "Количество без существительного требует ne."
+  },
+  {
+   "id": "error-014",
+   "sub": "error",
+   "q": "La gente sono gentili.",
+   "a": [
+    "La gente è gentile."
+   ],
+   "ru": "Люди приветливые.",
+   "why": "Gente — единственное число."
+  },
+  {
+   "id": "error-015",
+   "sub": "error",
+   "q": "Penso su te tutto il giorno.",
+   "a": [
+    "Penso a te tutto il giorno."
+   ],
+   "ru": "Думаю о тебе весь день.",
+   "why": "Pensare a."
+  },
+  {
+   "id": "error-016",
+   "sub": "error",
+   "q": "Domani vado in Roma.",
+   "a": [
+    "Domani vado a Roma."
+   ],
+   "ru": "Завтра еду в Рим.",
+   "why": "Город — a, страна — in."
+  },
+  {
+   "id": "error-017",
+   "sub": "error",
+   "q": "Aspetto per l'autobus.",
+   "a": [
+    "Aspetto l'autobus.",
+    "Sto aspettando l'autobus."
+   ],
+   "ru": "Жду автобус.",
+   "why": "Aspettare — без предлога."
+  },
+  {
+   "id": "error-018",
+   "sub": "error",
+   "q": "Viene nessuno stasera.",
+   "a": [
+    "Non viene nessuno stasera.",
+    "Stasera non viene nessuno.",
+    "Nessuno viene stasera."
+   ],
+   "ru": "Сегодня вечером никто не придёт.",
+   "why": "Nessuno после глагола требует non."
+  },
+  {
+   "id": "error-019",
+   "sub": "error",
+   "q": "Mia sorella è più alta che me.",
+   "a": [
+    "Mia sorella è più alta di me."
+   ],
+   "ru": "Моя сестра выше меня.",
+   "why": "Перед местоимением — di."
+  }
+ ]
+}

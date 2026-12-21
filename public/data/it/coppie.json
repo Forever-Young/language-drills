@@ -1,0 +1,244 @@
+{
+ "id": "coppie",
+ "title": "Похоже на слух",
+ "blurb": "Pala или palla, nono или nonno, parlo или parlò: одно слово звучит, два на экране.",
+ "ref": {
+  "label": "Раздел 39",
+  "url": "https://italian.f-y.name/39.html"
+ },
+ "subs": [
+  {
+   "id": "doppie",
+   "label": "Одна согласная или две",
+   "kind": "hear"
+  },
+  {
+   "id": "accento",
+   "label": "Где ударение",
+   "kind": "hear"
+  }
+ ],
+ "items": [
+  {
+   "id": "doppie-001",
+   "sub": "doppie",
+   "opts": [
+    "pala",
+    "palla"
+   ],
+   "a": [
+    "palla"
+   ],
+   "ru": "мяч",
+   "why": "Palla — долгая ll. Pala — лопата."
+  },
+  {
+   "id": "doppie-002",
+   "sub": "doppie",
+   "opts": [
+    "pala",
+    "palla"
+   ],
+   "a": [
+    "pala"
+   ],
+   "ru": "лопата",
+   "why": "Pala — одна l и долгая гласная."
+  },
+  {
+   "id": "doppie-003",
+   "sub": "doppie",
+   "opts": [
+    "nono",
+    "nonno"
+   ],
+   "a": [
+    "nonno"
+   ],
+   "ru": "дедушка",
+   "why": "Nonno — долгая nn. Nono — девятый."
+  },
+  {
+   "id": "doppie-004",
+   "sub": "doppie",
+   "opts": [
+    "nono",
+    "nonno"
+   ],
+   "a": [
+    "nono"
+   ],
+   "ru": "девятый",
+   "why": "Nono — одна n."
+  },
+  {
+   "id": "doppie-005",
+   "sub": "doppie",
+   "opts": [
+    "casa",
+    "cassa"
+   ],
+   "a": [
+    "cassa"
+   ],
+   "ru": "касса; ящик",
+   "why": "Cassa — долгая ss, casa — дом."
+  },
+  {
+   "id": "doppie-006",
+   "sub": "doppie",
+   "opts": [
+    "capelli",
+    "cappelli"
+   ],
+   "a": [
+    "cappelli"
+   ],
+   "ru": "шляпы",
+   "why": "Cappelli — двойная p, capelli — волосы."
+  },
+  {
+   "id": "doppie-007",
+   "sub": "doppie",
+   "opts": [
+    "capelli",
+    "cappelli"
+   ],
+   "a": [
+    "capelli"
+   ],
+   "ru": "волосы",
+   "why": "Capelli — одна p."
+  },
+  {
+   "id": "doppie-008",
+   "sub": "doppie",
+   "opts": [
+    "sete",
+    "sette"
+   ],
+   "a": [
+    "sette"
+   ],
+   "ru": "семь",
+   "why": "Sette — семь, sete — жажда."
+  },
+  {
+   "id": "doppie-009",
+   "sub": "doppie",
+   "opts": [
+    "caro",
+    "carro"
+   ],
+   "a": [
+    "carro"
+   ],
+   "ru": "телега",
+   "why": "Carro — долгая rr, caro — дорогой."
+  },
+  {
+   "id": "doppie-010",
+   "sub": "doppie",
+   "opts": [
+    "pena",
+    "penna"
+   ],
+   "a": [
+    "penna"
+   ],
+   "ru": "ручка",
+   "why": "Penna — ручка, pena — наказание, жалость."
+  },
+  {
+   "id": "doppie-011",
+   "sub": "doppie",
+   "opts": [
+    "anno",
+    "ano"
+   ],
+   "a": [
+    "anno"
+   ],
+   "ru": "год",
+   "why": "Anno — с долгой nn. Спутать неловко: ano — анус."
+  },
+  {
+   "id": "doppie-012",
+   "sub": "doppie",
+   "opts": [
+    "fato",
+    "fatto"
+   ],
+   "a": [
+    "fatto"
+   ],
+   "ru": "сделанный; факт",
+   "why": "Fatto — долгая tt, fato — судьба."
+  },
+  {
+   "id": "accento-001",
+   "sub": "accento",
+   "opts": [
+    "parlo",
+    "parlò"
+   ],
+   "a": [
+    "parlò"
+   ],
+   "ru": "он заговорил",
+   "why": "Parlò — ударение в конце. Parlo — «я говорю»."
+  },
+  {
+   "id": "accento-002",
+   "sub": "accento",
+   "opts": [
+    "parlo",
+    "parlò"
+   ],
+   "a": [
+    "parlo"
+   ],
+   "ru": "я говорю",
+   "why": "Parlo — ударение на первом слоге."
+  },
+  {
+   "id": "accento-003",
+   "sub": "accento",
+   "opts": [
+    "papa",
+    "papà"
+   ],
+   "a": [
+    "papà"
+   ],
+   "ru": "папа",
+   "why": "Papà — папа, papa — Папа Римский."
+  },
+  {
+   "id": "accento-004",
+   "sub": "accento",
+   "opts": [
+    "meta",
+    "metà"
+   ],
+   "a": [
+    "metà"
+   ],
+   "ru": "половина",
+   "why": "Metà — половина, meta — цель."
+  },
+  {
+   "id": "accento-005",
+   "sub": "accento",
+   "opts": [
+    "pero",
+    "però"
+   ],
+   "a": [
+    "però"
+   ],
+   "ru": "но, однако",
+   "why": "Però — «но», pero — грушевое дерево."
+  }
+ ]
+}

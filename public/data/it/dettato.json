@@ -1,0 +1,153 @@
+{
+ "id": "dettato",
+ "title": "Диктант",
+ "blurb": "Фраза звучит вслух, вы её записываете: двойные согласные, ударения, апостроф.",
+ "ref": {
+  "label": "Раздел 39",
+  "url": "https://italian.f-y.name/39.html"
+ },
+ "subs": [
+  {
+   "id": "dictation",
+   "label": "Записать на слух",
+   "kind": "dictation"
+  }
+ ],
+ "items": [
+  {
+   "id": "dictation-001",
+   "sub": "dictation",
+   "a": [
+    "Ho perso le chiavi di casa."
+   ],
+   "ru": "Я потерял ключи от дома.",
+   "why": "Ho — с немой h; chiavi: chi читается «ки»."
+  },
+  {
+   "id": "dictation-002",
+   "sub": "dictation",
+   "a": [
+    "Domani c'è lo sciopero dei treni."
+   ],
+   "ru": "Завтра забастовка поездов.",
+   "why": "C'è — с апострофом и ударением; sciopero: sci перед o — мягкое «ш»."
+  },
+  {
+   "id": "dictation-003",
+   "sub": "dictation",
+   "a": [
+    "Mia sorella abita a Palermo."
+   ],
+   "ru": "Моя сестра живёт в Палермо.",
+   "why": "Sorella — с двойной l."
+  },
+  {
+   "id": "dictation-004",
+   "sub": "dictation",
+   "a": [
+    "Vorrei un bicchiere d'acqua."
+   ],
+   "ru": "Я хотел бы стакан воды.",
+   "why": "Bicchiere — двойная c; acqua пишется с cq."
+  },
+  {
+   "id": "dictation-005",
+   "sub": "dictation",
+   "a": [
+    "Perché non vieni con noi?"
+   ],
+   "ru": "Почему ты не идёшь с нами?",
+   "why": "Perché — с ударением é."
+  },
+  {
+   "id": "dictation-006",
+   "sub": "dictation",
+   "a": [
+    "Fa troppo caldo oggi."
+   ],
+   "ru": "Сегодня слишком жарко.",
+   "why": "Troppo — двойная p."
+  },
+  {
+   "id": "dictation-007",
+   "sub": "dictation",
+   "a": [
+    "Non so se verrà anche lui."
+   ],
+   "ru": "Не знаю, придёт ли и он.",
+   "why": "Verrà — двойная r и ударение на конце."
+  },
+  {
+   "id": "dictation-008",
+   "sub": "dictation",
+   "a": [
+    "L'anno scorso siamo andati in Sicilia."
+   ],
+   "ru": "В прошлом году мы ездили на Сицилию.",
+   "why": "Anno (год) — двойная n."
+  },
+  {
+   "id": "dictation-009",
+   "sub": "dictation",
+   "a": [
+    "Che bella giornata!"
+   ],
+   "ru": "Какой чудесный день!",
+   "why": "Bella — двойная l, giornata — gi перед гласной."
+  },
+  {
+   "id": "dictation-010",
+   "sub": "dictation",
+   "a": [
+    "Il caffè è già pronto."
+   ],
+   "ru": "Кофе уже готов.",
+   "why": "Caffè — двойная f и ударение; è — глагол, e — «и»; già — с ударением."
+  },
+  {
+   "id": "dictation-011",
+   "sub": "dictation",
+   "a": [
+    "Ho comprato gli occhiali nuovi."
+   ],
+   "ru": "Я купил новые очки.",
+   "why": "Gli — мягкое l; occhiali — двойная c и ch."
+  },
+  {
+   "id": "dictation-012",
+   "sub": "dictation",
+   "a": [
+    "Quest'estate andremo al mare."
+   ],
+   "ru": "Этим летом мы поедем на море.",
+   "why": "Quest'estate — с апострофом."
+  },
+  {
+   "id": "dictation-013",
+   "sub": "dictation",
+   "a": [
+    "Dove hai messo la giacca?"
+   ],
+   "ru": "Куда ты положил куртку?",
+   "why": "Hai — с h; messo и giacca — с двойными согласными."
+  },
+  {
+   "id": "dictation-014",
+   "sub": "dictation",
+   "a": [
+    "Mi piacerebbe imparare a cucinare."
+   ],
+   "ru": "Мне хотелось бы научиться готовить.",
+   "why": "Piacerebbe — двойная b в condizionale."
+  },
+  {
+   "id": "dictation-015",
+   "sub": "dictation",
+   "a": [
+    "Qual è il tuo numero di telefono?"
+   ],
+   "ru": "Какой у тебя номер телефона?",
+   "why": "Qual è пишут без апострофа."
+  }
+ ]
+}

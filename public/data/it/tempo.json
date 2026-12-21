@@ -1,0 +1,188 @@
+{
+ "id": "tempo",
+ "title": "Время: da, fa, per, tra",
+ "blurb": "Живу здесь пять лет, два года назад, через час: какой предлог выбрать.",
+ "ref": {
+  "label": "Раздел 33",
+  "url": "https://italian.f-y.name/33.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Abito qui ___ cinque anni.",
+   "opts": [
+    "da",
+    "per",
+    "fa"
+   ],
+   "a": [
+    "da"
+   ],
+   "ru": "Живу здесь пять лет.",
+   "why": "Действие продолжается: da + Presente."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ho abitato a Bari ___ due anni, poi mi sono trasferito.",
+   "opts": [
+    "per",
+    "da",
+    "fa"
+   ],
+   "a": [
+    "per"
+   ],
+   "ru": "Я прожил в Бари два года, потом переехал.",
+   "why": "Законченный срок — per."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "L'ho visto due giorni ___.",
+   "opts": [
+    "fa",
+    "prima di",
+    "da"
+   ],
+   "a": [
+    "fa"
+   ],
+   "ru": "Я видел его два дня назад.",
+   "why": "Назад от сейчас — fa после срока."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Torno ___ un'ora.",
+   "opts": [
+    "tra",
+    "dopo che",
+    "da"
+   ],
+   "a": [
+    "tra"
+   ],
+   "ru": "Вернусь через час.",
+   "why": "Через (в будущем) — tra / fra."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ho finito tutto ___ un'ora.",
+   "opts": [
+    "in",
+    "tra",
+    "da"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "Я всё закончил за час.",
+   "why": "За какой срок — in."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Aspetto ___ lunedì.",
+   "opts": [
+    "da",
+    "per",
+    "fa"
+   ],
+   "a": [
+    "da"
+   ],
+   "ru": "Жду с понедельника.",
+   "why": "Начальная точка — da."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Lavoro ___ nove alle sei.",
+   "opts": [
+    "dalle",
+    "alle",
+    "tra le"
+   ],
+   "a": [
+    "dalle"
+   ],
+   "ru": "Работаю с девяти до шести.",
+   "why": "Da… a… с артиклем: dalle nove alle sei."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ci vediamo ___ le due e le tre.",
+   "opts": [
+    "tra",
+    "da",
+    "in"
+   ],
+   "a": [
+    "tra"
+   ],
+   "ru": "Увидимся между двумя и тремя.",
+   "why": "Между — tra."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___ quando studi l'italiano?",
+   "opts": [
+    "Da",
+    "Per",
+    "Fa"
+   ],
+   "a": [
+    "Da"
+   ],
+   "ru": "С каких пор ты учишь итальянский?",
+   "why": "Da quando — с каких пор."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Жду уже час.",
+   "a": [
+    "Aspetto da un'ora.",
+    "Aspetto già da un'ora.",
+    "Sto aspettando da un'ora.",
+    "È un'ora che aspetto."
+   ],
+   "why": "Продолжается: da."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Он уехал год назад.",
+   "a": [
+    "È partito un anno fa.",
+    "È andato via un anno fa."
+   ],
+   "why": "Fa стоит после срока."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Увидимся через неделю.",
+   "a": [
+    "Ci vediamo tra una settimana.",
+    "Ci vediamo fra una settimana."
+   ],
+   "why": "Tra и fra значат одно и то же."
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "id": "richieste",
+ "title": "Просьбы, советы, обещания",
+ "blurb": "Ti dispiace…?, se fossi in te, ci penso io, potevi avvisarmi: попросить, посоветовать, упрекнуть.",
+ "ref": {
+  "label": "Раздел 49",
+  "url": "https://italian.f-y.name/49.html#просьбы-и-советы"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Le dispiace ___ la musica?",
+   "opts": [
+    "abbassare",
+    "abbassa",
+    "abbassando"
+   ],
+   "a": [
+    "abbassare"
+   ],
+   "ru": "Вас не затруднит сделать музыку потише?",
+   "why": "Le dispiace + инфинитив, если действует собеседник."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Le dispiace se ___ la finestra?",
+   "opts": [
+    "apro",
+    "aprire",
+    "aprissi io"
+   ],
+   "a": [
+    "apro"
+   ],
+   "ru": "Вы не против, если я открою окно?",
+   "why": "Se + Indicativo, если действую я."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Se fossi ___ te, non firmerei.",
+   "opts": [
+    "in",
+    "a",
+    "di"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "На твоём месте я бы не подписывал.",
+   "why": "Se fossi in te + condizionale."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ti consiglio ___ prenotare.",
+   "opts": [
+    "di",
+    "a",
+    "per"
+   ],
+   "a": [
+    "di"
+   ],
+   "ru": "Советую забронировать.",
+   "why": "Consigliare di."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "___ riposarti un po'.",
+   "opts": [
+    "Dovresti",
+    "Dovrebbe",
+    "Devi di"
+   ],
+   "a": [
+    "Dovresti"
+   ],
+   "ru": "Тебе бы немного отдохнуть.",
+   "why": "Condizionale смягчает совет."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ti prometto ___ non succederà più.",
+   "opts": [
+    "che",
+    "di",
+    "se"
+   ],
+   "a": [
+    "che"
+   ],
+   "ru": "Обещаю, это больше не повторится.",
+   "why": "Разные подлежащие: promettere che."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ avvisarmi!",
+   "opts": [
+    "Potevi",
+    "Puoi",
+    "Potrai"
+   ],
+   "a": [
+    "Potevi"
+   ],
+   "ru": "Мог бы и предупредить!",
+   "why": "Imperfetto от potere — упрёк."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Вы хотите попросить прохожего вас сфотографировать.",
+   "opts": [
+    "Scusi, potrebbe farci una foto?",
+    "Facci una foto!",
+    "Possiamo farLe una foto?"
+   ],
+   "a": [
+    "Scusi, potrebbe farci una foto?"
+   ],
+   "why": "Незнакомому — Lei и condizionale. В третьем варианте фотографируете вы."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Коллега расстроен из-за ошибки. Утешьте.",
+   "opts": [
+    "Dai, capita a tutti.",
+    "Te l'avevo detto.",
+    "Peggio per te."
+   ],
+   "a": [
+    "Dai, capita a tutti."
+   ],
+   "why": "«Со всеми бывает». Te l'avevo detto — «я же говорил», peggio per te — «тебе же хуже»."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Друг просит помочь с переездом. Согласитесь.",
+   "opts": [
+    "Certo, conta su di me!",
+    "Conto su di te!",
+    "Non contare su di me."
+   ],
+   "a": [
+    "Certo, conta su di me!"
+   ],
+   "why": "Conta su di me — «рассчитывай на меня»."
+  },
+  {
+   "id": "reply-004",
+   "sub": "reply",
+   "q": "Никто не знает, кто закажет пиццу. Возьмите это на себя.",
+   "opts": [
+    "Ci penso io.",
+    "Pensaci tu.",
+    "Non ci penso nemmeno."
+   ],
+   "a": [
+    "Ci penso io."
+   ],
+   "why": "Ci penso io — «я этим займусь», non ci penso nemmeno — «и не подумаю»."
+  }
+ ]
+}

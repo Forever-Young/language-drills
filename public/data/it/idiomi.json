@@ -1,0 +1,197 @@
+{
+ "id": "idiomi",
+ "title": "Идиомы",
+ "blurb": "In bocca al lupo, costare un occhio della testa, prendere in giro: узнать и вставить.",
+ "ref": {
+  "label": "Раздел 55",
+  "url": "https://italian.f-y.name/55.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Вставить слово"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "In bocca al ___! — Crepi!",
+   "opts": [
+    "lupo",
+    "cane",
+    "leone"
+   ],
+   "a": [
+    "lupo"
+   ],
+   "ru": "Ни пуха ни пера! — К чёрту!",
+   "why": "In bocca al lupo, дословно «в пасть волку»."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Questa borsa costa un ___ della testa.",
+   "opts": [
+    "occhio",
+    "capello",
+    "dente"
+   ],
+   "a": [
+    "occhio"
+   ],
+   "ru": "Эта сумка стоит бешеных денег.",
+   "why": "Costare un occhio della testa."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Mi prendi in ___?",
+   "opts": [
+    "giro",
+    "mano",
+    "gioco"
+   ],
+   "a": [
+    "giro"
+   ],
+   "ru": "Ты надо мной смеёшься?",
+   "why": "Prendere in giro — подшучивать, дурачить."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Piove a ___.",
+   "opts": [
+    "catinelle",
+    "bicchieri",
+    "fiumi"
+   ],
+   "a": [
+    "catinelle"
+   ],
+   "ru": "Льёт как из ведра.",
+   "why": "Дословно «тазами»."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ho dormito come un ___.",
+   "opts": [
+    "ghiro",
+    "gatto",
+    "pesce"
+   ],
+   "a": [
+    "ghiro"
+   ],
+   "ru": "Я спал как сурок.",
+   "why": "Ghiro — соня, лесной зверёк."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Acqua in ___! Non dirlo a nessuno.",
+   "opts": [
+    "bocca",
+    "mano",
+    "casa"
+   ],
+   "a": [
+    "bocca"
+   ],
+   "ru": "Молчок! Никому не говори.",
+   "why": "Acqua in bocca — «вода во рту», держи в тайне."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Marta ha sempre la testa tra le ___.",
+   "opts": [
+    "nuvole",
+    "stelle",
+    "mani"
+   ],
+   "a": [
+    "nuvole"
+   ],
+   "ru": "Марта вечно витает в облаках.",
+   "why": "Avere la testa tra le nuvole."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "Non sto nella pelle.",
+   "opts": [
+    "Мне не терпится.",
+    "Мне холодно.",
+    "Я поправился."
+   ],
+   "a": [
+    "Мне не терпится."
+   ],
+   "why": "Дословно «не помещаюсь в коже» — от радостного нетерпения."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Ha le mani bucate.",
+   "opts": [
+    "Он транжира.",
+    "Он неуклюжий.",
+    "Он бедный."
+   ],
+   "a": [
+    "Он транжира."
+   ],
+   "why": "Дословно «дырявые руки»: деньги утекают."
+  },
+  {
+   "id": "meaning-003",
+   "sub": "meaning",
+   "q": "Sono al verde.",
+   "opts": [
+    "Я на мели.",
+    "Я на природе.",
+    "Я завидую."
+   ],
+   "a": [
+    "Я на мели."
+   ],
+   "why": "Essere al verde — остаться без денег."
+  },
+  {
+   "id": "meaning-004",
+   "sub": "meaning",
+   "q": "Non vedo l'ora.",
+   "opts": [
+    "Жду не дождусь.",
+    "Я не вижу часов.",
+    "Я опаздываю."
+   ],
+   "a": [
+    "Жду не дождусь."
+   ],
+   "why": "Дословно «не вижу часа»."
+  },
+  {
+   "id": "meaning-005",
+   "sub": "meaning",
+   "q": "Meglio tardi che mai.",
+   "opts": [
+    "Лучше поздно, чем никогда.",
+    "Поздно уже не нужно.",
+    "Утро вечера мудренее."
+   ],
+   "a": [
+    "Лучше поздно, чем никогда."
+   ],
+   "why": "Meglio… che… — «лучше…, чем…»."
+  }
+ ]
+}

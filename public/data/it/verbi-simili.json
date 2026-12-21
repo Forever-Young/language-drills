@@ -1,0 +1,242 @@
+{
+ "id": "verbi-simili",
+ "title": "Похожие глаголы",
+ "blurb": "Andare и venire, portare и prendere, sapere и conoscere, sentire и ascoltare.",
+ "ref": {
+  "label": "Раздел 17",
+  "url": "https://italian.f-y.name/17.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать глагол"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Domani ___ da te alle cinque.",
+   "opts": [
+    "vengo",
+    "vado",
+    "porto"
+   ],
+   "a": [
+    "vengo"
+   ],
+   "ru": "Завтра приду к тебе в пять.",
+   "why": "Движение к собеседнику — venire."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Stasera ___ al cinema con Paolo.",
+   "opts": [
+    "vado",
+    "vengo",
+    "porto"
+   ],
+   "a": [
+    "vado"
+   ],
+   "ru": "Сегодня вечером иду в кино с Паоло.",
+   "why": "Движение не к собеседнику — andare."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___ tu il vino alla festa?",
+   "opts": [
+    "Porti",
+    "Prendi in prestito",
+    "Vai"
+   ],
+   "a": [
+    "Porti"
+   ],
+   "ru": "Ты принесёшь вино на праздник?",
+   "why": "Portare — нести или везти с собой."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ Anna da cinque anni.",
+   "opts": [
+    "Conosco",
+    "So",
+    "Riconosco a"
+   ],
+   "a": [
+    "Conosco"
+   ],
+   "ru": "Я знаю Анну пять лет.",
+   "why": "Человека, место — conoscere."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Non ___ dove abita.",
+   "opts": [
+    "so",
+    "conosco",
+    "posso"
+   ],
+   "a": [
+    "so"
+   ],
+   "ru": "Не знаю, где он живёт.",
+   "why": "Факт, придаточное — sapere."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ la radio mentre cucino.",
+   "opts": [
+    "Ascolto",
+    "Sento dire",
+    "Guardo"
+   ],
+   "a": [
+    "Ascolto"
+   ],
+   "ru": "Слушаю радио, пока готовлю.",
+   "why": "Намеренно слушать — ascoltare."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Hai ___ quel rumore?",
+   "opts": [
+    "sentito",
+    "ascoltato a",
+    "guardato"
+   ],
+   "a": [
+    "sentito"
+   ],
+   "ru": "Ты слышал этот шум?",
+   "why": "Услышать — sentire."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Posso ___ una domanda?",
+   "opts": [
+    "farti",
+    "chiederti",
+    "domandarti"
+   ],
+   "a": [
+    "farti"
+   ],
+   "ru": "Можно задать тебе вопрос?",
+   "why": "Fare una domanda — задать вопрос."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Vorrei ___ un'informazione.",
+   "opts": [
+    "chiedere",
+    "domandare a",
+    "fare una domanda"
+   ],
+   "a": [
+    "chiedere"
+   ],
+   "ru": "Я хотел бы кое-что узнать.",
+   "why": "Chiedere un'informazione — попросить сведения."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Il treno ___ alle otto.",
+   "opts": [
+    "parte",
+    "esce",
+    "lascia"
+   ],
+   "a": [
+    "parte"
+   ],
+   "ru": "Поезд отправляется в восемь.",
+   "why": "Отправиться — partire."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ieri sera non sono ___ di casa.",
+   "opts": [
+    "uscito",
+    "partito",
+    "lasciato"
+   ],
+   "a": [
+    "uscito"
+   ],
+   "ru": "Вчера вечером я не выходил из дома.",
+   "why": "Выйти из помещения — uscire."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ho ___ le chiavi in ufficio.",
+   "opts": [
+    "lasciato",
+    "partito",
+    "uscito"
+   ],
+   "a": [
+    "lasciato"
+   ],
+   "ru": "Я оставил ключи на работе.",
+   "why": "Оставить — lasciare."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Che cosa ha ___ il medico?",
+   "opts": [
+    "detto",
+    "parlato",
+    "raccontato di"
+   ],
+   "a": [
+    "detto"
+   ],
+   "ru": "Что сказал врач?",
+   "why": "Сказать что-то — dire."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Abbiamo ___ di te tutta la sera.",
+   "opts": [
+    "parlato",
+    "detto",
+    "raccontato"
+   ],
+   "a": [
+    "parlato"
+   ],
+   "ru": "Мы весь вечер говорили о тебе.",
+   "why": "Говорить о ком-то — parlare di."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "___ il bicchiere sul tavolo.",
+   "opts": [
+    "Metti",
+    "Prendi",
+    "Togli"
+   ],
+   "a": [
+    "Metti"
+   ],
+   "ru": "Поставь стакан на стол.",
+   "why": "Поставить, положить — mettere."
+  }
+ ]
+}

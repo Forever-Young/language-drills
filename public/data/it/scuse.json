@@ -1,0 +1,198 @@
+{
+ "id": "scuse",
+ "title": "Извиниться и пожалеть о сделанном",
+ "blurb": "Scusa, mi dispiace, chiedo scusa; avrei dovuto, mi sono pentito: извинения и сожаление.",
+ "ref": {
+  "label": "Раздел 48",
+  "url": "https://italian.f-y.name/48.html#извинения-и-сожаление"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать слово"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___, sa dov'è la stazione?",
+   "opts": [
+    "Scusi",
+    "Scusa",
+    "Scusate"
+   ],
+   "a": [
+    "Scusi"
+   ],
+   "ru": "Извините, вы не знаете, где вокзал?",
+   "why": "Sa — форма Lei, поэтому scusi."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___, i biglietti sono finiti.",
+   "opts": [
+    "Mi dispiace",
+    "Permesso",
+    "Prego"
+   ],
+   "a": [
+    "Mi dispiace"
+   ],
+   "ru": "Мне жаль, билеты кончились.",
+   "why": "Отказ и сочувствие — mi dispiace."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___, devo scendere.",
+   "opts": [
+    "Permesso",
+    "Prego",
+    "Mi pento"
+   ],
+   "a": [
+    "Permesso"
+   ],
+   "ru": "Разрешите, я выхожу.",
+   "why": "Чтобы пройти — permesso."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Scusate ___ il ritardo.",
+   "opts": [
+    "per",
+    "di",
+    "da"
+   ],
+   "a": [
+    "per"
+   ],
+   "ru": "Извините за опоздание.",
+   "why": "Scusare per + существительное."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Mi dispiace che tu non ___ venire.",
+   "opts": [
+    "possa",
+    "puoi",
+    "potere"
+   ],
+   "a": [
+    "possa"
+   ],
+   "ru": "Жаль, что ты не сможешь прийти.",
+   "why": "Mi dispiace che + congiuntivo."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Scusa se ti ___.",
+   "opts": [
+    "disturbo",
+    "disturbi",
+    "disturbare"
+   ],
+   "a": [
+    "disturbo"
+   ],
+   "ru": "Извини, что беспокою.",
+   "why": "Scusa se + Indicativo."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Mi sono ___ di averlo venduto.",
+   "opts": [
+    "pentito",
+    "dispiaciuto",
+    "scusato"
+   ],
+   "a": [
+    "pentito"
+   ],
+   "ru": "Я пожалел, что продал его.",
+   "why": "Pentirsi di — жалеть о своём поступке."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ti ho urtato? — ___!",
+   "opts": [
+    "Non fa niente",
+    "Di nulla che",
+    "Permesso"
+   ],
+   "a": [
+    "Non fa niente"
+   ],
+   "ru": "Я тебя задел? — Ничего страшного!",
+   "why": "Ответ на извинение — non fa niente."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Avrei ___ (dovere) ascoltarti.",
+   "a": [
+    "dovuto"
+   ],
+   "ru": "Надо было тебя послушать.",
+   "why": "Avrei dovuto + инфинитив — упрёк себе."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Se solo l'___ (avere, io) saputo!",
+   "a": [
+    "avessi"
+   ],
+   "ru": "Если бы я только знал!",
+   "why": "Se + congiuntivo trapassato: avessi saputo."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Mi dispiace ___ non averti avvisato.",
+   "a": [
+    "di"
+   ],
+   "ru": "Жаль, что я тебя не предупредил.",
+   "why": "Mi dispiace di + инфинитив."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Прости за вчерашнее.",
+   "a": [
+    "Scusa per ieri.",
+    "Scusami per ieri.",
+    "Ti chiedo scusa per ieri.",
+    "Perdonami per ieri."
+   ],
+   "why": "Scusa per + существительное или наречие."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мне очень жаль.",
+   "a": [
+    "Mi dispiace molto.",
+    "Mi dispiace tanto.",
+    "Mi dispiace davvero."
+   ],
+   "why": "Искреннее сожаление — mi dispiace."
+  }
+ ]
+}

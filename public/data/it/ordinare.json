@@ -1,0 +1,150 @@
+{
+ "id": "ordinare",
+ "title": "Собери фразу",
+ "blurb": "Расставить слова по порядку: местоимения, отрицание, наречия и вопросы.",
+ "ref": {
+  "label": "Раздел 16",
+  "url": "https://italian.f-y.name/16.html"
+ },
+ "subs": [
+  {
+   "id": "build",
+   "label": "Собрать из слов",
+   "kind": "build"
+  }
+ ],
+ "items": [
+  {
+   "id": "build-001",
+   "sub": "build",
+   "a": [
+    "Non me lo hai mai detto."
+   ],
+   "ru": "Ты мне никогда этого не говорил.",
+   "why": "Mai стоит между hai и причастием."
+  },
+  {
+   "id": "build-002",
+   "sub": "build",
+   "a": [
+    "Non dirlo a nessuno."
+   ],
+   "ru": "Никому этого не говори.",
+   "why": "Запрет на «ты» — инфинитив, местоимение слитно."
+  },
+  {
+   "id": "build-003",
+   "sub": "build",
+   "a": [
+    "Da quanto tempo aspetti l'autobus?"
+   ],
+   "ru": "Сколько времени ты уже ждёшь автобус?",
+   "why": "Da quanto tempo + Presente."
+  },
+  {
+   "id": "build-004",
+   "sub": "build",
+   "a": [
+    "Vorrei prenotare un tavolo per due."
+   ],
+   "ru": "Я бы хотел забронировать столик на двоих.",
+   "why": "Vorrei + инфинитив."
+  },
+  {
+   "id": "build-005",
+   "sub": "build",
+   "a": [
+    "Non lavoro più in quella ditta.",
+    "In quella ditta non lavoro più."
+   ],
+   "ru": "Я больше не работаю в той фирме.",
+   "why": "Non… più — больше не."
+  },
+  {
+   "id": "build-006",
+   "sub": "build",
+   "a": [
+    "Non ho ancora finito il libro."
+   ],
+   "ru": "Я ещё не дочитал книгу.",
+   "why": "Ancora — между ho и причастием."
+  },
+  {
+   "id": "build-007",
+   "sub": "build",
+   "a": [
+    "Il libro che mi hai prestato è bellissimo."
+   ],
+   "ru": "Книга, которую ты мне одолжил, замечательная.",
+   "why": "Che вводит придаточное сразу после il libro."
+  },
+  {
+   "id": "build-008",
+   "sub": "build",
+   "a": [
+    "Non credo che venga oggi.",
+    "Non credo che oggi venga.",
+    "Oggi non credo che venga."
+   ],
+   "ru": "Не думаю, что он сегодня придёт.",
+   "why": "Non credo che + congiuntivo."
+  },
+  {
+   "id": "build-009",
+   "sub": "build",
+   "a": [
+    "Se lo avessi saputo non sarei venuto.",
+    "Non sarei venuto se lo avessi saputo."
+   ],
+   "ru": "Если бы я это знал, я бы не пришёл.",
+   "why": "Упущенное условие."
+  },
+  {
+   "id": "build-010",
+   "sub": "build",
+   "a": [
+    "È il film più bello che abbia mai visto."
+   ],
+   "ru": "Это самый красивый фильм, который я видел.",
+   "why": "После превосходной степени — congiuntivo."
+  },
+  {
+   "id": "build-011",
+   "sub": "build",
+   "a": [
+    "Più dormo e più sono stanco."
+   ],
+   "ru": "Чем больше сплю, тем больше устаю.",
+   "why": "Più… più…; между частями возможно e."
+  },
+  {
+   "id": "build-012",
+   "sub": "build",
+   "a": [
+    "Non ci vediamo da molto tempo.",
+    "Da molto tempo non ci vediamo."
+   ],
+   "ru": "Мы давно не виделись.",
+   "why": "Da + Presente."
+  },
+  {
+   "id": "build-013",
+   "sub": "build",
+   "a": [
+    "Voglio che me lo spieghi tu.",
+    "Voglio che tu me lo spieghi."
+   ],
+   "ru": "Хочу, чтобы это мне объяснил ты.",
+   "why": "Volere che + congiuntivo; me lo — перед глаголом."
+  },
+  {
+   "id": "build-014",
+   "sub": "build",
+   "a": [
+    "Potrebbe dirmi dov'è la stazione?"
+   ],
+   "ru": "Не могли бы вы сказать, где вокзал?",
+   "why": "Potrebbe + инфинитив с местоимением."
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "id": "prepositions",
+ "title": "Предлоги",
+ "blurb": "In, on, at для места; to и into; предлоги после глаголов и прилагательных: depend on, interested in, good at, afraid of, married to.",
+ "ref": {
+  "label": "Разделы 35–36",
+  "url": "https://english.f-y.name/35.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "She's ___ the kitchen.",
+   "opts": [
+    "in",
+    "on",
+    "at"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "Она на кухне.",
+   "why": "Внутри помещения — in."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "The picture is ___ the wall.",
+   "opts": [
+    "at",
+    "in",
+    "on"
+   ],
+   "a": [
+    "on"
+   ],
+   "ru": "Картина на стене.",
+   "why": "На поверхности — on."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "I'll meet you ___ the bus stop.",
+   "opts": [
+    "in",
+    "at",
+    "on"
+   ],
+   "a": [
+    "at"
+   ],
+   "ru": "Встретимся на остановке.",
+   "why": "Точка — at."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "He lives ___ London.",
+   "opts": [
+    "at",
+    "in",
+    "on"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "Он живёт в Лондоне.",
+   "why": "Город — in."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "I'm ___ work right now.",
+   "opts": [
+    "in",
+    "on",
+    "at"
+   ],
+   "a": [
+    "at"
+   ],
+   "ru": "Я сейчас на работе.",
+   "why": "At work, at home, at school."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "We're ___ the train.",
+   "opts": [
+    "on",
+    "in",
+    "at"
+   ],
+   "a": [
+    "on"
+   ],
+   "ru": "Мы в поезде.",
+   "why": "Транспорт для многих людей — on."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Get ___ the car.",
+   "opts": [
+    "at",
+    "in",
+    "on"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "Садись в машину.",
+   "why": "Car, taxi — in."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "She walked ___ the room.",
+   "opts": [
+    "into",
+    "in",
+    "at"
+   ],
+   "a": [
+    "into"
+   ],
+   "ru": "Она вошла в комнату.",
+   "why": "Движение внутрь — into."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "I'm going ___ Paris tomorrow.",
+   "opts": [
+    "to",
+    "at",
+    "in"
+   ],
+   "a": [
+    "to"
+   ],
+   "ru": "Завтра я еду в Париж.",
+   "why": "Направление — to."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "I'm going ___ home.",
+   "opts": [
+    "—",
+    "to",
+    "at"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Я иду домой.",
+   "why": "Home без to."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "It depends ___ the weather.",
+   "opts": [
+    "of",
+    "from",
+    "on"
+   ],
+   "a": [
+    "on"
+   ],
+   "ru": "Это зависит от погоды.",
+   "why": "Depend on."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "I'm interested ___ art.",
+   "opts": [
+    "on",
+    "in",
+    "at"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "Я интересуюсь искусством.",
+   "why": "Interested in."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "She's good ___ maths.",
+   "opts": [
+    "in",
+    "at",
+    "on"
+   ],
+   "a": [
+    "at"
+   ],
+   "ru": "Она хорошо знает математику.",
+   "why": "Good at."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "I'm afraid ___ spiders.",
+   "opts": [
+    "about",
+    "of",
+    "from"
+   ],
+   "a": [
+    "of"
+   ],
+   "ru": "Я боюсь пауков.",
+   "why": "Afraid of."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "He's married ___ a Spanish woman.",
+   "opts": [
+    "on",
+    "with",
+    "to"
+   ],
+   "a": [
+    "to"
+   ],
+   "ru": "Он женат на испанке.",
+   "why": "Married to."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "I'm proud ___ you.",
+   "opts": [
+    "with",
+    "for",
+    "of"
+   ],
+   "a": [
+    "of"
+   ],
+   "ru": "Я тобой горжусь.",
+   "why": "Proud of."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Listen ___ me!",
+   "opts": [
+    "at",
+    "to",
+    "—"
+   ],
+   "a": [
+    "to"
+   ],
+   "ru": "Послушай меня!",
+   "why": "Listen to."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "We arrived ___ the airport at six.",
+   "opts": [
+    "to",
+    "at",
+    "in"
+   ],
+   "a": [
+    "at"
+   ],
+   "ru": "Мы прибыли в аэропорт в шесть.",
+   "why": "Arrive at (место) / in (город)."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "We arrived ___ London at six.",
+   "opts": [
+    "to",
+    "at",
+    "in"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "Мы прибыли в Лондон в шесть.",
+   "why": "Arrive in + город."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "What's the matter ___ you?",
+   "opts": [
+    "with",
+    "of",
+    "to"
+   ],
+   "a": [
+    "with"
+   ],
+   "ru": "Что с тобой?",
+   "why": "The matter with."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Thanks ___ your help.",
+   "opts": [
+    "for",
+    "to",
+    "of"
+   ],
+   "a": [
+    "for"
+   ],
+   "ru": "Спасибо за помощь.",
+   "why": "Thanks for."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "I'm tired ___ waiting.",
+   "opts": [
+    "with",
+    "from",
+    "of"
+   ],
+   "a": [
+    "of"
+   ],
+   "ru": "Я устал ждать.",
+   "why": "Tired of."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Congratulations ___ your new job!",
+   "opts": [
+    "on",
+    "with",
+    "for"
+   ],
+   "a": [
+    "on"
+   ],
+   "ru": "Поздравляю с новой работой!",
+   "why": "Congratulations on."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "It's different ___ what I expected.",
+   "opts": [
+    "from",
+    "of",
+    "with"
+   ],
+   "a": [
+    "from"
+   ],
+   "ru": "Это отличается от того, что я ожидал.",
+   "why": "Different from (брит. и to)."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "I'm looking forward ___ the holiday.",
+   "opts": [
+    "on",
+    "for",
+    "to"
+   ],
+   "a": [
+    "to"
+   ],
+   "ru": "Жду не дождусь отпуска.",
+   "why": "Look forward to."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "He was angry ___ me.",
+   "opts": [
+    "with",
+    "on",
+    "for"
+   ],
+   "a": [
+    "with"
+   ],
+   "ru": "Он злился на меня.",
+   "why": "Angry with + человек (и angry at)."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "My birthday is ___ (в) May.",
+   "a": [
+    "in"
+   ],
+   "ru": "Мой день рождения в мае.",
+   "why": "Месяцы — in."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "See you ___ (в) Monday.",
+   "a": [
+    "on"
+   ],
+   "ru": "Увидимся в понедельник.",
+   "why": "Дни — on."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "The film starts ___ (в) 8 pm.",
+   "a": [
+    "at"
+   ],
+   "ru": "Фильм начинается в восемь вечера.",
+   "why": "Время — at."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "I'm worried ___ (о) my exam.",
+   "a": [
+    "about"
+   ],
+   "ru": "Я волнуюсь из-за экзамена.",
+   "why": "Worried about."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Wait ___ (за, кого-то) me!",
+   "a": [
+    "for"
+   ],
+   "ru": "Подожди меня!",
+   "why": "Wait for."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я на работе.",
+   "a": [
+    "I'm at work.",
+    "I am at work."
+   ],
+   "why": "At work."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Это зависит от тебя.",
+   "a": [
+    "It depends on you.",
+    "That depends on you.",
+    "It's up to you."
+   ],
+   "why": "Depend on."
+  }
+ ]
+}

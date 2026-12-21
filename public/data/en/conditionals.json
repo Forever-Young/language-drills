@@ -1,0 +1,393 @@
+{
+ "id": "conditionals",
+ "title": "Условные предложения и wish",
+ "blurb": "Реальные, нереальные и прошлые условия (if I had, if I had had), смешанные; I wish и if only; would rather; unless.",
+ "ref": {
+  "label": "Разделы 8–9",
+  "url": "https://english.f-y.name/08.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "If it rains, we ___ at home.",
+   "opts": [
+    "stayed",
+    "'ll stay",
+    "would stay"
+   ],
+   "a": [
+    "'ll stay"
+   ],
+   "ru": "Если пойдёт дождь, мы останемся дома.",
+   "why": "Реальное условие: if + Present, will."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "If I ___ rich, I would travel the world.",
+   "opts": [
+    "will be",
+    "am",
+    "were"
+   ],
+   "a": [
+    "were"
+   ],
+   "ru": "Если бы я был богат, я бы путешествовал по миру.",
+   "why": "Нереальное настоящее: if + Past (were для всех лиц)."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "If I had more time, I ___ learn Italian.",
+   "opts": [
+    "had",
+    "would",
+    "will"
+   ],
+   "a": [
+    "would"
+   ],
+   "ru": "Будь у меня больше времени, я бы выучил итальянский.",
+   "why": "Нереальное: would + инфинитив."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "If I ___ known, I would have helped.",
+   "opts": [
+    "had",
+    "would have",
+    "have"
+   ],
+   "a": [
+    "had"
+   ],
+   "ru": "Если бы я знал, я бы помог.",
+   "why": "Прошлое нереальное: if + Past Perfect."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "If you had told me, I ___ come.",
+   "opts": [
+    "would have",
+    "would",
+    "will have"
+   ],
+   "a": [
+    "would have"
+   ],
+   "ru": "Если бы ты мне сказал, я бы пришёл.",
+   "why": "Would have + причастие."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "If you heat ice, it ___.",
+   "opts": [
+    "melts",
+    "would melt",
+    "melted"
+   ],
+   "a": [
+    "melts"
+   ],
+   "ru": "Если нагреть лёд, он тает.",
+   "why": "Общая закономерность — Present в обеих частях."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "I wish I ___ taller.",
+   "opts": [
+    "will be",
+    "were",
+    "am"
+   ],
+   "a": [
+    "were"
+   ],
+   "ru": "Жаль, что я не выше ростом.",
+   "why": "Сожаление о настоящем — wish + Past."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "I wish I ___ to the party yesterday.",
+   "opts": [
+    "had gone",
+    "would go",
+    "went"
+   ],
+   "a": [
+    "had gone"
+   ],
+   "ru": "Жаль, что я не пошёл вчера на вечеринку.",
+   "why": "О прошлом — wish + Past Perfect."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "I wish you ___ stop talking!",
+   "opts": [
+    "would",
+    "will",
+    "had"
+   ],
+   "a": [
+    "would"
+   ],
+   "ru": "Перестань уже болтать!",
+   "why": "Раздражение, желание перемены — wish + would."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "___ you hurry, you'll miss the bus.",
+   "opts": [
+    "If",
+    "When",
+    "Unless"
+   ],
+   "a": [
+    "Unless"
+   ],
+   "ru": "Если не поторопишься, опоздаешь на автобус.",
+   "why": "Unless — «если не»."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "If I were you, I ___ take the job.",
+   "opts": [
+    "'ll",
+    "had",
+    "'d"
+   ],
+   "a": [
+    "'d"
+   ],
+   "ru": "На твоём месте я бы согласился на эту работу.",
+   "why": "Совет: if I were you, I'd…"
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "I'd rather ___ at home tonight.",
+   "opts": [
+    "to stay",
+    "stay",
+    "staying"
+   ],
+   "a": [
+    "stay"
+   ],
+   "ru": "Я бы лучше остался сегодня дома.",
+   "why": "Would rather + инфинитив без to."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "I'd rather you ___ smoke here.",
+   "opts": [
+    "not",
+    "don't",
+    "didn't"
+   ],
+   "a": [
+    "didn't"
+   ],
+   "ru": "Я бы предпочёл, чтобы ты здесь не курил.",
+   "why": "Would rather + другое лицо + Past."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "If I had taken the job, I ___ in London now.",
+   "opts": [
+    "would have lived",
+    "would be living",
+    "will live"
+   ],
+   "a": [
+    "would be living"
+   ],
+   "ru": "Если бы я тогда согласился на работу, я бы сейчас жил в Лондоне.",
+   "why": "Смешанное: прошлое условие, настоящее следствие."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "If only I ___ more money!",
+   "opts": [
+    "had",
+    "would have",
+    "have"
+   ],
+   "a": [
+    "had"
+   ],
+   "ru": "Если бы только у меня было больше денег!",
+   "why": "If only — как wish."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "___ I known, I would have called.",
+   "opts": [
+    "Have",
+    "Had",
+    "If"
+   ],
+   "a": [
+    "Had"
+   ],
+   "ru": "Знай я об этом, я бы позвонил.",
+   "why": "Инверсия вместо if: had I known."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "You can borrow my car ___ you drive carefully.",
+   "opts": [
+    "as long as",
+    "even",
+    "unless"
+   ],
+   "a": [
+    "as long as"
+   ],
+   "ru": "Можешь взять мою машину, если будешь ехать осторожно.",
+   "why": "As long as — при условии, что."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "It's time we ___.",
+   "opts": [
+    "go",
+    "went",
+    "will go"
+   ],
+   "a": [
+    "went"
+   ],
+   "ru": "Нам пора идти.",
+   "why": "It's time + Past."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "If you ___ (study), you'll pass.",
+   "a": [
+    "study"
+   ],
+   "ru": "Если будешь заниматься, сдашь.",
+   "why": "Реальное: Present."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "If she ___ (have) a car, she would drive to work.",
+   "a": [
+    "had"
+   ],
+   "ru": "Будь у неё машина, она ездила бы на работу на ней.",
+   "why": "Нереальное: Past."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "If we ___ (leave) earlier, we wouldn't have missed the train.",
+   "a": [
+    "had left"
+   ],
+   "ru": "Если бы мы вышли раньше, не опоздали бы на поезд.",
+   "why": "Past Perfect."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "I wish I ___ (can) speak Chinese.",
+   "a": [
+    "could"
+   ],
+   "ru": "Жаль, что я не говорю по-китайски.",
+   "why": "Can → could."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "I wish I ___ (not / say) that.",
+   "a": [
+    "hadn't said",
+    "had not said"
+   ],
+   "ru": "Жаль, что я это сказал.",
+   "why": "О прошлом — Past Perfect."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "What would you do if you ___ (win) the lottery?",
+   "a": [
+    "won"
+   ],
+   "ru": "Что бы ты сделал, если бы выиграл в лотерею?",
+   "why": "Нереальное: Past."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Если бы я знал, я бы тебе сказал.",
+   "a": [
+    "If I knew, I would tell you.",
+    "If I knew, I'd tell you.",
+    "If I had known, I would have told you.",
+    "If I'd known, I'd have told you.",
+    "If I had known, I'd have told you.",
+    "If I'd known, I would have told you."
+   ],
+   "why": "Настоящее или прошлое — оба варианта."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Жаль, что ты не здесь.",
+   "a": [
+    "I wish you were here."
+   ],
+   "why": "Wish + Past."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "На твоём месте я бы пошёл к врачу.",
+   "a": [
+    "If I were you, I would see a doctor.",
+    "If I were you, I'd see a doctor.",
+    "If I were you, I would go to the doctor.",
+    "If I were you, I'd go to the doctor.",
+    "If I were you, I'd go to a doctor.",
+    "If I were you, I would go to a doctor."
+   ],
+   "why": "If I were you."
+  }
+ ]
+}

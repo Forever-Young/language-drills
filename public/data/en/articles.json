@@ -1,0 +1,461 @@
+{
+ "id": "articles",
+ "title": "Артикли",
+ "blurb": "A, the или ничего (вариант «—»): первое упоминание и уже известное, профессии, уникальные предметы, места (go to school, the cinema), страны и реки, обобщение.",
+ "ref": {
+  "label": "Раздел 25",
+  "url": "https://english.f-y.name/25.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "I saw ___ dog in the park.",
+   "opts": [
+    "—",
+    "a",
+    "the"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Я видел в парке собаку.",
+   "why": "Первое упоминание — a."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "I saw a dog. ___ dog was black.",
+   "opts": [
+    "A",
+    "—",
+    "The"
+   ],
+   "a": [
+    "The"
+   ],
+   "ru": "Я видел собаку. Собака была чёрная.",
+   "why": "Уже известная — the."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "She's ___ doctor.",
+   "opts": [
+    "a",
+    "—",
+    "the"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Она врач.",
+   "why": "Профессия — a."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ sun is shining.",
+   "opts": [
+    "—",
+    "A",
+    "The"
+   ],
+   "a": [
+    "The"
+   ],
+   "ru": "Светит солнце.",
+   "why": "Единственный в своём роде — the."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "I love ___ music.",
+   "opts": [
+    "—",
+    "the",
+    "a"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Я люблю музыку.",
+   "why": "Неисчисляемое вообще — без артикля."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ music in this film is great.",
+   "opts": [
+    "A",
+    "—",
+    "The"
+   ],
+   "a": [
+    "The"
+   ],
+   "ru": "Музыка в этом фильме отличная.",
+   "why": "Конкретная — the."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ dogs are loyal animals.",
+   "opts": [
+    "The",
+    "A",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Собаки — преданные животные.",
+   "why": "Обобщение во мн. ч. — без артикля."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "He goes to ___ school by bus.",
+   "opts": [
+    "a",
+    "—",
+    "the"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Он ездит в школу на автобусе.",
+   "why": "Школа по назначению (учиться) — без артикля."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Let's go to ___ cinema.",
+   "opts": [
+    "a",
+    "—",
+    "the"
+   ],
+   "a": [
+    "the"
+   ],
+   "ru": "Пойдём в кино.",
+   "why": "The cinema, the theatre."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "I live in ___ UK.",
+   "opts": [
+    "a",
+    "the",
+    "—"
+   ],
+   "a": [
+    "the"
+   ],
+   "ru": "Я живу в Великобритании.",
+   "why": "The UK, the USA, the Netherlands."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "I live in ___ France.",
+   "opts": [
+    "—",
+    "the",
+    "a"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Я живу во Франции.",
+   "why": "Большинство стран — без артикля."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ Thames flows through London.",
+   "opts": [
+    "A",
+    "The",
+    "—"
+   ],
+   "a": [
+    "The"
+   ],
+   "ru": "Темза течёт через Лондон.",
+   "why": "Реки — the."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "We had ___ lunch at noon.",
+   "opts": [
+    "the",
+    "a",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Мы пообедали в полдень.",
+   "why": "Приёмы пищи — без артикля."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "What ___ beautiful day!",
+   "opts": [
+    "the",
+    "a",
+    "—"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Какой прекрасный день!",
+   "why": "What a + исчисляемое ед. ч."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "What ___ nice weather!",
+   "opts": [
+    "a",
+    "the",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Какая хорошая погода!",
+   "why": "Weather неисчисляемое — без a."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "He plays ___ guitar.",
+   "opts": [
+    "—",
+    "the",
+    "a"
+   ],
+   "a": [
+    "the"
+   ],
+   "ru": "Он играет на гитаре.",
+   "why": "Музыкальные инструменты — the."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "He plays ___ football.",
+   "opts": [
+    "—",
+    "the",
+    "a"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Он играет в футбол.",
+   "why": "Спорт — без артикля."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "It's ___ best film I've ever seen.",
+   "opts": [
+    "the",
+    "—",
+    "a"
+   ],
+   "a": [
+    "the"
+   ],
+   "ru": "Это лучший фильм, что я видел.",
+   "why": "Превосходная степень — the."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "I go to the gym twice ___ week.",
+   "opts": [
+    "the",
+    "—",
+    "a"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Я хожу в спортзал два раза в неделю.",
+   "why": "Частота — a: twice a week."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "___ Mount Everest is the highest mountain.",
+   "opts": [
+    "—",
+    "The",
+    "A"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Эверест — самая высокая гора.",
+   "why": "Отдельные горы — без артикля."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "She's in ___ hospital with a broken leg.",
+   "opts": [
+    "the",
+    "a",
+    "—"
+   ],
+   "a": [
+    "—",
+    "the"
+   ],
+   "ru": "Она в больнице со сломанной ногой.",
+   "why": "В брит. in hospital (как пациент), в амер. in the hospital."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "I'll be there in ___ hour.",
+   "opts": [
+    "an",
+    "the",
+    "a"
+   ],
+   "a": [
+    "an"
+   ],
+   "ru": "Я буду там через час.",
+   "why": "Hour начинается с гласного звука — an."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "She's ___ university student.",
+   "opts": [
+    "a",
+    "an",
+    "the"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Она студентка университета.",
+   "why": "University начинается со звука [j] — a."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "___ rich should pay more taxes.",
+   "opts": [
+    "—",
+    "The",
+    "A"
+   ],
+   "a": [
+    "The"
+   ],
+   "ru": "Богатые должны платить больше налогов.",
+   "why": "The + прилагательное — группа людей."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "I usually go to bed at ___ midnight.",
+   "opts": [
+    "the",
+    "a",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Обычно я ложусь в полночь.",
+   "why": "At midnight, at night — без артикля."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "My brother is ___ engineer.",
+   "a": [
+    "an"
+   ],
+   "ru": "Мой брат инженер.",
+   "why": "Гласный звук — an."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Can you close ___ window, please?",
+   "a": [
+    "the"
+   ],
+   "ru": "Закрой, пожалуйста, окно.",
+   "why": "Понятно, какое — the."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "She lives in ___ Netherlands.",
+   "a": [
+    "the"
+   ],
+   "ru": "Она живёт в Нидерландах.",
+   "why": "The Netherlands."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "It costs ten dollars ___ kilo.",
+   "a": [
+    "a"
+   ],
+   "ru": "Это стоит десять долларов за кило.",
+   "why": "A kilo — за килограмм."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Мой отец — врач.",
+   "a": [
+    "My father is a doctor.",
+    "My dad is a doctor."
+   ],
+   "why": "Профессия — a."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я люблю кошек.",
+   "a": [
+    "I love cats.",
+    "I like cats."
+   ],
+   "why": "Обобщение — без артикля."
+  }
+ ]
+}

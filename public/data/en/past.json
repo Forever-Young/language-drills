@@ -1,0 +1,401 @@
+{
+ "id": "past",
+ "title": "Past Simple, Continuous и Past Perfect",
+ "blurb": "Последовательность событий (Past Simple), фон и прерванное действие (was doing when…), что случилось раньше (had done); used to и would.",
+ "ref": {
+  "label": "Раздел 5",
+  "url": "https://english.f-y.name/05.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "I ___ dinner when the phone rang.",
+   "opts": [
+    "was having",
+    "have had",
+    "had"
+   ],
+   "a": [
+    "was having"
+   ],
+   "ru": "Я ужинал, когда зазвонил телефон.",
+   "why": "Фон, прерванный событием — Past Continuous."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "When the phone rang, I ___ it.",
+   "opts": [
+    "had answered",
+    "answered",
+    "was answering"
+   ],
+   "a": [
+    "answered"
+   ],
+   "ru": "Когда зазвонил телефон, я ответил.",
+   "why": "Одно за другим — Past Simple."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "When I arrived, the film ___.",
+   "opts": [
+    "had already started",
+    "has already started",
+    "already started"
+   ],
+   "a": [
+    "had already started"
+   ],
+   "ru": "Когда я пришёл, фильм уже начался.",
+   "why": "Раньше другого прошлого — Past Perfect."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "When I arrived, they ___ dinner.",
+   "opts": [
+    "were having",
+    "have",
+    "had"
+   ],
+   "a": [
+    "were having"
+   ],
+   "ru": "Когда я пришёл, они ужинали.",
+   "why": "Процесс в тот момент — Past Continuous."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "I ___ in London when I was a student.",
+   "opts": [
+    "was living",
+    "lived",
+    "had lived"
+   ],
+   "a": [
+    "lived",
+    "was living"
+   ],
+   "ru": "Когда я был студентом, я жил в Лондоне.",
+   "why": "Обычно Past Simple; Continuous подчёркивает временность."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "I ___ play football as a child.",
+   "opts": [
+    "was used to",
+    "used to",
+    "use to"
+   ],
+   "a": [
+    "used to"
+   ],
+   "ru": "В детстве я играл в футбол.",
+   "why": "Прошлая привычка — used to."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Did you ___ live here?",
+   "opts": [
+    "use to",
+    "using to",
+    "used to"
+   ],
+   "a": [
+    "use to"
+   ],
+   "ru": "Ты раньше жил здесь?",
+   "why": "После did — use to без -d."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "At 8 o'clock yesterday I ___.",
+   "opts": [
+    "had slept",
+    "slept",
+    "was sleeping"
+   ],
+   "a": [
+    "was sleeping"
+   ],
+   "ru": "Вчера в восемь я спал.",
+   "why": "Процесс в момент прошлого — Continuous."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "She ___ the door, turned on the light and sat down.",
+   "opts": [
+    "was opening",
+    "had opened",
+    "opened"
+   ],
+   "a": [
+    "opened"
+   ],
+   "ru": "Она открыла дверь, включила свет и села.",
+   "why": "Цепочка событий — Past Simple."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "While I ___, I cut my finger.",
+   "opts": [
+    "cooked",
+    "had cooked",
+    "was cooking"
+   ],
+   "a": [
+    "was cooking"
+   ],
+   "ru": "Пока я готовил, я порезал палец.",
+   "why": "While + процесс — Continuous."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "I didn't recognise him because he ___ a lot.",
+   "opts": [
+    "had changed",
+    "changed",
+    "was changing"
+   ],
+   "a": [
+    "had changed"
+   ],
+   "ru": "Я его не узнал: он сильно изменился.",
+   "why": "Изменился раньше момента узнавания — Past Perfect."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "I ___ never seen snow before I moved to Canada.",
+   "opts": [
+    "had",
+    "have",
+    "was"
+   ],
+   "a": [
+    "had"
+   ],
+   "ru": "До переезда в Канаду я никогда не видел снега.",
+   "why": "Опыт до момента в прошлом — Past Perfect."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "It ___ all night, and the streets were wet.",
+   "opts": [
+    "was rained",
+    "has been raining",
+    "had been raining"
+   ],
+   "a": [
+    "had been raining"
+   ],
+   "ru": "Всю ночь шёл дождь, и улицы были мокрые.",
+   "why": "Длительность до момента в прошлом — Past Perfect Continuous."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "When we were kids, we ___ spend every summer by the sea.",
+   "opts": [
+    "were",
+    "will",
+    "would"
+   ],
+   "a": [
+    "would"
+   ],
+   "ru": "В детстве мы проводили каждое лето на море.",
+   "why": "Повторяющееся действие в прошлом — would."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "I ___ have long hair.",
+   "opts": [
+    "used to",
+    "was",
+    "would"
+   ],
+   "a": [
+    "used to"
+   ],
+   "ru": "Раньше у меня были длинные волосы.",
+   "why": "Состояние в прошлом — только used to, не would."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "What ___ you doing at 10 last night?",
+   "opts": [
+    "had",
+    "did",
+    "were"
+   ],
+   "a": [
+    "were"
+   ],
+   "ru": "Что ты делал вчера в десять вечера?",
+   "why": "Past Continuous: were you doing."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "The train ___ when we got to the station.",
+   "opts": [
+    "left",
+    "has left",
+    "had left"
+   ],
+   "a": [
+    "had left"
+   ],
+   "ru": "Когда мы добрались до вокзала, поезд уже ушёл.",
+   "why": "Ушёл раньше — Past Perfect."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "The train ___ just as we got to the station.",
+   "opts": [
+    "has left",
+    "had left",
+    "left"
+   ],
+   "a": [
+    "left"
+   ],
+   "ru": "Поезд ушёл как раз, когда мы подошли.",
+   "why": "Одновременно — Past Simple."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "I ___ (walk) home when it started to rain.",
+   "a": [
+    "was walking"
+   ],
+   "ru": "Я шёл домой, когда начался дождь.",
+   "why": "Фон — Continuous."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "She ___ (finish) her work before the boss came.",
+   "a": [
+    "had finished"
+   ],
+   "ru": "Она закончила работу до прихода начальника.",
+   "why": "Раньше — Past Perfect."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "We ___ (not / go) out because it was cold.",
+   "a": [
+    "didn't go",
+    "did not go"
+   ],
+   "ru": "Мы не пошли гулять, потому что было холодно.",
+   "why": "Past Simple."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "___ (you / sleep) when I called?",
+   "a": [
+    "Were you sleeping"
+   ],
+   "ru": "Ты спал, когда я звонил?",
+   "why": "Процесс — Continuous."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "He ___ (lose) his keys, so he couldn't get in.",
+   "a": [
+    "had lost"
+   ],
+   "ru": "Он потерял ключи и не мог войти.",
+   "why": "Раньше — Past Perfect."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "I ___ (buy) a new phone last week.",
+   "a": [
+    "bought"
+   ],
+   "ru": "На прошлой неделе я купил новый телефон.",
+   "why": "Неправильный: buy — bought."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "They ___ (be) friends for years before they got married.",
+   "a": [
+    "had been"
+   ],
+   "ru": "Они много лет дружили, прежде чем поженились.",
+   "why": "Past Perfect."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я спал, когда ты позвонил.",
+   "a": [
+    "I was sleeping when you called.",
+    "I was asleep when you called.",
+    "I was sleeping when you rang.",
+    "I was asleep when you rang."
+   ],
+   "why": "Фон — Continuous, событие — Simple."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Раньше я курил.",
+   "a": [
+    "I used to smoke."
+   ],
+   "why": "Прошлая привычка — used to."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Когда мы пришли, все уже ушли.",
+   "a": [
+    "When we arrived, everyone had already left.",
+    "When we arrived, everybody had already left.",
+    "When we got there, everyone had already left.",
+    "When we got there, everybody had already left.",
+    "When we came, everyone had already left."
+   ],
+   "why": "Past Perfect."
+  }
+ ]
+}

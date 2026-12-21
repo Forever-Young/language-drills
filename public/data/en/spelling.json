@@ -1,0 +1,468 @@
+{
+ "id": "spelling",
+ "title": "Правописание и омофоны",
+ "blurb": "Удвоение согласной (stopped, beginning), немая e (making), y → i (studies), -ie- и -ei-, its / it's, their / there / they're, your / you're, to / too. Проверка строгая.",
+ "ref": {
+  "label": "Разделы 49–50",
+  "url": "https://english.f-y.name/49.html"
+ },
+ "strict": true,
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "The dog wagged ___ tail.",
+   "opts": [
+    "it's",
+    "its"
+   ],
+   "a": [
+    "its"
+   ],
+   "ru": "Собака виляла хвостом.",
+   "why": "Its — «его» (притяжательное), без апострофа."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___ raining again.",
+   "opts": [
+    "It's",
+    "Its"
+   ],
+   "a": [
+    "It's"
+   ],
+   "ru": "Опять дождь.",
+   "why": "It's = it is."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___ coming tomorrow.",
+   "opts": [
+    "There",
+    "Their",
+    "They're"
+   ],
+   "a": [
+    "They're"
+   ],
+   "ru": "Они приедут завтра.",
+   "why": "They're = they are."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "That's ___ house.",
+   "opts": [
+    "they're",
+    "there",
+    "their"
+   ],
+   "a": [
+    "their"
+   ],
+   "ru": "Это их дом.",
+   "why": "Their — «их»."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Put it over ___.",
+   "opts": [
+    "their",
+    "there",
+    "they're"
+   ],
+   "a": [
+    "there"
+   ],
+   "ru": "Положи вон туда.",
+   "why": "There — там, туда."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Is this ___ bag?",
+   "opts": [
+    "your",
+    "you're"
+   ],
+   "a": [
+    "your"
+   ],
+   "ru": "Это твоя сумка?",
+   "why": "Your — «твой»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ late again!",
+   "opts": [
+    "Your",
+    "You're"
+   ],
+   "a": [
+    "You're"
+   ],
+   "ru": "Ты опять опоздал!",
+   "why": "You're = you are."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "It's ___ hot today.",
+   "opts": [
+    "to",
+    "too",
+    "two"
+   ],
+   "a": [
+    "too"
+   ],
+   "ru": "Сегодня слишком жарко.",
+   "why": "Too — слишком."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "I have ___ brothers.",
+   "opts": [
+    "too",
+    "two",
+    "to"
+   ],
+   "a": [
+    "two"
+   ],
+   "ru": "У меня два брата.",
+   "why": "Two — два."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "___ is the bathroom?",
+   "opts": [
+    "Where",
+    "Wear",
+    "Were"
+   ],
+   "a": [
+    "Where"
+   ],
+   "ru": "Где ванная?",
+   "why": "Where — где."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "We ___ at home.",
+   "opts": [
+    "wear",
+    "were",
+    "where"
+   ],
+   "a": [
+    "were"
+   ],
+   "ru": "Мы были дома.",
+   "why": "Were — форма be."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "I don't know ___ to go.",
+   "opts": [
+    "weather",
+    "whether"
+   ],
+   "a": [
+    "whether"
+   ],
+   "ru": "Не знаю, идти ли.",
+   "why": "Whether — ли."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Have you ___ my keys?",
+   "opts": [
+    "seen",
+    "scene"
+   ],
+   "a": [
+    "seen"
+   ],
+   "ru": "Ты не видел мои ключи?",
+   "why": "Seen — от see."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "I ___ you were right.",
+   "opts": [
+    "knew",
+    "new"
+   ],
+   "a": [
+    "knew"
+   ],
+   "ru": "Я знал, что ты прав.",
+   "why": "Knew — от know."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "He ___ the ball.",
+   "opts": [
+    "threw",
+    "through"
+   ],
+   "a": [
+    "threw"
+   ],
+   "ru": "Он бросил мяч.",
+   "why": "Threw — от throw."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "We walked ___ the park.",
+   "opts": [
+    "threw",
+    "thorough",
+    "through"
+   ],
+   "a": [
+    "through"
+   ],
+   "ru": "Мы прошли через парк.",
+   "why": "Through — через."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Can I have a ___ of cake?",
+   "opts": [
+    "piece",
+    "peace"
+   ],
+   "a": [
+    "piece"
+   ],
+   "ru": "Можно кусочек торта?",
+   "why": "Piece — кусок; peace — мир."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "We ___ our bikes to the lake.",
+   "opts": [
+    "rode",
+    "rowed",
+    "road"
+   ],
+   "a": [
+    "rode"
+   ],
+   "ru": "Мы поехали на велосипедах к озеру.",
+   "why": "Rode — от ride; road — дорога; rowed — грёб."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Turn ___ at the lights.",
+   "opts": [
+    "right",
+    "rite",
+    "write"
+   ],
+   "a": [
+    "right"
+   ],
+   "ru": "Поверните направо на светофоре.",
+   "why": "Right — направо."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "She ___ ten miles.",
+   "opts": [
+    "ran",
+    "run"
+   ],
+   "a": [
+    "ran"
+   ],
+   "ru": "Она пробежала десять миль.",
+   "why": "Past Simple: ran."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "This tea is too ___.",
+   "opts": [
+    "week",
+    "weak"
+   ],
+   "a": [
+    "weak"
+   ],
+   "ru": "Этот чай слишком слабый.",
+   "why": "Weak — слабый; week — неделя."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Please be ___.",
+   "opts": [
+    "quite",
+    "quiet"
+   ],
+   "a": [
+    "quiet"
+   ],
+   "ru": "Тише, пожалуйста.",
+   "why": "Quiet — тихий; quite — довольно."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "It's ___ good.",
+   "opts": [
+    "quite",
+    "quiet"
+   ],
+   "a": [
+    "quite"
+   ],
+   "ru": "Это довольно неплохо.",
+   "why": "Quite — довольно."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "I ___ my wallet.",
+   "opts": [
+    "loose",
+    "lost"
+   ],
+   "a": [
+    "lost"
+   ],
+   "ru": "Я потерял кошелёк.",
+   "why": "Lose — lost; loose — свободный."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "stop → ___ (прошедшее)",
+   "a": [
+    "stopped"
+   ],
+   "ru": "остановился",
+   "why": "Короткий ударный слог: согласная удваивается."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "begin → ___ (-ing)",
+   "a": [
+    "beginning"
+   ],
+   "ru": "начинающийся",
+   "why": "Ударение на последнем слоге: удвоение."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "make → ___ (-ing)",
+   "a": [
+    "making"
+   ],
+   "ru": "делающий",
+   "why": "Немая e выпадает перед -ing."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "study → ___ (он …)",
+   "a": [
+    "studies"
+   ],
+   "ru": "он учится",
+   "why": "Согласная + y → ies."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "play → ___ (он …)",
+   "a": [
+    "plays"
+   ],
+   "ru": "он играет",
+   "why": "Гласная + y → просто -s."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "happy → ___ (наречие)",
+   "a": [
+    "happily"
+   ],
+   "ru": "счастливо",
+   "why": "Y → i перед -ly."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "travel → ___ (прошедшее, брит.)",
+   "a": [
+    "travelled"
+   ],
+   "ru": "путешествовал",
+   "why": "В брит. l удваивается (амер. traveled)."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "lie → ___ (-ing)",
+   "a": [
+    "lying"
+   ],
+   "ru": "лежащий",
+   "why": "Ie → y перед -ing."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "knife → ___ (мн. ч.)",
+   "a": [
+    "knives"
+   ],
+   "ru": "ножи",
+   "why": "F → ves."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "city → ___ (мн. ч.)",
+   "a": [
+    "cities"
+   ],
+   "ru": "города",
+   "why": "Y → ies."
+  }
+ ]
+}

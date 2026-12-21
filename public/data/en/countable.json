@@ -1,0 +1,442 @@
+{
+ "id": "countable",
+ "title": "Исчисляемые и количество",
+ "blurb": "Advice, information, news, furniture без a и -s; much / many, few / little, a few / a little, a lot of, some / any, too much / enough.",
+ "ref": {
+  "label": "Разделы 26–27",
+  "url": "https://english.f-y.name/26.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Can you give me some ___?",
+   "opts": [
+    "advice",
+    "an advice",
+    "advices"
+   ],
+   "a": [
+    "advice"
+   ],
+   "ru": "Можешь дать мне совет?",
+   "why": "Advice — неисчисляемое."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "I need some ___ about the hotel.",
+   "opts": [
+    "informations",
+    "an information",
+    "information"
+   ],
+   "a": [
+    "information"
+   ],
+   "ru": "Мне нужна информация об отеле.",
+   "why": "Information — неисчисляемое."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "The news ___ good.",
+   "opts": [
+    "are",
+    "were",
+    "is"
+   ],
+   "a": [
+    "is"
+   ],
+   "ru": "Новости хорошие.",
+   "why": "News — единственное число."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "We bought some new ___.",
+   "opts": [
+    "furnitures",
+    "furniture",
+    "a furniture"
+   ],
+   "a": [
+    "furniture"
+   ],
+   "ru": "Мы купили новую мебель.",
+   "why": "Furniture — неисчисляемое."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "How ___ money do you have?",
+   "opts": [
+    "many",
+    "much",
+    "few"
+   ],
+   "a": [
+    "much"
+   ],
+   "ru": "Сколько у тебя денег?",
+   "why": "Неисчисляемое — much."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "How ___ people came?",
+   "opts": [
+    "little",
+    "much",
+    "many"
+   ],
+   "a": [
+    "many"
+   ],
+   "ru": "Сколько пришло людей?",
+   "why": "Исчисляемое — many."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "I have ___ friends here, so I'm not lonely.",
+   "opts": [
+    "few",
+    "a few",
+    "a little"
+   ],
+   "a": [
+    "a few"
+   ],
+   "ru": "У меня тут несколько друзей, так что мне не одиноко.",
+   "why": "A few — несколько (достаточно)."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "I have ___ friends here, so I'm often lonely.",
+   "opts": [
+    "few",
+    "a few",
+    "little"
+   ],
+   "a": [
+    "few"
+   ],
+   "ru": "У меня тут мало друзей, и мне часто одиноко.",
+   "why": "Few — мало (не хватает)."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "There's ___ milk left. Let's buy some.",
+   "opts": [
+    "little",
+    "a little",
+    "few"
+   ],
+   "a": [
+    "little"
+   ],
+   "ru": "Молока почти не осталось. Давай купим.",
+   "why": "Little — мало (неисчисляемое)."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Would you like ___ sugar?",
+   "opts": [
+    "many",
+    "any",
+    "some"
+   ],
+   "a": [
+    "some"
+   ],
+   "ru": "Хотите сахару?",
+   "why": "В предложении — some."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Is there ___ bread?",
+   "opts": [
+    "many",
+    "some",
+    "any"
+   ],
+   "a": [
+    "any",
+    "some"
+   ],
+   "ru": "Есть хлеб?",
+   "why": "В вопросе обычно any; some — когда ждём «да»."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "I don't have ___ time.",
+   "opts": [
+    "many",
+    "much",
+    "few"
+   ],
+   "a": [
+    "much"
+   ],
+   "ru": "У меня мало времени.",
+   "why": "Отрицание + неисчисляемое — much."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "There are ___ cars in the city centre.",
+   "opts": [
+    "too much",
+    "too many",
+    "too little"
+   ],
+   "a": [
+    "too many"
+   ],
+   "ru": "В центре слишком много машин.",
+   "why": "Исчисляемое — too many."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "I've got two ___ of luggage.",
+   "opts": [
+    "pieces",
+    "luggages",
+    "items luggage"
+   ],
+   "a": [
+    "pieces"
+   ],
+   "ru": "У меня два места багажа.",
+   "why": "Luggage неисчисляемое — pieces of luggage."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Can I have a ___ of water?",
+   "opts": [
+    "piece",
+    "glass",
+    "water"
+   ],
+   "a": [
+    "glass"
+   ],
+   "ru": "Можно стакан воды?",
+   "why": "Неисчисляемое считают через порции: a glass of."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "My hair ___ too long.",
+   "opts": [
+    "have",
+    "is",
+    "are"
+   ],
+   "a": [
+    "is"
+   ],
+   "ru": "У меня слишком длинные волосы.",
+   "why": "Hair (волосы на голове) — единственное число."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "We've had ___ good weather this summer.",
+   "opts": [
+    "many",
+    "a lot of",
+    "a"
+   ],
+   "a": [
+    "a lot of"
+   ],
+   "ru": "Этим летом было много хорошей погоды.",
+   "why": "A lot of — с обоими типами."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Not ___ people know this.",
+   "opts": [
+    "little",
+    "many",
+    "much"
+   ],
+   "a": [
+    "many"
+   ],
+   "ru": "Немногие это знают.",
+   "why": "Исчисляемое — many."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "I need ___ help.",
+   "opts": [
+    "a few",
+    "few",
+    "a little"
+   ],
+   "a": [
+    "a little"
+   ],
+   "ru": "Мне нужно немного помощи.",
+   "why": "Неисчисляемое — a little."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "There isn't ___ room in the car.",
+   "opts": [
+    "enough",
+    "enough of",
+    "many"
+   ],
+   "a": [
+    "enough"
+   ],
+   "ru": "В машине недостаточно места.",
+   "why": "Room «место» — неисчисляемое; enough перед существительным."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "The police ___ coming.",
+   "opts": [
+    "are",
+    "was",
+    "is"
+   ],
+   "a": [
+    "are"
+   ],
+   "ru": "Полиция едет.",
+   "why": "Police — множественное число."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Two ___ of bread, please.",
+   "opts": [
+    "bread",
+    "breads",
+    "loaves"
+   ],
+   "a": [
+    "loaves"
+   ],
+   "ru": "Две буханки хлеба, пожалуйста.",
+   "why": "Bread неисчисляемое; loaf — loaves."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "I bought ___ new jeans.",
+   "opts": [
+    "some",
+    "an",
+    "a"
+   ],
+   "a": [
+    "some"
+   ],
+   "ru": "Я купил новые джинсы.",
+   "why": "Jeans — мн. ч., не a (но a pair of jeans)."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "How ___ (сколько) eggs do we need?",
+   "a": [
+    "many"
+   ],
+   "ru": "Сколько нужно яиц?",
+   "why": "Исчисляемое — many."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "She gave me a useful piece of ___ (совет).",
+   "a": [
+    "advice"
+   ],
+   "ru": "Она дала мне полезный совет.",
+   "why": "A piece of advice."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "There's too ___ (много) traffic today.",
+   "a": [
+    "much"
+   ],
+   "ru": "Сегодня слишком много машин.",
+   "why": "Traffic неисчисляемое — much."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "I've got very ___ (мало) free time.",
+   "a": [
+    "little"
+   ],
+   "ru": "У меня очень мало свободного времени.",
+   "why": "Неисчисляемое — little."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Only a ___ (несколько) students passed.",
+   "a": [
+    "few"
+   ],
+   "ru": "Сдали только несколько студентов.",
+   "why": "A few."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Мне нужен твой совет.",
+   "a": [
+    "I need your advice."
+   ],
+   "why": "Advice без a."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Сколько это стоит?",
+   "a": [
+    "How much is it?",
+    "How much does it cost?",
+    "How much is this?",
+    "How much does this cost?"
+   ],
+   "why": "How much."
+  }
+ ]
+}

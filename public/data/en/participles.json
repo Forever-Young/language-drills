@@ -1,0 +1,405 @@
+{
+ "id": "participles",
+ "title": "Причастия: -ing и -ed",
+ "blurb": "Bored или boring, interested или interesting; причастные обороты (Walking home, I…), have something done, see him running.",
+ "ref": {
+  "label": "Раздел 15",
+  "url": "https://english.f-y.name/15.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "The film was really ___.",
+   "opts": [
+    "boring",
+    "bored",
+    "bore"
+   ],
+   "a": [
+    "boring"
+   ],
+   "ru": "Фильм был очень скучный.",
+   "why": "-ing — что вызывает чувство."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "I was ___, so I left early.",
+   "opts": [
+    "boring",
+    "bored",
+    "bore"
+   ],
+   "a": [
+    "bored"
+   ],
+   "ru": "Мне было скучно, и я ушёл пораньше.",
+   "why": "-ed — кто испытывает чувство."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "I'm ___ in history.",
+   "opts": [
+    "interesting",
+    "interest",
+    "interested"
+   ],
+   "a": [
+    "interested"
+   ],
+   "ru": "Я интересуюсь историей.",
+   "why": "Человек испытывает — -ed."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "That's an ___ idea.",
+   "opts": [
+    "interest",
+    "interested",
+    "interesting"
+   ],
+   "a": [
+    "interesting"
+   ],
+   "ru": "Интересная мысль.",
+   "why": "Свойство — -ing."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "The news was ___.",
+   "opts": [
+    "shocking",
+    "shocked",
+    "shock"
+   ],
+   "a": [
+    "shocking"
+   ],
+   "ru": "Новость была шокирующей.",
+   "why": "-ing."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "We were ___ by the news.",
+   "opts": [
+    "shocked",
+    "shock",
+    "shocking"
+   ],
+   "a": [
+    "shocked"
+   ],
+   "ru": "Нас потрясла эта новость.",
+   "why": "-ed."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "I feel ___ after work.",
+   "opts": [
+    "tired",
+    "tire",
+    "tiring"
+   ],
+   "a": [
+    "tired"
+   ],
+   "ru": "Я устаю после работы.",
+   "why": "Состояние человека — -ed."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "It was a ___ day.",
+   "opts": [
+    "tired",
+    "tiring",
+    "tire"
+   ],
+   "a": [
+    "tiring"
+   ],
+   "ru": "Это был утомительный день.",
+   "why": "-ing."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Don't be ___. It's only a spider.",
+   "opts": [
+    "frightening",
+    "frightened",
+    "fright"
+   ],
+   "a": [
+    "frightened"
+   ],
+   "ru": "Не бойся, это всего лишь паук.",
+   "why": "-ed."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "___ home, I met an old friend.",
+   "opts": [
+    "Walking",
+    "To walk",
+    "Walked"
+   ],
+   "a": [
+    "Walking"
+   ],
+   "ru": "Идя домой, я встретил старого друга.",
+   "why": "Одновременное действие — -ing."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ in 1900, the house is very old.",
+   "opts": [
+    "Having building",
+    "Building",
+    "Built"
+   ],
+   "a": [
+    "Built"
+   ],
+   "ru": "Дом построен в 1900 году и очень старый.",
+   "why": "Пассивное значение — -ed (третья форма)."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ finished my work, I went home.",
+   "opts": [
+    "Having",
+    "Have",
+    "Had"
+   ],
+   "a": [
+    "Having"
+   ],
+   "ru": "Закончив работу, я пошёл домой.",
+   "why": "Предшествующее действие — having + причастие."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "I had my hair ___ yesterday.",
+   "opts": [
+    "to cut",
+    "cutting",
+    "cut"
+   ],
+   "a": [
+    "cut"
+   ],
+   "ru": "Вчера я подстригся (в парикмахерской).",
+   "why": "Have something done — кто-то сделал для меня."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "We need to get the car ___.",
+   "opts": [
+    "repaired",
+    "repair",
+    "repairing"
+   ],
+   "a": [
+    "repaired"
+   ],
+   "ru": "Нам нужно отдать машину в ремонт.",
+   "why": "Get something done."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "I saw him ___ the street.",
+   "opts": [
+    "to cross",
+    "crossing",
+    "crossed"
+   ],
+   "a": [
+    "crossing"
+   ],
+   "ru": "Я видел, как он переходил улицу.",
+   "why": "See + -ing — видеть процесс (see him cross — всё действие целиком)."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "The man ___ to you is my boss.",
+   "opts": [
+    "talks",
+    "talking",
+    "talked"
+   ],
+   "a": [
+    "talking"
+   ],
+   "ru": "Человек, который с тобой разговаривает, — мой начальник.",
+   "why": "Причастие вместо who is talking."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Cars ___ in Germany are reliable.",
+   "opts": [
+    "making",
+    "made",
+    "make"
+   ],
+   "a": [
+    "made"
+   ],
+   "ru": "Машины, сделанные в Германии, надёжные.",
+   "why": "Пассивное значение — третья форма."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "I was ___ by his answer.",
+   "opts": [
+    "surprising",
+    "surprise",
+    "surprised"
+   ],
+   "a": [
+    "surprised"
+   ],
+   "ru": "Его ответ меня удивил.",
+   "why": "-ed."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "It's ___ that he didn't call.",
+   "opts": [
+    "surprise",
+    "surprised",
+    "surprising"
+   ],
+   "a": [
+    "surprising"
+   ],
+   "ru": "Удивительно, что он не позвонил.",
+   "why": "-ing."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "She's ___ about her trip.",
+   "opts": [
+    "excite",
+    "exciting",
+    "excited"
+   ],
+   "a": [
+    "excited"
+   ],
+   "ru": "Она в предвкушении поездки.",
+   "why": "-ed."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "The lesson was ___ (confuse).",
+   "a": [
+    "confusing"
+   ],
+   "ru": "Урок был запутанный.",
+   "why": "Свойство — -ing."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "I'm ___ (confuse). Can you explain again?",
+   "a": [
+    "confused"
+   ],
+   "ru": "Я запутался. Можешь объяснить ещё раз?",
+   "why": "Состояние — -ed."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "I'm so ___ (embarrass)!",
+   "a": [
+    "embarrassed"
+   ],
+   "ru": "Мне так неловко!",
+   "why": "-ed."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "She had her car ___ (wash).",
+   "a": [
+    "washed"
+   ],
+   "ru": "Ей помыли машину.",
+   "why": "Have something done."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "The book is ___ (amaze)!",
+   "a": [
+    "amazing"
+   ],
+   "ru": "Книга потрясающая!",
+   "why": "-ing."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "___ (not / know) what to say, I kept quiet.",
+   "a": [
+    "Not knowing"
+   ],
+   "ru": "Не зная, что сказать, я промолчал.",
+   "why": "Not + -ing."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Мне скучно.",
+   "a": [
+    "I'm bored.",
+    "I am bored."
+   ],
+   "why": "Чувство — -ed (I'm boring — «я скучный»)."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Фильм был интересный.",
+   "a": [
+    "The film was interesting.",
+    "The movie was interesting."
+   ],
+   "why": "-ing."
+  }
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "id": "reported",
+ "title": "Косвенная речь",
+ "blurb": "Сдвиг времён (is → was, will → would, did → had done), say или tell, косвенные вопросы с прямым порядком слов, просьбы через to.",
+ "ref": {
+  "label": "Раздел 7",
+  "url": "https://english.f-y.name/07.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "He said he ___ tired.",
+   "opts": [
+    "were",
+    "is been",
+    "was"
+   ],
+   "a": [
+    "was"
+   ],
+   "ru": "Он сказал, что устал.",
+   "why": "Am / is → was."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "She told me she ___ me later.",
+   "opts": [
+    "calls",
+    "would call",
+    "will called"
+   ],
+   "a": [
+    "would call"
+   ],
+   "ru": "Она сказала, что позвонит мне позже.",
+   "why": "Will → would."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "He said he ___ the film before.",
+   "opts": [
+    "has saw",
+    "sees",
+    "had seen"
+   ],
+   "a": [
+    "had seen"
+   ],
+   "ru": "Он сказал, что уже видел этот фильм.",
+   "why": "Present Perfect → Past Perfect."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "She ___ me that she was busy.",
+   "opts": [
+    "told",
+    "said",
+    "spoke"
+   ],
+   "a": [
+    "told"
+   ],
+   "ru": "Она сказала мне, что занята.",
+   "why": "Tell + кому (без to)."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "She ___ that she was busy.",
+   "opts": [
+    "told",
+    "said",
+    "talked"
+   ],
+   "a": [
+    "said"
+   ],
+   "ru": "Она сказала, что занята.",
+   "why": "Say — без адресата (или say to me)."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "He asked me where ___.",
+   "opts": [
+    "do I live",
+    "I lived",
+    "did I live"
+   ],
+   "a": [
+    "I lived"
+   ],
+   "ru": "Он спросил, где я живу.",
+   "why": "Косвенный вопрос — прямой порядок слов, без do."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "She asked ___ I was hungry.",
+   "opts": [
+    "what",
+    "that",
+    "if"
+   ],
+   "a": [
+    "if"
+   ],
+   "ru": "Она спросила, голоден ли я.",
+   "why": "Вопрос да / нет — if или whether."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Can you tell me what time ___?",
+   "opts": [
+    "it is",
+    "is it",
+    "does it"
+   ],
+   "a": [
+    "it is"
+   ],
+   "ru": "Не подскажете, который час?",
+   "why": "Вежливый косвенный вопрос — прямой порядок."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "I don't know where ___.",
+   "opts": [
+    "does he",
+    "is he",
+    "he is"
+   ],
+   "a": [
+    "he is"
+   ],
+   "ru": "Я не знаю, где он.",
+   "why": "Прямой порядок."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "He told me ___ the door.",
+   "opts": [
+    "closing",
+    "close",
+    "to close"
+   ],
+   "a": [
+    "to close"
+   ],
+   "ru": "Он велел мне закрыть дверь.",
+   "why": "Просьба, приказ — tell + to."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "She asked me ___ smoke.",
+   "opts": [
+    "don't",
+    "not to",
+    "to not"
+   ],
+   "a": [
+    "not to"
+   ],
+   "ru": "Она попросила меня не курить.",
+   "why": "Отрицание — not to."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "He said he ___ swim.",
+   "opts": [
+    "couldn't",
+    "doesn't can",
+    "can't to"
+   ],
+   "a": [
+    "couldn't"
+   ],
+   "ru": "Он сказал, что не умеет плавать.",
+   "why": "Can → could."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "\"I'm leaving tomorrow.\" → He said he was leaving ___.",
+   "opts": [
+    "yesterday",
+    "tomorrow day",
+    "the next day"
+   ],
+   "a": [
+    "the next day"
+   ],
+   "ru": "Он сказал, что уезжает на следующий день.",
+   "why": "Tomorrow → the next day (если «завтра» уже прошло)."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "\"I live here.\" → She said she lived ___.",
+   "opts": [
+    "here there",
+    "there",
+    "this"
+   ],
+   "a": [
+    "there"
+   ],
+   "ru": "Она сказала, что живёт там.",
+   "why": "Here → there при смене места."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "He said the Earth ___ round the Sun.",
+   "opts": [
+    "went",
+    "had gone",
+    "goes"
+   ],
+   "a": [
+    "goes",
+    "went"
+   ],
+   "ru": "Он сказал, что Земля вращается вокруг Солнца.",
+   "why": "Общая истина — сдвиг не обязателен."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "They ___ us to wait outside.",
+   "opts": [
+    "said",
+    "told to",
+    "asked"
+   ],
+   "a": [
+    "asked"
+   ],
+   "ru": "Они попросили нас подождать снаружи.",
+   "why": "Ask + кого + to."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Do you know ___ the shop opens?",
+   "opts": [
+    "when does",
+    "when",
+    "does when"
+   ],
+   "a": [
+    "when"
+   ],
+   "ru": "Не знаешь, когда открывается магазин?",
+   "why": "Косвенный вопрос: when the shop opens."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "He ___ sorry.",
+   "opts": [
+    "told",
+    "told he",
+    "said"
+   ],
+   "a": [
+    "said"
+   ],
+   "ru": "Он извинился (сказал «простите»).",
+   "why": "Say sorry — устойчиво."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "\"I am happy.\" → She said she ___ happy.",
+   "a": [
+    "was"
+   ],
+   "ru": "Она сказала, что счастлива.",
+   "why": "Am → was."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "\"We will win.\" → They said they ___ win.",
+   "a": [
+    "would"
+   ],
+   "ru": "Они сказали, что победят.",
+   "why": "Will → would."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "\"I lost my keys.\" → He said he ___ his keys.",
+   "a": [
+    "had lost"
+   ],
+   "ru": "Он сказал, что потерял ключи.",
+   "why": "Past Simple → Past Perfect."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "\"Are you ready?\" → She asked if I ___ ready.",
+   "a": [
+    "was"
+   ],
+   "ru": "Она спросила, готов ли я.",
+   "why": "Are → was."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "\"Don't be late.\" → He told me ___ late.",
+   "a": [
+    "not to be"
+   ],
+   "ru": "Он сказал мне не опаздывать.",
+   "why": "Not to + инфинитив."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "\"Where do you work?\" → She asked me where I ___.",
+   "a": [
+    "worked"
+   ],
+   "ru": "Она спросила, где я работаю.",
+   "why": "Do you work → I worked."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Он сказал, что придёт.",
+   "a": [
+    "He said he would come.",
+    "He said that he would come.",
+    "He said he'd come.",
+    "He said that he'd come."
+   ],
+   "why": "Will → would."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я не знаю, где она живёт.",
+   "a": [
+    "I don't know where she lives."
+   ],
+   "why": "Прямой порядок слов."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Она попросила меня помочь.",
+   "a": [
+    "She asked me to help.",
+    "She asked me to help her.",
+    "She asked me for help."
+   ],
+   "why": "Ask + to."
+  }
+ ]
+}

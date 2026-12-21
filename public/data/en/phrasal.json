@@ -1,0 +1,480 @@
+{
+ "id": "phrasal",
+ "title": "Фразовые глаголы",
+ "blurb": "Частицы up, down, out, off, in, on, over, away, back: give up, find out, turn off, put on, look after, get over, take off.",
+ "ref": {
+  "label": "Разделы 22–23",
+  "url": "https://english.f-y.name/22.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "I gave ___ smoking last year.",
+   "opts": [
+    "out",
+    "up",
+    "off"
+   ],
+   "a": [
+    "up"
+   ],
+   "ru": "Я бросил курить в прошлом году.",
+   "why": "Give up — бросить."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Can you turn ___ the light?",
+   "opts": [
+    "off",
+    "down",
+    "out"
+   ],
+   "a": [
+    "off"
+   ],
+   "ru": "Можешь выключить свет?",
+   "why": "Turn off — выключить."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Turn ___ the music, it's too loud.",
+   "opts": [
+    "down",
+    "out",
+    "off"
+   ],
+   "a": [
+    "down"
+   ],
+   "ru": "Сделай музыку потише, слишком громко.",
+   "why": "Turn down — убавить."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "I need to find ___ what happened.",
+   "opts": [
+    "up",
+    "off",
+    "out"
+   ],
+   "a": [
+    "out"
+   ],
+   "ru": "Мне нужно выяснить, что случилось.",
+   "why": "Find out — узнать, выяснить."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Put ___ your coat, it's cold.",
+   "opts": [
+    "up",
+    "on",
+    "in"
+   ],
+   "a": [
+    "on"
+   ],
+   "ru": "Надень пальто, холодно.",
+   "why": "Put on — надеть."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Take ___ your shoes, please.",
+   "opts": [
+    "off",
+    "out",
+    "away"
+   ],
+   "a": [
+    "off"
+   ],
+   "ru": "Сними, пожалуйста, обувь.",
+   "why": "Take off — снять."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "The plane takes ___ at 6.",
+   "opts": [
+    "out",
+    "off",
+    "up"
+   ],
+   "a": [
+    "off"
+   ],
+   "ru": "Самолёт взлетает в шесть.",
+   "why": "Take off — взлетать."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Who will look ___ the kids?",
+   "opts": [
+    "at",
+    "after",
+    "for"
+   ],
+   "a": [
+    "after"
+   ],
+   "ru": "Кто присмотрит за детьми?",
+   "why": "Look after — заботиться."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "I'm looking ___ my glasses.",
+   "opts": [
+    "for",
+    "after",
+    "up"
+   ],
+   "a": [
+    "for"
+   ],
+   "ru": "Я ищу очки.",
+   "why": "Look for — искать."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Look ___ the word in a dictionary.",
+   "opts": [
+    "out",
+    "up",
+    "for"
+   ],
+   "a": [
+    "up"
+   ],
+   "ru": "Посмотри это слово в словаре.",
+   "why": "Look up — найти в справочнике."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "It took me weeks to get ___ the flu.",
+   "opts": [
+    "off",
+    "through",
+    "over"
+   ],
+   "a": [
+    "over"
+   ],
+   "ru": "Я несколько недель отходил от гриппа.",
+   "why": "Get over — оправиться."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Fill ___ this form, please.",
+   "opts": [
+    "over",
+    "in",
+    "on"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "Заполните, пожалуйста, этот бланк.",
+   "why": "Fill in (брит.) / fill out (амер.) — заполнить."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "We ran ___ of milk.",
+   "opts": [
+    "off",
+    "out",
+    "away"
+   ],
+   "a": [
+    "out"
+   ],
+   "ru": "У нас кончилось молоко.",
+   "why": "Run out of — закончиться."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Don't throw it ___!",
+   "opts": [
+    "off",
+    "back",
+    "away"
+   ],
+   "a": [
+    "away"
+   ],
+   "ru": "Не выбрасывай!",
+   "why": "Throw away — выбросить."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "I'll call you ___ later.",
+   "opts": [
+    "up",
+    "off",
+    "back"
+   ],
+   "a": [
+    "back"
+   ],
+   "ru": "Я перезвоню позже.",
+   "why": "Call back — перезвонить."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "The meeting was called ___.",
+   "opts": [
+    "off",
+    "down",
+    "out"
+   ],
+   "a": [
+    "off"
+   ],
+   "ru": "Встречу отменили.",
+   "why": "Call off — отменить."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Hurry ___! We're late.",
+   "opts": [
+    "on",
+    "up",
+    "out"
+   ],
+   "a": [
+    "up"
+   ],
+   "ru": "Поторопись! Мы опаздываем.",
+   "why": "Hurry up."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Carry ___, please.",
+   "opts": [
+    "out",
+    "on",
+    "up"
+   ],
+   "a": [
+    "on"
+   ],
+   "ru": "Продолжайте, пожалуйста.",
+   "why": "Carry on — продолжать."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "I get ___ well with my colleagues.",
+   "opts": [
+    "on",
+    "over",
+    "up"
+   ],
+   "a": [
+    "on"
+   ],
+   "ru": "Я хорошо лажу с коллегами.",
+   "why": "Get on (брит.) / get along — ладить."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "The car broke ___ on the motorway.",
+   "opts": [
+    "up",
+    "down",
+    "off"
+   ],
+   "a": [
+    "down"
+   ],
+   "ru": "Машина сломалась на трассе.",
+   "why": "Break down — сломаться."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "They broke ___ after five years.",
+   "opts": [
+    "out",
+    "up",
+    "down"
+   ],
+   "a": [
+    "up"
+   ],
+   "ru": "Они расстались через пять лет.",
+   "why": "Break up — расстаться."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "I'll pick you ___ at eight.",
+   "opts": [
+    "on",
+    "up",
+    "out"
+   ],
+   "a": [
+    "up"
+   ],
+   "ru": "Я заеду за тобой в восемь.",
+   "why": "Pick up — забрать."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Let's eat ___ tonight.",
+   "opts": [
+    "out",
+    "off",
+    "away"
+   ],
+   "a": [
+    "out"
+   ],
+   "ru": "Давай сегодня поужинаем в ресторане.",
+   "why": "Eat out — есть вне дома."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "Come ___! You can do it!",
+   "opts": [
+    "on",
+    "up",
+    "in"
+   ],
+   "a": [
+    "on"
+   ],
+   "ru": "Давай! У тебя получится!",
+   "why": "Come on — ободрение."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "Could you work ___ the total?",
+   "opts": [
+    "off",
+    "out",
+    "up"
+   ],
+   "a": [
+    "out"
+   ],
+   "ru": "Можешь подсчитать общую сумму?",
+   "why": "Work out — вычислить."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "I set ___ early in the morning.",
+   "opts": [
+    "down",
+    "off",
+    "up"
+   ],
+   "a": [
+    "off"
+   ],
+   "ru": "Я отправился в путь рано утром.",
+   "why": "Set off / set out — отправиться."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "I'll pick ___ (вверх) the kids from school.",
+   "a": [
+    "up"
+   ],
+   "ru": "Я заберу детей из школы.",
+   "why": "Pick up."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "The alarm went ___ (выкл.) at 6 am.",
+   "a": [
+    "off"
+   ],
+   "ru": "Будильник зазвонил в шесть утра.",
+   "why": "Go off — сработать."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Please sit ___ (вниз).",
+   "a": [
+    "down"
+   ],
+   "ru": "Садитесь, пожалуйста.",
+   "why": "Sit down."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "She grew ___ in Manchester.",
+   "a": [
+    "up"
+   ],
+   "ru": "Она выросла в Манчестере.",
+   "why": "Grow up — вырасти."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я бросил курить.",
+   "a": [
+    "I gave up smoking.",
+    "I've given up smoking.",
+    "I have given up smoking.",
+    "I quit smoking.",
+    "I stopped smoking."
+   ],
+   "why": "Give up."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Выключи телевизор.",
+   "a": [
+    "Turn off the TV.",
+    "Turn the TV off.",
+    "Switch off the TV.",
+    "Switch the TV off."
+   ],
+   "why": "Turn off."
+  }
+ ]
+}

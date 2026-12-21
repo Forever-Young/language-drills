@@ -1,0 +1,238 @@
+{
+ "lang": "en",
+ "name": "Английский",
+ "reference": "https://english.f-y.name/",
+ "topics": [
+  {
+   "id": "present",
+   "title": "Present Simple или Continuous",
+   "blurb": "Привычка или процесс сейчас: I work / I'm working; глаголы состояния (know, like, want) без -ing; always с Continuous для раздражения.",
+   "ref": {
+    "label": "Раздел 2",
+    "url": "https://english.f-y.name/02.html"
+   },
+   "count": 30,
+   "slug": "present"
+  },
+  {
+   "id": "past-perfect",
+   "title": "Past Simple или Present Perfect",
+   "blurb": "Когда — Past Simple (yesterday, in 2019, ago), результат к настоящему и опыт — Present Perfect (ever, never, just, yet, already, so far).",
+   "ref": {
+    "label": "Раздел 3",
+    "url": "https://english.f-y.name/03.html"
+   },
+   "count": 30,
+   "slug": "past-perfect"
+  },
+  {
+   "id": "perfect-continuous",
+   "title": "Present Perfect Simple или Continuous",
+   "blurb": "Результат и количество (I've written three emails) или длительность и процесс (I've been writing all morning); for и since; глаголы состояния.",
+   "ref": {
+    "label": "Раздел 4",
+    "url": "https://english.f-y.name/04.html"
+   },
+   "count": 27,
+   "slug": "perfect-continuous"
+  },
+  {
+   "id": "past",
+   "title": "Past Simple, Continuous и Past Perfect",
+   "blurb": "Последовательность событий (Past Simple), фон и прерванное действие (was doing when…), что случилось раньше (had done); used to и would.",
+   "ref": {
+    "label": "Раздел 5",
+    "url": "https://english.f-y.name/05.html"
+   },
+   "count": 28,
+   "slug": "past"
+  },
+  {
+   "id": "future",
+   "title": "Будущее время",
+   "blurb": "Will для решений и прогнозов, going to для планов и видимых признаков, Present Continuous для договорённостей, Present Simple после when и if.",
+   "ref": {
+    "label": "Раздел 6",
+    "url": "https://english.f-y.name/06.html"
+   },
+   "count": 27,
+   "slug": "future"
+  },
+  {
+   "id": "reported",
+   "title": "Косвенная речь",
+   "blurb": "Сдвиг времён (is → was, will → would, did → had done), say или tell, косвенные вопросы с прямым порядком слов, просьбы через to.",
+   "ref": {
+    "label": "Раздел 7",
+    "url": "https://english.f-y.name/07.html"
+   },
+   "count": 27,
+   "slug": "reported"
+  },
+  {
+   "id": "conditionals",
+   "title": "Условные предложения и wish",
+   "blurb": "Реальные, нереальные и прошлые условия (if I had, if I had had), смешанные; I wish и if only; would rather; unless.",
+   "ref": {
+    "label": "Разделы 8–9",
+    "url": "https://english.f-y.name/08.html"
+   },
+   "count": 27,
+   "slug": "conditionals"
+  },
+  {
+   "id": "modals",
+   "title": "Модальные глаголы",
+   "blurb": "Can, could, be able to; must, have to, don't have to, mustn't; should; предположения must be, can't be, might; прошлое: should have, must have, could have.",
+   "ref": {
+    "label": "Разделы 11–12",
+    "url": "https://english.f-y.name/11.html"
+   },
+   "count": 28,
+   "slug": "modals"
+  },
+  {
+   "id": "gerund",
+   "title": "Инфинитив или герундий",
+   "blurb": "Enjoy doing, want to do, stop doing / stop to do, remember, try, used to doing, глаголы после предлогов, make и let без to.",
+   "ref": {
+    "label": "Раздел 14",
+    "url": "https://english.f-y.name/14.html"
+   },
+   "count": 30,
+   "slug": "gerund"
+  },
+  {
+   "id": "participles",
+   "title": "Причастия: -ing и -ed",
+   "blurb": "Bored или boring, interested или interesting; причастные обороты (Walking home, I…), have something done, see him running.",
+   "ref": {
+    "label": "Раздел 15",
+    "url": "https://english.f-y.name/15.html"
+   },
+   "count": 28,
+   "slug": "participles"
+  },
+  {
+   "id": "passive",
+   "title": "Пассивный залог",
+   "blurb": "Is made, was built, has been sold, is being repaired, will be done; by; пассив с модальными; I was told, it is said that…",
+   "ref": {
+    "label": "Раздел 16",
+    "url": "https://english.f-y.name/16.html"
+   },
+   "count": 27,
+   "slug": "passive"
+  },
+  {
+   "id": "questions",
+   "title": "Вопросы и порядок слов",
+   "blurb": "Вспомогательный глагол в вопросе, вопросы к подлежащему (Who called?), предлог в конце, разделительные вопросы, so do I / neither do I, наречия частоты.",
+   "ref": {
+    "label": "Раздел 17",
+    "url": "https://english.f-y.name/17.html"
+   },
+   "count": 30,
+   "slug": "questions"
+  },
+  {
+   "id": "verbs",
+   "title": "Похожие глаголы",
+   "blurb": "Say / tell / speak / talk, borrow / lend, bring / take, rise / raise, lie / lay, look / see / watch, remember / remind, win / earn, wear / carry, steal / rob, lose / miss.",
+   "ref": {
+    "label": "Разделы 19–20",
+    "url": "https://english.f-y.name/19.html"
+   },
+   "count": 35,
+   "slug": "verbs"
+  },
+  {
+   "id": "phrasal",
+   "title": "Фразовые глаголы",
+   "blurb": "Частицы up, down, out, off, in, on, over, away, back: give up, find out, turn off, put on, look after, get over, take off.",
+   "ref": {
+    "label": "Разделы 22–23",
+    "url": "https://english.f-y.name/22.html"
+   },
+   "count": 32,
+   "slug": "phrasal"
+  },
+  {
+   "id": "articles",
+   "title": "Артикли",
+   "blurb": "A, the или ничего (вариант «—»): первое упоминание и уже известное, профессии, уникальные предметы, места (go to school, the cinema), страны и реки, обобщение.",
+   "ref": {
+    "label": "Раздел 25",
+    "url": "https://english.f-y.name/25.html"
+   },
+   "count": 31,
+   "slug": "articles"
+  },
+  {
+   "id": "countable",
+   "title": "Исчисляемые и количество",
+   "blurb": "Advice, information, news, furniture без a и -s; much / many, few / little, a few / a little, a lot of, some / any, too much / enough.",
+   "ref": {
+    "label": "Разделы 26–27",
+    "url": "https://english.f-y.name/26.html"
+   },
+   "count": 30,
+   "slug": "countable"
+  },
+  {
+   "id": "relative",
+   "title": "Относительные придаточные",
+   "blurb": "Who, which, that, whose, where; когда that можно пропустить; запятые в описательных придаточных; what вместо the thing that.",
+   "ref": {
+    "label": "Раздел 30",
+    "url": "https://english.f-y.name/30.html"
+   },
+   "count": 27,
+   "slug": "relative"
+  },
+  {
+   "id": "still-yet",
+   "title": "Still, yet, already; for, since, ago",
+   "blurb": "Still и yet, already и anymore, for / since / ago, during / while, in / within: как сказать «ещё», «уже», «больше не», «назад», «через».",
+   "ref": {
+    "label": "Разделы 33–34",
+    "url": "https://english.f-y.name/33.html"
+   },
+   "count": 30,
+   "slug": "still-yet"
+  },
+  {
+   "id": "prepositions",
+   "title": "Предлоги",
+   "blurb": "In, on, at для места; to и into; предлоги после глаголов и прилагательных: depend on, interested in, good at, afraid of, married to.",
+   "ref": {
+    "label": "Разделы 35–36",
+    "url": "https://english.f-y.name/35.html"
+   },
+   "count": 33,
+   "slug": "prepositions"
+  },
+  {
+   "id": "false-friends",
+   "title": "Ложные друзья",
+   "blurb": "Слова, похожие на русские, но с другим значением: actual, accurate, magazine, sympathetic, intelligent, decade, fabric, resume, conductor, complexion, eventually.",
+   "ref": {
+    "label": "Раздел 42",
+    "url": "https://english.f-y.name/42.html"
+   },
+   "count": 30,
+   "slug": "false-friends"
+  },
+  {
+   "id": "spelling",
+   "title": "Правописание и омофоны",
+   "blurb": "Удвоение согласной (stopped, beginning), немая e (making), y → i (studies), -ie- и -ei-, its / it's, their / there / they're, your / you're, to / too. Проверка строгая.",
+   "ref": {
+    "label": "Разделы 49–50",
+    "url": "https://english.f-y.name/49.html"
+   },
+   "count": 34,
+   "slug": "spelling"
+  }
+ ]
+}

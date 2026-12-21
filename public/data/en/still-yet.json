@@ -1,0 +1,437 @@
+{
+ "id": "still-yet",
+ "title": "Still, yet, already; for, since, ago",
+ "blurb": "Still и yet, already и anymore, for / since / ago, during / while, in / within: как сказать «ещё», «уже», «больше не», «назад», «через».",
+ "ref": {
+  "label": "Разделы 33–34",
+  "url": "https://english.f-y.name/33.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Is it ___ raining?",
+   "opts": [
+    "yet",
+    "still",
+    "already"
+   ],
+   "a": [
+    "still"
+   ],
+   "ru": "Дождь всё ещё идёт?",
+   "why": "Продолжается — still."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Have you eaten ___?",
+   "opts": [
+    "already",
+    "yet",
+    "still"
+   ],
+   "a": [
+    "yet"
+   ],
+   "ru": "Ты уже поел?",
+   "why": "Вопрос — yet."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "He hasn't called ___.",
+   "opts": [
+    "still",
+    "already",
+    "yet"
+   ],
+   "a": [
+    "yet"
+   ],
+   "ru": "Он ещё не позвонил.",
+   "why": "Отрицание — yet в конце."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "He ___ hasn't called.",
+   "opts": [
+    "already",
+    "yet",
+    "still"
+   ],
+   "a": [
+    "still"
+   ],
+   "ru": "Он до сих пор не позвонил.",
+   "why": "Still перед отрицанием — раздражение."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "I've ___ done it.",
+   "opts": [
+    "still",
+    "already",
+    "yet"
+   ],
+   "a": [
+    "already"
+   ],
+   "ru": "Я уже это сделал.",
+   "why": "Already — уже (раньше ожидаемого)."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "I don't live there ___.",
+   "opts": [
+    "already",
+    "anymore",
+    "still"
+   ],
+   "a": [
+    "anymore"
+   ],
+   "ru": "Я там больше не живу.",
+   "why": "Anymore — больше не."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "I ___ live there.",
+   "opts": [
+    "not anymore",
+    "anymore",
+    "no longer"
+   ],
+   "a": [
+    "no longer"
+   ],
+   "ru": "Я там больше не живу.",
+   "why": "No longer — перед глаголом."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "I met her three years ___.",
+   "opts": [
+    "ago",
+    "since",
+    "before"
+   ],
+   "a": [
+    "ago"
+   ],
+   "ru": "Я познакомился с ней три года назад.",
+   "why": "Назад от сейчас — ago."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "I've known her ___ three years.",
+   "opts": [
+    "ago",
+    "for",
+    "since"
+   ],
+   "a": [
+    "for"
+   ],
+   "ru": "Я знаю её три года.",
+   "why": "Период — for."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "I've known her ___ 2020.",
+   "opts": [
+    "for",
+    "since",
+    "from"
+   ],
+   "a": [
+    "since"
+   ],
+   "ru": "Я знаю её с 2020 года.",
+   "why": "Точка отсчёта — since."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "I fell asleep ___ the film.",
+   "opts": [
+    "while",
+    "for",
+    "during"
+   ],
+   "a": [
+    "during"
+   ],
+   "ru": "Я заснул во время фильма.",
+   "why": "During + существительное."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "I fell asleep ___ I was watching the film.",
+   "opts": [
+    "during",
+    "for",
+    "while"
+   ],
+   "a": [
+    "while"
+   ],
+   "ru": "Я заснул, пока смотрел фильм.",
+   "why": "While + предложение."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "The train leaves ___ ten minutes.",
+   "opts": [
+    "after",
+    "for",
+    "in"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "Поезд уходит через десять минут.",
+   "why": "Через (от сейчас) — in."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Please reply ___ seven days.",
+   "opts": [
+    "within",
+    "during",
+    "since"
+   ],
+   "a": [
+    "within"
+   ],
+   "ru": "Ответьте, пожалуйста, в течение семи дней.",
+   "why": "Не позже чем — within."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "I'll be away ___ two weeks.",
+   "opts": [
+    "for",
+    "since",
+    "during"
+   ],
+   "a": [
+    "for"
+   ],
+   "ru": "Я уеду на две недели.",
+   "why": "Длительность — for."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "I'll wait ___ six o'clock.",
+   "opts": [
+    "since",
+    "by",
+    "until"
+   ],
+   "a": [
+    "until"
+   ],
+   "ru": "Я подожду до шести.",
+   "why": "Действие длится до — until."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Please finish it ___ Friday.",
+   "opts": [
+    "until",
+    "by",
+    "since"
+   ],
+   "a": [
+    "by"
+   ],
+   "ru": "Закончи, пожалуйста, к пятнице.",
+   "why": "Не позже — by."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Are you ___ working at the bank?",
+   "opts": [
+    "yet",
+    "already",
+    "still"
+   ],
+   "a": [
+    "still"
+   ],
+   "ru": "Ты всё ещё работаешь в банке?",
+   "why": "Продолжается — still."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Is he here ___? It's only 8.",
+   "opts": [
+    "already",
+    "still",
+    "yet"
+   ],
+   "a": [
+    "already"
+   ],
+   "ru": "Он уже здесь? Ещё только восемь.",
+   "why": "Удивление, что рано — already."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "It's been ages ___ I last saw you.",
+   "opts": [
+    "ago",
+    "for",
+    "since"
+   ],
+   "a": [
+    "since"
+   ],
+   "ru": "Сто лет тебя не видел.",
+   "why": "It's been … since."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "We lived in Rome ___ two years.",
+   "opts": [
+    "for",
+    "during",
+    "since"
+   ],
+   "a": [
+    "for"
+   ],
+   "ru": "Мы прожили в Риме два года.",
+   "why": "For."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "I haven't finished ___.",
+   "opts": [
+    "still",
+    "already",
+    "yet"
+   ],
+   "a": [
+    "yet"
+   ],
+   "ru": "Я ещё не закончил.",
+   "why": "Yet."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "She left an hour ___ (назад).",
+   "a": [
+    "ago"
+   ],
+   "ru": "Она ушла час назад.",
+   "why": "Ago."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "I've been here ___ (с) 9 am.",
+   "a": [
+    "since"
+   ],
+   "ru": "Я здесь с девяти утра.",
+   "why": "Since."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "We waited ___ (в течение) three hours.",
+   "a": [
+    "for"
+   ],
+   "ru": "Мы ждали три часа.",
+   "why": "For."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "I'll be back ___ (через) a minute.",
+   "a": [
+    "in"
+   ],
+   "ru": "Вернусь через минуту.",
+   "why": "In."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Do you ___ (всё ещё) play tennis?",
+   "a": [
+    "still"
+   ],
+   "ru": "Ты всё ещё играешь в теннис?",
+   "why": "Still."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "It happened ___ (во время) the night.",
+   "a": [
+    "during"
+   ],
+   "ru": "Это случилось ночью.",
+   "why": "During."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я ещё не готов.",
+   "a": [
+    "I'm not ready yet.",
+    "I am not ready yet.",
+    "I'm still not ready.",
+    "I am still not ready."
+   ],
+   "why": "Yet в конце или still перед not."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я жду тебя уже час.",
+   "a": [
+    "I've been waiting for you for an hour.",
+    "I have been waiting for you for an hour."
+   ],
+   "why": "For + Perfect Continuous."
+  }
+ ]
+}

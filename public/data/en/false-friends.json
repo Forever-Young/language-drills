@@ -1,0 +1,467 @@
+{
+ "id": "false-friends",
+ "title": "Ложные друзья",
+ "blurb": "Слова, похожие на русские, но с другим значением: actual, accurate, magazine, sympathetic, intelligent, decade, fabric, resume, conductor, complexion, eventually.",
+ "ref": {
+  "label": "Раздел 42",
+  "url": "https://english.f-y.name/42.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "This is a very ___ problem right now.",
+   "opts": [
+    "accurate",
+    "actual",
+    "topical"
+   ],
+   "a": [
+    "topical"
+   ],
+   "ru": "Это очень актуальная проблема сейчас.",
+   "why": "Актуальный — topical, relevant; actual — настоящий."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "The ___ cost was much higher than planned.",
+   "opts": [
+    "current",
+    "actual",
+    "topical"
+   ],
+   "a": [
+    "actual"
+   ],
+   "ru": "Фактическая стоимость была намного выше запланированной.",
+   "why": "Actual — фактический."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___, I don't agree with you.",
+   "opts": [
+    "Currently",
+    "Actually",
+    "Actual"
+   ],
+   "a": [
+    "Actually"
+   ],
+   "ru": "Вообще-то я с тобой не согласен.",
+   "why": "Actually — на самом деле."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ I'm working from home.",
+   "opts": [
+    "Currently",
+    "Actually",
+    "Actual"
+   ],
+   "a": [
+    "Currently"
+   ],
+   "ru": "Сейчас я работаю из дома.",
+   "why": "В настоящее время — currently."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "She keeps her room very ___.",
+   "opts": [
+    "accurate",
+    "careful",
+    "tidy"
+   ],
+   "a": [
+    "tidy"
+   ],
+   "ru": "У неё в комнате всегда порядок.",
+   "why": "Аккуратный (о порядке) — tidy, neat."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "The figures are ___.",
+   "opts": [
+    "neat",
+    "tidy",
+    "accurate"
+   ],
+   "a": [
+    "accurate"
+   ],
+   "ru": "Цифры точные.",
+   "why": "Accurate — точный."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "I bought a newspaper and a ___.",
+   "opts": [
+    "shop",
+    "magazine",
+    "store"
+   ],
+   "a": [
+    "magazine"
+   ],
+   "ru": "Я купил газету и журнал.",
+   "why": "Magazine — журнал."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Is there a ___ near here?",
+   "opts": [
+    "magazine",
+    "shop",
+    "journal"
+   ],
+   "a": [
+    "shop"
+   ],
+   "ru": "Здесь поблизости есть магазин?",
+   "why": "Магазин — shop, store."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Her new boyfriend is very ___.",
+   "opts": [
+    "sensible",
+    "sympathetic",
+    "nice"
+   ],
+   "a": [
+    "nice"
+   ],
+   "ru": "Её новый парень очень симпатичный.",
+   "why": "Симпатичный — nice, likeable, attractive."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "She was very ___ when my dog died.",
+   "opts": [
+    "sympathetic",
+    "pretty",
+    "nice-looking"
+   ],
+   "a": [
+    "sympathetic"
+   ],
+   "ru": "Она очень сочувствовала, когда умерла моя собака.",
+   "why": "Sympathetic — сочувствующий."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "He's a very ___ student — he learns fast.",
+   "opts": [
+    "cultured",
+    "polite",
+    "intelligent"
+   ],
+   "a": [
+    "intelligent"
+   ],
+   "ru": "Он очень умный студент — быстро всё схватывает.",
+   "why": "Intelligent — умный."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "That's a ___ decision.",
+   "opts": [
+    "sympathetic",
+    "sensitive",
+    "sensible"
+   ],
+   "a": [
+    "sensible"
+   ],
+   "ru": "Это разумное решение.",
+   "why": "Sensible — разумный."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "My skin is very ___ to the sun.",
+   "opts": [
+    "sensitive",
+    "sympathetic",
+    "sensible"
+   ],
+   "a": [
+    "sensitive"
+   ],
+   "ru": "У меня очень чувствительная к солнцу кожа.",
+   "why": "Sensitive — чувствительный."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Prices have doubled in the last ___.",
+   "opts": [
+    "ten days",
+    "week",
+    "decade"
+   ],
+   "a": [
+    "decade"
+   ],
+   "ru": "За последнее десятилетие цены удвоились.",
+   "why": "Decade — десятилетие."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "This ___ is made of cotton.",
+   "opts": [
+    "plant",
+    "fabric",
+    "factory"
+   ],
+   "a": [
+    "fabric"
+   ],
+   "ru": "Эта ткань из хлопка.",
+   "why": "Fabric — ткань."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "He works in a car ___.",
+   "opts": [
+    "fabric",
+    "factory",
+    "mill"
+   ],
+   "a": [
+    "factory"
+   ],
+   "ru": "Он работает на автомобильном заводе.",
+   "why": "Фабрика, завод — factory."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Please send your ___ to HR.",
+   "opts": [
+    "résumé",
+    "summary",
+    "CV"
+   ],
+   "a": [
+    "CV",
+    "résumé"
+   ],
+   "ru": "Пришлите, пожалуйста, резюме в отдел кадров.",
+   "why": "Резюме — CV (брит.), résumé (амер.)."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "The ___ of the orchestra bowed.",
+   "opts": [
+    "director",
+    "leader",
+    "conductor"
+   ],
+   "a": [
+    "conductor"
+   ],
+   "ru": "Дирижёр поклонился.",
+   "why": "Conductor — дирижёр."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "He has a strong ___.",
+   "opts": [
+    "build",
+    "complexion",
+    "complex"
+   ],
+   "a": [
+    "build"
+   ],
+   "ru": "У него крепкая комплекция.",
+   "why": "Комплекция — build; complexion — цвет лица."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "She has a pale ___.",
+   "opts": [
+    "complexion",
+    "complex",
+    "build"
+   ],
+   "a": [
+    "complexion"
+   ],
+   "ru": "У неё бледный цвет лица.",
+   "why": "Complexion — цвет лица."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "___ he agreed to help.",
+   "opts": [
+    "Possibly",
+    "Eventually",
+    "Probably"
+   ],
+   "a": [
+    "Eventually"
+   ],
+   "ru": "В конце концов он согласился помочь.",
+   "why": "Eventually — в итоге."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "The ___ will be back on Monday.",
+   "opts": [
+    "personal",
+    "staff",
+    "personals"
+   ],
+   "a": [
+    "staff"
+   ],
+   "ru": "Персонал вернётся в понедельник.",
+   "why": "Персонал — staff."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Please take your ___ belongings.",
+   "opts": [
+    "personal",
+    "staff",
+    "private staff"
+   ],
+   "a": [
+    "personal"
+   ],
+   "ru": "Пожалуйста, возьмите личные вещи.",
+   "why": "Personal — личный."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "We'll talk in my ___.",
+   "opts": [
+    "cabinet",
+    "office",
+    "closet"
+   ],
+   "a": [
+    "office"
+   ],
+   "ru": "Поговорим у меня в кабинете.",
+   "why": "Кабинет — office, study."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "The keys are in the kitchen ___.",
+   "opts": [
+    "office",
+    "study",
+    "cabinet"
+   ],
+   "a": [
+    "cabinet"
+   ],
+   "ru": "Ключи в кухонном шкафчике.",
+   "why": "Cabinet — шкафчик."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "It was a ___ accident.",
+   "opts": [
+    "fatal",
+    "fateful",
+    "fatalistic"
+   ],
+   "a": [
+    "fatal"
+   ],
+   "ru": "Это была смертельная авария.",
+   "why": "Fatal — смертельный."
+  },
+  {
+   "id": "choose-027",
+   "sub": "choose",
+   "q": "I got a good ___ in English.",
+   "opts": [
+    "brand",
+    "mark",
+    "stamp"
+   ],
+   "a": [
+    "mark"
+   ],
+   "ru": "Я получил хорошую оценку по английскому.",
+   "why": "Mark — оценка (брит.)."
+  },
+  {
+   "id": "choose-028",
+   "sub": "choose",
+   "q": "What ___ is your phone?",
+   "opts": [
+    "label",
+    "mark",
+    "brand"
+   ],
+   "a": [
+    "brand"
+   ],
+   "ru": "Какой марки твой телефон?",
+   "why": "Марка — brand, make."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Это актуальный вопрос.",
+   "a": [
+    "This is a topical question.",
+    "It's a topical question.",
+    "This is a relevant question.",
+    "It's a relevant question.",
+    "This is a topical issue.",
+    "It's a topical issue.",
+    "This is a relevant issue.",
+    "It's a relevant issue."
+   ],
+   "why": "Актуальный — topical, relevant."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я купил журнал.",
+   "a": [
+    "I bought a magazine."
+   ],
+   "why": "Magazine — журнал."
+  }
+ ]
+}

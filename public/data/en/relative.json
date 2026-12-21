@@ -1,0 +1,402 @@
+{
+ "id": "relative",
+ "title": "Относительные придаточные",
+ "blurb": "Who, which, that, whose, where; когда that можно пропустить; запятые в описательных придаточных; what вместо the thing that.",
+ "ref": {
+  "label": "Раздел 30",
+  "url": "https://english.f-y.name/30.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "The woman ___ lives next door is a doctor.",
+   "opts": [
+    "whose",
+    "which",
+    "who"
+   ],
+   "a": [
+    "who"
+   ],
+   "ru": "Женщина, которая живёт по соседству, — врач.",
+   "why": "О человеке — who (или that)."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "The book ___ I'm reading is great.",
+   "opts": [
+    "who",
+    "which",
+    "whose"
+   ],
+   "a": [
+    "which"
+   ],
+   "ru": "Книга, которую я читаю, отличная.",
+   "why": "О предмете — which (или that, или ничего)."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "That's the man ___ car was stolen.",
+   "opts": [
+    "whose",
+    "who",
+    "which"
+   ],
+   "a": [
+    "whose"
+   ],
+   "ru": "Это тот человек, у которого угнали машину.",
+   "why": "«Чей» — whose."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "This is the hotel ___ we stayed.",
+   "opts": [
+    "which",
+    "who",
+    "where"
+   ],
+   "a": [
+    "where"
+   ],
+   "ru": "Это отель, в котором мы жили.",
+   "why": "Место — where (= in which)."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "My brother, ___ lives in Paris, is a chef.",
+   "opts": [
+    "that",
+    "which",
+    "who"
+   ],
+   "a": [
+    "who"
+   ],
+   "ru": "Мой брат, который живёт в Париже, повар.",
+   "why": "С запятыми that нельзя."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "London, ___ is the capital, is huge.",
+   "opts": [
+    "where",
+    "which",
+    "that"
+   ],
+   "a": [
+    "which"
+   ],
+   "ru": "Лондон, который является столицей, огромен.",
+   "why": "Описательное с запятыми — which."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ you need is a good rest.",
+   "opts": [
+    "Which",
+    "What",
+    "That"
+   ],
+   "a": [
+    "What"
+   ],
+   "ru": "Что тебе нужно — так это хороший отдых.",
+   "why": "What = the thing that."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "I don't understand ___ he said.",
+   "opts": [
+    "which",
+    "that",
+    "what"
+   ],
+   "a": [
+    "what"
+   ],
+   "ru": "Я не понимаю, что он сказал.",
+   "why": "What — «то, что»."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Everything ___ he said was true.",
+   "opts": [
+    "that",
+    "who",
+    "what"
+   ],
+   "a": [
+    "that"
+   ],
+   "ru": "Всё, что он сказал, было правдой.",
+   "why": "После everything — that."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "He passed the exam, ___ surprised everyone.",
+   "opts": [
+    "what",
+    "that",
+    "which"
+   ],
+   "a": [
+    "which"
+   ],
+   "ru": "Он сдал экзамен, что всех удивило.",
+   "why": "О всём предложении — which."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "The day ___ we met was rainy.",
+   "opts": [
+    "where",
+    "which",
+    "when"
+   ],
+   "a": [
+    "when"
+   ],
+   "ru": "День, когда мы познакомились, был дождливым.",
+   "why": "Время — when."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "The person ___ I spoke to was very helpful.",
+   "opts": [
+    "what",
+    "whose",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Человек, с которым я говорил, очень помог.",
+   "why": "Дополнение — местоимение можно опустить."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "The person ___ called you is here.",
+   "opts": [
+    "—",
+    "who",
+    "whose"
+   ],
+   "a": [
+    "who"
+   ],
+   "ru": "Человек, который тебе звонил, здесь.",
+   "why": "Подлежащее — нельзя опустить."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "The people ___ we work with are nice.",
+   "opts": [
+    "what",
+    "—",
+    "whose"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Люди, с которыми мы работаем, приятные.",
+   "why": "Предлог в конце, who / that можно опустить."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "The people with ___ we work are nice.",
+   "opts": [
+    "whom",
+    "who",
+    "that"
+   ],
+   "a": [
+    "whom"
+   ],
+   "ru": "Люди, с которыми мы работаем, приятные.",
+   "why": "После предлога — whom (книжно)."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "I have two sisters, both of ___ live abroad.",
+   "opts": [
+    "them",
+    "who",
+    "whom"
+   ],
+   "a": [
+    "whom"
+   ],
+   "ru": "У меня две сестры, обе живут за границей.",
+   "why": "Both of whom."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Is there anything ___ I can do?",
+   "opts": [
+    "—",
+    "what",
+    "who"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Могу я чем-нибудь помочь?",
+   "why": "Anything (that) I can do — that можно опустить."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "That's the reason ___ I left.",
+   "opts": [
+    "where",
+    "which",
+    "why"
+   ],
+   "a": [
+    "why"
+   ],
+   "ru": "Вот почему я ушёл.",
+   "why": "The reason why."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "The town ___ I grew up is small.",
+   "opts": [
+    "when",
+    "which",
+    "where"
+   ],
+   "a": [
+    "where"
+   ],
+   "ru": "Городок, где я вырос, маленький.",
+   "why": "Where = in which."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "The town ___ I grew up in is small.",
+   "opts": [
+    "where",
+    "—",
+    "whose"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Городок, в котором я вырос, маленький.",
+   "why": "Предлог в конце — where не нужен."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "The girl ___ (чей) bag was lost is crying.",
+   "a": [
+    "whose"
+   ],
+   "ru": "Девочка, у которой потерялась сумка, плачет.",
+   "why": "Whose."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "The film ___ (который) we watched was boring.",
+   "a": [
+    "which",
+    "that"
+   ],
+   "ru": "Фильм, который мы смотрели, был скучный.",
+   "why": "Which или that."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "My father, ___ (который) is 70, still works.",
+   "a": [
+    "who"
+   ],
+   "ru": "Мой отец, которому 70, всё ещё работает.",
+   "why": "С запятыми — who."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "___ (то, что) happened was terrible.",
+   "a": [
+    "What"
+   ],
+   "ru": "То, что случилось, было ужасно.",
+   "why": "What."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Do you know the café ___ (где) we met?",
+   "a": [
+    "where"
+   ],
+   "ru": "Ты знаешь кафе, где мы познакомились?",
+   "why": "Where."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Это человек, который мне помог.",
+   "a": [
+    "This is the man who helped me.",
+    "This is the person who helped me.",
+    "This is the man that helped me.",
+    "This is the person that helped me.",
+    "That's the man who helped me.",
+    "That's the person who helped me."
+   ],
+   "why": "Who / that."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Это всё, что я знаю.",
+   "a": [
+    "That's all I know.",
+    "That is all I know.",
+    "That's all that I know.",
+    "This is all I know."
+   ],
+   "why": "All (that)."
+  }
+ ]
+}

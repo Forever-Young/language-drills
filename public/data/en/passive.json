@@ -1,0 +1,387 @@
+{
+ "id": "passive",
+ "title": "Пассивный залог",
+ "blurb": "Is made, was built, has been sold, is being repaired, will be done; by; пассив с модальными; I was told, it is said that…",
+ "ref": {
+  "label": "Раздел 16",
+  "url": "https://english.f-y.name/16.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "English ___ all over the world.",
+   "opts": [
+    "is spoken",
+    "speaks",
+    "is speaking"
+   ],
+   "a": [
+    "is spoken"
+   ],
+   "ru": "На английском говорят во всём мире.",
+   "why": "Present Simple Passive: is + третья форма."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "This house ___ in 1850.",
+   "opts": [
+    "was built",
+    "is built",
+    "built"
+   ],
+   "a": [
+    "was built"
+   ],
+   "ru": "Этот дом построили в 1850 году.",
+   "why": "Past Simple Passive."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "My car ___ at the moment.",
+   "opts": [
+    "is repaired",
+    "repairs",
+    "is being repaired"
+   ],
+   "a": [
+    "is being repaired"
+   ],
+   "ru": "Мою машину сейчас ремонтируют.",
+   "why": "Процесс — is being done."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "The letter will ___ tomorrow.",
+   "opts": [
+    "sent",
+    "be sent",
+    "send"
+   ],
+   "a": [
+    "be sent"
+   ],
+   "ru": "Письмо отправят завтра.",
+   "why": "Will be + третья форма."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "The work must ___ by Friday.",
+   "opts": [
+    "finished",
+    "be finished",
+    "finish"
+   ],
+   "a": [
+    "be finished"
+   ],
+   "ru": "Работу нужно закончить к пятнице.",
+   "why": "Модальный + be + третья форма."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "The book was written ___ Tolstoy.",
+   "opts": [
+    "from",
+    "with",
+    "by"
+   ],
+   "a": [
+    "by"
+   ],
+   "ru": "Книгу написал Толстой.",
+   "why": "Исполнитель — by."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "The door was opened ___ a key.",
+   "opts": [
+    "with",
+    "from",
+    "by"
+   ],
+   "a": [
+    "with"
+   ],
+   "ru": "Дверь открыли ключом.",
+   "why": "Инструмент — with."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "I ___ that the shop was closed.",
+   "opts": [
+    "was telling",
+    "told",
+    "was told"
+   ],
+   "a": [
+    "was told"
+   ],
+   "ru": "Мне сказали, что магазин закрыт.",
+   "why": "Пассив с человеком: I was told."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "It ___ that he is very rich.",
+   "opts": [
+    "says",
+    "is said",
+    "is saying"
+   ],
+   "a": [
+    "is said"
+   ],
+   "ru": "Говорят, он очень богат.",
+   "why": "It is said that…"
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "He is said ___ very rich.",
+   "opts": [
+    "being",
+    "be",
+    "to be"
+   ],
+   "a": [
+    "to be"
+   ],
+   "ru": "Говорят, он очень богат.",
+   "why": "He is said to be…"
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "My wallet ___!",
+   "opts": [
+    "has been stolen",
+    "is stealing",
+    "has stolen"
+   ],
+   "a": [
+    "has been stolen"
+   ],
+   "ru": "У меня украли кошелёк!",
+   "why": "Present Perfect Passive."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Where ___ you born?",
+   "opts": [
+    "did",
+    "was",
+    "were"
+   ],
+   "a": [
+    "were"
+   ],
+   "ru": "Где ты родился?",
+   "why": "Be born — всегда пассив: were you born."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "The room ___ every day.",
+   "opts": [
+    "cleans",
+    "is cleaning",
+    "is cleaned"
+   ],
+   "a": [
+    "is cleaned"
+   ],
+   "ru": "Комнату убирают каждый день.",
+   "why": "Регулярно — is done."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "The meeting ___ until next week.",
+   "opts": [
+    "has been postponed",
+    "has postponed",
+    "postponed"
+   ],
+   "a": [
+    "has been postponed"
+   ],
+   "ru": "Встречу перенесли на следующую неделю.",
+   "why": "Результат — has been done."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "The bridge ___ when we visited.",
+   "opts": [
+    "was building",
+    "built",
+    "was being built"
+   ],
+   "a": [
+    "was being built"
+   ],
+   "ru": "Когда мы приезжали, мост ещё строили.",
+   "why": "Past Continuous Passive."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "This problem can't ___ easily.",
+   "opts": [
+    "be solved",
+    "solved",
+    "solve"
+   ],
+   "a": [
+    "be solved"
+   ],
+   "ru": "Эту проблему нелегко решить.",
+   "why": "Can't be done."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "I don't like ___ what to do.",
+   "opts": [
+    "telling",
+    "being told",
+    "be told"
+   ],
+   "a": [
+    "being told"
+   ],
+   "ru": "Не люблю, когда мне указывают, что делать.",
+   "why": "Пассивный герундий — being done."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "The window was ___ by the wind.",
+   "opts": [
+    "broken",
+    "broke",
+    "breaking"
+   ],
+   "a": [
+    "broken"
+   ],
+   "ru": "Окно разбило ветром.",
+   "why": "Третья форма: break — broken."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "The museum ___ (visit) by thousands of people every year.",
+   "a": [
+    "is visited"
+   ],
+   "ru": "Музей каждый год посещают тысячи людей.",
+   "why": "Present Passive."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "The thief ___ (catch) last night.",
+   "a": [
+    "was caught"
+   ],
+   "ru": "Вора поймали прошлой ночью.",
+   "why": "Past Passive."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Dinner ___ (serve) at 7 pm.",
+   "a": [
+    "is served"
+   ],
+   "ru": "Ужин подают в семь вечера.",
+   "why": "Present Passive."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "The results ___ (announce) tomorrow.",
+   "a": [
+    "will be announced"
+   ],
+   "ru": "Результаты объявят завтра.",
+   "why": "Future Passive."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Our flight ___ (cancel).",
+   "a": [
+    "has been cancelled",
+    "has been canceled",
+    "was cancelled",
+    "was canceled"
+   ],
+   "ru": "Наш рейс отменили.",
+   "why": "Present Perfect или Past Passive."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "The car needs ___ (wash).",
+   "a": [
+    "washing",
+    "to be washed"
+   ],
+   "ru": "Машину нужно помыть.",
+   "why": "Need + -ing или to be done."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Где ты родился?",
+   "a": [
+    "Where were you born?"
+   ],
+   "why": "Be born."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Этот мост построили в прошлом году.",
+   "a": [
+    "This bridge was built last year.",
+    "The bridge was built last year."
+   ],
+   "why": "Past Passive."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Мне сказали подождать.",
+   "a": [
+    "I was told to wait."
+   ],
+   "why": "Пассив с человеком."
+  }
+ ]
+}

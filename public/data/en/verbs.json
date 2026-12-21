@@ -1,0 +1,518 @@
+{
+ "id": "verbs",
+ "title": "Похожие глаголы",
+ "blurb": "Say / tell / speak / talk, borrow / lend, bring / take, rise / raise, lie / lay, look / see / watch, remember / remind, win / earn, wear / carry, steal / rob, lose / miss.",
+ "ref": {
+  "label": "Разделы 19–20",
+  "url": "https://english.f-y.name/19.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Can you ___ me the time?",
+   "opts": [
+    "tell",
+    "speak",
+    "say"
+   ],
+   "a": [
+    "tell"
+   ],
+   "ru": "Не подскажете, который час?",
+   "why": "Tell + кому + что."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "She ___ goodbye and left.",
+   "opts": [
+    "told",
+    "said",
+    "spoke"
+   ],
+   "a": [
+    "said"
+   ],
+   "ru": "Она попрощалась и ушла.",
+   "why": "Say goodbye — устойчиво."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Do you ___ English?",
+   "opts": [
+    "talk",
+    "say",
+    "speak"
+   ],
+   "a": [
+    "speak"
+   ],
+   "ru": "Вы говорите по-английски?",
+   "why": "Язык — speak."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "We need to ___ about our plans.",
+   "opts": [
+    "say",
+    "tell",
+    "talk"
+   ],
+   "a": [
+    "talk"
+   ],
+   "ru": "Нам нужно поговорить о наших планах.",
+   "why": "Разговор — talk about."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Can I ___ your pen?",
+   "opts": [
+    "lend",
+    "borrow",
+    "give back"
+   ],
+   "a": [
+    "borrow"
+   ],
+   "ru": "Можно взять твою ручку?",
+   "why": "Взять на время — borrow."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Can you ___ me some money?",
+   "opts": [
+    "owe",
+    "borrow",
+    "lend"
+   ],
+   "a": [
+    "lend"
+   ],
+   "ru": "Можешь одолжить мне денег?",
+   "why": "Дать на время — lend."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ an umbrella when you go out.",
+   "opts": [
+    "Take",
+    "Bring",
+    "Fetch"
+   ],
+   "a": [
+    "Take"
+   ],
+   "ru": "Возьми зонт, когда пойдёшь.",
+   "why": "Унести отсюда — take."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Can you ___ me a glass of water?",
+   "opts": [
+    "bring",
+    "carry",
+    "take"
+   ],
+   "a": [
+    "bring"
+   ],
+   "ru": "Принеси мне стакан воды.",
+   "why": "Принести сюда — bring."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "The sun ___ in the east.",
+   "opts": [
+    "raises",
+    "arises",
+    "rises"
+   ],
+   "a": [
+    "rises"
+   ],
+   "ru": "Солнце встаёт на востоке.",
+   "why": "Rise — подниматься (сам)."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "___ your hand if you have a question.",
+   "opts": [
+    "Raise",
+    "Arise",
+    "Rise"
+   ],
+   "a": [
+    "Raise"
+   ],
+   "ru": "Поднимите руку, если есть вопрос.",
+   "why": "Raise — поднимать что-то."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "I'm going to ___ down for an hour.",
+   "opts": [
+    "lay",
+    "lie",
+    "lain"
+   ],
+   "a": [
+    "lie"
+   ],
+   "ru": "Пойду полежу часок.",
+   "why": "Lie — лежать."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Please ___ the table for dinner.",
+   "opts": [
+    "lay",
+    "lie",
+    "laid"
+   ],
+   "a": [
+    "lay"
+   ],
+   "ru": "Накрой, пожалуйста, на стол.",
+   "why": "Lay — класть, накрывать."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "I ___ TV every evening.",
+   "opts": [
+    "look",
+    "watch",
+    "see"
+   ],
+   "a": [
+    "watch"
+   ],
+   "ru": "Я смотрю телевизор каждый вечер.",
+   "why": "Watch — следить за движущимся."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "___ at this photo!",
+   "opts": [
+    "Watch",
+    "Look",
+    "See"
+   ],
+   "a": [
+    "Look"
+   ],
+   "ru": "Посмотри на это фото!",
+   "why": "Look at — направить взгляд."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "I can't ___ anything without my glasses.",
+   "opts": [
+    "see",
+    "look",
+    "watch"
+   ],
+   "a": [
+    "see"
+   ],
+   "ru": "Без очков я ничего не вижу.",
+   "why": "See — видеть."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "___ me to call Mum.",
+   "opts": [
+    "Remember",
+    "Recall",
+    "Remind"
+   ],
+   "a": [
+    "Remind"
+   ],
+   "ru": "Напомни мне позвонить маме.",
+   "why": "Remind — напомнить кому-то."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "I can't ___ his name.",
+   "opts": [
+    "memory",
+    "remind",
+    "remember"
+   ],
+   "a": [
+    "remember"
+   ],
+   "ru": "Не могу вспомнить его имя.",
+   "why": "Remember — помнить самому."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Our team ___ the match.",
+   "opts": [
+    "won",
+    "earned",
+    "beat"
+   ],
+   "a": [
+    "won"
+   ],
+   "ru": "Наша команда выиграла матч.",
+   "why": "Win — матч, приз."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "We ___ them 3–0.",
+   "opts": [
+    "earned",
+    "won",
+    "beat"
+   ],
+   "a": [
+    "beat"
+   ],
+   "ru": "Мы обыграли их 3:0.",
+   "why": "Beat — соперника."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "How much do you ___ a month?",
+   "opts": [
+    "earn",
+    "win",
+    "gain"
+   ],
+   "a": [
+    "earn"
+   ],
+   "ru": "Сколько ты зарабатываешь в месяц?",
+   "why": "Earn — зарабатывать."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "She's ___ a red dress.",
+   "opts": [
+    "wearing",
+    "dressing",
+    "carrying"
+   ],
+   "a": [
+    "wearing"
+   ],
+   "ru": "Она в красном платье.",
+   "why": "Wear — быть одетым."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "This colour really ___ you.",
+   "opts": [
+    "suits",
+    "fits",
+    "matches"
+   ],
+   "a": [
+    "suits"
+   ],
+   "ru": "Этот цвет тебе очень идёт.",
+   "why": "Suit — идти, быть к лицу."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "These shoes don't ___. They're too small.",
+   "opts": [
+    "match",
+    "suit",
+    "fit"
+   ],
+   "a": [
+    "fit"
+   ],
+   "ru": "Эти туфли не подходят: они малы.",
+   "why": "Fit — по размеру."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "Someone ___ my bike.",
+   "opts": [
+    "robbed",
+    "burgled",
+    "stole"
+   ],
+   "a": [
+    "stole"
+   ],
+   "ru": "У меня украли велосипед.",
+   "why": "Steal — вещь."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "They ___ a bank.",
+   "opts": [
+    "burgled",
+    "stole",
+    "robbed"
+   ],
+   "a": [
+    "robbed"
+   ],
+   "ru": "Они ограбили банк.",
+   "why": "Rob — место или человека."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "I ___ the bus and had to walk.",
+   "opts": [
+    "missed",
+    "lost",
+    "failed"
+   ],
+   "a": [
+    "missed"
+   ],
+   "ru": "Я опоздал на автобус и пошёл пешком.",
+   "why": "Miss — не успеть."
+  },
+  {
+   "id": "choose-027",
+   "sub": "choose",
+   "q": "I ___ my keys.",
+   "opts": [
+    "forgot",
+    "missed",
+    "lost"
+   ],
+   "a": [
+    "lost"
+   ],
+   "ru": "Я потерял ключи.",
+   "why": "Lose — потерять."
+  },
+  {
+   "id": "choose-028",
+   "sub": "choose",
+   "q": "How much did you ___ on that jacket?",
+   "opts": [
+    "spend",
+    "cost",
+    "pay"
+   ],
+   "a": [
+    "spend"
+   ],
+   "ru": "Сколько ты потратил на эту куртку?",
+   "why": "Spend on."
+  },
+  {
+   "id": "choose-029",
+   "sub": "choose",
+   "q": "How much did you ___ for that jacket?",
+   "opts": [
+    "spend",
+    "pay",
+    "cost"
+   ],
+   "a": [
+    "pay"
+   ],
+   "ru": "Сколько ты заплатил за эту куртку?",
+   "why": "Pay for."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "My parents ___ (raise) me in a small town.",
+   "a": [
+    "raised"
+   ],
+   "ru": "Родители вырастили меня в маленьком городке.",
+   "why": "Raise — воспитывать."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Prices have ___ (rise) again.",
+   "a": [
+    "risen"
+   ],
+   "ru": "Цены снова выросли.",
+   "why": "Rise — rose — risen."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "He ___ (lie) in bed all day yesterday.",
+   "a": [
+    "lay"
+   ],
+   "ru": "Вчера он весь день пролежал в постели.",
+   "why": "Lie — lay — lain."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "She ___ (lay) the baby on the bed.",
+   "a": [
+    "laid"
+   ],
+   "ru": "Она положила малыша на кровать.",
+   "why": "Lay — laid — laid."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Скажи мне правду.",
+   "a": [
+    "Tell me the truth."
+   ],
+   "why": "Tell + кому."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я скучаю по тебе.",
+   "a": [
+    "I miss you."
+   ],
+   "why": "Miss — скучать."
+  }
+ ]
+}

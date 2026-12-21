@@ -1,0 +1,437 @@
+{
+ "id": "past-perfect",
+ "title": "Past Simple или Present Perfect",
+ "blurb": "Когда — Past Simple (yesterday, in 2019, ago), результат к настоящему и опыт — Present Perfect (ever, never, just, yet, already, so far).",
+ "ref": {
+  "label": "Раздел 3",
+  "url": "https://english.f-y.name/03.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "I ___ him yesterday.",
+   "opts": [
+    "saw",
+    "see",
+    "have seen"
+   ],
+   "a": [
+    "saw"
+   ],
+   "ru": "Я видел его вчера.",
+   "why": "Yesterday — законченное время: Past Simple."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "I ___ my keys. Can you help me look for them?",
+   "opts": [
+    "lost",
+    "'ve lost",
+    "lose"
+   ],
+   "a": [
+    "'ve lost"
+   ],
+   "ru": "Я потерял ключи. Поможешь поискать?",
+   "why": "Результат сейчас (ключей нет) — Present Perfect (в американском возможно и lost)."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___ to Japan?",
+   "opts": [
+    "Have you ever been",
+    "Did you ever been",
+    "Have you ever went"
+   ],
+   "a": [
+    "Have you ever been"
+   ],
+   "ru": "Ты когда-нибудь был в Японии?",
+   "why": "Опыт за всю жизнь — Present Perfect."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "We ___ to Spain in 2019.",
+   "opts": [
+    "went",
+    "have gone",
+    "have been"
+   ],
+   "a": [
+    "went"
+   ],
+   "ru": "Мы ездили в Испанию в 2019 году.",
+   "why": "Указан год — Past Simple."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "She ___ here since 2015.",
+   "opts": [
+    "has lived",
+    "lived",
+    "lives"
+   ],
+   "a": [
+    "has lived"
+   ],
+   "ru": "Она живёт здесь с 2015 года.",
+   "why": "С since до сих пор — Present Perfect (не Present Simple)."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "I ___ here for two years, then I moved.",
+   "opts": [
+    "live",
+    "have lived",
+    "lived"
+   ],
+   "a": [
+    "lived"
+   ],
+   "ru": "Я прожил здесь два года, потом переехал.",
+   "why": "Период закончился — Past Simple."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "I've just ___ an email.",
+   "opts": [
+    "got",
+    "getting",
+    "get"
+   ],
+   "a": [
+    "got"
+   ],
+   "ru": "Я только что получил письмо.",
+   "why": "Just + Present Perfect; got — причастие (в американском и gotten)."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Have you finished ___?",
+   "opts": [
+    "already",
+    "still",
+    "yet"
+   ],
+   "a": [
+    "yet"
+   ],
+   "ru": "Ты уже закончил?",
+   "why": "В вопросе — yet."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "I've ___ eaten.",
+   "opts": [
+    "ago",
+    "already",
+    "yet"
+   ],
+   "a": [
+    "already"
+   ],
+   "ru": "Я уже поел.",
+   "why": "В утверждении — already."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "When ___ you arrive?",
+   "opts": [
+    "have",
+    "has",
+    "did"
+   ],
+   "a": [
+    "did"
+   ],
+   "ru": "Когда ты приехал?",
+   "why": "Вопрос when — Past Simple."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "He ___ three books so far.",
+   "opts": [
+    "has written",
+    "wrote",
+    "writes"
+   ],
+   "a": [
+    "has written"
+   ],
+   "ru": "На данный момент он написал три книги.",
+   "why": "So far — Present Perfect."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Shakespeare ___ many plays.",
+   "opts": [
+    "writes",
+    "wrote",
+    "has written"
+   ],
+   "a": [
+    "wrote"
+   ],
+   "ru": "Шекспир написал много пьес.",
+   "why": "Автор уже умер — Past Simple."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "I ___ that film. Let's watch something else.",
+   "opts": [
+    "saw",
+    "'ve seen",
+    "see"
+   ],
+   "a": [
+    "'ve seen"
+   ],
+   "ru": "Я видел этот фильм. Давай посмотрим что-нибудь другое.",
+   "why": "Опыт, важный сейчас — Present Perfect."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "It's the first time I ___ sushi.",
+   "opts": [
+    "'ve eaten",
+    "eat",
+    "ate"
+   ],
+   "a": [
+    "'ve eaten"
+   ],
+   "ru": "Я впервые ем суши.",
+   "why": "It's the first time — Present Perfect."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "She ___ to Paris. She's there now.",
+   "opts": [
+    "has been",
+    "went",
+    "has gone"
+   ],
+   "a": [
+    "has gone"
+   ],
+   "ru": "Она уехала в Париж и сейчас там.",
+   "why": "Gone — уехал и не вернулся; been — побывал."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "She ___ to Paris twice.",
+   "opts": [
+    "has been",
+    "goes",
+    "has gone"
+   ],
+   "a": [
+    "has been"
+   ],
+   "ru": "Она дважды была в Париже.",
+   "why": "Опыт поездки — been."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "I ___ him two days ago.",
+   "opts": [
+    "call",
+    "called",
+    "have called"
+   ],
+   "a": [
+    "called"
+   ],
+   "ru": "Я звонил ему два дня назад.",
+   "why": "Ago — Past Simple."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "How long ___ you known her?",
+   "opts": [
+    "do",
+    "have",
+    "did"
+   ],
+   "a": [
+    "have"
+   ],
+   "ru": "Как давно ты её знаешь?",
+   "why": "How long до сих пор — Present Perfect."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "I ___ much this week.",
+   "opts": [
+    "haven't slept",
+    "don't sleep",
+    "didn't sleep"
+   ],
+   "a": [
+    "haven't slept"
+   ],
+   "ru": "На этой неделе я мало сплю.",
+   "why": "Неделя не кончилась — Present Perfect."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "I ___ much last week.",
+   "opts": [
+    "haven't slept",
+    "didn't sleep",
+    "don't sleep"
+   ],
+   "a": [
+    "didn't sleep"
+   ],
+   "ru": "На прошлой неделе я мало спал.",
+   "why": "Last week — Past Simple."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "I ___ (never / try) Indian food.",
+   "a": [
+    "have never tried",
+    "'ve never tried"
+   ],
+   "ru": "Я никогда не пробовал индийскую еду.",
+   "why": "Опыт — Present Perfect."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "They ___ (move) here in 2010.",
+   "a": [
+    "moved"
+   ],
+   "ru": "Они переехали сюда в 2010 году.",
+   "why": "Год — Past Simple."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "___ (you / see) my phone? I can't find it.",
+   "a": [
+    "Have you seen"
+   ],
+   "ru": "Ты не видел мой телефон? Не могу найти.",
+   "why": "Результат сейчас."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "He ___ (break) his leg last winter.",
+   "a": [
+    "broke"
+   ],
+   "ru": "Прошлой зимой он сломал ногу.",
+   "why": "Last winter — Past Simple."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "I ___ (know) him for ten years.",
+   "a": [
+    "have known",
+    "'ve known"
+   ],
+   "ru": "Я знаю его десять лет.",
+   "why": "Знаю до сих пор — Present Perfect."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "She ___ (not / call) yet.",
+   "a": [
+    "hasn't called",
+    "has not called"
+   ],
+   "ru": "Она ещё не звонила.",
+   "why": "Yet — Present Perfect."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "What time ___ (you / get) up today?",
+   "a": [
+    "did you get"
+   ],
+   "ru": "Во сколько ты сегодня встал?",
+   "why": "Конкретное время в прошлом — Past Simple."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я уже видел этот фильм.",
+   "a": [
+    "I've already seen this film.",
+    "I have already seen this film.",
+    "I've already seen this movie.",
+    "I have already seen this movie.",
+    "I've already seen that film.",
+    "I've already seen that movie.",
+    "I have already seen that film.",
+    "I have already seen that movie."
+   ],
+   "why": "Already — Present Perfect."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я жил в Лондоне три года (и сейчас живу).",
+   "a": [
+    "I've lived in London for three years.",
+    "I have lived in London for three years.",
+    "I've been living in London for three years.",
+    "I have been living in London for three years."
+   ],
+   "why": "До сих пор — Present Perfect."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Когда ты вернулся?",
+   "a": [
+    "When did you come back?",
+    "When did you get back?",
+    "When did you return?"
+   ],
+   "why": "When — Past Simple."
+  }
+ ]
+}

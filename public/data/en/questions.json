@@ -1,0 +1,430 @@
+{
+ "id": "questions",
+ "title": "Вопросы и порядок слов",
+ "blurb": "Вспомогательный глагол в вопросе, вопросы к подлежащему (Who called?), предлог в конце, разделительные вопросы, so do I / neither do I, наречия частоты.",
+ "ref": {
+  "label": "Раздел 17",
+  "url": "https://english.f-y.name/17.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Where ___ live?",
+   "opts": [
+    "do you",
+    "you do",
+    "are you"
+   ],
+   "a": [
+    "do you"
+   ],
+   "ru": "Где ты живёшь?",
+   "why": "Вопрос в Present Simple — do + подлежащее."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "What ___ yesterday?",
+   "opts": [
+    "you did",
+    "did you did",
+    "did you do"
+   ],
+   "a": [
+    "did you do"
+   ],
+   "ru": "Что ты делал вчера?",
+   "why": "Did + инфинитив."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Who ___ you?",
+   "opts": [
+    "called",
+    "did called",
+    "did call"
+   ],
+   "a": [
+    "called"
+   ],
+   "ru": "Кто тебе звонил?",
+   "why": "Вопрос к подлежащему — без did."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Who ___ call?",
+   "opts": [
+    "you did",
+    "did you",
+    "you"
+   ],
+   "a": [
+    "did you"
+   ],
+   "ru": "Кому ты звонил?",
+   "why": "Вопрос к дополнению — did you call."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "What ___?",
+   "opts": [
+    "happened",
+    "did it happen",
+    "did happen"
+   ],
+   "a": [
+    "happened"
+   ],
+   "ru": "Что случилось?",
+   "why": "Вопрос к подлежащему — без did."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Who are you waiting ___?",
+   "opts": [
+    "to",
+    "for",
+    "—"
+   ],
+   "a": [
+    "for"
+   ],
+   "ru": "Кого ты ждёшь?",
+   "why": "Предлог в конце вопроса."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "What are you talking ___?",
+   "opts": [
+    "about",
+    "of",
+    "—"
+   ],
+   "a": [
+    "about"
+   ],
+   "ru": "О чём ты говоришь?",
+   "why": "Talk about — предлог в конце."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "You're coming, ___?",
+   "opts": [
+    "aren't you",
+    "don't you",
+    "isn't it"
+   ],
+   "a": [
+    "aren't you"
+   ],
+   "ru": "Ты ведь придёшь?",
+   "why": "Разделительный вопрос: тот же вспомогательный, с not."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "She lives here, ___?",
+   "opts": [
+    "doesn't she",
+    "don't she",
+    "isn't she"
+   ],
+   "a": [
+    "doesn't she"
+   ],
+   "ru": "Она ведь здесь живёт?",
+   "why": "Lives → doesn't she."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "You didn't see him, ___?",
+   "opts": [
+    "did you",
+    "didn't you",
+    "saw you"
+   ],
+   "a": [
+    "did you"
+   ],
+   "ru": "Ты ведь его не видел?",
+   "why": "Отрицание → положительный хвостик."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "I'm late, ___?",
+   "opts": [
+    "isn't I",
+    "aren't I",
+    "am not I"
+   ],
+   "a": [
+    "aren't I"
+   ],
+   "ru": "Я опоздал, да?",
+   "why": "I am → aren't I."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "I like jazz. — So ___ I.",
+   "opts": [
+    "like",
+    "do",
+    "am"
+   ],
+   "a": [
+    "do"
+   ],
+   "ru": "Я люблю джаз. — Я тоже.",
+   "why": "So + вспомогательный + подлежащее."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "I can't swim. — Neither ___ I.",
+   "opts": [
+    "can't",
+    "can",
+    "do"
+   ],
+   "a": [
+    "can"
+   ],
+   "ru": "Я не умею плавать. — Я тоже.",
+   "why": "Neither + положительный глагол."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "I'm tired. — So ___ I.",
+   "opts": [
+    "have",
+    "am",
+    "do"
+   ],
+   "a": [
+    "am"
+   ],
+   "ru": "Я устал. — Я тоже.",
+   "why": "Am → so am I."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "She ___ late.",
+   "opts": [
+    "always is",
+    "is always",
+    "always does"
+   ],
+   "a": [
+    "is always"
+   ],
+   "ru": "Она всегда опаздывает.",
+   "why": "Наречие частоты — после be."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "He ___ breakfast.",
+   "opts": [
+    "never eats",
+    "does never eat",
+    "eats never"
+   ],
+   "a": [
+    "never eats"
+   ],
+   "ru": "Он никогда не завтракает.",
+   "why": "Наречие частоты — перед смысловым глаголом."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "I speak ___ well.",
+   "opts": [
+    "English very",
+    "very English",
+    "very well English"
+   ],
+   "a": [
+    "English very"
+   ],
+   "ru": "Я очень хорошо говорю по-английски.",
+   "why": "Дополнение не отделяется от глагола: speak English very well."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Do you know where ___?",
+   "opts": [
+    "is the station",
+    "the station is",
+    "the station"
+   ],
+   "a": [
+    "the station is"
+   ],
+   "ru": "Ты не знаешь, где вокзал?",
+   "why": "Косвенный вопрос — прямой порядок."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "How long ___ it take?",
+   "opts": [
+    "do",
+    "does",
+    "is"
+   ],
+   "a": [
+    "does"
+   ],
+   "ru": "Сколько времени это занимает?",
+   "why": "Does it take."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Not only ___ late, but he also forgot the tickets.",
+   "opts": [
+    "he was",
+    "did he",
+    "was he"
+   ],
+   "a": [
+    "was he"
+   ],
+   "ru": "Он не только опоздал, но и забыл билеты.",
+   "why": "После not only в начале — инверсия."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Never ___ such a beautiful place.",
+   "opts": [
+    "have I seen",
+    "I saw",
+    "I have seen"
+   ],
+   "a": [
+    "have I seen"
+   ],
+   "ru": "Никогда я не видел такого красивого места.",
+   "why": "Never в начале — инверсия."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "___ (you / like) coffee?",
+   "a": [
+    "Do you like"
+   ],
+   "ru": "Ты любишь кофе?",
+   "why": "Do + подлежащее."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Where ___ (she / go) last summer?",
+   "a": [
+    "did she go"
+   ],
+   "ru": "Куда она ездила прошлым летом?",
+   "why": "Did + инфинитив."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Who ___ (break) the window?",
+   "a": [
+    "broke"
+   ],
+   "ru": "Кто разбил окно?",
+   "why": "Вопрос к подлежащему."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "It's cold, ___ (be) it?",
+   "a": [
+    "isn't"
+   ],
+   "ru": "Холодно, правда?",
+   "why": "Is → isn't it."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "You can drive, ___ (can) you?",
+   "a": [
+    "can't"
+   ],
+   "ru": "Ты ведь умеешь водить?",
+   "why": "Can → can't you."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "I didn't like the film. — Neither ___ (do) I.",
+   "a": [
+    "did"
+   ],
+   "ru": "Мне не понравился фильм. — Мне тоже.",
+   "why": "Past → did."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Кто это сказал?",
+   "a": [
+    "Who said that?",
+    "Who said it?"
+   ],
+   "why": "Вопрос к подлежащему — без did."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Откуда ты?",
+   "a": [
+    "Where are you from?",
+    "Where do you come from?"
+   ],
+   "why": "Предлог в конце."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Ты ведь не устал?",
+   "a": [
+    "You aren't tired, are you?",
+    "You're not tired, are you?"
+   ],
+   "why": "Разделительный вопрос."
+  }
+ ]
+}

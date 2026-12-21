@@ -1,0 +1,430 @@
+{
+ "id": "present",
+ "title": "Present Simple или Continuous",
+ "blurb": "Привычка или процесс сейчас: I work / I'm working; глаголы состояния (know, like, want) без -ing; always с Continuous для раздражения.",
+ "ref": {
+  "label": "Раздел 2",
+  "url": "https://english.f-y.name/02.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "She ___ in a bank.",
+   "opts": [
+    "works",
+    "is working",
+    "work"
+   ],
+   "a": [
+    "works"
+   ],
+   "ru": "Она работает в банке.",
+   "why": "Постоянное положение дел — Present Simple."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Look! It ___.",
+   "opts": [
+    "rains",
+    "rain",
+    "'s raining"
+   ],
+   "a": [
+    "'s raining"
+   ],
+   "ru": "Смотри, дождь идёт!",
+   "why": "Происходит прямо сейчас — Continuous."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "I ___ what you mean.",
+   "opts": [
+    "know",
+    "knows",
+    "'m knowing"
+   ],
+   "a": [
+    "know"
+   ],
+   "ru": "Я понимаю, о чём ты.",
+   "why": "Know — глагол состояния, без -ing."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Water ___ at 100 degrees.",
+   "opts": [
+    "boil",
+    "boils",
+    "is boiling"
+   ],
+   "a": [
+    "boils"
+   ],
+   "ru": "Вода кипит при ста градусах.",
+   "why": "Общая истина — Simple."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "I ___ at my sister's this week.",
+   "opts": [
+    "stays",
+    "stay",
+    "'m staying"
+   ],
+   "a": [
+    "'m staying"
+   ],
+   "ru": "На этой неделе я живу у сестры.",
+   "why": "Временная ситуация — Continuous."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "He ___ coffee.",
+   "opts": [
+    "isn't liking",
+    "doesn't like",
+    "don't like"
+   ],
+   "a": [
+    "doesn't like"
+   ],
+   "ru": "Он не любит кофе.",
+   "why": "Like — состояние; he — doesn't."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "You ___ late!",
+   "opts": [
+    "comes always",
+    "always come",
+    "'re always coming"
+   ],
+   "a": [
+    "'re always coming",
+    "always come"
+   ],
+   "ru": "Вечно ты опаздываешь!",
+   "why": "С always Continuous звучит как упрёк; Simple тоже правилен."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "What ___ now?",
+   "opts": [
+    "are you doing",
+    "do you do",
+    "you are doing"
+   ],
+   "a": [
+    "are you doing"
+   ],
+   "ru": "Что ты сейчас делаешь?",
+   "why": "Now — Continuous."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "What ___? — I'm a teacher.",
+   "opts": [
+    "do you do",
+    "you do",
+    "are you doing"
+   ],
+   "a": [
+    "do you do"
+   ],
+   "ru": "Чем ты занимаешься? — Я учитель.",
+   "why": "Профессия — Simple."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "This soup ___ great.",
+   "opts": [
+    "taste",
+    "is tasting",
+    "tastes"
+   ],
+   "a": [
+    "tastes"
+   ],
+   "ru": "Этот суп очень вкусный.",
+   "why": "Taste о свойстве — Simple."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "The chef ___ the soup.",
+   "opts": [
+    "is tasting",
+    "tastes",
+    "taste"
+   ],
+   "a": [
+    "is tasting"
+   ],
+   "ru": "Повар пробует суп.",
+   "why": "Taste как действие — Continuous."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "I ___ a car, but I rarely drive it.",
+   "opts": [
+    "have",
+    "'m having",
+    "has"
+   ],
+   "a": [
+    "have"
+   ],
+   "ru": "У меня есть машина, но я редко на ней езжу.",
+   "why": "Have «иметь» — без -ing."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "We ___ dinner right now.",
+   "opts": [
+    "have",
+    "'re having",
+    "has"
+   ],
+   "a": [
+    "'re having"
+   ],
+   "ru": "Мы сейчас ужинаем.",
+   "why": "Have dinner — действие, можно Continuous."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "The train ___ at 6:15 tomorrow.",
+   "opts": [
+    "leave",
+    "is leaving",
+    "leaves"
+   ],
+   "a": [
+    "leaves",
+    "is leaving"
+   ],
+   "ru": "Поезд отходит завтра в 6:15.",
+   "why": "Расписание — Simple; Continuous тоже возможен."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Prices ___ every year.",
+   "opts": [
+    "go up",
+    "are going up",
+    "goes up"
+   ],
+   "a": [
+    "go up"
+   ],
+   "ru": "Цены растут каждый год.",
+   "why": "Every year — привычка, Simple."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Prices ___ at the moment.",
+   "opts": [
+    "are going up",
+    "goes up",
+    "go up"
+   ],
+   "a": [
+    "are going up"
+   ],
+   "ru": "Сейчас цены растут.",
+   "why": "At the moment — Continuous."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "I ___ you're right.",
+   "opts": [
+    "think",
+    "'m thinking",
+    "thinks"
+   ],
+   "a": [
+    "think"
+   ],
+   "ru": "Думаю, ты прав.",
+   "why": "Think «считать» — Simple."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "I ___ about moving to London.",
+   "opts": [
+    "thinks",
+    "think",
+    "'m thinking"
+   ],
+   "a": [
+    "'m thinking"
+   ],
+   "ru": "Я подумываю о переезде в Лондон.",
+   "why": "Think about «обдумывать» — Continuous."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "How often ___ you go to the gym?",
+   "opts": [
+    "does",
+    "do",
+    "are"
+   ],
+   "a": [
+    "do"
+   ],
+   "ru": "Как часто ты ходишь в спортзал?",
+   "why": "Вопрос в Simple — do."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "She ___ to understand now.",
+   "opts": [
+    "begin",
+    "begins",
+    "'s beginning"
+   ],
+   "a": [
+    "'s beginning"
+   ],
+   "ru": "Она начинает понимать.",
+   "why": "Меняющаяся ситуация — Continuous."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "My brother ___ (live) in Berlin.",
+   "a": [
+    "lives"
+   ],
+   "ru": "Мой брат живёт в Берлине.",
+   "why": "He — окончание -s."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Listen! Someone ___ (knock) at the door.",
+   "a": [
+    "is knocking",
+    "'s knocking"
+   ],
+   "ru": "Слушай! Кто-то стучит в дверь.",
+   "why": "Сейчас — Continuous."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "I ___ (not / understand) this word.",
+   "a": [
+    "don't understand",
+    "do not understand"
+   ],
+   "ru": "Я не понимаю этого слова.",
+   "why": "Understand — состояние."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "___ (she / speak) French?",
+   "a": [
+    "Does she speak"
+   ],
+   "ru": "Она говорит по-французски?",
+   "why": "Умение — Simple: does she speak."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "He ___ (watch) TV every evening.",
+   "a": [
+    "watches"
+   ],
+   "ru": "Он каждый вечер смотрит телевизор.",
+   "why": "-ch → -es."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Be quiet, the baby ___ (sleep).",
+   "a": [
+    "is sleeping",
+    "'s sleeping"
+   ],
+   "ru": "Тише, малыш спит.",
+   "why": "Сейчас — Continuous."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "This bag ___ (belong) to me.",
+   "a": [
+    "belongs"
+   ],
+   "ru": "Эта сумка моя.",
+   "why": "Belong — состояние."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я работаю дома по пятницам.",
+   "a": [
+    "I work from home on Fridays.",
+    "I work at home on Fridays.",
+    "On Fridays I work from home.",
+    "On Fridays I work at home."
+   ],
+   "why": "Регулярность — Simple."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Что ты читаешь?",
+   "a": [
+    "What are you reading?"
+   ],
+   "why": "Сейчас — Continuous."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Я тебе верю.",
+   "a": [
+    "I believe you."
+   ],
+   "why": "Believe — состояние."
+  }
+ ]
+}

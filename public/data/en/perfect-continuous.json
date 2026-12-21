@@ -1,0 +1,400 @@
+{
+ "id": "perfect-continuous",
+ "title": "Present Perfect Simple или Continuous",
+ "blurb": "Результат и количество (I've written three emails) или длительность и процесс (I've been writing all morning); for и since; глаголы состояния.",
+ "ref": {
+  "label": "Раздел 4",
+  "url": "https://english.f-y.name/04.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "I ___ for you for an hour!",
+   "opts": [
+    "'ve waited",
+    "wait",
+    "'ve been waiting"
+   ],
+   "a": [
+    "'ve been waiting"
+   ],
+   "ru": "Я жду тебя уже час!",
+   "why": "Длительность до сих пор — Continuous."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "I ___ three emails this morning.",
+   "opts": [
+    "'ve been writing",
+    "'ve written",
+    "write"
+   ],
+   "a": [
+    "'ve written"
+   ],
+   "ru": "Сегодня утром я написал три письма.",
+   "why": "Количество, результат — Simple."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "She's tired because she ___ all day.",
+   "opts": [
+    "works",
+    "'s been working",
+    "'s worked"
+   ],
+   "a": [
+    "'s been working"
+   ],
+   "ru": "Она устала, потому что работала весь день.",
+   "why": "Видимое следствие процесса — Continuous."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "I ___ her for ten years.",
+   "opts": [
+    "'ve known",
+    "'ve been knowing",
+    "know"
+   ],
+   "a": [
+    "'ve known"
+   ],
+   "ru": "Я знаю её десять лет.",
+   "why": "Know — состояние, только Simple."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "It ___ since morning.",
+   "opts": [
+    "rains",
+    "'s rained",
+    "'s been raining"
+   ],
+   "a": [
+    "'s been raining"
+   ],
+   "ru": "Дождь идёт с утра.",
+   "why": "Процесс до сих пор — Continuous."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "I ___ the book. You can have it now.",
+   "opts": [
+    "finish",
+    "'ve been finishing",
+    "'ve finished"
+   ],
+   "a": [
+    "'ve finished"
+   ],
+   "ru": "Я дочитал книгу. Можешь взять.",
+   "why": "Законченный результат — Simple."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "How long ___ English?",
+   "opts": [
+    "do you learn",
+    "are you learning",
+    "have you been learning"
+   ],
+   "a": [
+    "have you been learning"
+   ],
+   "ru": "Сколько ты уже учишь английский?",
+   "why": "How long до сих пор — Perfect Continuous."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "How many pages ___?",
+   "opts": [
+    "have you read",
+    "do you read",
+    "have you been reading"
+   ],
+   "a": [
+    "have you read"
+   ],
+   "ru": "Сколько страниц ты прочитал?",
+   "why": "How many — Simple."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Your hands are dirty. What ___?",
+   "opts": [
+    "have you done",
+    "have you been doing",
+    "do you do"
+   ],
+   "a": [
+    "have you been doing"
+   ],
+   "ru": "У тебя грязные руки. Чем ты занимался?",
+   "why": "Следы процесса — Continuous."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "We've lived here ___ 2018.",
+   "opts": [
+    "since",
+    "for",
+    "from"
+   ],
+   "a": [
+    "since"
+   ],
+   "ru": "Мы живём здесь с 2018 года.",
+   "why": "Точка отсчёта — since."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "We've lived here ___ six years.",
+   "opts": [
+    "for",
+    "during",
+    "since"
+   ],
+   "a": [
+    "for"
+   ],
+   "ru": "Мы живём здесь шесть лет.",
+   "why": "Период — for."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "I ___ this car since 2020.",
+   "opts": [
+    "have",
+    "'ve had",
+    "'ve been having"
+   ],
+   "a": [
+    "'ve had"
+   ],
+   "ru": "Эта машина у меня с 2020 года.",
+   "why": "Have «владеть» — Simple."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "He ___ to call you all day.",
+   "opts": [
+    "'s tried",
+    "'s been trying",
+    "tries"
+   ],
+   "a": [
+    "'s been trying"
+   ],
+   "ru": "Он весь день пытается тебе дозвониться.",
+   "why": "Повторяющиеся попытки до сих пор — Continuous."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Someone ___ my chocolate! It's all gone.",
+   "opts": [
+    "'s been eating",
+    "'s eaten",
+    "eats"
+   ],
+   "a": [
+    "'s eaten"
+   ],
+   "ru": "Кто-то съел мою шоколадку! Ничего не осталось.",
+   "why": "Съел полностью — Simple."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Someone ___ my chocolate! There's only half left.",
+   "opts": [
+    "eat",
+    "'s eaten",
+    "'s been eating"
+   ],
+   "a": [
+    "'s been eating"
+   ],
+   "ru": "Кто-то ел мою шоколадку! Осталась половина.",
+   "why": "Действие не доведено до конца — Continuous."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "I ___ my homework, but I haven't finished yet.",
+   "opts": [
+    "'ve done",
+    "'ve been doing",
+    "do"
+   ],
+   "a": [
+    "'ve been doing"
+   ],
+   "ru": "Я делаю домашнее задание, но ещё не закончил.",
+   "why": "Незаконченное — Continuous."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "It's the second time he ___ late this week.",
+   "opts": [
+    "'s being",
+    "'s been",
+    "is"
+   ],
+   "a": [
+    "'s been"
+   ],
+   "ru": "На этой неделе он опаздывает уже второй раз.",
+   "why": "It's the second time — Present Perfect Simple."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "I ___ well lately.",
+   "opts": [
+    "haven't been sleeping",
+    "didn't sleep",
+    "don't sleep"
+   ],
+   "a": [
+    "haven't been sleeping"
+   ],
+   "ru": "В последнее время я плохо сплю.",
+   "why": "Lately — Present Perfect (Continuous для процесса)."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "They ___ married for 20 years.",
+   "opts": [
+    "are",
+    "'ve been",
+    "'ve been being"
+   ],
+   "a": [
+    "'ve been"
+   ],
+   "ru": "Они женаты двадцать лет.",
+   "why": "Be — Simple: have been."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "I ___ (study) all night, so I'm exhausted.",
+   "a": [
+    "'ve been studying",
+    "have been studying"
+   ],
+   "ru": "Я занимался всю ночь, поэтому без сил.",
+   "why": "Процесс и следствие."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "She ___ (visit) twelve countries.",
+   "a": [
+    "has visited",
+    "'s visited"
+   ],
+   "ru": "Она побывала в двенадцати странах.",
+   "why": "Количество — Simple."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "How long ___ (you / wait)?",
+   "a": [
+    "have you been waiting"
+   ],
+   "ru": "Ты давно ждёшь?",
+   "why": "Длительность — Continuous."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "I ___ (not / see) him since Monday.",
+   "a": [
+    "haven't seen",
+    "have not seen"
+   ],
+   "ru": "Я не видел его с понедельника.",
+   "why": "Отрицание о периоде — обычно Simple."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "We ___ (walk) for hours. Let's have a rest.",
+   "a": [
+    "'ve been walking",
+    "have been walking"
+   ],
+   "ru": "Мы идём уже несколько часов. Давай отдохнём.",
+   "why": "Длительность — Continuous."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "He ___ (own) this house for years.",
+   "a": [
+    "has owned",
+    "'s owned"
+   ],
+   "ru": "Этот дом принадлежит ему много лет.",
+   "why": "Own — состояние."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я учу английский пять лет.",
+   "a": [
+    "I've been learning English for five years.",
+    "I have been learning English for five years.",
+    "I've been studying English for five years.",
+    "I have been studying English for five years.",
+    "I've learned English for five years."
+   ],
+   "why": "До сих пор — Perfect Continuous с for."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я знаю его с детства.",
+   "a": [
+    "I've known him since childhood.",
+    "I have known him since childhood.",
+    "I've known him since I was a child.",
+    "I have known him since I was a child."
+   ],
+   "why": "Know — Simple, since."
+  }
+ ]
+}

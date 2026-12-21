@@ -1,0 +1,441 @@
+{
+ "id": "gerund",
+ "title": "Инфинитив или герундий",
+ "blurb": "Enjoy doing, want to do, stop doing / stop to do, remember, try, used to doing, глаголы после предлогов, make и let без to.",
+ "ref": {
+  "label": "Раздел 14",
+  "url": "https://english.f-y.name/14.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "I enjoy ___.",
+   "opts": [
+    "to swim",
+    "swim",
+    "swimming"
+   ],
+   "a": [
+    "swimming"
+   ],
+   "ru": "Я люблю плавать.",
+   "why": "После enjoy — -ing."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "I want ___ a new car.",
+   "opts": [
+    "to buy",
+    "buying",
+    "buy"
+   ],
+   "a": [
+    "to buy"
+   ],
+   "ru": "Я хочу купить новую машину.",
+   "why": "После want — to."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "She stopped ___ five years ago.",
+   "opts": [
+    "to smoke",
+    "smoke",
+    "smoking"
+   ],
+   "a": [
+    "smoking"
+   ],
+   "ru": "Она бросила курить пять лет назад.",
+   "why": "Stop doing — прекратить."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "We stopped ___ a coffee.",
+   "opts": [
+    "to have",
+    "having",
+    "have"
+   ],
+   "a": [
+    "to have"
+   ],
+   "ru": "Мы остановились, чтобы выпить кофе.",
+   "why": "Stop to do — остановиться, чтобы."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Remember ___ the door when you leave.",
+   "opts": [
+    "lock",
+    "to lock",
+    "locking"
+   ],
+   "a": [
+    "to lock"
+   ],
+   "ru": "Не забудь запереть дверь, когда будешь уходить.",
+   "why": "Remember to — не забыть сделать."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "I remember ___ him at the party.",
+   "opts": [
+    "meet",
+    "meeting",
+    "to meet"
+   ],
+   "a": [
+    "meeting"
+   ],
+   "ru": "Я помню, как встретил его на вечеринке.",
+   "why": "Remember doing — помнить прошлое."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "I'm looking forward to ___ you.",
+   "opts": [
+    "seeing",
+    "to see",
+    "see"
+   ],
+   "a": [
+    "seeing"
+   ],
+   "ru": "С нетерпением жду встречи с тобой.",
+   "why": "To здесь предлог — -ing."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "I'm used to ___ early.",
+   "opts": [
+    "getting up",
+    "got up",
+    "get up"
+   ],
+   "a": [
+    "getting up"
+   ],
+   "ru": "Я привык рано вставать.",
+   "why": "Be used to + -ing."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Thank you for ___ me.",
+   "opts": [
+    "helping",
+    "to help",
+    "help"
+   ],
+   "a": [
+    "helping"
+   ],
+   "ru": "Спасибо, что помог.",
+   "why": "После предлога — -ing."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "My parents made me ___ the piano.",
+   "opts": [
+    "learn",
+    "learning",
+    "to learn"
+   ],
+   "a": [
+    "learn"
+   ],
+   "ru": "Родители заставили меня учиться играть на пианино.",
+   "why": "Make + без to."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Let me ___ you.",
+   "opts": [
+    "to help",
+    "help",
+    "helping"
+   ],
+   "a": [
+    "help"
+   ],
+   "ru": "Давай я тебе помогу.",
+   "why": "Let + без to."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "I decided ___ abroad.",
+   "opts": [
+    "study",
+    "to study",
+    "studying"
+   ],
+   "a": [
+    "to study"
+   ],
+   "ru": "Я решил учиться за границей.",
+   "why": "Decide — to."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Do you mind ___ the window?",
+   "opts": [
+    "opening",
+    "open",
+    "to open"
+   ],
+   "a": [
+    "opening"
+   ],
+   "ru": "Вы не против открыть окно?",
+   "why": "Mind — -ing."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Try ___ the computer off and on again.",
+   "opts": [
+    "to turn",
+    "turning",
+    "turn"
+   ],
+   "a": [
+    "turning"
+   ],
+   "ru": "Попробуй выключить и снова включить компьютер.",
+   "why": "Try doing — попробовать способ."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "I tried ___ the box, but it was too heavy.",
+   "opts": [
+    "lift",
+    "to lift",
+    "lifting"
+   ],
+   "a": [
+    "to lift"
+   ],
+   "ru": "Я пытался поднять коробку, но она была слишком тяжёлая.",
+   "why": "Try to do — пытаться (с усилием)."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "It's no use ___ about it.",
+   "opts": [
+    "to worry",
+    "worry",
+    "worrying"
+   ],
+   "a": [
+    "worrying"
+   ],
+   "ru": "Бесполезно об этом переживать.",
+   "why": "It's no use — -ing."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "I can't afford ___ a new phone.",
+   "opts": [
+    "buy",
+    "buying",
+    "to buy"
+   ],
+   "a": [
+    "to buy"
+   ],
+   "ru": "Я не могу позволить себе новый телефон.",
+   "why": "Afford — to."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "He avoided ___ my eyes.",
+   "opts": [
+    "to look at",
+    "look at",
+    "looking at"
+   ],
+   "a": [
+    "looking at"
+   ],
+   "ru": "Он избегал смотреть мне в глаза.",
+   "why": "Avoid — -ing."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "She's good at ___.",
+   "opts": [
+    "draw",
+    "to draw",
+    "drawing"
+   ],
+   "a": [
+    "drawing"
+   ],
+   "ru": "Она хорошо рисует.",
+   "why": "После предлога at — -ing."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "I'd like ___ a table for two.",
+   "opts": [
+    "to book",
+    "booking",
+    "book"
+   ],
+   "a": [
+    "to book"
+   ],
+   "ru": "Я бы хотел забронировать столик на двоих.",
+   "why": "Would like — to."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "I like ___ in the morning.",
+   "opts": [
+    "to running",
+    "ran",
+    "running"
+   ],
+   "a": [
+    "running"
+   ],
+   "ru": "Я люблю бегать по утрам.",
+   "why": "Like — -ing (и to: like to run)."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "He promised ___ on time.",
+   "opts": [
+    "being",
+    "to be",
+    "be"
+   ],
+   "a": [
+    "to be"
+   ],
+   "ru": "Он обещал прийти вовремя.",
+   "why": "Promise — to."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "I'm thinking of ___ (change) jobs.",
+   "a": [
+    "changing"
+   ],
+   "ru": "Я думаю сменить работу.",
+   "why": "Of — предлог, -ing."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "She refused ___ (answer).",
+   "a": [
+    "to answer"
+   ],
+   "ru": "Она отказалась отвечать.",
+   "why": "Refuse — to."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "I keep ___ (forget) his name.",
+   "a": [
+    "forgetting"
+   ],
+   "ru": "Я всё время забываю его имя.",
+   "why": "Keep — -ing."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "We hope ___ (see) you soon.",
+   "a": [
+    "to see"
+   ],
+   "ru": "Надеемся скоро тебя увидеть.",
+   "why": "Hope — to."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "I don't feel like ___ (cook) tonight.",
+   "a": [
+    "cooking"
+   ],
+   "ru": "Мне не хочется сегодня готовить.",
+   "why": "Feel like — -ing."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Would you mind ___ (wait) a moment?",
+   "a": [
+    "waiting"
+   ],
+   "ru": "Не могли бы вы подождать минутку?",
+   "why": "Mind — -ing."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я бросил курить.",
+   "a": [
+    "I stopped smoking.",
+    "I quit smoking.",
+    "I gave up smoking.",
+    "I've stopped smoking.",
+    "I've given up smoking.",
+    "I have stopped smoking.",
+    "I have given up smoking."
+   ],
+   "why": "Stop / give up — -ing."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я забыл позвонить ему.",
+   "a": [
+    "I forgot to call him.",
+    "I forgot to phone him.",
+    "I forgot to ring him."
+   ],
+   "why": "Forget to — не сделал."
+  }
+ ]
+}

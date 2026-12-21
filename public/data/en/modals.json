@@ -1,0 +1,408 @@
+{
+ "id": "modals",
+ "title": "Модальные глаголы",
+ "blurb": "Can, could, be able to; must, have to, don't have to, mustn't; should; предположения must be, can't be, might; прошлое: should have, must have, could have.",
+ "ref": {
+  "label": "Разделы 11–12",
+  "url": "https://english.f-y.name/11.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "You ___ smoke here. It's forbidden.",
+   "opts": [
+    "mustn't",
+    "needn't",
+    "don't have to"
+   ],
+   "a": [
+    "mustn't"
+   ],
+   "ru": "Здесь нельзя курить. Это запрещено.",
+   "why": "Запрет — mustn't."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "You ___ come if you don't want to.",
+   "opts": [
+    "can't",
+    "mustn't",
+    "don't have to"
+   ],
+   "a": [
+    "don't have to"
+   ],
+   "ru": "Можешь не приходить, если не хочешь.",
+   "why": "Не обязательно — don't have to."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "I ___ get up early tomorrow. I have a flight.",
+   "opts": [
+    "have to",
+    "must to",
+    "should to"
+   ],
+   "a": [
+    "have to"
+   ],
+   "ru": "Завтра мне надо рано встать: у меня рейс.",
+   "why": "Обязанность по обстоятельствам — have to."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "She ___ swim when she was five.",
+   "opts": [
+    "was able",
+    "could",
+    "can"
+   ],
+   "a": [
+    "could"
+   ],
+   "ru": "Она умела плавать в пять лет.",
+   "why": "Умение в прошлом — could."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "After three hours, we ___ to find the hotel.",
+   "opts": [
+    "can",
+    "could",
+    "were able"
+   ],
+   "a": [
+    "were able"
+   ],
+   "ru": "Через три часа нам удалось найти отель.",
+   "why": "Однократный успех в прошлом — was / were able to (managed to)."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "I'll ___ to help you tomorrow.",
+   "opts": [
+    "could",
+    "be able",
+    "can"
+   ],
+   "a": [
+    "be able"
+   ],
+   "ru": "Завтра я смогу тебе помочь.",
+   "why": "После will — be able to."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "You look tired. You ___ go to bed.",
+   "opts": [
+    "should",
+    "must to",
+    "ought"
+   ],
+   "a": [
+    "should"
+   ],
+   "ru": "Ты выглядишь усталым. Тебе стоит лечь спать.",
+   "why": "Совет — should."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "He ___ be at home. The lights are on.",
+   "opts": [
+    "should to",
+    "can't",
+    "must"
+   ],
+   "a": [
+    "must"
+   ],
+   "ru": "Он, должно быть, дома: свет горит.",
+   "why": "Уверенное предположение — must."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "She ___ be at work. I just saw her in the park.",
+   "opts": [
+    "must",
+    "mustn't",
+    "can't"
+   ],
+   "a": [
+    "can't"
+   ],
+   "ru": "Не может быть, чтобы она была на работе: я только что видел её в парке.",
+   "why": "Уверенное отрицание — can't, не mustn't."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Take an umbrella. It ___ rain.",
+   "opts": [
+    "might",
+    "can't",
+    "must"
+   ],
+   "a": [
+    "might"
+   ],
+   "ru": "Возьми зонт. Может пойти дождь.",
+   "why": "Возможность — might / may / could."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "You ___ have told me! I would have helped.",
+   "opts": [
+    "must",
+    "should",
+    "can"
+   ],
+   "a": [
+    "should"
+   ],
+   "ru": "Надо было мне сказать! Я бы помог.",
+   "why": "Упрёк о прошлом — should have."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "He ___ have taken the train; his car is still here.",
+   "opts": [
+    "should",
+    "must",
+    "can"
+   ],
+   "a": [
+    "must"
+   ],
+   "ru": "Он, наверное, поехал на поезде: машина на месте.",
+   "why": "Предположение о прошлом — must have."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "She ___ have seen us; it was too dark.",
+   "opts": [
+    "mustn't",
+    "shouldn't",
+    "can't"
+   ],
+   "a": [
+    "can't"
+   ],
+   "ru": "Она не могла нас видеть: было слишком темно.",
+   "why": "Невозможно в прошлом — can't / couldn't have."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "You ___ have bought milk. We already have some.",
+   "opts": [
+    "mustn't",
+    "needn't",
+    "can't"
+   ],
+   "a": [
+    "needn't"
+   ],
+   "ru": "Зря ты купил молоко: оно у нас есть.",
+   "why": "Сделал зря — needn't have."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "___ I use your phone?",
+   "opts": [
+    "Should",
+    "Could",
+    "Must"
+   ],
+   "a": [
+    "Could"
+   ],
+   "ru": "Можно воспользоваться вашим телефоном?",
+   "why": "Вежливая просьба — could / can / may."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "We ___ wear a uniform at my school.",
+   "opts": [
+    "must to",
+    "must",
+    "had to"
+   ],
+   "a": [
+    "had to"
+   ],
+   "ru": "В моей школе мы должны были носить форму.",
+   "why": "Must в прошлом — had to."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "It was a nice party. You ___ have come.",
+   "opts": [
+    "must",
+    "would",
+    "should"
+   ],
+   "a": [
+    "should"
+   ],
+   "ru": "Хорошая была вечеринка. Зря ты не пришёл.",
+   "why": "Should have — жаль, что не сделал."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "I ___ sleep last night.",
+   "opts": [
+    "couldn't",
+    "can't",
+    "mustn't"
+   ],
+   "a": [
+    "couldn't"
+   ],
+   "ru": "Я не мог уснуть прошлой ночью.",
+   "why": "Прошлое — couldn't."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "You ___ better see a doctor.",
+   "opts": [
+    "must",
+    "should",
+    "'d"
+   ],
+   "a": [
+    "'d"
+   ],
+   "ru": "Тебе лучше бы сходить к врачу.",
+   "why": "Had better — настойчивый совет."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "You ___ (should / not) eat so much sugar.",
+   "a": [
+    "shouldn't",
+    "should not"
+   ],
+   "ru": "Тебе не стоит есть столько сахара.",
+   "why": "Should not."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "I ___ (have to) work last Saturday.",
+   "a": [
+    "had to"
+   ],
+   "ru": "В прошлую субботу мне пришлось работать.",
+   "why": "Have to в прошлом."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "He ___ (must / be) joking!",
+   "a": [
+    "must be"
+   ],
+   "ru": "Он, должно быть, шутит!",
+   "why": "Must be."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "They ___ (might / forget) about the meeting.",
+   "a": [
+    "might have forgotten",
+    "might've forgotten"
+   ],
+   "ru": "Они, возможно, забыли о встрече.",
+   "why": "Might have + причастие."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "___ (can / you) help me with this?",
+   "a": [
+    "Can you",
+    "Could you"
+   ],
+   "ru": "Можешь мне с этим помочь?",
+   "why": "Просьба."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "I ___ (not / have to) go to work today.",
+   "a": [
+    "don't have to",
+    "do not have to"
+   ],
+   "ru": "Сегодня мне не нужно на работу.",
+   "why": "Don't have to."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Тебе не нужно приходить.",
+   "a": [
+    "You don't have to come.",
+    "You don't need to come.",
+    "You needn't come."
+   ],
+   "why": "Не обязательно — don't have to."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Здесь нельзя парковаться.",
+   "a": [
+    "You can't park here.",
+    "You mustn't park here.",
+    "You cannot park here.",
+    "You must not park here.",
+    "Parking is not allowed here."
+   ],
+   "why": "Запрет."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Он, должно быть, забыл.",
+   "a": [
+    "He must have forgotten.",
+    "He must've forgotten."
+   ],
+   "why": "Must have."
+  }
+ ]
+}

@@ -331,6 +331,34 @@
     "Vorrei andare con voi."
    ],
    "why": "Вежливое желание — vorrei."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Non ___ sciare. Non ho mai imparato.",
+   "opts": [
+    "so",
+    "posso"
+   ],
+   "a": [
+    "so"
+   ],
+   "ru": "Я не умею кататься на лыжах. Так и не научился.",
+   "why": "Sapere с инфинитивом обозначает навык."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "So sciare, ma oggi non ___ farlo perché le piste sono chiuse.",
+   "opts": [
+    "posso",
+    "so"
+   ],
+   "a": [
+    "posso"
+   ],
+   "ru": "Я умею кататься на лыжах, но сегодня не могу, потому что трассы закрыты.",
+   "why": "Внешнее препятствие требует potere."
   }
  ]
 }

@@ -432,6 +432,51 @@
     "I have been waiting for you for an hour."
    ],
    "why": "For + Perfect Continuous."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "I joined the choir three years ___.",
+   "opts": [
+    "for",
+    "ago",
+    "since"
+   ],
+   "a": [
+    "ago"
+   ],
+   "ru": "Я вступил в хор три года назад.",
+   "why": "Ago ставится после промежутка времени."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "I’ve been in the choir ___ three years.",
+   "opts": [
+    "ago",
+    "since",
+    "for"
+   ],
+   "a": [
+    "for"
+   ],
+   "ru": "Я пою в хоре уже три года.",
+   "why": "For вводит длительность."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "I’ve been in the choir ___ my first year at university.",
+   "opts": [
+    "since",
+    "for",
+    "ago"
+   ],
+   "a": [
+    "since"
+   ],
+   "ru": "Я пою в хоре с первого курса университета.",
+   "why": "Since вводит точку отсчёта."
   }
  ]
 }

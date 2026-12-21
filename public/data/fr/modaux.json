@@ -360,6 +360,34 @@
     "Il faut que j'y aille."
    ],
    "why": "Devoir или il faut que."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Je ___ lire le braille. Je l’ai appris à l’école.",
+   "opts": [
+    "sais",
+    "peux"
+   ],
+   "a": [
+    "sais"
+   ],
+   "ru": "Я умею читать шрифт Брайля. Я научился этому в школе.",
+   "why": "Savoir подчёркивает освоенный навык."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Je sais conduire, mais je ne ___ pas prendre la voiture aujourd’hui. Elle est au garage.",
+   "opts": [
+    "peux",
+    "sais"
+   ],
+   "a": [
+    "peux"
+   ],
+   "ru": "Я умею водить, но сегодня не могу взять машину. Она в ремонте.",
+   "why": "Pouvoir передаёт возможность в данных условиях."
   }
  ]
 }

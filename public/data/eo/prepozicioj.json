@@ -467,6 +467,51 @@
     "Dankon por via helpo."
    ],
    "why": "Dankon pro / por."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "Mi alvenis ___ du horoj.",
+   "opts": [
+    "dum",
+    "antaŭ",
+    "de"
+   ],
+   "a": [
+    "antaŭ"
+   ],
+   "ru": "Я приехал два часа назад.",
+   "why": "Antaŭ перед промежутком времени означает «назад»."
+  },
+  {
+   "id": "choose-027",
+   "sub": "choose",
+   "q": "Mi estas ĉi tie ___ la oka horo.",
+   "opts": [
+    "antaŭ",
+    "de",
+    "dum"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я здесь с восьми часов.",
+   "why": "De указывает начало периода."
+  },
+  {
+   "id": "choose-028",
+   "sub": "choose",
+   "q": "Mi legis ___ du horoj.",
+   "opts": [
+    "de",
+    "dum",
+    "antaŭ"
+   ],
+   "a": [
+    "dum"
+   ],
+   "ru": "Я читал два часа.",
+   "why": "Dum указывает, сколько длилось действие."
   }
  ]
 }

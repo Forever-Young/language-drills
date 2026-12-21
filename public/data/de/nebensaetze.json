@@ -392,6 +392,34 @@
     "Als ich klein war, lebte ich in München."
    ],
    "why": "Один период в прошлом — als."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Wir fahren nicht nach Bonn, ___ nach Köln.",
+   "opts": [
+    "sondern",
+    "aber"
+   ],
+   "a": [
+    "sondern"
+   ],
+   "ru": "Мы едем не в Бонн, а в Кёльн.",
+   "why": "После отрицания исправляем пункт назначения."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Wir fahren nach Bonn, ___ nur für einen Tag.",
+   "opts": [
+    "aber",
+    "sondern"
+   ],
+   "a": [
+    "aber"
+   ],
+   "ru": "Мы едем в Бонн, но всего на один день.",
+   "why": "Поездку подтверждаем и уточняем ограничение."
   }
  ]
 }

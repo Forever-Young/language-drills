@@ -409,6 +409,66 @@
     "Quedamos a las 6."
    ],
    "why": "Quedar — договориться о встрече."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "No ___ nadar. Nunca aprendí.",
+   "opts": [
+    "puedo",
+    "conozco",
+    "sé"
+   ],
+   "a": [
+    "sé"
+   ],
+   "ru": "Я не умею плавать. Так и не научился.",
+   "why": "Речь о приобретённом навыке."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "Sé nadar, pero hoy no ___ entrar en la piscina porque está cerrada.",
+   "opts": [
+    "conozco",
+    "sé",
+    "puedo"
+   ],
+   "a": [
+    "puedo"
+   ],
+   "ru": "Я умею плавать, но сегодня не могу попасть в бассейн, потому что он закрыт.",
+   "why": "Мешают обстоятельства."
+  },
+  {
+   "id": "choose-027",
+   "sub": "choose",
+   "q": "Ya ___ a la profesora de natación.",
+   "opts": [
+    "sé",
+    "puedo",
+    "conozco"
+   ],
+   "a": [
+    "conozco"
+   ],
+   "ru": "Я уже знаком с преподавательницей плавания.",
+   "why": "Знакомство с человеком передаёт conocer."
+  },
+  {
+   "id": "choose-028",
+   "sub": "choose",
+   "q": "¿Te llevo? Hoy ___ salir antes porque no hay reunión.",
+   "opts": [
+    "puedo",
+    "conozco",
+    "sé"
+   ],
+   "a": [
+    "puedo"
+   ],
+   "ru": "Тебя подвезти? Сегодня я могу уйти пораньше, потому что нет собрания.",
+   "why": "Расписание позволяет уйти раньше."
   }
  ]
 }

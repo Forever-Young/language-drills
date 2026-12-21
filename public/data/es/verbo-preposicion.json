@@ -422,6 +422,34 @@
     "No lo recuerdo."
    ],
    "why": "Acordarse (de) или recordar."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "¿Te acuerdas ___ hoy cerramos antes?",
+   "opts": [
+    "que",
+    "de que"
+   ],
+   "a": [
+    "de que"
+   ],
+   "ru": "Ты помнишь, что сегодня мы закрываемся раньше?",
+   "why": "У acordarse перед que сохраняется de."
+  },
+  {
+   "id": "choose-027",
+   "sub": "choose",
+   "q": "¿Recuerdas ___ hoy cerramos antes?",
+   "opts": [
+    "de que",
+    "que"
+   ],
+   "a": [
+    "que"
+   ],
+   "ru": "Ты помнишь, что сегодня мы закрываемся раньше?",
+   "why": "Recordar присоединяет предложение без de."
   }
  ]
 }

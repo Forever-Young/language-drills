@@ -1,0 +1,189 @@
+{
+ "id": "pero-sino",
+ "title": "Pero, sino, sino que или si no",
+ "blurb": "Противопоставление, исправление и условие «если не».",
+ "ref": {
+  "label": "Раздел 28",
+  "url": "https://spanish.f-y.name/28.html#pero-sino-sino-que"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать ответ"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "El piso es pequeño, ___ tiene terraza.",
+   "opts": [
+    "sino",
+    "sino que",
+    "si no",
+    "pero"
+   ],
+   "a": [
+    "pero"
+   ],
+   "ru": "Квартира маленькая, но с террасой.",
+   "why": "Оба утверждения верны."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "No pedí té, ___ café.",
+   "opts": [
+    "sino que",
+    "si no",
+    "pero",
+    "sino"
+   ],
+   "a": [
+    "sino"
+   ],
+   "ru": "Я заказал не чай, а кофе.",
+   "why": "Одно существительное заменяет другое."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "No perdí el tren, ___ me bajé en la estación equivocada.",
+   "opts": [
+    "si no",
+    "pero",
+    "sino",
+    "sino que"
+   ],
+   "a": [
+    "sino que"
+   ],
+   "ru": "Я не опоздал на поезд, а вышел не на той станции.",
+   "why": "Вместо первой версии даётся другая с личной формой глагола."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Avísame ___ puedes venir.",
+   "opts": [
+    "pero",
+    "sino",
+    "sino que",
+    "si no"
+   ],
+   "a": [
+    "si no"
+   ],
+   "ru": "Дай знать, если не сможешь прийти.",
+   "why": "Условие с отрицанием пишется в два слова."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Lo intenté, ___ no funcionó.",
+   "opts": [
+    "sino",
+    "sino que",
+    "si no",
+    "pero"
+   ],
+   "a": [
+    "pero"
+   ],
+   "ru": "Я попробовал, но не вышло.",
+   "why": "Результат противоречит ожиданиям."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "No llegamos el lunes, ___ el martes.",
+   "opts": [
+    "sino que",
+    "si no",
+    "pero",
+    "sino"
+   ],
+   "a": [
+    "sino"
+   ],
+   "ru": "Мы приехали не в понедельник, а во вторник.",
+   "why": "Исправляем день приезда."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "No solo toca el piano, ___ también compone.",
+   "opts": [
+    "si no",
+    "pero",
+    "sino",
+    "sino que"
+   ],
+   "a": [
+    "sino que"
+   ],
+   "ru": "Она не только играет на пианино, но и сочиняет музыку.",
+   "why": "После no solo добавляем второе действие с личной формой глагола."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Date prisa, que ___ perdemos el autobús.",
+   "opts": [
+    "pero",
+    "sino",
+    "sino que",
+    "si no"
+   ],
+   "a": [
+    "si no"
+   ],
+   "ru": "Поторопись, а то мы опоздаем на автобус.",
+   "why": "Si no означает «если этого не сделать»."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Es caro, ___ merece la pena.",
+   "a": [
+    "pero"
+   ],
+   "ru": "Это дорого, но оно того стоит.",
+   "why": "Цена остаётся фактом."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "La llave no está aquí, ___ allí.",
+   "a": [
+    "sino"
+   ],
+   "ru": "Ключ не здесь, а там.",
+   "why": "Заменяем одно обстоятельство места другим."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "No cancelaron el concierto, ___ lo aplazaron.",
+   "a": [
+    "sino que"
+   ],
+   "ru": "Концерт не отменили, а перенесли.",
+   "why": "Исправляем сообщение целым предложением."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "¿Qué hacemos ___ queda pan?",
+   "a": [
+    "si no"
+   ],
+   "ru": "Что будем делать, если хлеба не останется?",
+   "why": "После si отрицается условие."
+  }
+ ]
+}

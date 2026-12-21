@@ -132,7 +132,7 @@
     "label": "Разделы 18–19",
     "url": "https://spanish.f-y.name/18.html"
    },
-   "count": 28,
+   "count": 32,
    "slug": "verbos-parecidos"
   },
   {
@@ -176,8 +176,30 @@
     "label": "Раздел 30",
     "url": "https://spanish.f-y.name/30.html"
    },
-   "count": 28,
+   "count": 30,
    "slug": "preposiciones"
+  },
+  {
+   "id": "pero-sino",
+   "title": "Pero, sino, sino que или si no",
+   "blurb": "Противопоставление, исправление и условие «если не».",
+   "ref": {
+    "label": "Раздел 28",
+    "url": "https://spanish.f-y.name/28.html#pero-sino-sino-que"
+   },
+   "slug": "pero-sino",
+   "count": 12
+  },
+  {
+   "id": "hace-desde",
+   "title": "Hace, desde и desde hace",
+   "blurb": "Когда произошло событие и сколько длится состояние. Отсчёт от настоящего и прошлого.",
+   "ref": {
+    "label": "Раздел 32",
+    "url": "https://spanish.f-y.name/32.html#hace-desde-hace-desde-a-partir-de-durante-время-и-точка-отсчёта"
+   },
+   "slug": "hace-desde",
+   "count": 13
   },
   {
    "id": "falsos-amigos",

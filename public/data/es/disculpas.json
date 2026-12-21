@@ -24,7 +24,7 @@
   {
    "id": "choose-001",
    "sub": "choose",
-   "q": "___, no quedan plazas. (вежливый ответ фирмы)",
+   "q": "___, no quedan plazas.",
    "opts": [
     "Me arrepiento",
     "Lo lamento",
@@ -33,13 +33,13 @@
    "a": [
     "Lo lamento"
    ],
-   "ru": "Сожалеем, мест не осталось.",
+   "ru": "Сожалеем, мест не осталось. (Вежливый ответ фирмы.)",
    "why": "Lo lamento — официальный отказ. Perdona говорят на «ты», me arrepiento — о собственном решении."
   },
   {
    "id": "choose-002",
    "sub": "choose",
-   "q": "___, ¿sabe dónde está la parada? (незнакомому человеку)",
+   "q": "___, ¿sabe dónde está la parada?",
    "opts": [
     "Disculpe",
     "Lo siento",
@@ -48,7 +48,7 @@
    "a": [
     "Disculpe"
    ],
-   "ru": "Извините, вы не знаете, где остановка?",
+   "ru": "Извините, вы не знаете, где остановка? (Незнакомому человеку.)",
    "why": "Чтобы обратиться к незнакомому, говорят disculpe или perdone. Lo siento — «мне жаль»."
   },
   {
@@ -114,7 +114,7 @@
   {
    "id": "choose-007",
    "sub": "choose",
-   "q": "Siento que no ___ venir mañana. (мне жаль)",
+   "q": "Siento que no ___ venir mañana.",
    "opts": [
     "puedes",
     "puedas",
@@ -129,7 +129,7 @@
   {
    "id": "choose-008",
    "sub": "choose",
-   "q": "Siento que algo no ___ bien. (я чувствую)",
+   "q": "Siento que algo no ___ bien.",
    "opts": [
     "va",
     "vaya",

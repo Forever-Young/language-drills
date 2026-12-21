@@ -1,0 +1,366 @@
+{
+ "id": "vortformoj",
+ "title": "Существительное и прилагательное",
+ "blurb": "Окончания -o, -a, -j, -n и согласование: bela domo, belaj domoj, belajn domojn; прилагательное при нескольких существительных.",
+ "ref": {
+  "label": "Раздел 4",
+  "url": "https://esperanto.f-y.name/04.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Mi havas du ___.",
+   "opts": [
+    "kato",
+    "katojn",
+    "katoj"
+   ],
+   "a": [
+    "katojn"
+   ],
+   "ru": "У меня две кошки.",
+   "why": "Объект во мн. ч.: -ojn."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "La ___ estas grandaj.",
+   "opts": [
+    "domoj",
+    "domo",
+    "domojn"
+   ],
+   "a": [
+    "domoj"
+   ],
+   "ru": "Дома большие.",
+   "why": "Подлежащее мн. ч.: -oj."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ŝi havas ___ okulojn.",
+   "opts": [
+    "bluaj",
+    "blua",
+    "bluajn"
+   ],
+   "a": [
+    "bluajn"
+   ],
+   "ru": "У неё голубые глаза.",
+   "why": "Прилагательное согласуется: -ajn."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "La infanoj estas ___.",
+   "opts": [
+    "feliĉa",
+    "feliĉaj",
+    "feliĉajn"
+   ],
+   "a": [
+    "feliĉaj"
+   ],
+   "ru": "Дети счастливы.",
+   "why": "Сказуемое при мн. ч.: -aj, без -n."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Mi vidis ___ filmon.",
+   "opts": [
+    "interesajn",
+    "interesan",
+    "interesa"
+   ],
+   "a": [
+    "interesan"
+   ],
+   "ru": "Я посмотрел интересный фильм.",
+   "why": "Объект ед. ч.: -an."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Tio estas ___ ideo.",
+   "opts": [
+    "bonan",
+    "bone",
+    "bona"
+   ],
+   "a": [
+    "bona"
+   ],
+   "ru": "Это хорошая идея.",
+   "why": "Прилагательное к существительному — -a."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ŝi kantas ___.",
+   "opts": [
+    "bele",
+    "belan",
+    "bela"
+   ],
+   "a": [
+    "bele"
+   ],
+   "ru": "Она красиво поёт.",
+   "why": "К глаголу — наречие на -e."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ni trinkis ___ kafon.",
+   "opts": [
+    "varma",
+    "varman",
+    "varme"
+   ],
+   "a": [
+    "varman"
+   ],
+   "ru": "Мы пили горячий кофе.",
+   "why": "Объект: -an."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "La pomoj estas ___.",
+   "opts": [
+    "ruĝajn",
+    "ruĝaj",
+    "ruĝa"
+   ],
+   "a": [
+    "ruĝaj"
+   ],
+   "ru": "Яблоки красные.",
+   "why": "-aj."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Mi trovis la libron ___.",
+   "opts": [
+    "interesa",
+    "interese",
+    "interesan"
+   ],
+   "a": [
+    "interesa",
+    "interesan"
+   ],
+   "ru": "Я нашёл книгу интересной.",
+   "why": "Признак объекта: в Fundamento без -n, в современной практике часто с -n."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Mi aĉetis panon kaj ___.",
+   "opts": [
+    "lakton",
+    "lakto",
+    "laktojn"
+   ],
+   "a": [
+    "lakton"
+   ],
+   "ru": "Я купил хлеб и молоко.",
+   "why": "Оба объекта с -n."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Li estas ___ instruisto.",
+   "opts": [
+    "bone",
+    "bonan",
+    "bona"
+   ],
+   "a": [
+    "bona"
+   ],
+   "ru": "Он хороший учитель.",
+   "why": "После esti — без -n."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Mi ŝatas ___.",
+   "opts": [
+    "via domo",
+    "vian domo",
+    "vian domon"
+   ],
+   "a": [
+    "vian domon"
+   ],
+   "ru": "Мне нравится твой дом.",
+   "why": "Притяжательное тоже согласуется: vian domon."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "La ___ libroj kuŝas sur la tablo.",
+   "opts": [
+    "novaj",
+    "nova",
+    "novajn"
+   ],
+   "a": [
+    "novaj"
+   ],
+   "ru": "Новые книги лежат на столе.",
+   "why": "Подлежащее: -aj."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Mi konas ___ homojn ĉi tie.",
+   "opts": [
+    "multajn",
+    "multaj",
+    "multe da"
+   ],
+   "a": [
+    "multajn"
+   ],
+   "ru": "Я знаю здесь многих людей.",
+   "why": "Multaj — прилагательное, согласуется."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Mi havas multe da ___.",
+   "opts": [
+    "amikoj",
+    "amiko",
+    "amikojn"
+   ],
+   "a": [
+    "amikoj"
+   ],
+   "ru": "У меня много друзей.",
+   "why": "После da — без -n: multe da amikoj."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Mi vidas du ___ (birdo).",
+   "a": [
+    "birdojn"
+   ],
+   "ru": "Я вижу двух птиц.",
+   "why": "Объект мн. ч.: -ojn."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "La ___ (floro) estas belaj.",
+   "a": [
+    "floroj"
+   ],
+   "ru": "Цветы красивые.",
+   "why": "Подлежащее: -oj."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ŝi portas ___ (nigra) jakon.",
+   "a": [
+    "nigran"
+   ],
+   "ru": "На ней чёрная куртка.",
+   "why": "-an."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Ni havas ___ (granda) problemojn.",
+   "a": [
+    "grandajn"
+   ],
+   "ru": "У нас большие проблемы.",
+   "why": "-ajn."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "La tagoj estas ___ (longa).",
+   "a": [
+    "longaj"
+   ],
+   "ru": "Дни длинные.",
+   "why": "-aj без -n."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Li parolas ___ (rapida).",
+   "a": [
+    "rapide"
+   ],
+   "ru": "Он говорит быстро.",
+   "why": "Наречие -e."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Mi legas ___ (bona) libron.",
+   "a": [
+    "bonan"
+   ],
+   "ru": "Я читаю хорошую книгу.",
+   "why": "-an."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "У меня большая собака.",
+   "a": [
+    "Mi havas grandan hundon."
+   ],
+   "why": "Объект: -an, -on."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Дети играют.",
+   "a": [
+    "La infanoj ludas."
+   ],
+   "why": "Мн. ч.: -oj."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Это красивые цветы.",
+   "a": [
+    "Tio estas belaj floroj.",
+    "Ĉi tiuj estas belaj floroj.",
+    "Tiuj estas belaj floroj.",
+    "Ili estas belaj floroj."
+   ],
+   "why": "После estas без -n."
+  }
+ ]
+}

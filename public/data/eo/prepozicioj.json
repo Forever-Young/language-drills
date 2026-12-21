@@ -1,0 +1,472 @@
+{
+ "id": "prepozicioj",
+ "title": "Предлоги",
+ "blurb": "En, sur, ĉe, al, el, de, kun, per, pri, por, pro, dum, ĝis, ekde, je, laŭ, malgraŭ, anstataŭ; da для количества и устойчивые сочетания.",
+ "ref": {
+  "label": "Раздел 9",
+  "url": "https://esperanto.f-y.name/09.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "La telefono estas ___ la tablo.",
+   "opts": [
+    "en",
+    "sur",
+    "ĉe"
+   ],
+   "a": [
+    "sur"
+   ],
+   "ru": "Телефон на столе.",
+   "why": "На поверхности — sur."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "La ŝlosiloj estas ___ la sako.",
+   "opts": [
+    "en",
+    "al",
+    "sur"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Ключи в сумке.",
+   "why": "Внутри — en."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Li sidas ___ la fenestro.",
+   "opts": [
+    "en",
+    "al",
+    "ĉe"
+   ],
+   "a": [
+    "ĉe"
+   ],
+   "ru": "Он сидит у окна.",
+   "why": "Около — ĉe."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Mi iras ___ la stacidomo.",
+   "opts": [
+    "al",
+    "ĉe",
+    "el"
+   ],
+   "a": [
+    "al"
+   ],
+   "ru": "Я иду к вокзалу.",
+   "why": "Направление — al."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ŝi eliris ___ la domo.",
+   "opts": [
+    "el",
+    "al",
+    "de"
+   ],
+   "a": [
+    "el"
+   ],
+   "ru": "Она вышла из дома.",
+   "why": "Изнутри наружу — el."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Mi revenis ___ la laboro.",
+   "opts": [
+    "al",
+    "de",
+    "el"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я вернулся с работы.",
+   "why": "Откуда (не изнутри) — de."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Mi veturas ___ trajno.",
+   "opts": [
+    "per",
+    "kun",
+    "de"
+   ],
+   "a": [
+    "per"
+   ],
+   "ru": "Я еду поездом.",
+   "why": "Средство — per."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Mi iros ___ mia amiko.",
+   "opts": [
+    "per",
+    "kun",
+    "de"
+   ],
+   "a": [
+    "kun"
+   ],
+   "ru": "Я пойду со своим другом.",
+   "why": "Вместе — kun."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Ni parolis ___ la filmo.",
+   "opts": [
+    "por",
+    "pro",
+    "pri"
+   ],
+   "a": [
+    "pri"
+   ],
+   "ru": "Мы говорили о фильме.",
+   "why": "Тема — pri."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Tiu donaco estas ___ vi.",
+   "opts": [
+    "pro",
+    "pri",
+    "por"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Этот подарок для тебя.",
+   "why": "Для — por."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ni restis hejme ___ la pluvo.",
+   "opts": [
+    "per",
+    "pro",
+    "por"
+   ],
+   "a": [
+    "pro"
+   ],
+   "ru": "Мы остались дома из-за дождя.",
+   "why": "Причина — pro."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Mi dormis ___ la filmo.",
+   "opts": [
+    "dum",
+    "ekde",
+    "ĝis"
+   ],
+   "a": [
+    "dum"
+   ],
+   "ru": "Я спал во время фильма.",
+   "why": "Во время — dum."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Mi atendos ___ la sepa.",
+   "opts": [
+    "je",
+    "ĝis",
+    "dum"
+   ],
+   "a": [
+    "ĝis"
+   ],
+   "ru": "Я подожду до семи.",
+   "why": "До — ĝis."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "La kunveno komenciĝos ___ la deka.",
+   "opts": [
+    "je",
+    "al",
+    "ĝis"
+   ],
+   "a": [
+    "je"
+   ],
+   "ru": "Встреча начнётся в десять.",
+   "why": "Время по часам — je."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ni faros ĝin ___ la plano.",
+   "opts": [
+    "pro",
+    "laŭ",
+    "por"
+   ],
+   "a": [
+    "laŭ"
+   ],
+   "ru": "Мы сделаем это по плану.",
+   "why": "В соответствии — laŭ."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Ni iris ___ la pluvo.",
+   "opts": [
+    "sen",
+    "malgraŭ",
+    "pro"
+   ],
+   "a": [
+    "malgraŭ"
+   ],
+   "ru": "Мы пошли, несмотря на дождь.",
+   "why": "Вопреки — malgraŭ."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Mi trinkas teon ___ kafo.",
+   "opts": [
+    "sen",
+    "krom",
+    "anstataŭ"
+   ],
+   "a": [
+    "anstataŭ"
+   ],
+   "ru": "Я пью чай вместо кофе.",
+   "why": "Вместо — anstataŭ."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Mi aĉetis kilogramon ___ pomoj.",
+   "opts": [
+    "da",
+    "de",
+    "el"
+   ],
+   "a": [
+    "da"
+   ],
+   "ru": "Я купил килограмм яблок.",
+   "why": "Количество чего-то — da."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "La letero estas ___ Ana.",
+   "opts": [
+    "de",
+    "el",
+    "da"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Письмо от Аны.",
+   "why": "От кого — de."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "La glaso estas ___ vitro.",
+   "opts": [
+    "da",
+    "de",
+    "el"
+   ],
+   "a": [
+    "el"
+   ],
+   "ru": "Стакан из стекла.",
+   "why": "Материал — el."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Ĝi dependas ___ la vetero.",
+   "opts": [
+    "pri",
+    "de",
+    "al"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Это зависит от погоды.",
+   "why": "Dependi de."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Mi interesiĝas ___ historio.",
+   "opts": [
+    "je",
+    "pri",
+    "por"
+   ],
+   "a": [
+    "pri"
+   ],
+   "ru": "Я интересуюсь историей.",
+   "why": "Interesiĝi pri."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "La birdo flugis ___ la parko.",
+   "opts": [
+    "trans",
+    "preter",
+    "tra"
+   ],
+   "a": [
+    "tra"
+   ],
+   "ru": "Птица пролетела через парк.",
+   "why": "Сквозь — tra."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "Ni iris ___ la muzeo.",
+   "opts": [
+    "inter",
+    "tra",
+    "preter"
+   ],
+   "a": [
+    "preter"
+   ],
+   "ru": "Мы прошли мимо музея.",
+   "why": "Мимо — preter."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "Mi laboras ĉi tie ___ januaro.",
+   "opts": [
+    "dum",
+    "ekde",
+    "ĝis"
+   ],
+   "a": [
+    "ekde"
+   ],
+   "ru": "Я работаю здесь с января.",
+   "why": "Начиная с — ekde."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Mi venas ___ (из) Rusio.",
+   "a": [
+    "el"
+   ],
+   "ru": "Я из России.",
+   "why": "Происхождение — el."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "La kato dormas ___ (под) la lito.",
+   "a": [
+    "sub"
+   ],
+   "ru": "Кошка спит под кроватью.",
+   "why": "Sub."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Mi skribas ___ (с помощью) krajono.",
+   "a": [
+    "per"
+   ],
+   "ru": "Я пишу карандашом.",
+   "why": "Средство — per."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Ŝi sidas ___ (между) Petro kaj Ana.",
+   "a": [
+    "inter"
+   ],
+   "ru": "Она сидит между Петром и Аной.",
+   "why": "Inter."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Mi ne povas vivi ___ (без) kafo.",
+   "a": [
+    "sen"
+   ],
+   "ru": "Я не могу жить без кофе.",
+   "why": "Sen."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я иду к врачу.",
+   "a": [
+    "Mi iras al la kuracisto.",
+    "Mi iras al kuracisto."
+   ],
+   "why": "Al."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Спасибо за помощь.",
+   "a": [
+    "Dankon pro la helpo.",
+    "Dankon pro via helpo.",
+    "Dankon por la helpo.",
+    "Dankon por via helpo."
+   ],
+   "why": "Dankon pro / por."
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "id": "kondicionalo",
+ "title": "Условное и повелительное наклонение",
+ "blurb": "-us для «бы» и вежливости (Mi volus, Ĉu vi povus), нереальные условия с se, -u для просьб, желаний и цели после ke и por ke.",
+ "ref": {
+  "label": "Раздел 13",
+  "url": "https://esperanto.f-y.name/13.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Se mi havus tempon, mi ___.",
+   "opts": [
+    "venus",
+    "venas",
+    "venos"
+   ],
+   "a": [
+    "venus"
+   ],
+   "ru": "Если бы у меня было время, я бы пришёл.",
+   "why": "Нереальное — -us в обеих частях."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Se mi ___ riĉa, mi vojaĝus.",
+   "opts": [
+    "estos",
+    "estus",
+    "estas"
+   ],
+   "a": [
+    "estus"
+   ],
+   "ru": "Если бы я был богат, я бы путешествовал.",
+   "why": "-us."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Se pluvos, ni ___ hejme.",
+   "opts": [
+    "restos",
+    "restus",
+    "restu"
+   ],
+   "a": [
+    "restos"
+   ],
+   "ru": "Если будет дождь, останемся дома.",
+   "why": "Реальное — -os."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Mi ___ kafon, mi petas.",
+   "opts": [
+    "volu",
+    "volos",
+    "volus"
+   ],
+   "a": [
+    "volus"
+   ],
+   "ru": "Я бы хотел кофе.",
+   "why": "Вежливо — volus."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ĉu vi ___ helpi min?",
+   "opts": [
+    "povu",
+    "povos",
+    "povus"
+   ],
+   "a": [
+    "povus",
+    "povos"
+   ],
+   "ru": "Не могли бы вы мне помочь?",
+   "why": "Вежливо — povus; povos тоже понятно."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ al mi la salon, mi petas.",
+   "opts": [
+    "Donus",
+    "Doni",
+    "Donu"
+   ],
+   "a": [
+    "Donu"
+   ],
+   "ru": "Передай мне соль, пожалуйста.",
+   "why": "Просьба — -u."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Mi volas, ke vi ___.",
+   "opts": [
+    "venas",
+    "venos",
+    "venu"
+   ],
+   "a": [
+    "venu"
+   ],
+   "ru": "Я хочу, чтобы ты пришёл.",
+   "why": "Желание с ke — -u."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Mi petas, ke vi ne ___.",
+   "opts": [
+    "fumu",
+    "fumi",
+    "fumas"
+   ],
+   "a": [
+    "fumu"
+   ],
+   "ru": "Прошу вас не курить.",
+   "why": "Ke + -u."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Mi skribis la adreson, por ke vi ĝin ___.",
+   "opts": [
+    "memoru",
+    "memoros",
+    "memori"
+   ],
+   "a": [
+    "memoru"
+   ],
+   "ru": "Я написал адрес, чтобы ты его запомнил.",
+   "why": "Por ke + -u."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Mi venis por ___ vin.",
+   "opts": [
+    "helpi",
+    "helpu",
+    "helpus"
+   ],
+   "a": [
+    "helpi"
+   ],
+   "ru": "Я пришёл, чтобы тебе помочь.",
+   "why": "Por + инфинитив (одно подлежащее)."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ni ___!",
+   "opts": [
+    "iri",
+    "iru",
+    "irus"
+   ],
+   "a": [
+    "iru"
+   ],
+   "ru": "Пойдём!",
+   "why": "Ni + -u — давай."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Estus bone, se vi ___.",
+   "opts": [
+    "venu",
+    "venos",
+    "venus"
+   ],
+   "a": [
+    "venus"
+   ],
+   "ru": "Было бы хорошо, если бы ты пришёл.",
+   "why": "-us."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Se mi estus vi, mi ne ___ tion.",
+   "opts": [
+    "farus",
+    "faros",
+    "faru"
+   ],
+   "a": [
+    "farus"
+   ],
+   "ru": "На твоём месте я бы этого не делал.",
+   "why": "-us."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Se mi scius, mi ___ al vi.",
+   "opts": [
+    "diros",
+    "diru",
+    "dirus"
+   ],
+   "a": [
+    "dirus"
+   ],
+   "ru": "Если бы я знал, я бы тебе сказал.",
+   "why": "-us."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ĉu mi ___ la fenestron?",
+   "opts": [
+    "malfermus",
+    "malfermas",
+    "malfermu"
+   ],
+   "a": [
+    "malfermu"
+   ],
+   "ru": "Мне открыть окно?",
+   "why": "Предложение — ĉu mi + -u."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "___ la paco!",
+   "opts": [
+    "Vivu",
+    "Vivus",
+    "Vivas"
+   ],
+   "a": [
+    "Vivu"
+   ],
+   "ru": "Да здравствует мир!",
+   "why": "Пожелание — -u."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Mi dezirus, ke vi ___ pli ofte.",
+   "opts": [
+    "venus",
+    "venu",
+    "venas"
+   ],
+   "a": [
+    "venu"
+   ],
+   "ru": "Мне бы хотелось, чтобы ты приходил чаще.",
+   "why": "Ke + -u."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Se mi ___ (havi) aŭton, mi veturus al la maro.",
+   "a": [
+    "havus"
+   ],
+   "ru": "Будь у меня машина, я бы поехал на море.",
+   "why": "-us."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "___ (Sidiĝi), mi petas.",
+   "a": [
+    "Sidiĝu"
+   ],
+   "ru": "Садитесь, пожалуйста.",
+   "why": "-u."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ĉu vi ___ (povi) ripeti?",
+   "a": [
+    "povus"
+   ],
+   "ru": "Не могли бы вы повторить?",
+   "why": "Вежливо: ĉu vi povus."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Mi volas, ke li ___ (resti).",
+   "a": [
+    "restu"
+   ],
+   "ru": "Я хочу, чтобы он остался.",
+   "why": "Ke + -u."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Mi ___ (ŝati) teon.",
+   "a": [
+    "ŝatus"
+   ],
+   "ru": "Я бы выпил чаю.",
+   "why": "Вежливо — -us."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Если бы я знал, я бы пришёл.",
+   "a": [
+    "Se mi scius, mi venus.",
+    "Se mi estus sciinta, mi estus veninta."
+   ],
+   "why": "-us."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Не могли бы вы мне помочь?",
+   "a": [
+    "Ĉu vi povus helpi min?",
+    "Ĉu vi povus helpi al mi?"
+   ],
+   "why": "Вежливо — povus."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Я хочу, чтобы ты остался.",
+   "a": [
+    "Mi volas, ke vi restu."
+   ],
+   "why": "Ke + -u."
+  }
+ ]
+}

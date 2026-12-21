@@ -1,0 +1,380 @@
+{
+ "id": "konjunkcioj",
+ "title": "Союзы",
+ "blurb": "Kaj, sed, aŭ, ĉar, do, tial, pro, por ke, kvankam, malgraŭ, dum, antaŭ ol, post kiam, se, kiam, ke.",
+ "ref": {
+  "label": "Раздел 16",
+  "url": "https://esperanto.f-y.name/16.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Mi restis hejme, ___ pluvis.",
+   "opts": [
+    "pro",
+    "do",
+    "ĉar"
+   ],
+   "a": [
+    "ĉar"
+   ],
+   "ru": "Я остался дома, потому что шёл дождь.",
+   "why": "Причина-предложение — ĉar."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Mi restis hejme ___ la pluvo.",
+   "opts": [
+    "por",
+    "ĉar",
+    "pro"
+   ],
+   "a": [
+    "pro"
+   ],
+   "ru": "Я остался дома из-за дождя.",
+   "why": "Перед существительным — pro."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Pluvis, ___ mi restis hejme.",
+   "opts": [
+    "ĉar",
+    "do",
+    "kvankam"
+   ],
+   "a": [
+    "do"
+   ],
+   "ru": "Шёл дождь, поэтому я остался дома.",
+   "why": "Следствие — do."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Mi eliris, ___ pluvis.",
+   "opts": [
+    "kvankam",
+    "ĉar",
+    "do"
+   ],
+   "a": [
+    "kvankam"
+   ],
+   "ru": "Я вышел, хотя шёл дождь.",
+   "why": "Уступка — kvankam."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Li laboris ___ la bruo.",
+   "opts": [
+    "malgraŭ",
+    "pro",
+    "kvankam"
+   ],
+   "a": [
+    "malgraŭ"
+   ],
+   "ru": "Он работал, несмотря на шум.",
+   "why": "Перед существительным — malgraŭ."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Mi skribis la adreson, ___ vi ĝin memoru.",
+   "opts": [
+    "ĉar",
+    "por ke",
+    "por"
+   ],
+   "a": [
+    "por ke"
+   ],
+   "ru": "Я записал адрес, чтобы ты его запомнил.",
+   "why": "Цель с другим подлежащим — por ke + -u."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ vi atendis, mi aĉetis la biletojn.",
+   "opts": [
+    "Post",
+    "Dum",
+    "Ĝis"
+   ],
+   "a": [
+    "Dum"
+   ],
+   "ru": "Пока вы ждали, я купил билеты.",
+   "why": "Одновременность — dum."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Telefonu ___ vi venos.",
+   "opts": [
+    "antaŭ ol",
+    "antaŭ",
+    "post kiam"
+   ],
+   "a": [
+    "antaŭ ol"
+   ],
+   "ru": "Позвоните, прежде чем прийти.",
+   "why": "Перед предложением — antaŭ ol."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Mi telefonis ___ mi alvenis.",
+   "opts": [
+    "post",
+    "antaŭ",
+    "post kiam"
+   ],
+   "a": [
+    "post kiam"
+   ],
+   "ru": "Я позвонил после того, как приехал.",
+   "why": "После предложения — post kiam."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Estas malfrue, ___ mi ankoraŭ laboras.",
+   "opts": [
+    "do",
+    "sed",
+    "kaj"
+   ],
+   "a": [
+    "sed"
+   ],
+   "ru": "Поздно, но я ещё работаю.",
+   "why": "Противопоставление — sed."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ĉu vi volas teon ___ kafon?",
+   "opts": [
+    "aŭ",
+    "nek",
+    "kaj"
+   ],
+   "a": [
+    "aŭ"
+   ],
+   "ru": "Хочешь чаю или кофе?",
+   "why": "Выбор — aŭ."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ vi venos, ni iros al la kinejo.",
+   "opts": [
+    "Ĉu",
+    "Ke",
+    "Se"
+   ],
+   "a": [
+    "Se"
+   ],
+   "ru": "Если ты придёшь, мы пойдём в кино.",
+   "why": "Условие — se."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Mi ne scias, ___ li venos.",
+   "opts": [
+    "ke",
+    "se",
+    "ĉu"
+   ],
+   "a": [
+    "ĉu"
+   ],
+   "ru": "Не знаю, придёт ли он.",
+   "why": "«Ли» — ĉu, не se."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "___ mi estis infano, mi loĝis en Kievo.",
+   "opts": [
+    "Dum ke",
+    "Kiam",
+    "Se"
+   ],
+   "a": [
+    "Kiam"
+   ],
+   "ru": "Когда я был ребёнком, я жил в Киеве.",
+   "why": "Время — kiam."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Mi atendos, ___ vi revenos.",
+   "opts": [
+    "dum",
+    "antaŭ ol",
+    "ĝis"
+   ],
+   "a": [
+    "ĝis"
+   ],
+   "ru": "Я подожду, пока ты не вернёшься.",
+   "why": "До момента — ĝis."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Li ne venis, ___ li estis malsana.",
+   "opts": [
+    "tial",
+    "ĉar",
+    "do"
+   ],
+   "a": [
+    "ĉar"
+   ],
+   "ru": "Он не пришёл, потому что был болен.",
+   "why": "Ĉar."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Li estis malsana; ___ li ne venis.",
+   "opts": [
+    "ĉar",
+    "tial",
+    "pro"
+   ],
+   "a": [
+    "tial"
+   ],
+   "ru": "Он был болен, поэтому не пришёл.",
+   "why": "Tial — поэтому (отсылка к причине)."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ŝi lernas la francan ___ labori en Parizo.",
+   "opts": [
+    "por ke",
+    "por",
+    "ĉar"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Она учит французский, чтобы работать в Париже.",
+   "why": "Одно подлежащее — por + инфинитив."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "___ la pluvo ni iris promeni.",
+   "opts": [
+    "Pro ke",
+    "Malgraŭ",
+    "Kvankam"
+   ],
+   "a": [
+    "Malgraŭ"
+   ],
+   "ru": "Несмотря на дождь, мы пошли гулять.",
+   "why": "Malgraŭ + существительное."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Mi lernas Esperanton, ___ (потому что) ĝi estas facila.",
+   "a": [
+    "ĉar"
+   ],
+   "ru": "Я учу эсперанто, потому что он простой.",
+   "why": "Ĉar."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "___ (Хотя) mi estis laca, mi laboris.",
+   "a": [
+    "Kvankam"
+   ],
+   "ru": "Хотя я устал, я работал.",
+   "why": "Kvankam."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Mi aĉetis panon ___ (и) lakton.",
+   "a": [
+    "kaj"
+   ],
+   "ru": "Я купил хлеб и молоко.",
+   "why": "Kaj."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Lavu la manojn ___ (прежде чем) vi manĝos.",
+   "a": [
+    "antaŭ ol"
+   ],
+   "ru": "Мой руки перед едой.",
+   "why": "Antaŭ ol."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ŝi venis, ___ (но) li ne venis.",
+   "a": [
+    "sed"
+   ],
+   "ru": "Она пришла, а он нет.",
+   "why": "Sed."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я остался, потому что шёл дождь.",
+   "a": [
+    "Mi restis, ĉar pluvis.",
+    "Mi restis, ĉar estis pluvo."
+   ],
+   "why": "Ĉar."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Хотя было холодно, мы пошли гулять.",
+   "a": [
+    "Kvankam estis malvarme, ni iris promeni.",
+    "Kvankam estis malvarme, ni promenis."
+   ],
+   "why": "Kvankam."
+  }
+ ]
+}

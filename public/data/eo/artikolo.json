@@ -1,0 +1,406 @@
+{
+ "id": "artikolo",
+ "title": "Артикль la и определители",
+ "blurb": "Когда нужен la, а когда ничего (вариант «—»): уже известное, единственное в своём роде, общие понятия, имена и языки; la с притяжательными и ĉiu.",
+ "ref": {
+  "label": "Раздел 5",
+  "url": "https://esperanto.f-y.name/05.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Mi vidis hundon. ___ hundo estis nigra.",
+   "opts": [
+    "—",
+    "La",
+    "Unu"
+   ],
+   "a": [
+    "La"
+   ],
+   "ru": "Я видел собаку. Собака была чёрная.",
+   "why": "Уже известная — la."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Mi havas ___ hundon.",
+   "opts": [
+    "la",
+    "unu la",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "У меня есть собака.",
+   "why": "Первое упоминание — без артикля (неопределённого нет)."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___ suno brilas.",
+   "opts": [
+    "La",
+    "Unu",
+    "—"
+   ],
+   "a": [
+    "La"
+   ],
+   "ru": "Светит солнце.",
+   "why": "Единственное в своём роде — la."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ŝi parolas ___ francan.",
+   "opts": [
+    "unu",
+    "la",
+    "—"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "Она говорит по-французски.",
+   "why": "Язык прилагательным — la franca."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ŝi parolas ___ Esperanton.",
+   "opts": [
+    "unu",
+    "la",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Она говорит на эсперанто.",
+   "why": "Esperanto — имя языка, без la."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ Ana loĝas en Berlino.",
+   "opts": [
+    "—",
+    "La",
+    "Unu"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Ана живёт в Берлине.",
+   "why": "Имена людей — без la."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Mi ŝatas ___ muzikon.",
+   "opts": [
+    "—",
+    "unu",
+    "la"
+   ],
+   "a": [
+    "—",
+    "la"
+   ],
+   "ru": "Я люблю музыку.",
+   "why": "Общее понятие — обычно без la; с la тоже говорят."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "___ muziko en la filmo estis bonega.",
+   "opts": [
+    "La",
+    "Unu",
+    "—"
+   ],
+   "a": [
+    "La"
+   ],
+   "ru": "Музыка в фильме была отличная.",
+   "why": "Конкретная — la."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Tio estas ___ plej bona tago.",
+   "opts": [
+    "la",
+    "unu",
+    "—"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "Это лучший день.",
+   "why": "Превосходная степень — la plej."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ĉu tiu libro estas ___?",
+   "opts": [
+    "vian",
+    "la via",
+    "via la"
+   ],
+   "a": [
+    "la via"
+   ],
+   "ru": "Эта книга твоя?",
+   "why": "Без существительного — la via или via."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ tago estas grava.",
+   "opts": [
+    "Ĉiun",
+    "La ĉiu",
+    "Ĉiu"
+   ],
+   "a": [
+    "Ĉiu"
+   ],
+   "ru": "Каждый день важен.",
+   "why": "Ĉiu — без la."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Mi iros al ___ kinejo.",
+   "opts": [
+    "la",
+    "unu",
+    "—"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "Я пойду в кино.",
+   "why": "Известное место — la."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "___ Rejno fluas tra Germanio.",
+   "opts": [
+    "—",
+    "Unu",
+    "La"
+   ],
+   "a": [
+    "La"
+   ],
+   "ru": "Рейн течёт через Германию.",
+   "why": "Реки — обычно с la."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "___ Germanio estas granda lando.",
+   "opts": [
+    "La",
+    "Unu",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Германия — большая страна.",
+   "why": "Страны — без la."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Mi lernas ___ germanan lingvon.",
+   "opts": [
+    "unu",
+    "la",
+    "—"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "Я учу немецкий язык.",
+   "why": "La germana lingvo."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "___ homoj ŝatas libertempon.",
+   "opts": [
+    "Unuj",
+    "—",
+    "La"
+   ],
+   "a": [
+    "—",
+    "La"
+   ],
+   "ru": "Люди любят свободное время.",
+   "why": "Обобщение — без la или с la для всех людей вообще."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Ni manĝis en ___ restoracio, kiun vi rekomendis.",
+   "opts": [
+    "la",
+    "unu",
+    "—"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "Мы поели в ресторане, который ты посоветовал.",
+   "why": "Определено придаточным — la."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Mi bezonas ___ helpon.",
+   "opts": [
+    "unu",
+    "la",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Мне нужна помощь.",
+   "why": "Неопределённое — без la."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Li estas ___ instruisto.",
+   "opts": [
+    "la",
+    "—",
+    "unu"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Он учитель.",
+   "why": "Профессия — без артикля."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "___ unua de majo estas festotago.",
+   "opts": [
+    "—",
+    "Unu",
+    "La"
+   ],
+   "a": [
+    "La"
+   ],
+   "ru": "Первое мая — праздник.",
+   "why": "Даты — la unua."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "___ ĉiuj venis.",
+   "opts": [
+    "Unu",
+    "La",
+    "—"
+   ],
+   "a": [
+    "—"
+   ],
+   "ru": "Все пришли.",
+   "why": "Ĉiuj — без la."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Ni loĝas en ___ urbo.",
+   "opts": [
+    "samaj",
+    "sama",
+    "la sama"
+   ],
+   "a": [
+    "la sama"
+   ],
+   "ru": "Мы живём в одном и том же городе.",
+   "why": "La sama — тот же."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Fermu ___ fenestron, mi petas.",
+   "a": [
+    "la"
+   ],
+   "ru": "Закрой, пожалуйста, окно.",
+   "why": "Понятно какое — la."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Mi parolas ___ rusan.",
+   "a": [
+    "la"
+   ],
+   "ru": "Я говорю по-русски.",
+   "why": "La rusa."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Kie estas ___ stacidomo?",
+   "a": [
+    "la"
+   ],
+   "ru": "Где вокзал?",
+   "why": "Известное место — la."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Луна красивая.",
+   "a": [
+    "La luno estas bela."
+   ],
+   "why": "Единственный — la."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я говорю по-английски.",
+   "a": [
+    "Mi parolas la anglan.",
+    "Mi parolas la anglan lingvon."
+   ],
+   "why": "La angla."
+  }
+ ]
+}

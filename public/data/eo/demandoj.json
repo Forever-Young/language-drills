@@ -1,0 +1,350 @@
+{
+ "id": "demandoj",
+ "title": "Вопросы, отрицание и порядок слов",
+ "blurb": "Ĉu для вопроса да / нет, вопросительные слова, одно отрицание (Mi vidis neniun), место ne, ответы jes, ne, ja; гибкий порядок слов благодаря -n.",
+ "ref": {
+  "label": "Раздел 12",
+  "url": "https://esperanto.f-y.name/12.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ vi parolas la anglan?",
+   "opts": [
+    "Kiu",
+    "Kio",
+    "Ĉu"
+   ],
+   "a": [
+    "Ĉu"
+   ],
+   "ru": "Вы говорите по-английски?",
+   "why": "Вопрос да / нет — ĉu."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___ vi estas laca?",
+   "opts": [
+    "Ke",
+    "Ĉu",
+    "Ĉi"
+   ],
+   "a": [
+    "Ĉu"
+   ],
+   "ru": "Ты устал?",
+   "why": "Ĉu."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Mi ___ komprenas.",
+   "opts": [
+    "neniu",
+    "nek",
+    "ne"
+   ],
+   "a": [
+    "ne"
+   ],
+   "ru": "Я не понимаю.",
+   "why": "Ne перед глаголом."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Mi vidis ___.",
+   "opts": [
+    "neniu",
+    "iu",
+    "neniun"
+   ],
+   "a": [
+    "neniun"
+   ],
+   "ru": "Я никого не видел.",
+   "why": "Одно отрицание: neniun без ne."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Mi ne vidis ___.",
+   "opts": [
+    "iun",
+    "nenion",
+    "neniun"
+   ],
+   "a": [
+    "iun"
+   ],
+   "ru": "Я никого не видел.",
+   "why": "С ne — iun (двойного отрицания нет)."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Mi ___ estis en Ĉinio.",
+   "opts": [
+    "neniam",
+    "neniu",
+    "nenie"
+   ],
+   "a": [
+    "neniam"
+   ],
+   "ru": "Я никогда не был в Китае.",
+   "why": "Neniam без ne."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ĉu vi ne venos? — ___, mi venos!",
+   "opts": [
+    "Nek",
+    "Ne",
+    "Jes"
+   ],
+   "a": [
+    "Jes"
+   ],
+   "ru": "Ты не придёшь? — Нет, приду!",
+   "why": "Ответ по факту: приду — jes."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ĉu vi ne venos? — ___, mi ne venos.",
+   "opts": [
+    "Ne",
+    "Ja",
+    "Jes"
+   ],
+   "a": [
+    "Ne"
+   ],
+   "ru": "Ты не придёшь? — Нет, не приду.",
+   "why": "Не приду — ne."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Mi ne ŝatas teon, ___ kafon.",
+   "opts": [
+    "nek",
+    "ankaŭ",
+    "kaj"
+   ],
+   "a": [
+    "nek"
+   ],
+   "ru": "Я не люблю ни чай, ни кофе.",
+   "why": "Nek … nek; после ne — nek."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ne mi, ___ ŝi faris tion.",
+   "opts": [
+    "do",
+    "kaj",
+    "sed"
+   ],
+   "a": [
+    "sed"
+   ],
+   "ru": "Это сделал не я, а она.",
+   "why": "Ne … sed — не …, а."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Vi venos, ___?",
+   "opts": [
+    "ĉu ne",
+    "ne ĉu",
+    "ĉu jes"
+   ],
+   "a": [
+    "ĉu ne"
+   ],
+   "ru": "Ты придёшь, да?",
+   "why": "Переспрос — ĉu ne."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ vi ne scias?",
+   "opts": [
+    "Kiu",
+    "Ke",
+    "Ĉu"
+   ],
+   "a": [
+    "Ĉu"
+   ],
+   "ru": "Разве ты не знаешь?",
+   "why": "Ĉu + ne при глаголе."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Mi ___ scias tion!",
+   "opts": [
+    "ĉu",
+    "jes",
+    "ja"
+   ],
+   "a": [
+    "ja"
+   ],
+   "ru": "Я же это знаю!",
+   "why": "Усиление — ja."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Kiu ___ venos?",
+   "opts": [
+    "ĉu",
+    "jam",
+    "ankoraŭ"
+   ],
+   "a": [
+    "ankoraŭ"
+   ],
+   "ru": "Кто ещё придёт?",
+   "why": "Ankoraŭ — ещё."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Mi ___ havas monon.",
+   "opts": [
+    "ne",
+    "neniu",
+    "nenia"
+   ],
+   "a": [
+    "ne"
+   ],
+   "ru": "У меня нет денег.",
+   "why": "Ne + havas."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Mi havas neniom da ___.",
+   "opts": [
+    "monoj",
+    "monon",
+    "mono"
+   ],
+   "a": [
+    "mono"
+   ],
+   "ru": "У меня нисколько нет денег.",
+   "why": "После da — без -n."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Ne ___ ion!",
+   "opts": [
+    "diru",
+    "diri",
+    "diras"
+   ],
+   "a": [
+    "diru"
+   ],
+   "ru": "Ничего не говори!",
+   "why": "Запрет — ne + -u."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "___ (ли) vi havas tempon?",
+   "a": [
+    "Ĉu"
+   ],
+   "ru": "У тебя есть время?",
+   "why": "Ĉu."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Mi trovis ___ (ничего).",
+   "a": [
+    "nenion"
+   ],
+   "ru": "Я ничего не нашёл.",
+   "why": "Nenion."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "___ (никто) scias.",
+   "a": [
+    "Neniu"
+   ],
+   "ru": "Никто не знает.",
+   "why": "Neniu."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Mi ___ (не) fumas.",
+   "a": [
+    "ne"
+   ],
+   "ru": "Я не курю.",
+   "why": "Ne."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Mi ne vidis ___ (что-либо).",
+   "a": [
+    "ion"
+   ],
+   "ru": "Я ничего не видел.",
+   "why": "С ne — ion."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Ты меня слышишь?",
+   "a": [
+    "Ĉu vi aŭdas min?"
+   ],
+   "why": "Ĉu + прямой порядок."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я ничего не знаю.",
+   "a": [
+    "Mi scias nenion.",
+    "Mi nenion scias.",
+    "Mi ne scias ion."
+   ],
+   "why": "Одно отрицание."
+  }
+ ]
+}

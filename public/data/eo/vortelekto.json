@@ -1,0 +1,460 @@
+{
+ "id": "vortelekto",
+ "title": "Выбор слова и ложные друзья",
+ "blurb": "Lerni / studi / instrui, ŝati / ami, atendi / esperi, gajni / venki, perdi / maltrafi; familio, butiko, ĵurnalo, kamero, eventuale, aktuala, simpatia, librejo.",
+ "ref": {
+  "label": "Разделы 21–22",
+  "url": "https://esperanto.f-y.name/21.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Mi ___ novajn vortojn ĉiutage.",
+   "opts": [
+    "studas",
+    "lernas",
+    "instruas"
+   ],
+   "a": [
+    "lernas"
+   ],
+   "ru": "Я каждый день учу новые слова.",
+   "why": "Учить самому — lerni."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ŝi ___ historion en la lernejo.",
+   "opts": [
+    "lernas",
+    "instruas",
+    "studas"
+   ],
+   "a": [
+    "instruas"
+   ],
+   "ru": "Она преподаёт историю в школе.",
+   "why": "Преподавать — instrui."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Li ___ medicinon en la universitato.",
+   "opts": [
+    "lernigas",
+    "instruas",
+    "studas"
+   ],
+   "a": [
+    "studas"
+   ],
+   "ru": "Он изучает медицину в университете.",
+   "why": "Изучать в вузе — studi."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Mi ___ kafon.",
+   "opts": [
+    "ŝatas",
+    "amas",
+    "plaĉas"
+   ],
+   "a": [
+    "ŝatas"
+   ],
+   "ru": "Я люблю кофе.",
+   "why": "Вещи, занятия — ŝati."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Mi ___ vin.",
+   "opts": [
+    "amas",
+    "ŝatas",
+    "plaĉas"
+   ],
+   "a": [
+    "amas"
+   ],
+   "ru": "Я тебя люблю.",
+   "why": "Людей, сильно — ami."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Mi ___ la buson.",
+   "opts": [
+    "antaŭvidas",
+    "atendas",
+    "esperas"
+   ],
+   "a": [
+    "atendas"
+   ],
+   "ru": "Я жду автобус.",
+   "why": "Ждать — atendi."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Mi ___ respondon.",
+   "opts": [
+    "antaŭvidas",
+    "esperas",
+    "atendas"
+   ],
+   "a": [
+    "esperas"
+   ],
+   "ru": "Я надеюсь на ответ.",
+   "why": "Надеяться — esperi."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Nia teamo ___ en la matĉo.",
+   "opts": [
+    "venkis",
+    "ŝparis",
+    "gajnis"
+   ],
+   "a": [
+    "venkis"
+   ],
+   "ru": "Наша команда выиграла матч.",
+   "why": "Выиграть, победить — venki."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Mi ___ cent eŭrojn.",
+   "opts": [
+    "gajnis",
+    "savis",
+    "venkis"
+   ],
+   "a": [
+    "gajnis"
+   ],
+   "ru": "Я заработал сто евро.",
+   "why": "Заработать — gajni."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Mi ___ la trajnon.",
+   "opts": [
+    "maltrafis",
+    "perdis",
+    "mankis"
+   ],
+   "a": [
+    "maltrafis"
+   ],
+   "ru": "Я опоздал на поезд.",
+   "why": "Не успеть — maltrafi."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Mi ___ mian ŝlosilon.",
+   "opts": [
+    "mankis",
+    "maltrafis",
+    "perdis"
+   ],
+   "a": [
+    "perdis"
+   ],
+   "ru": "Я потерял ключ.",
+   "why": "Потерять — perdi."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ unu seĝo.",
+   "opts": [
+    "Mankas",
+    "Maltrafas",
+    "Perdiĝas"
+   ],
+   "a": [
+    "Mankas"
+   ],
+   "ru": "Не хватает одного стула.",
+   "why": "Не хватает — mankas."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Mi ___ akvon.",
+   "opts": [
+    "savas",
+    "gajnas",
+    "ŝparas"
+   ],
+   "a": [
+    "ŝparas"
+   ],
+   "ru": "Я экономлю воду.",
+   "why": "Экономить — ŝpari."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "La kuracisto ___ lian vivon.",
+   "opts": [
+    "ŝparis",
+    "savis",
+    "konservis"
+   ],
+   "a": [
+    "savis"
+   ],
+   "ru": "Врач спас ему жизнь.",
+   "why": "Спасти — savi."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Kio estas via ___?",
+   "opts": [
+    "nomo de familio",
+    "familio",
+    "familia nomo"
+   ],
+   "a": [
+    "familia nomo"
+   ],
+   "ru": "Какая у вас фамилия?",
+   "why": "Фамилия — familia nomo; familio — семья."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Mia ___ loĝas en Kazano.",
+   "opts": [
+    "parenco",
+    "familio",
+    "familia nomo"
+   ],
+   "a": [
+    "familio"
+   ],
+   "ru": "Моя семья живёт в Казани.",
+   "why": "Familio — семья."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Mi aĉetis panon en la ___.",
+   "opts": [
+    "butiko",
+    "magazeno",
+    "ĵurnalo"
+   ],
+   "a": [
+    "butiko"
+   ],
+   "ru": "Я купил хлеб в магазине.",
+   "why": "Обычный магазин — butiko, vendejo."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Mi legas la ___ ĉiumatene.",
+   "opts": [
+    "ĵurnalon",
+    "magazenon",
+    "revuon"
+   ],
+   "a": [
+    "ĵurnalon"
+   ],
+   "ru": "Я читаю газету каждое утро.",
+   "why": "Ĵurnalo — газета."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Mi abonas modan ___.",
+   "opts": [
+    "revuon",
+    "magazenon",
+    "ĵurnalon"
+   ],
+   "a": [
+    "revuon"
+   ],
+   "ru": "Я подписан на журнал мод.",
+   "why": "Журнал — revuo."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Mi forgesis mian ___.",
+   "opts": [
+    "ĉelon",
+    "kameron",
+    "ĉambron"
+   ],
+   "a": [
+    "kameron"
+   ],
+   "ru": "Я забыл фотоаппарат.",
+   "why": "Kamero — фотоаппарат."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "___ mi venos.",
+   "opts": [
+    "Aktuale",
+    "Eventuale",
+    "Finfine"
+   ],
+   "a": [
+    "Eventuale"
+   ],
+   "ru": "Возможно, я приду.",
+   "why": "Eventuale — возможно."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "___ li konsentis.",
+   "opts": [
+    "Finfine",
+    "Eventuale",
+    "Aktuale"
+   ],
+   "a": [
+    "Finfine"
+   ],
+   "ru": "В конце концов он согласился.",
+   "why": "В итоге — finfine."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Ŝi estas tre ___. Ĉiuj ŝatas ŝin.",
+   "opts": [
+    "simpatia",
+    "kompatema",
+    "sentema"
+   ],
+   "a": [
+    "simpatia"
+   ],
+   "ru": "Она очень приятная, её все любят.",
+   "why": "Simpatia — приятный."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "Mi aĉetis ĝin en ___.",
+   "opts": [
+    "libraro",
+    "librejo",
+    "biblioteko"
+   ],
+   "a": [
+    "librejo"
+   ],
+   "ru": "Я купил это в книжном магазине.",
+   "why": "Librejo — книжный."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "Mi pruntis la libron en la ___.",
+   "opts": [
+    "librejo",
+    "libraro",
+    "biblioteko"
+   ],
+   "a": [
+    "biblioteko"
+   ],
+   "ru": "Я взял книгу в библиотеке.",
+   "why": "Библиотека — biblioteko."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "La ___ daŭras unu horon.",
+   "opts": [
+    "lernejo",
+    "leciono",
+    "prelego"
+   ],
+   "a": [
+    "leciono"
+   ],
+   "ru": "Урок длится час.",
+   "why": "Leciono — урок."
+  },
+  {
+   "id": "choose-027",
+   "sub": "choose",
+   "q": "Bonvolu ___ la kalkulon.",
+   "opts": [
+    "regi",
+    "stiri",
+    "kontroli"
+   ],
+   "a": [
+    "kontroli"
+   ],
+   "ru": "Проверьте, пожалуйста, счёт.",
+   "why": "Kontroli — проверять."
+  },
+  {
+   "id": "choose-028",
+   "sub": "choose",
+   "q": "La lampo pendas de la ___.",
+   "opts": [
+    "planko",
+    "plano",
+    "plafono"
+   ],
+   "a": [
+    "plafono"
+   ],
+   "ru": "Лампа висит на потолке.",
+   "why": "Plafono — потолок; planko — пол."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я учу эсперанто.",
+   "a": [
+    "Mi lernas Esperanton.",
+    "Mi lernas esperanton."
+   ],
+   "why": "Lerni."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я опоздал на автобус.",
+   "a": [
+    "Mi maltrafis la buson."
+   ],
+   "why": "Maltrafi."
+  }
+ ]
+}

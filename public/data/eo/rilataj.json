@@ -1,0 +1,380 @@
+{
+ "id": "rilataj",
+ "title": "Относительные предложения и косвенная речь",
+ "blurb": "Kiu, kiun, kiuj, kiujn, kies, kie, kio по роли в придаточном; tiu, kiu; ke и ĉu в косвенной речи без сдвига времён.",
+ "ref": {
+  "label": "Раздел 15",
+  "url": "https://esperanto.f-y.name/15.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Jen la buso, ___ iras al la stacio.",
+   "opts": [
+    "kio",
+    "kiu",
+    "kiun"
+   ],
+   "a": [
+    "kiu"
+   ],
+   "ru": "Вот автобус, который идёт к вокзалу.",
+   "why": "Подлежащее придаточного — kiu."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "La virino, ___ mi vidis, estas mia najbarino.",
+   "opts": [
+    "kiu",
+    "kies",
+    "kiun"
+   ],
+   "a": [
+    "kiun"
+   ],
+   "ru": "Женщина, которую я видел, — моя соседка.",
+   "why": "Дополнение — kiun."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Jen la libroj, ___ mi aĉetis.",
+   "opts": [
+    "kiuj",
+    "kiun",
+    "kiujn"
+   ],
+   "a": [
+    "kiujn"
+   ],
+   "ru": "Вот книги, которые я купил.",
+   "why": "Мн. ч. + дополнение — kiujn."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "La homoj, ___ loĝas ĉi tie, estas afablaj.",
+   "opts": [
+    "kiu",
+    "kiuj",
+    "kiujn"
+   ],
+   "a": [
+    "kiuj"
+   ],
+   "ru": "Люди, которые здесь живут, приветливые.",
+   "why": "Мн. ч. подлежащее — kiuj."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Mi konas la aŭtoron, ___ libron vi legas.",
+   "opts": [
+    "kies",
+    "kiun",
+    "kiu"
+   ],
+   "a": [
+    "kies"
+   ],
+   "ru": "Я знаю автора, чью книгу ты читаешь.",
+   "why": "Чей — kies."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Jen la urbo, ___ mi loĝas.",
+   "opts": [
+    "kie",
+    "kiu",
+    "kien"
+   ],
+   "a": [
+    "kie"
+   ],
+   "ru": "Вот город, где я живу.",
+   "why": "Место — kie."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Li alvenis frue, ___ surprizis min.",
+   "opts": [
+    "kio",
+    "kiu",
+    "kiun"
+   ],
+   "a": [
+    "kio"
+   ],
+   "ru": "Он приехал рано, что меня удивило.",
+   "why": "О целой мысли — kio."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "La amiko, kun ___ mi vojaĝas, estas germano.",
+   "opts": [
+    "kiun",
+    "kiu",
+    "kies"
+   ],
+   "a": [
+    "kiu"
+   ],
+   "ru": "Друг, с которым я путешествую, — немец.",
+   "why": "После предлога — без -n."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___, kiu trovos la ŝlosilon, bonvolu telefoni.",
+   "opts": [
+    "Kiu",
+    "Tiu",
+    "Ĉiu"
+   ],
+   "a": [
+    "Tiu"
+   ],
+   "ru": "Тот, кто найдёт ключ, пожалуйста, позвоните.",
+   "why": "Tiu, kiu — тот, кто."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ĉio, ___ vi diris, estas vera.",
+   "opts": [
+    "kion",
+    "kiun",
+    "kio"
+   ],
+   "a": [
+    "kion"
+   ],
+   "ru": "Всё, что ты сказал, правда.",
+   "why": "После ĉio — kio / kion; здесь дополнение — kion."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ŝi diris, ___ ŝi venos.",
+   "opts": [
+    "ke",
+    "ĉu",
+    "kio"
+   ],
+   "a": [
+    "ke"
+   ],
+   "ru": "Она сказала, что придёт.",
+   "why": "Сообщение — ke."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ŝi demandis, ___ ni venos.",
+   "opts": [
+    "ĉu",
+    "se",
+    "ke"
+   ],
+   "a": [
+    "ĉu"
+   ],
+   "ru": "Она спросила, придём ли мы.",
+   "why": "Вопрос да / нет — ĉu (не se)."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Ŝi demandis, ___ ni venos. Ni respondis: «Je la sepa».",
+   "opts": [
+    "ke",
+    "kiam",
+    "ĉu"
+   ],
+   "a": [
+    "kiam"
+   ],
+   "ru": "Она спросила, когда мы придём.",
+   "why": "Частный вопрос — сохраняется вопросительное слово."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Li diris, ke li ___ laca.",
+   "opts": [
+    "estis",
+    "estus",
+    "estas"
+   ],
+   "a": [
+    "estas"
+   ],
+   "ru": "Он сказал, что устал.",
+   "why": "Время высказывания сохраняется: «Mi estas laca» → ke li estas laca."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Mi ne scias, ___ li loĝas.",
+   "opts": [
+    "kie",
+    "kiu",
+    "ke"
+   ],
+   "a": [
+    "kie"
+   ],
+   "ru": "Не знаю, где он живёт.",
+   "why": "Kie."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Mi ne scias, ___ li venos.",
+   "opts": [
+    "ke",
+    "se",
+    "ĉu"
+   ],
+   "a": [
+    "ĉu"
+   ],
+   "ru": "Не знаю, придёт ли он.",
+   "why": "Ĉu — ли."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "La ŝtono, sur ___ mi sidis, estis malvarma.",
+   "opts": [
+    "kio",
+    "kiu",
+    "kiun"
+   ],
+   "a": [
+    "kiu"
+   ],
+   "ru": "Камень, на котором я сидел, был холодный.",
+   "why": "Sur + место (без -n)."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "La tago, ___ ni renkontiĝis, estis pluva.",
+   "opts": [
+    "kie",
+    "kiam",
+    "kiun"
+   ],
+   "a": [
+    "kiam"
+   ],
+   "ru": "День, когда мы познакомились, был дождливым.",
+   "why": "Время — kiam."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Mi faris ___, kion vi petis.",
+   "opts": [
+    "tion",
+    "tio",
+    "tiun"
+   ],
+   "a": [
+    "tion"
+   ],
+   "ru": "Я сделал то, что ты просил.",
+   "why": "Tion, kion."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "La filmo, ___ (который) ni vidis, estis bona.",
+   "a": [
+    "kiun"
+   ],
+   "ru": "Фильм, который мы видели, был хороший.",
+   "why": "Дополнение — kiun."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "La knabinoj, ___ (которые) kantas, estas fratinoj.",
+   "a": [
+    "kiuj"
+   ],
+   "ru": "Девочки, которые поют, — сёстры.",
+   "why": "Kiuj."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Jen la viro, ___ (чей) hundo bojas.",
+   "a": [
+    "kies"
+   ],
+   "ru": "Вот мужчина, чья собака лает.",
+   "why": "Kies."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Li demandis, ___ (ли) mi estas preta.",
+   "a": [
+    "ĉu"
+   ],
+   "ru": "Он спросил, готов ли я.",
+   "why": "Ĉu."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ŝi diris, ___ (что) ŝi malsatas.",
+   "a": [
+    "ke"
+   ],
+   "ru": "Она сказала, что голодна.",
+   "why": "Ke."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Это книга, которую я читаю.",
+   "a": [
+    "Tio estas la libro, kiun mi legas.",
+    "Jen la libro, kiun mi legas.",
+    "Ĉi tio estas la libro, kiun mi legas."
+   ],
+   "why": "Kiun."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Не знаю, придёт ли она.",
+   "a": [
+    "Mi ne scias, ĉu ŝi venos."
+   ],
+   "why": "Ĉu."
+  }
+ ]
+}

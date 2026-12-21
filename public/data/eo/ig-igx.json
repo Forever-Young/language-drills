@@ -1,0 +1,411 @@
+{
+ "id": "ig-igx",
+ "title": "-ig-, -iĝ- и управление глаголов",
+ "blurb": "Malfermi или malfermiĝi, komenci или komenciĝi, varmigi, sidiĝi; plaĉi al, interesiĝi pri, danki pro, helpi iun, peti iun.",
+ "ref": {
+  "label": "Разделы 17, 20",
+  "url": "https://esperanto.f-y.name/20.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Mi ___ la pordon.",
+   "opts": [
+    "fermigas",
+    "fermiĝas",
+    "fermas"
+   ],
+   "a": [
+    "fermas"
+   ],
+   "ru": "Я закрываю дверь.",
+   "why": "Fermi — закрывать что-то."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "La pordo ___.",
+   "opts": [
+    "fermigas",
+    "fermiĝas",
+    "fermas"
+   ],
+   "a": [
+    "fermiĝas"
+   ],
+   "ru": "Дверь закрывается.",
+   "why": "Сама — -iĝ-."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "La kunveno ___ je la deka.",
+   "opts": [
+    "komenciĝas",
+    "komencigas",
+    "komencas"
+   ],
+   "a": [
+    "komenciĝas"
+   ],
+   "ru": "Встреча начинается в десять.",
+   "why": "Начинается сама — komenciĝi."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Mi ___ la kunvenon.",
+   "opts": [
+    "komencas",
+    "komencigas",
+    "komenciĝas"
+   ],
+   "a": [
+    "komencas"
+   ],
+   "ru": "Я начинаю встречу.",
+   "why": "Komenci — начинать что-то."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Bonvolu ___ la supon.",
+   "opts": [
+    "varmi",
+    "varmigi",
+    "varmiĝi"
+   ],
+   "a": [
+    "varmigi"
+   ],
+   "ru": "Разогрей, пожалуйста, суп.",
+   "why": "Сделать тёплым — varmigi."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "La supo ___.",
+   "opts": [
+    "varmiĝas",
+    "varmigas",
+    "varmas"
+   ],
+   "a": [
+    "varmiĝas"
+   ],
+   "ru": "Суп нагревается.",
+   "why": "Становится тёплым — varmiĝi."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___, mi petas.",
+   "opts": [
+    "Sidu",
+    "Sidiĝu",
+    "Sidigu"
+   ],
+   "a": [
+    "Sidiĝu"
+   ],
+   "ru": "Садитесь, пожалуйста.",
+   "why": "Сесть — sidiĝi."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ŝi ___ la infanon sur la seĝon.",
+   "opts": [
+    "sidis",
+    "sidigis",
+    "sidiĝis"
+   ],
+   "a": [
+    "sidigis"
+   ],
+   "ru": "Она усадила ребёнка на стул.",
+   "why": "Усадить — sidigi."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "La aŭto ___.",
+   "opts": [
+    "haltis",
+    "haltas",
+    "haltigis"
+   ],
+   "a": [
+    "haltis"
+   ],
+   "ru": "Машина остановилась.",
+   "why": "Halti уже значит «останавливаться»."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "La policisto ___ la aŭton.",
+   "opts": [
+    "haltis",
+    "haltigis",
+    "haltas"
+   ],
+   "a": [
+    "haltigis"
+   ],
+   "ru": "Полицейский остановил машину.",
+   "why": "Остановить что-то — haltigi."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ili ___ en 2010.",
+   "opts": [
+    "edzigis",
+    "amis",
+    "edziĝis"
+   ],
+   "a": [
+    "edziĝis"
+   ],
+   "ru": "Они поженились в 2010 году.",
+   "why": "Жениться, выйти замуж — edziĝi."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Mi ___ en la urbo.",
+   "opts": [
+    "perdigis",
+    "perdiĝis",
+    "perdis"
+   ],
+   "a": [
+    "perdiĝis"
+   ],
+   "ru": "Я заблудился в городе.",
+   "why": "Потеряться — perdiĝi."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "La muziko plaĉas ___.",
+   "opts": [
+    "mi",
+    "al mi",
+    "min"
+   ],
+   "a": [
+    "al mi"
+   ],
+   "ru": "Мне нравится музыка.",
+   "why": "Plaĉi al iu."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Mi ___ la muzikon.",
+   "opts": [
+    "ŝatas",
+    "plaĉas al",
+    "plaĉas"
+   ],
+   "a": [
+    "ŝatas"
+   ],
+   "ru": "Мне нравится музыка.",
+   "why": "Ŝati — с прямым дополнением."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ĉu vi interesiĝas ___ literaturo?",
+   "opts": [
+    "pri",
+    "al",
+    "per"
+   ],
+   "a": [
+    "pri"
+   ],
+   "ru": "Вы интересуетесь литературой?",
+   "why": "Interesiĝi pri."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Mi dankas vin ___ la helpo.",
+   "opts": [
+    "por",
+    "pro",
+    "de"
+   ],
+   "a": [
+    "pro"
+   ],
+   "ru": "Благодарю вас за помощь.",
+   "why": "Danki iun pro io."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Mi helpas ___.",
+   "opts": [
+    "vi",
+    "al vin",
+    "vin"
+   ],
+   "a": [
+    "vin"
+   ],
+   "ru": "Я помогаю тебе.",
+   "why": "Helpi — прямое дополнение (al vi тоже возможно, но без -n)."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Mi petis ___ helpi.",
+   "opts": [
+    "Anan",
+    "al Ana",
+    "Ana"
+   ],
+   "a": [
+    "Anan"
+   ],
+   "ru": "Я попросил Ану помочь.",
+   "why": "Peti iun + инфинитив."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Mi petis konsilon ___ Ana.",
+   "opts": [
+    "al",
+    "de",
+    "por"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я попросил совета у Аны.",
+   "why": "Peti ion de iu."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Mi ___ la parkon.",
+   "opts": [
+    "eniris",
+    "eliris",
+    "trairis"
+   ],
+   "a": [
+    "trairis"
+   ],
+   "ru": "Я прошёл через парк.",
+   "why": "Tra- как приставка — прямое дополнение."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "La lumo ___.",
+   "opts": [
+    "estingiĝis",
+    "estingas",
+    "estingis"
+   ],
+   "a": [
+    "estingiĝis"
+   ],
+   "ru": "Свет погас.",
+   "why": "Погаснуть — estingiĝi."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Bonvolu ___ (-ig-: pura) la tablon.",
+   "a": [
+    "purigi"
+   ],
+   "ru": "Протри, пожалуйста, стол.",
+   "why": "Purigi — сделать чистым."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "La akvo ___ (ek-: boli, начинает).",
+   "a": [
+    "ekbolas"
+   ],
+   "ru": "Вода закипает.",
+   "why": "Начало действия — ek-."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Mi ___ (-iĝ-: veki, прошедшее) je la sesa.",
+   "a": [
+    "vekiĝis"
+   ],
+   "ru": "Я проснулся в шесть.",
+   "why": "Vekiĝi — проснуться."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Ŝi ___ (veki, прошедшее) min je la sesa.",
+   "a": [
+    "vekis"
+   ],
+   "ru": "Она разбудила меня в шесть.",
+   "why": "Veki уже значит «будить»."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "La vendejo ___ (-iĝ-: malfermi) je la naŭa.",
+   "a": [
+    "malfermiĝas"
+   ],
+   "ru": "Магазин открывается в девять.",
+   "why": "Malfermiĝi."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Дверь открылась.",
+   "a": [
+    "La pordo malfermiĝis."
+   ],
+   "why": "-iĝ-."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мне нравится эта книга.",
+   "a": [
+    "Ĉi tiu libro plaĉas al mi.",
+    "Tiu libro plaĉas al mi.",
+    "Mi ŝatas ĉi tiun libron.",
+    "Mi ŝatas tiun libron."
+   ],
+   "why": "Plaĉi al или ŝati."
+  }
+ ]
+}

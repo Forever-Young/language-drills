@@ -1,0 +1,456 @@
+{
+ "id": "nombroj",
+ "title": "Числа, даты и время",
+ "blurb": "Kvardek, kvarcent, kvar mil; da после количества; порядковые на -a (la tria, je la oka); дроби на -on-, кратность на -obl-, foje; даты la trian de Marto.",
+ "ref": {
+  "label": "Разделы 24–27",
+  "url": "https://esperanto.f-y.name/24.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "40 — ___",
+   "opts": [
+    "kvar dek",
+    "kvardek",
+    "dekkvar"
+   ],
+   "a": [
+    "kvardek"
+   ],
+   "ru": "40",
+   "why": "Десятки слитно: kvardek."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "14 — ___",
+   "opts": [
+    "dek kvar",
+    "kvardek",
+    "dekkvar"
+   ],
+   "a": [
+    "dek kvar"
+   ],
+   "ru": "14",
+   "why": "Дек + единица раздельно: dek kvar."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "400 — ___",
+   "opts": [
+    "kvarcent",
+    "kvar cent",
+    "centkvar"
+   ],
+   "a": [
+    "kvarcent"
+   ],
+   "ru": "400",
+   "why": "Сотни слитно: kvarcent."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "4000 — ___",
+   "opts": [
+    "kvar mil",
+    "kvarmil",
+    "milkvar"
+   ],
+   "a": [
+    "kvar mil"
+   ],
+   "ru": "4000",
+   "why": "Mil — отдельным словом."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Mi vidis tri ___ domojn.",
+   "opts": [
+    "novan",
+    "nova",
+    "novajn"
+   ],
+   "a": [
+    "novajn"
+   ],
+   "ru": "Я видел три новых дома.",
+   "why": "Числительное не меняется, прилагательное согласуется."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Mi aĉetis du litrojn ___ lakto.",
+   "opts": [
+    "de",
+    "el",
+    "da"
+   ],
+   "a": [
+    "da"
+   ],
+   "ru": "Я купил два литра молока.",
+   "why": "Мера + da."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "En la urbo loĝas tri ___ da homoj.",
+   "opts": [
+    "miliono",
+    "milionon",
+    "milionoj"
+   ],
+   "a": [
+    "milionoj"
+   ],
+   "ru": "В городе живут три миллиона человек.",
+   "why": "Miliono — существительное, мн. ч.: milionoj."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Mi loĝas en la ___ etaĝo.",
+   "opts": [
+    "tri",
+    "tria",
+    "trian"
+   ],
+   "a": [
+    "tria"
+   ],
+   "ru": "Я живу на третьем этаже.",
+   "why": "Порядковое — -a."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Kioma horo estas? — Estas la ___.",
+   "opts": [
+    "oka",
+    "ok",
+    "okan"
+   ],
+   "a": [
+    "oka"
+   ],
+   "ru": "Который час? — Восемь.",
+   "why": "Часы — порядковые: la oka."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ni renkontiĝos ___ la sepa.",
+   "opts": [
+    "je",
+    "en",
+    "al"
+   ],
+   "a": [
+    "je"
+   ],
+   "ru": "Встретимся в семь.",
+   "why": "Момент по часам — je."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ni renkontiĝos la ___ de Marto.",
+   "opts": [
+    "tri",
+    "trian",
+    "tria"
+   ],
+   "a": [
+    "trian"
+   ],
+   "ru": "Встретимся третьего марта.",
+   "why": "Дата события без предлога — -n: la trian."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Hodiaŭ estas la ___ de Decembro.",
+   "opts": [
+    "unua",
+    "unu",
+    "unuan"
+   ],
+   "a": [
+    "unua"
+   ],
+   "ru": "Сегодня первое декабря.",
+   "why": "После estas — без -n."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "___ de la kuko",
+   "opts": [
+    "Duono",
+    "Duoble",
+    "Dua"
+   ],
+   "a": [
+    "Duono"
+   ],
+   "ru": "Половина пирога",
+   "why": "Доля — -on-: duono."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "tri ___ de litro",
+   "opts": [
+    "kvaronoj",
+    "kvarobloj",
+    "kvaroj"
+   ],
+   "a": [
+    "kvaronoj"
+   ],
+   "ru": "три четверти литра",
+   "why": "Kvarono — четверть."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "du ___ duono",
+   "opts": [
+    "kun",
+    "kaj",
+    "da"
+   ],
+   "a": [
+    "kaj"
+   ],
+   "ru": "два с половиной",
+   "why": "Смешанное число — kaj."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Mi volas ___ porcion.",
+   "opts": [
+    "duoblan",
+    "duan",
+    "duonan"
+   ],
+   "a": [
+    "duoblan"
+   ],
+   "ru": "Я хочу двойную порцию.",
+   "why": "Кратность — -obl-."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Mi estis tie ___.",
+   "opts": [
+    "duone",
+    "due",
+    "dufoje"
+   ],
+   "a": [
+    "dufoje"
+   ],
+   "ru": "Я был там дважды.",
+   "why": "Количество раз — -foje."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "___ legu la titolon.",
+   "opts": [
+    "Unue",
+    "Unuo",
+    "Unua"
+   ],
+   "a": [
+    "Unue"
+   ],
+   "ru": "Сначала прочитайте заголовок.",
+   "why": "Во-первых — -e: unue."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "La trajno foriros ___ dudek minutoj.",
+   "opts": [
+    "post",
+    "ĝis",
+    "dum"
+   ],
+   "a": [
+    "post"
+   ],
+   "ru": "Поезд отправится через двадцать минут.",
+   "why": "Через — post."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Ili ricevis ___ du biletoj.",
+   "opts": [
+    "po",
+    "je",
+    "da"
+   ],
+   "a": [
+    "po"
+   ],
+   "ru": "Они получили по два билета.",
+   "why": "По (каждому) — po."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Ĝi kostas dek du ___.",
+   "opts": [
+    "eŭroj",
+    "eŭro",
+    "eŭrojn"
+   ],
+   "a": [
+    "eŭrojn"
+   ],
+   "ru": "Это стоит двенадцать евро.",
+   "why": "Kosti + -n."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Venis ___ dudek homoj.",
+   "opts": [
+    "ĉirkaŭ",
+    "ĉe",
+    "tro"
+   ],
+   "a": [
+    "ĉirkaŭ"
+   ],
+   "ru": "Пришло около двадцати человек.",
+   "why": "Приблизительно — ĉirkaŭ."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "0,4 — nul ___ kvar",
+   "opts": [
+    "punkto",
+    "kaj",
+    "komo"
+   ],
+   "a": [
+    "komo"
+   ],
+   "ru": "0,4",
+   "why": "Десятичная запятая — komo."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "la ___ jaroj (1990-е)",
+   "opts": [
+    "1990-aj",
+    "1990",
+    "1990-a"
+   ],
+   "a": [
+    "1990-aj"
+   ],
+   "ru": "1990-е годы",
+   "why": "Окончание через дефис: 1990-aj."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "20 — ___",
+   "a": [
+    "dudek"
+   ],
+   "ru": "20",
+   "why": "Du + dek слитно."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "21 — ___",
+   "a": [
+    "dudek unu"
+   ],
+   "ru": "21",
+   "why": "Единица раздельно."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "300 — ___",
+   "a": [
+    "tricent"
+   ],
+   "ru": "300",
+   "why": "Слитно."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "2. — la ___ (второй)",
+   "a": [
+    "dua"
+   ],
+   "ru": "второй",
+   "why": "-a."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "10. — la ___ (десятый)",
+   "a": [
+    "deka"
+   ],
+   "ru": "десятый",
+   "why": "-a."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "___ (Который) horo estas?",
+   "a": [
+    "Kioma"
+   ],
+   "ru": "Который час?",
+   "why": "Kioma horo."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Сейчас девять часов.",
+   "a": [
+    "Estas la naŭa.",
+    "Estas la naŭa horo.",
+    "Nun estas la naŭa."
+   ],
+   "why": "Порядковое — la naŭa."
+  }
+ ]
+}

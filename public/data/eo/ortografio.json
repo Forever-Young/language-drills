@@ -1,0 +1,395 @@
+{
+ "id": "ortografio",
+ "title": "Орфография и надстрочные знаки",
+ "blurb": "Ĉ, ĝ, ĥ, ĵ, ŝ, ŭ различают слова (sati / ŝati); ввод x-системой (cx, gx, sx, ux); заглавные (lundo, Majo), дефис с цифрами (la 3-a). Проверка строгая.",
+ "ref": {
+  "label": "Раздел 2",
+  "url": "https://esperanto.f-y.name/02.html"
+ },
+ "strict": true,
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Mi ___ kafon.",
+   "opts": [
+    "ŝatas",
+    "satas"
+   ],
+   "a": [
+    "ŝatas"
+   ],
+   "ru": "Я люблю кофе.",
+   "why": "Ŝati — любить; sati — быть сытым."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Dankon, mi jam ___.",
+   "opts": [
+    "satas",
+    "ŝatas"
+   ],
+   "a": [
+    "satas"
+   ],
+   "ru": "Спасибо, я уже сыт.",
+   "why": "Sati — быть сытым."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ni renkontiĝos ___.",
+   "opts": [
+    "Lundon",
+    "lundon"
+   ],
+   "a": [
+    "lundon"
+   ],
+   "ru": "Встретимся в понедельник.",
+   "why": "Дни недели — со строчной."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Mi naskiĝis en ___.",
+   "opts": [
+    "Majo",
+    "majo"
+   ],
+   "a": [
+    "Majo"
+   ],
+   "ru": "Я родился в мае.",
+   "why": "Месяцы — традиционно с заглавной (встречается и строчная)."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Mi parolas ___.",
+   "opts": [
+    "Esperanton",
+    "esperanton"
+   ],
+   "a": [
+    "Esperanton"
+   ],
+   "ru": "Я говорю на эсперанто.",
+   "why": "Название языка в справочнике — с заглавной."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Mi parolas la ___.",
+   "opts": [
+    "anglan",
+    "Anglan"
+   ],
+   "a": [
+    "anglan"
+   ],
+   "ru": "Я говорю по-английски.",
+   "why": "Прилагательное (la angla) — со строчной."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Li loĝas en ___.",
+   "opts": [
+    "Anglio",
+    "anglio"
+   ],
+   "a": [
+    "Anglio"
+   ],
+   "ru": "Он живёт в Англии.",
+   "why": "Название страны — с заглавной."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "La ___ tago estis bela.",
+   "opts": [
+    "3.",
+    "3-a",
+    "3a"
+   ],
+   "a": [
+    "3-a"
+   ],
+   "ru": "Третий день был хорошим.",
+   "why": "Окончание к цифре — через дефис."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Mi legis la unuan ___.",
+   "opts": [
+    "pagon",
+    "paĝon"
+   ],
+   "a": [
+    "paĝon"
+   ],
+   "ru": "Я прочитал первую страницу.",
+   "why": "Paĝo — страница; pago — оплата."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "La ___ estis farita per karto.",
+   "opts": [
+    "paĝo",
+    "pago"
+   ],
+   "a": [
+    "pago"
+   ],
+   "ru": "Оплата была сделана картой.",
+   "why": "Pago — оплата."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ŝi kantas en ___.",
+   "opts": [
+    "horo",
+    "ĥoro"
+   ],
+   "a": [
+    "ĥoro"
+   ],
+   "ru": "Она поёт в хоре.",
+   "why": "Ĥoro — хор; horo — час."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Mi atendis unu ___.",
+   "opts": [
+    "ĥoron",
+    "horon"
+   ],
+   "a": [
+    "horon"
+   ],
+   "ru": "Я ждал час.",
+   "why": "Horo — час."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Donu al mi la ___, mi petas.",
+   "opts": [
+    "salon",
+    "ŝalon"
+   ],
+   "a": [
+    "salon"
+   ],
+   "ru": "Передай мне соль, пожалуйста.",
+   "why": "Salo — соль; ŝalo — шаль."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Ŝi portas varman ___.",
+   "opts": [
+    "ŝalon",
+    "salon"
+   ],
+   "a": [
+    "ŝalon"
+   ],
+   "ru": "На ней тёплая шаль.",
+   "why": "Ŝalo — шаль."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "La ___ estas plena de fojno.",
+   "opts": [
+    "ĉaro",
+    "caro"
+   ],
+   "a": [
+    "ĉaro"
+   ],
+   "ru": "Телега полна сена.",
+   "why": "Ĉaro — телега, тележка; caro — царь."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Mi ___ (видеть, прошедшее) lin hieraŭ.",
+   "a": [
+    "vidis"
+   ],
+   "ru": "Я видел его вчера.",
+   "why": "Без надстрочных знаков."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Ni ___ (ехать, будущее) morgaŭ.",
+   "a": [
+    "veturos"
+   ],
+   "ru": "Мы поедем завтра.",
+   "why": "Без надстрочных знаков."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "La ___ (сад) estas granda.",
+   "a": [
+    "ĝardeno"
+   ],
+   "ru": "Сад большой.",
+   "why": "Ĝ — x-система: gx."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Mi ___ (только что) alvenis.",
+   "a": [
+    "ĵus"
+   ],
+   "ru": "Я только что приехал.",
+   "why": "Ĵ — x-система: jx."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ŝi ___ (любить, нравиться) teon.",
+   "a": [
+    "ŝatas"
+   ],
+   "ru": "Она любит чай.",
+   "why": "Ŝ — x-система: sxatas."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "___ (ли) vi venos?",
+   "a": [
+    "Ĉu"
+   ],
+   "ru": "Ты придёшь?",
+   "why": "Ĉ — x-система: cx."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Mi ___ (слышать) vin.",
+   "a": [
+    "aŭdas"
+   ],
+   "ru": "Я тебя слышу.",
+   "why": "Ŭ — x-система: ux."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "La ___ (еда) estas bona.",
+   "a": [
+    "manĝaĵo"
+   ],
+   "ru": "Еда вкусная.",
+   "why": "Ĝ — x-система: gx."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "___ (Сегодня) pluvas.",
+   "a": [
+    "Hodiaŭ"
+   ],
+   "ru": "Сегодня дождь.",
+   "why": "Ŭ."
+  },
+  {
+   "id": "form-010",
+   "sub": "form",
+   "q": "Mi ___ (есть, прошедшее).",
+   "a": [
+    "manĝis"
+   ],
+   "ru": "Я поел.",
+   "why": "Ĝ."
+  },
+  {
+   "id": "form-011",
+   "sub": "form",
+   "q": "La ___ (ключ) estas sur la tablo.",
+   "a": [
+    "ŝlosilo"
+   ],
+   "ru": "Ключ на столе.",
+   "why": "Ŝ."
+  },
+  {
+   "id": "form-012",
+   "sub": "form",
+   "q": "Ni renkontiĝos ___ (в четверг).",
+   "a": [
+    "ĵaŭdon"
+   ],
+   "ru": "Встретимся в четверг.",
+   "why": "Ĵ и ŭ, со строчной, с -n."
+  },
+  {
+   "id": "form-013",
+   "sub": "form",
+   "q": "Mi ŝatas ___ (шоколад).",
+   "a": [
+    "ĉokoladon"
+   ],
+   "ru": "Я люблю шоколад.",
+   "why": "Ĉ и -n."
+  },
+  {
+   "id": "form-014",
+   "sub": "form",
+   "q": "Ŝi ___ (сказала): «Bonan matenon».",
+   "a": [
+    "diris"
+   ],
+   "ru": "Она сказала: «Доброе утро».",
+   "why": "Без надстрочных знаков."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я люблю кофе.",
+   "a": [
+    "Mi ŝatas kafon."
+   ],
+   "why": "Ŝati."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Ты слышишь?",
+   "a": [
+    "Ĉu vi aŭdas?"
+   ],
+   "why": "Ĉ, ŭ."
+  }
+ ]
+}

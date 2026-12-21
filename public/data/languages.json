@@ -4,6 +4,7 @@
   { "code": "it", "name": "Итальянский", "native": "Italiano", "reference": "https://italian.f-y.name/" },
   { "code": "fr", "name": "Французский", "native": "Français", "reference": "https://french.f-y.name/" },
   { "code": "de", "name": "Немецкий", "native": "Deutsch", "reference": "https://german.f-y.name/" },
-  { "code": "en", "name": "Английский", "native": "English", "reference": "https://english.f-y.name/" }
+  { "code": "en", "name": "Английский", "native": "English", "reference": "https://english.f-y.name/" },
+  { "code": "eo", "name": "Эсперанто", "native": "Esperanto", "reference": "https://esperanto.f-y.name/" }
  ]
 }

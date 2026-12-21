@@ -1,0 +1,205 @@
+{
+ "lang": "eo",
+ "name": "Эсперанто",
+ "reference": "https://esperanto.f-y.name/",
+ "topics": [
+  {
+   "id": "vortformoj",
+   "title": "Существительное и прилагательное",
+   "blurb": "Окончания -o, -a, -j, -n и согласование: bela domo, belaj domoj, belajn domojn; прилагательное при нескольких существительных.",
+   "ref": {
+    "label": "Раздел 4",
+    "url": "https://esperanto.f-y.name/04.html"
+   },
+   "count": 26,
+   "slug": "vortformoj"
+  },
+  {
+   "id": "artikolo",
+   "title": "Артикль la и определители",
+   "blurb": "Когда нужен la, а когда ничего (вариант «—»): уже известное, единственное в своём роде, общие понятия, имена и языки; la с притяжательными и ĉiu.",
+   "ref": {
+    "label": "Раздел 5",
+    "url": "https://esperanto.f-y.name/05.html"
+   },
+   "count": 27,
+   "slug": "artikolo"
+  },
+  {
+   "id": "pronomoj",
+   "title": "Местоимения",
+   "blurb": "Mi, vi, li, ŝi, ĝi, ni, ili, oni; притяжательные mia, via; возвратные si и sia; объект с -n (min, vin, lin).",
+   "ref": {
+    "label": "Раздел 6",
+    "url": "https://esperanto.f-y.name/06.html"
+   },
+   "count": 26,
+   "slug": "pronomoj"
+  },
+  {
+   "id": "tabelvortoj",
+   "title": "Табличные слова",
+   "blurb": "Ki-, ti-, i-, ĉi-, neni- с окончаниями -o, -u, -a, -e, -el, -am, -om, -al, -es: kio, tiu, iam, ĉie, neniu, kiel, tiom, kial, kies.",
+   "ref": {
+    "label": "Раздел 7",
+    "url": "https://esperanto.f-y.name/07.html"
+   },
+   "count": 32,
+   "slug": "tabelvortoj"
+  },
+  {
+   "id": "akuzativo",
+   "title": "Винительный -n",
+   "blurb": "Прямое дополнение (Mi vidas la domon), направление (en la domon), мера и время без предлога (tri tagojn, lundon); когда -n не нужен: после предлогов и после esti.",
+   "ref": {
+    "label": "Раздел 8",
+    "url": "https://esperanto.f-y.name/08.html"
+   },
+   "count": 26,
+   "slug": "akuzativo"
+  },
+  {
+   "id": "prepozicioj",
+   "title": "Предлоги",
+   "blurb": "En, sur, ĉe, al, el, de, kun, per, pri, por, pro, dum, ĝis, ekde, je, laŭ, malgraŭ, anstataŭ; da для количества и устойчивые сочетания.",
+   "ref": {
+    "label": "Раздел 9",
+    "url": "https://esperanto.f-y.name/09.html"
+   },
+   "count": 32,
+   "slug": "prepozicioj"
+  },
+  {
+   "id": "adverboj",
+   "title": "Наречия, сравнение и частицы",
+   "blurb": "-a или -e (varma kafo, estas varme), pli … ol, tiel … kiel, la plej, tre или multe, jam, ankoraŭ, nur, ankaŭ.",
+   "ref": {
+    "label": "Раздел 10",
+    "url": "https://esperanto.f-y.name/10.html"
+   },
+   "count": 27,
+   "slug": "adverboj"
+  },
+  {
+   "id": "verboj",
+   "title": "Глагол: время и наклонение",
+   "blurb": "Окончания -as, -is, -os, -us, -u, -i; одна форма для всех лиц; будущее после kiam и se; инфинитив после povi, devi, voli.",
+   "ref": {
+    "label": "Раздел 11",
+    "url": "https://esperanto.f-y.name/11.html"
+   },
+   "count": 27,
+   "slug": "verboj"
+  },
+  {
+   "id": "demandoj",
+   "title": "Вопросы, отрицание и порядок слов",
+   "blurb": "Ĉu для вопроса да / нет, вопросительные слова, одно отрицание (Mi vidis neniun), место ne, ответы jes, ne, ja; гибкий порядок слов благодаря -n.",
+   "ref": {
+    "label": "Раздел 12",
+    "url": "https://esperanto.f-y.name/12.html"
+   },
+   "count": 24,
+   "slug": "demandoj"
+  },
+  {
+   "id": "kondicionalo",
+   "title": "Условное и повелительное наклонение",
+   "blurb": "-us для «бы» и вежливости (Mi volus, Ĉu vi povus), нереальные условия с se, -u для просьб, желаний и цели после ke и por ke.",
+   "ref": {
+    "label": "Раздел 13",
+    "url": "https://esperanto.f-y.name/13.html"
+   },
+   "count": 25,
+   "slug": "kondicionalo"
+  },
+  {
+   "id": "participoj",
+   "title": "Причастия и пассив",
+   "blurb": "-ant-, -int-, -ont- и -at-, -it-, -ot-: процесс, результат, будущее; пассив с esti (estis konstruita / konstruata), формы на -o и -e (la legantoj, legante).",
+   "ref": {
+    "label": "Раздел 14",
+    "url": "https://esperanto.f-y.name/14.html"
+   },
+   "count": 25,
+   "slug": "participoj"
+  },
+  {
+   "id": "rilataj",
+   "title": "Относительные предложения и косвенная речь",
+   "blurb": "Kiu, kiun, kiuj, kiujn, kies, kie, kio по роли в придаточном; tiu, kiu; ke и ĉu в косвенной речи без сдвига времён.",
+   "ref": {
+    "label": "Раздел 15",
+    "url": "https://esperanto.f-y.name/15.html"
+   },
+   "count": 26,
+   "slug": "rilataj"
+  },
+  {
+   "id": "konjunkcioj",
+   "title": "Союзы",
+   "blurb": "Kaj, sed, aŭ, ĉar, do, tial, pro, por ke, kvankam, malgraŭ, dum, antaŭ ol, post kiam, se, kiam, ke.",
+   "ref": {
+    "label": "Раздел 16",
+    "url": "https://esperanto.f-y.name/16.html"
+   },
+   "count": 26,
+   "slug": "konjunkcioj"
+  },
+  {
+   "id": "ig-igx",
+   "title": "-ig-, -iĝ- и управление глаголов",
+   "blurb": "Malfermi или malfermiĝi, komenci или komenciĝi, varmigi, sidiĝi; plaĉi al, interesiĝi pri, danki pro, helpi iun, peti iun.",
+   "ref": {
+    "label": "Разделы 17, 20",
+    "url": "https://esperanto.f-y.name/20.html"
+   },
+   "count": 28,
+   "slug": "ig-igx"
+  },
+  {
+   "id": "afiksoj",
+   "title": "Приставки и суффиксы",
+   "blurb": "Mal-, ne-, re-, ek-, dis-, ge-, eks-, mis-, bo-; -ej-, -il-, -ist-, -in-, -et-, -eg-, -ar-, -er-, -id-, -em-, -ebl-, -ind-, -aĵ-, -ec-, -estr-.",
+   "ref": {
+    "label": "Раздел 19",
+    "url": "https://esperanto.f-y.name/19.html"
+   },
+   "count": 31,
+   "slug": "afiksoj"
+  },
+  {
+   "id": "vortelekto",
+   "title": "Выбор слова и ложные друзья",
+   "blurb": "Lerni / studi / instrui, ŝati / ami, atendi / esperi, gajni / venki, perdi / maltrafi; familio, butiko, ĵurnalo, kamero, eventuale, aktuala, simpatia, librejo.",
+   "ref": {
+    "label": "Разделы 21–22",
+    "url": "https://esperanto.f-y.name/21.html"
+   },
+   "count": 30,
+   "slug": "vortelekto"
+  },
+  {
+   "id": "nombroj",
+   "title": "Числа, даты и время",
+   "blurb": "Kvardek, kvarcent, kvar mil; da после количества; порядковые на -a (la tria, je la oka); дроби на -on-, кратность на -obl-, foje; даты la trian de Marto.",
+   "ref": {
+    "label": "Разделы 24–27",
+    "url": "https://esperanto.f-y.name/24.html"
+   },
+   "count": 31,
+   "slug": "nombroj"
+  },
+  {
+   "id": "ortografio",
+   "title": "Орфография и надстрочные знаки",
+   "blurb": "Ĉ, ĝ, ĥ, ĵ, ŝ, ŭ различают слова (sati / ŝati); ввод x-системой (cx, gx, sx, ux); заглавные (lundo, Majo), дефис с цифрами (la 3-a). Проверка строгая.",
+   "ref": {
+    "label": "Раздел 2",
+    "url": "https://esperanto.f-y.name/02.html"
+   },
+   "count": 31,
+   "slug": "ortografio"
+  }
+ ]
+}

@@ -1,0 +1,382 @@
+{
+ "id": "akuzativo",
+ "title": "Винительный -n",
+ "blurb": "Прямое дополнение (Mi vidas la domon), направление (en la domon), мера и время без предлога (tri tagojn, lundon); когда -n не нужен: после предлогов и после esti.",
+ "ref": {
+  "label": "Раздел 8",
+  "url": "https://esperanto.f-y.name/08.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Mi legas ___.",
+   "opts": [
+    "libro",
+    "librojn",
+    "libron"
+   ],
+   "a": [
+    "libron"
+   ],
+   "ru": "Я читаю книгу.",
+   "why": "Прямое дополнение — -n."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "La kato estas en ___.",
+   "opts": [
+    "domon",
+    "la domo",
+    "la domon"
+   ],
+   "a": [
+    "la domo"
+   ],
+   "ru": "Кошка в доме.",
+   "why": "Где — без -n."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "La kato kuris en ___.",
+   "opts": [
+    "domo",
+    "la domo",
+    "la domon"
+   ],
+   "a": [
+    "la domon"
+   ],
+   "ru": "Кошка вбежала в дом.",
+   "why": "Куда (движение внутрь) — en + -n."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ni iras al ___.",
+   "opts": [
+    "la parko",
+    "parkon",
+    "la parkon"
+   ],
+   "a": [
+    "la parko"
+   ],
+   "ru": "Мы идём в парк.",
+   "why": "После al -n не нужен: направление уже в предлоге."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "La libro falis sur ___.",
+   "opts": [
+    "plankon",
+    "la planko",
+    "la plankon"
+   ],
+   "a": [
+    "la plankon"
+   ],
+   "ru": "Книга упала на пол.",
+   "why": "На что (движение) — sur + -n."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "La libro kuŝas sur ___.",
+   "opts": [
+    "la planko",
+    "plankon",
+    "la plankon"
+   ],
+   "a": [
+    "la planko"
+   ],
+   "ru": "Книга лежит на полу.",
+   "why": "Где — без -n."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Mi iros hejm___.",
+   "opts": [
+    "e",
+    "o",
+    "en"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Я пойду домой.",
+   "why": "Направление наречием: hejmen."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ni restis tie ___.",
+   "opts": [
+    "tri tagojn",
+    "dum tri tagojn",
+    "tri tagoj"
+   ],
+   "a": [
+    "tri tagojn"
+   ],
+   "ru": "Мы пробыли там три дня.",
+   "why": "Длительность без предлога — -n."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Mi venos ___.",
+   "opts": [
+    "je lundon",
+    "lundon",
+    "lundo"
+   ],
+   "a": [
+    "lundon"
+   ],
+   "ru": "Я приду в понедельник.",
+   "why": "Дата без предлога — -n."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "La rivero estas ___ longa.",
+   "opts": [
+    "je cent kilometrojn",
+    "cent kilometrojn",
+    "cent kilometroj"
+   ],
+   "a": [
+    "cent kilometrojn"
+   ],
+   "ru": "Река длиной сто километров.",
+   "why": "Мера — -n."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ tago!",
+   "opts": [
+    "Bone",
+    "Bonan",
+    "Bona"
+   ],
+   "a": [
+    "Bonan"
+   ],
+   "ru": "Добрый день!",
+   "why": "Пожелание — подразумевается «желаю»: bonan tagon."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Dankon pro ___.",
+   "opts": [
+    "via helpon",
+    "vian helpon",
+    "via helpo"
+   ],
+   "a": [
+    "via helpo"
+   ],
+   "ru": "Спасибо за помощь.",
+   "why": "После предлога — без -n."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Li estas ___.",
+   "opts": [
+    "mia amikon",
+    "mian amikon",
+    "mia amiko"
+   ],
+   "a": [
+    "mia amiko"
+   ],
+   "ru": "Он мой друг.",
+   "why": "После esti — без -n."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Li fariĝis ___.",
+   "opts": [
+    "kuraciston",
+    "kuracisto",
+    "kuracistojn"
+   ],
+   "a": [
+    "kuracisto"
+   ],
+   "ru": "Он стал врачом.",
+   "why": "После fariĝi — без -n."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Mi helpas ___.",
+   "opts": [
+    "mia frato",
+    "al mia fraton",
+    "mian fraton"
+   ],
+   "a": [
+    "mian fraton"
+   ],
+   "ru": "Я помогаю брату.",
+   "why": "Helpi — прямое дополнение с -n."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Mi telefonas ___.",
+   "opts": [
+    "al mia frato",
+    "mian fraton",
+    "al mian fraton"
+   ],
+   "a": [
+    "al mia frato"
+   ],
+   "ru": "Я звоню брату.",
+   "why": "Telefoni al iu — с предлогом."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Kiun vi atendas? — ___.",
+   "opts": [
+    "Mian amikon",
+    "Mia amiko",
+    "Al mia amiko"
+   ],
+   "a": [
+    "Mian amikon"
+   ],
+   "ru": "Кого ты ждёшь? — Своего друга.",
+   "why": "Ответ на kiun — тоже с -n."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Mi metis la ŝlosilon ___.",
+   "opts": [
+    "sur la tablo",
+    "sur la tablon",
+    "sur tablo"
+   ],
+   "a": [
+    "sur la tablon"
+   ],
+   "ru": "Я положил ключ на стол.",
+   "why": "Движение на поверхность — -n."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Ni promenis ___.",
+   "opts": [
+    "en la parkon",
+    "en la parko",
+    "al la parkon"
+   ],
+   "a": [
+    "en la parko"
+   ],
+   "ru": "Мы гуляли в парке.",
+   "why": "Внутри, без перемещения туда — без -n."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Mi trinkas ___ (kafo).",
+   "a": [
+    "kafon"
+   ],
+   "ru": "Я пью кофе.",
+   "why": "-n."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Ŝi iris en ___ (la ĉambro).",
+   "a": [
+    "la ĉambron"
+   ],
+   "ru": "Она вошла в комнату.",
+   "why": "Движение внутрь — -n."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ni loĝas en ___ (granda urbo).",
+   "a": [
+    "granda urbo"
+   ],
+   "ru": "Мы живём в большом городе.",
+   "why": "Где — без -n."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Mi atendis ___ (du horoj).",
+   "a": [
+    "du horojn"
+   ],
+   "ru": "Я ждал два часа.",
+   "why": "Длительность — -n."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Li veturis ___ (Parizo) — направление наречием.",
+   "a": [
+    "Parizon"
+   ],
+   "ru": "Он поехал в Париж.",
+   "why": "Направление без предлога — -n."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я вижу кошку.",
+   "a": [
+    "Mi vidas katon.",
+    "Mi vidas la katon."
+   ],
+   "why": "Объект — -n."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мы пошли в кино.",
+   "a": [
+    "Ni iris en la kinejon.",
+    "Ni iris al la kinejo.",
+    "Ni iris al kinejo.",
+    "Ni iris en kinejon."
+   ],
+   "why": "En + -n или al без -n."
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "id": "verboj",
+ "title": "Глагол: время и наклонение",
+ "blurb": "Окончания -as, -is, -os, -us, -u, -i; одна форма для всех лиц; будущее после kiam и se; инфинитив после povi, devi, voli.",
+ "ref": {
+  "label": "Раздел 11",
+  "url": "https://esperanto.f-y.name/11.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Nun mi ___ libron.",
+   "opts": [
+    "legas",
+    "legos",
+    "legis"
+   ],
+   "a": [
+    "legas"
+   ],
+   "ru": "Сейчас я читаю книгу.",
+   "why": "Настоящее — -as."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Hieraŭ mi ___ Anan.",
+   "opts": [
+    "vidas",
+    "vidis",
+    "vidos"
+   ],
+   "a": [
+    "vidis"
+   ],
+   "ru": "Вчера я видел Ану.",
+   "why": "Прошедшее — -is."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Morgaŭ ni ___ al Parizo.",
+   "opts": [
+    "veturas",
+    "veturos",
+    "veturis"
+   ],
+   "a": [
+    "veturos"
+   ],
+   "ru": "Завтра мы поедем в Париж.",
+   "why": "Будущее — -os."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Li ___ en Berlino.",
+   "opts": [
+    "loĝi",
+    "loĝ",
+    "loĝas"
+   ],
+   "a": [
+    "loĝas"
+   ],
+   "ru": "Он живёт в Берлине.",
+   "why": "Одна форма для всех лиц: mi loĝas, li loĝas."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Mi volas ___ la anglan.",
+   "opts": [
+    "lernas",
+    "lernu",
+    "lerni"
+   ],
+   "a": [
+    "lerni"
+   ],
+   "ru": "Я хочу учить английский.",
+   "why": "После voli — инфинитив -i."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Mi devas ___ nun.",
+   "opts": [
+    "iras",
+    "iri",
+    "iru"
+   ],
+   "a": [
+    "iri"
+   ],
+   "ru": "Мне надо идти.",
+   "why": "После devi — -i."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ la pordon, mi petas!",
+   "opts": [
+    "Fermas",
+    "Fermu",
+    "Fermi"
+   ],
+   "a": [
+    "Fermu"
+   ],
+   "ru": "Закрой, пожалуйста, дверь!",
+   "why": "Повелительное — -u."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Kiam vi ___, telefonu al mi.",
+   "opts": [
+    "alvenu",
+    "alvenas",
+    "alvenos"
+   ],
+   "a": [
+    "alvenos"
+   ],
+   "ru": "Когда приедешь, позвони мне.",
+   "why": "В будущем — -os и после kiam."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Se morgaŭ ___, ni restos hejme.",
+   "opts": [
+    "pluvus",
+    "pluvas",
+    "pluvos"
+   ],
+   "a": [
+    "pluvos",
+    "pluvas"
+   ],
+   "ru": "Если завтра будет дождь, мы останемся дома.",
+   "why": "После se о будущем — -os; -as тоже употребляется."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Mi ŝatas ___.",
+   "opts": [
+    "naĝu",
+    "naĝas",
+    "naĝi"
+   ],
+   "a": [
+    "naĝi"
+   ],
+   "ru": "Я люблю плавать.",
+   "why": "После ŝati — инфинитив."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ŝi diris, ke ŝi ___ laca.",
+   "opts": [
+    "estas",
+    "estus",
+    "estis"
+   ],
+   "a": [
+    "estas"
+   ],
+   "ru": "Она сказала, что устала.",
+   "why": "В косвенной речи время не сдвигается: что она сейчас (тогда) устала — estas."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ŝi diris, ke ŝi ___.",
+   "opts": [
+    "venu",
+    "venus",
+    "venos"
+   ],
+   "a": [
+    "venos"
+   ],
+   "ru": "Она сказала, что придёт.",
+   "why": "Будущее относительно речи — -os."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Mi ___ en Romo dum tri jaroj.",
+   "opts": [
+    "loĝis",
+    "loĝu",
+    "loĝos"
+   ],
+   "a": [
+    "loĝis"
+   ],
+   "ru": "Я прожил в Риме три года.",
+   "why": "Прошедшее — -is."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Mi loĝas ĉi tie ___ tri jaroj.",
+   "opts": [
+    "de",
+    "dum",
+    "post"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Я живу здесь уже три года.",
+   "why": "До сих пор — настоящее + de."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ni ___ manĝi.",
+   "opts": [
+    "iru",
+    "iri",
+    "iros"
+   ],
+   "a": [
+    "iru"
+   ],
+   "ru": "Пойдём есть.",
+   "why": "Предложение «давай» — -u: ni iru."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Mi ne scias, kion ___.",
+   "opts": [
+    "faru",
+    "faras",
+    "fari"
+   ],
+   "a": [
+    "fari",
+    "faru"
+   ],
+   "ru": "Не знаю, что делать.",
+   "why": "Kion fari или kion mi faru."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Li ___ lerni la ĉinan.",
+   "opts": [
+    "komencis",
+    "komencu",
+    "komenci"
+   ],
+   "a": [
+    "komencis"
+   ],
+   "ru": "Он начал учить китайский.",
+   "why": "Прошедшее -is + инфинитив."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Kio ___?",
+   "opts": [
+    "okazi",
+    "okazis",
+    "okazu"
+   ],
+   "a": [
+    "okazis"
+   ],
+   "ru": "Что случилось?",
+   "why": "Прошедшее — -is."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Mi ___ (manĝi, прошедшее) picon.",
+   "a": [
+    "manĝis"
+   ],
+   "ru": "Я съел пиццу.",
+   "why": "-is."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Ni ___ (vidi, будущее) vin morgaŭ.",
+   "a": [
+    "vidos"
+   ],
+   "ru": "Увидимся завтра.",
+   "why": "-os."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "___ (Atendi, повелительное) min!",
+   "a": [
+    "Atendu"
+   ],
+   "ru": "Подожди меня!",
+   "why": "-u."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Ŝi ___ (labori, настоящее) en banko.",
+   "a": [
+    "laboras"
+   ],
+   "ru": "Она работает в банке.",
+   "why": "-as."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Mi povas ___ (helpi) vin.",
+   "a": [
+    "helpi"
+   ],
+   "ru": "Я могу тебе помочь.",
+   "why": "После povi — -i."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Kiam mi ___ (fini, будущее), mi telefonos.",
+   "a": [
+    "finos"
+   ],
+   "ru": "Когда закончу, позвоню.",
+   "why": "Kiam + -os."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я говорю по-немецки.",
+   "a": [
+    "Mi parolas la germanan.",
+    "Mi parolas germane."
+   ],
+   "why": "-as для всех лиц."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Вчера я работал.",
+   "a": [
+    "Hieraŭ mi laboris.",
+    "Mi laboris hieraŭ."
+   ],
+   "why": "-is."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Давай пойдём домой.",
+   "a": [
+    "Ni iru hejmen."
+   ],
+   "why": "Ni + -u."
+  }
+ ]
+}

@@ -1,0 +1,395 @@
+{
+ "id": "adverboj",
+ "title": "Наречия, сравнение и частицы",
+ "blurb": "-a или -e (varma kafo, estas varme), pli … ol, tiel … kiel, la plej, tre или multe, jam, ankoraŭ, nur, ankaŭ.",
+ "ref": {
+  "label": "Раздел 10",
+  "url": "https://esperanto.f-y.name/10.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Estas ___ ĉi tie.",
+   "opts": [
+    "varme",
+    "varma",
+    "varman"
+   ],
+   "a": [
+    "varme"
+   ],
+   "ru": "Здесь тепло.",
+   "why": "Безличная оценка — -e."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "La kafo estas ___.",
+   "opts": [
+    "varma",
+    "varme",
+    "varman"
+   ],
+   "a": [
+    "varma"
+   ],
+   "ru": "Кофе горячий.",
+   "why": "Признак предмета — -a."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Estas ___ legi ĉiutage.",
+   "opts": [
+    "utilan",
+    "utile",
+    "utila"
+   ],
+   "a": [
+    "utile"
+   ],
+   "ru": "Полезно читать каждый день.",
+   "why": "Оценка действия — -e."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ŝi parolas ___.",
+   "opts": [
+    "klara",
+    "klaran",
+    "klare"
+   ],
+   "a": [
+    "klare"
+   ],
+   "ru": "Она говорит ясно.",
+   "why": "Способ — -e."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Mia frato estas pli alta ___ mi.",
+   "opts": [
+    "de",
+    "kiel",
+    "ol"
+   ],
+   "a": [
+    "ol"
+   ],
+   "ru": "Мой брат выше меня.",
+   "why": "Pli … ol."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ŝi estas tiel alta ___ vi.",
+   "opts": [
+    "kiel",
+    "kiom",
+    "ol"
+   ],
+   "a": [
+    "kiel"
+   ],
+   "ru": "Она такого же роста, как ты.",
+   "why": "Tiel … kiel."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Li estas la plej alta ___ ĉiuj.",
+   "opts": [
+    "de",
+    "ol",
+    "el"
+   ],
+   "a": [
+    "el"
+   ],
+   "ru": "Он самый высокий из всех.",
+   "why": "La plej … el."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Tio estas ___ bona.",
+   "opts": [
+    "multa",
+    "tre",
+    "multe"
+   ],
+   "a": [
+    "tre"
+   ],
+   "ru": "Это очень хорошо.",
+   "why": "Степень признака — tre."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Li laboras ___.",
+   "opts": [
+    "tre",
+    "multa",
+    "multe"
+   ],
+   "a": [
+    "multe"
+   ],
+   "ru": "Он много работает.",
+   "why": "Количество действия — multe."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ĉu vi ___ manĝis?",
+   "opts": [
+    "nun",
+    "ankoraŭ",
+    "jam"
+   ],
+   "a": [
+    "jam"
+   ],
+   "ru": "Ты уже поел?",
+   "why": "Уже — jam."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Mi ___ ne manĝis.",
+   "opts": [
+    "ankoraŭ",
+    "jam",
+    "nur"
+   ],
+   "a": [
+    "ankoraŭ"
+   ],
+   "ru": "Я ещё не поел.",
+   "why": "Ещё (не) — ankoraŭ ne."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Mi ___ laboras tie.",
+   "opts": [
+    "jam ne",
+    "ĵus",
+    "ankoraŭ"
+   ],
+   "a": [
+    "ankoraŭ"
+   ],
+   "ru": "Я всё ещё там работаю.",
+   "why": "Всё ещё — ankoraŭ."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Mi ___ laboras tie.",
+   "opts": [
+    "ankoraŭ ne",
+    "nur",
+    "jam ne"
+   ],
+   "a": [
+    "jam ne"
+   ],
+   "ru": "Я там больше не работаю.",
+   "why": "Больше не — jam ne."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "___ Ana legis la leteron.",
+   "opts": [
+    "Jam",
+    "Nur",
+    "Ankaŭ ne"
+   ],
+   "a": [
+    "Nur"
+   ],
+   "ru": "Только Ана прочитала письмо.",
+   "why": "Nur перед словом, к которому относится."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Mi ___ volas veni.",
+   "opts": [
+    "tro",
+    "nur",
+    "ankaŭ"
+   ],
+   "a": [
+    "ankaŭ"
+   ],
+   "ru": "Я тоже хочу прийти.",
+   "why": "Тоже — ankaŭ."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "La ĉambro estas ___ malgranda.",
+   "opts": [
+    "tro",
+    "tre multe",
+    "multe"
+   ],
+   "a": [
+    "tro"
+   ],
+   "ru": "Комната слишком маленькая.",
+   "why": "Слишком — tro."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Ĉi tiu libro estas ___ interesa ol tiu.",
+   "opts": [
+    "plej",
+    "malpli",
+    "malplej"
+   ],
+   "a": [
+    "malpli"
+   ],
+   "ru": "Эта книга менее интересная, чем та.",
+   "why": "Менее — malpli."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Li ___ alvenis.",
+   "opts": [
+    "ĵus",
+    "ankaŭ",
+    "ankoraŭ"
+   ],
+   "a": [
+    "ĵus"
+   ],
+   "ru": "Он только что приехал.",
+   "why": "Только что — ĵus."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Venu kiel eble plej ___!",
+   "opts": [
+    "rapide",
+    "rapida",
+    "rapidan"
+   ],
+   "a": [
+    "rapide"
+   ],
+   "ru": "Приходи как можно скорее!",
+   "why": "Kiel eble plej + наречие."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "___ pli, des pli bone.",
+   "opts": [
+    "Ju",
+    "Kiel",
+    "Tiel"
+   ],
+   "a": [
+    "Ju"
+   ],
+   "ru": "Чем больше, тем лучше.",
+   "why": "Ju … des."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Ŝi kantas ___ (bela).",
+   "a": [
+    "bele"
+   ],
+   "ru": "Она красиво поёт.",
+   "why": "Наречие -e."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Estas ___ (malvarma) hodiaŭ.",
+   "a": [
+    "malvarme"
+   ],
+   "ru": "Сегодня холодно.",
+   "why": "Безличное -e."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ĉi tiu domo estas ___ (больше) ol tiu.",
+   "a": [
+    "pli granda"
+   ],
+   "ru": "Этот дом больше того.",
+   "why": "Pli granda."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Ŝi estas la ___ (самая) bona studentino.",
+   "a": [
+    "plej"
+   ],
+   "ru": "Она лучшая студентка.",
+   "why": "La plej."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Mi ___ (уже) finis.",
+   "a": [
+    "jam"
+   ],
+   "ru": "Я уже закончил.",
+   "why": "Jam."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Здесь холодно.",
+   "a": [
+    "Estas malvarme ĉi tie.",
+    "Ĉi tie estas malvarme."
+   ],
+   "why": "Безличное — -e."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Он старше меня.",
+   "a": [
+    "Li estas pli aĝa ol mi.",
+    "Li estas pli maljuna ol mi."
+   ],
+   "why": "Pli … ol."
+  }
+ ]
+}

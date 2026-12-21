@@ -1,0 +1,373 @@
+{
+ "id": "pronomoj",
+ "title": "Местоимения",
+ "blurb": "Mi, vi, li, ŝi, ĝi, ni, ili, oni; притяжательные mia, via; возвратные si и sia; объект с -n (min, vin, lin).",
+ "ref": {
+  "label": "Раздел 6",
+  "url": "https://esperanto.f-y.name/06.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ĉu vi vidas ___?",
+   "opts": [
+    "mi",
+    "min",
+    "mia"
+   ],
+   "a": [
+    "min"
+   ],
+   "ru": "Ты меня видишь?",
+   "why": "Объект: mi → min."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Mi amas ___.",
+   "opts": [
+    "via",
+    "vin",
+    "vi"
+   ],
+   "a": [
+    "vin"
+   ],
+   "ru": "Я тебя люблю.",
+   "why": "Объект: vin."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Petro lavas ___.",
+   "opts": [
+    "lin",
+    "sin",
+    "li"
+   ],
+   "a": [
+    "sin"
+   ],
+   "ru": "Пётр моется.",
+   "why": "Себя (о подлежащем 3-го лица) — si / sin."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Petro lavas ___. Li helpas sian filon.",
+   "opts": [
+    "sin",
+    "si",
+    "lin"
+   ],
+   "a": [
+    "lin"
+   ],
+   "ru": "Пётр моет его (другого). Он помогает сыну.",
+   "why": "Другого человека — lin."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ana vizitis ___ patrinon.",
+   "opts": [
+    "ŝian",
+    "sia",
+    "sian"
+   ],
+   "a": [
+    "sian"
+   ],
+   "ru": "Ана навестила свою маму.",
+   "why": "Своя (подлежащего) — sia, с -n."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ana vizitis ___ patrinon. Tiu estis malsana.",
+   "opts": [
+    "sian",
+    "ŝia",
+    "ŝian"
+   ],
+   "a": [
+    "ŝian"
+   ],
+   "ru": "Ана навестила её маму (другой женщины).",
+   "why": "Чужая — ŝia."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ana kaj ___ fratino venis.",
+   "opts": [
+    "ŝia",
+    "sian",
+    "sia"
+   ],
+   "a": [
+    "ŝia"
+   ],
+   "ru": "Пришли Ана и её сестра.",
+   "why": "Sia не может быть частью подлежащего — ŝia."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ili prenis ___ aferojn.",
+   "opts": [
+    "iliajn",
+    "siajn",
+    "sia"
+   ],
+   "a": [
+    "siajn"
+   ],
+   "ru": "Они взяли свои вещи.",
+   "why": "Свои — siajn."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___ diras, ke morgaŭ pluvos.",
+   "opts": [
+    "Ĝi",
+    "Ili",
+    "Oni"
+   ],
+   "a": [
+    "Oni"
+   ],
+   "ru": "Говорят, завтра будет дождь.",
+   "why": "Неопределённо-личное — oni."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Kie estas la libro? — ___ estas sur la tablo.",
+   "opts": [
+    "Li",
+    "Ŝi",
+    "Ĝi"
+   ],
+   "a": [
+    "Ĝi"
+   ],
+   "ru": "Где книга? — Она на столе.",
+   "why": "Предмет — ĝi."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Mi donis al ___ la libron.",
+   "opts": [
+    "ŝi",
+    "ŝia",
+    "ŝin"
+   ],
+   "a": [
+    "ŝi"
+   ],
+   "ru": "Я дал ей книгу.",
+   "why": "После предлога — без -n: al ŝi."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Mi helpis ___.",
+   "opts": [
+    "ŝi",
+    "ŝia",
+    "ŝin"
+   ],
+   "a": [
+    "ŝin"
+   ],
+   "ru": "Я ей помог.",
+   "why": "Helpi — прямое дополнение: ŝin."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Ĉu tio estas ___ telefono?",
+   "opts": [
+    "vian",
+    "vin",
+    "via"
+   ],
+   "a": [
+    "via"
+   ],
+   "ru": "Это твой телефон?",
+   "why": "После estas — via."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Mi perdis ___ ŝlosilojn.",
+   "opts": [
+    "miajn",
+    "mian",
+    "miaj"
+   ],
+   "a": [
+    "miajn"
+   ],
+   "ru": "Я потерял ключи.",
+   "why": "Объект мн. ч.: miajn."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Ni vidis ___ en la parko.",
+   "opts": [
+    "ilin",
+    "ilian",
+    "ili"
+   ],
+   "a": [
+    "ilin"
+   ],
+   "ru": "Мы видели их в парке.",
+   "why": "Объект: ilin."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Ĉu vi ___ sentas bone?",
+   "opts": [
+    "sin",
+    "vin",
+    "vi"
+   ],
+   "a": [
+    "vin"
+   ],
+   "ru": "Ты хорошо себя чувствуешь?",
+   "why": "Возвратное для vi — vin (si только для 3-го лица)."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Ni amuzis ___.",
+   "opts": [
+    "ni",
+    "nin",
+    "sin"
+   ],
+   "a": [
+    "nin"
+   ],
+   "ru": "Мы повеселились.",
+   "why": "Для ni — nin."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Ŝi diris, ke ___ venos.",
+   "opts": [
+    "si",
+    "sin",
+    "ŝi"
+   ],
+   "a": [
+    "ŝi"
+   ],
+   "ru": "Она сказала, что придёт.",
+   "why": "В придаточном подлежащее — ŝi (si не бывает подлежащим)."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Mi ŝatas ___ (ты, объект).",
+   "a": [
+    "vin"
+   ],
+   "ru": "Ты мне нравишься.",
+   "why": "Vin."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Ili parolas pri ___ (они) mem.",
+   "a": [
+    "si"
+   ],
+   "ru": "Они говорят о самих себе.",
+   "why": "После предлога — si."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Li perdis ___ (свой) monujon.",
+   "a": [
+    "sian"
+   ],
+   "ru": "Он потерял свой кошелёк.",
+   "why": "Sian."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Ĉu vi konas ___ (он, объект)?",
+   "a": [
+    "lin"
+   ],
+   "ru": "Ты его знаешь?",
+   "why": "Lin."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Ŝi kombas ___ (себя).",
+   "a": [
+    "sin"
+   ],
+   "ru": "Она причёсывается.",
+   "why": "Sin."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Ni vizitis ___ (наш) amikojn.",
+   "a": [
+    "niajn"
+   ],
+   "ru": "Мы навестили наших друзей.",
+   "why": "Niajn."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Он любит свою жену.",
+   "a": [
+    "Li amas sian edzinon."
+   ],
+   "why": "Своя — sia."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Я тебя не понимаю.",
+   "a": [
+    "Mi ne komprenas vin."
+   ],
+   "why": "Объект — vin."
+  }
+ ]
+}

@@ -1,0 +1,449 @@
+{
+ "id": "afiksoj",
+ "title": "Приставки и суффиксы",
+ "blurb": "Mal-, ne-, re-, ek-, dis-, ge-, eks-, mis-, bo-; -ej-, -il-, -ist-, -in-, -et-, -eg-, -ar-, -er-, -id-, -em-, -ebl-, -ind-, -aĵ-, -ec-, -estr-.",
+ "ref": {
+  "label": "Раздел 19",
+  "url": "https://esperanto.f-y.name/19.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "La akvo estas ___. Mi ne volas naĝi.",
+   "opts": [
+    "nevarma",
+    "varmeta",
+    "malvarma"
+   ],
+   "a": [
+    "malvarma"
+   ],
+   "ru": "Вода холодная. Не хочу купаться.",
+   "why": "Противоположность — mal-."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Tio estas ___! Neniu povas fari tion.",
+   "opts": [
+    "malebla",
+    "neebla",
+    "eblema"
+   ],
+   "a": [
+    "neebla"
+   ],
+   "ru": "Это невозможно! Никто так не сможет.",
+   "why": "Отсутствие свойства — ne-."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Mi ___ la libron. Ĝi estas tre bona.",
+   "opts": [
+    "mislegis",
+    "relegis",
+    "eklegis"
+   ],
+   "a": [
+    "relegis"
+   ],
+   "ru": "Я перечитал книгу: она очень хорошая.",
+   "why": "Снова — re-."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "La bebo ___ post la manĝo.",
+   "opts": [
+    "ekdormis",
+    "disdormis",
+    "redormis"
+   ],
+   "a": [
+    "ekdormis"
+   ],
+   "ru": "Малыш заснул после еды.",
+   "why": "Начало — ek-."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Miaj ___ loĝas en Moskvo.",
+   "opts": [
+    "gepatroj",
+    "patroj",
+    "patrinoj"
+   ],
+   "a": [
+    "gepatroj"
+   ],
+   "ru": "Мои родители живут в Москве.",
+   "why": "Оба пола — ge-."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Li ___ min.",
+   "opts": [
+    "miskomprenis",
+    "nekomprenis",
+    "malkomprenis"
+   ],
+   "a": [
+    "miskomprenis"
+   ],
+   "ru": "Он меня неправильно понял.",
+   "why": "Ошибочно — mis-."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Mia ___ estas tre afabla.",
+   "opts": [
+    "vicpatrino",
+    "bopatrino",
+    "avino"
+   ],
+   "a": [
+    "bopatrino"
+   ],
+   "ru": "Моя свекровь (тёща) очень приветливая.",
+   "why": "Родство через брак — bo-; vicpatrino — мачеха."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "La infanoj iras al la ___.",
+   "opts": [
+    "lernisto",
+    "lernejo",
+    "lernilo"
+   ],
+   "a": [
+    "lernejo"
+   ],
+   "ru": "Дети идут в школу.",
+   "why": "Место — -ej-."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Mi bezonas ___ por tranĉi la panon.",
+   "opts": [
+    "tranĉilon",
+    "tranĉejon",
+    "tranĉiston"
+   ],
+   "a": [
+    "tranĉilon"
+   ],
+   "ru": "Мне нужен нож, чтобы нарезать хлеб.",
+   "why": "Инструмент — -il-."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Mia patrino estas ___.",
+   "opts": [
+    "instruistino",
+    "instruisto",
+    "instruejo"
+   ],
+   "a": [
+    "instruistino"
+   ],
+   "ru": "Моя мама — учительница.",
+   "why": "Занятие — -ist-, женский пол — -in-."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ni loĝas en ___ apud la maro.",
+   "opts": [
+    "domaro",
+    "dometo",
+    "domego"
+   ],
+   "a": [
+    "dometo"
+   ],
+   "ru": "Мы живём в домике у моря.",
+   "why": "Уменьшение — -et-."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Ili havas ___ hundon.",
+   "opts": [
+    "grandegan",
+    "grandetan",
+    "grandan"
+   ],
+   "a": [
+    "grandegan"
+   ],
+   "ru": "У них огромная собака.",
+   "why": "Усиление — -eg-."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Ni promenis en la ___.",
+   "opts": [
+    "arbero",
+    "arbeto",
+    "arbaro"
+   ],
+   "a": [
+    "arbaro"
+   ],
+   "ru": "Мы гуляли в лесу.",
+   "why": "Совокупность — -ar-."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Unu ___ falis sur mian nazon.",
+   "opts": [
+    "neĝaro",
+    "neĝejo",
+    "neĝero"
+   ],
+   "a": [
+    "neĝero"
+   ],
+   "ru": "Снежинка упала мне на нос.",
+   "why": "Отдельный элемент — -er-."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "La kato havas tri ___.",
+   "opts": [
+    "katidojn",
+    "katetojn",
+    "katinojn"
+   ],
+   "a": [
+    "katidojn"
+   ],
+   "ru": "У кошки три котёнка.",
+   "why": "Детёныш — -id-."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Ŝi estas tre ___. Ŝi parolas senĉese.",
+   "opts": [
+    "babilinda",
+    "babilebla",
+    "babilema"
+   ],
+   "a": [
+    "babilema"
+   ],
+   "ru": "Она очень разговорчивая: болтает без умолку.",
+   "why": "Склонность — -em-."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Lia skribo ne estas ___.",
+   "opts": [
+    "legema",
+    "legebla",
+    "leginda"
+   ],
+   "a": [
+    "legebla"
+   ],
+   "ru": "Его почерк неразборчивый.",
+   "why": "Возможность — -ebl-."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "Tiu libro estas ___.",
+   "opts": [
+    "legebla",
+    "legema",
+    "leginda"
+   ],
+   "a": [
+    "leginda"
+   ],
+   "ru": "Эту книгу стоит прочитать.",
+   "why": "Заслуживает — -ind-."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Mi ŝatas ___.",
+   "opts": [
+    "dolĉecojn",
+    "dolĉulojn",
+    "dolĉaĵojn"
+   ],
+   "a": [
+    "dolĉaĵojn"
+   ],
+   "ru": "Я люблю сладости.",
+   "why": "Конкретная вещь — -aĵ-."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "La ___ de la urbo parolis.",
+   "opts": [
+    "urbano",
+    "urbanino",
+    "urbestro"
+   ],
+   "a": [
+    "urbestro"
+   ],
+   "ru": "Выступил мэр города.",
+   "why": "Руководитель — -estr-."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Li estas ___ de nia klubo.",
+   "opts": [
+    "klubejo",
+    "klubestro",
+    "klubano"
+   ],
+   "a": [
+    "klubano"
+   ],
+   "ru": "Он член нашего клуба.",
+   "why": "Член группы — -an-."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Ŝi ___ la kukon al la infanoj.",
+   "opts": [
+    "ekdonis",
+    "disdonis",
+    "redonis"
+   ],
+   "a": [
+    "disdonis"
+   ],
+   "ru": "Она раздала торт детям.",
+   "why": "В разные стороны — dis-."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "La fakturo estas ___ ĝis vendredo.",
+   "opts": [
+    "paginda",
+    "pagenda",
+    "pagebla"
+   ],
+   "a": [
+    "pagenda"
+   ],
+   "ru": "Счёт нужно оплатить до пятницы.",
+   "why": "Требуется — -end-."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "sana — здоровый, ___ — больной",
+   "a": [
+    "malsana"
+   ],
+   "ru": "больной",
+   "why": "Mal- — противоположность."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "lerni — учиться, ___ — ученик (тот, кто учится)",
+   "a": [
+    "lernanto"
+   ],
+   "ru": "ученик",
+   "why": "-ant-o."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "kafo — кофе, ___ — кафе (место)",
+   "a": [
+    "kafejo"
+   ],
+   "ru": "кафе",
+   "why": "-ej-."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "frato — брат, ___ — сестра",
+   "a": [
+    "fratino"
+   ],
+   "ru": "сестра",
+   "why": "-in-."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "ŝlosi — запирать, ___ — ключ",
+   "a": [
+    "ŝlosilo"
+   ],
+   "ru": "ключ",
+   "why": "-il-."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "juna — молодой, ___ — молодой человек",
+   "a": [
+    "junulo"
+   ],
+   "ru": "молодой человек",
+   "why": "-ul-."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "prezidanto — президент, ___ — бывший президент",
+   "a": [
+    "eksprezidanto"
+   ],
+   "ru": "бывший президент",
+   "why": "Eks-."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Мои братья и сёстры живут в Праге.",
+   "a": [
+    "Miaj gefratoj loĝas en Prago."
+   ],
+   "why": "Ge-."
+  }
+ ]
+}

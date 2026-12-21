@@ -1,0 +1,247 @@
+{
+ "id": "estilo-indirecto",
+ "title": "Косвенная речь",
+ "blurb": "Dice que, dijo que, me pidió que: как передать чужие слова, вопрос и просьбу.",
+ "ref": {
+  "label": "Раздел 15",
+  "url": "https://spanish.f-y.name/15.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать форму"
+  },
+  {
+   "id": "transform",
+   "label": "Передать чужие слова",
+   "kind": "transform"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ana dijo que ___ cansada.",
+   "opts": [
+    "estaba",
+    "esté",
+    "estará"
+   ],
+   "a": [
+    "estaba"
+   ],
+   "ru": "Ана сказала, что устала. Сказано было: «Estoy cansada.»",
+   "why": "После dijo настоящее обычно становится Imperfecto: estoy → estaba."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Dijo que ___ al día siguiente.",
+   "opts": [
+    "vendría",
+    "viniera",
+    "viene"
+   ],
+   "a": [
+    "vendría"
+   ],
+   "ru": "Он сказал, что придёт на следующий день. Сказано было: «Vendré mañana.»",
+   "why": "Будущее в прошлом передаёт Condicional."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Me pidió que lo ___.",
+   "opts": [
+    "ayudara",
+    "ayudaba",
+    "ayudaría"
+   ],
+   "a": [
+    "ayudara"
+   ],
+   "ru": "Он попросил меня помочь ему. Сказано было: «Ayúdame.»",
+   "why": "Просьба: pedir que + Subjuntivo, а после прошедшего — Imperfecto de Subjuntivo."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Me preguntó ___ tenía hambre.",
+   "opts": [
+    "si",
+    "que",
+    "cuando"
+   ],
+   "a": [
+    "si"
+   ],
+   "ru": "Он спросил, голоден ли я. Сказано было: «¿Tienes hambre?»",
+   "why": "Вопрос без вопросительного слова вводит si — «ли»."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Dijo que ya lo ___.",
+   "opts": [
+    "había visto",
+    "ha visto",
+    "vería"
+   ],
+   "a": [
+    "había visto"
+   ],
+   "ru": "Он сказал, что уже видел это. Сказано было: «Ya lo he visto.»",
+   "why": "После dijo Perfecto становится Pluscuamperfecto."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "El médico me dice que ___ menos.",
+   "opts": [
+    "fume",
+    "fumo",
+    "fumaré"
+   ],
+   "a": [
+    "fume"
+   ],
+   "ru": "Врач говорит, чтобы я меньше курил. Сказано было: «Fume menos.»",
+   "why": "Decir que в значении «велеть» требует Subjuntivo."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Me preguntó dónde ___.",
+   "opts": [
+    "vivía",
+    "viva",
+    "viviera"
+   ],
+   "a": [
+    "vivía"
+   ],
+   "ru": "Он спросил, где я живу. Сказано было: «¿Dónde vives?»",
+   "why": "Косвенный вопрос — Indicativo: vives → vivía."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Marta dice que ___ sueño.",
+   "opts": [
+    "tiene",
+    "tenga",
+    "tuviera"
+   ],
+   "a": [
+    "tiene"
+   ],
+   "ru": "Марта говорит, что хочет спать. Сказано было: «Tengo sueño.»",
+   "why": "После dice que время не меняется, меняется только лицо."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Nos dijeron que ___.",
+   "opts": [
+    "esperáramos",
+    "esperábamos",
+    "esperaríamos"
+   ],
+   "a": [
+    "esperáramos"
+   ],
+   "ru": "Нам велели подождать. Сказано было: «Esperad aquí.»",
+   "why": "Приказ в прошлом — Imperfecto de Subjuntivo."
+  },
+  {
+   "id": "transform-001",
+   "sub": "transform",
+   "q": "Estoy en casa.",
+   "a": [
+    "Luis dijo que estaba en casa."
+   ],
+   "ru": "Я дома.",
+   "task": "Начните: Luis dijo que…",
+   "why": "Estoy → estaba."
+  },
+  {
+   "id": "transform-002",
+   "sub": "transform",
+   "q": "No tengo dinero.",
+   "a": [
+    "Luis dijo que no tenía dinero."
+   ],
+   "ru": "У меня нет денег.",
+   "task": "Начните: Luis dijo que…",
+   "why": "Tengo → tenía."
+  },
+  {
+   "id": "transform-003",
+   "sub": "transform",
+   "q": "Te llamaré.",
+   "a": [
+    "Luis me dijo que me llamaría."
+   ],
+   "ru": "Я тебе позвоню.",
+   "task": "Начните: Luis me dijo que…",
+   "why": "Llamaré → llamaría, te → me."
+  },
+  {
+   "id": "transform-004",
+   "sub": "transform",
+   "q": "He perdido las llaves.",
+   "a": [
+    "Luis dijo que había perdido las llaves."
+   ],
+   "ru": "Я потерял ключи.",
+   "task": "Начните: Luis dijo que…",
+   "why": "He perdido → había perdido."
+  },
+  {
+   "id": "transform-005",
+   "sub": "transform",
+   "q": "¿Quieres café?",
+   "a": [
+    "Luis me preguntó si quería café."
+   ],
+   "ru": "Хочешь кофе?",
+   "task": "Начните: Luis me preguntó…",
+   "why": "Вопрос без вопросительного слова: si; quieres → quería."
+  },
+  {
+   "id": "transform-006",
+   "sub": "transform",
+   "q": "¿Cuándo llegas?",
+   "a": [
+    "Luis me preguntó cuándo llegaba."
+   ],
+   "ru": "Когда ты приезжаешь?",
+   "task": "Начните: Luis me preguntó…",
+   "why": "Cuándo сохраняет ударение; llegas → llegaba."
+  },
+  {
+   "id": "transform-007",
+   "sub": "transform",
+   "q": "Cierra la puerta.",
+   "a": [
+    "Luis me pidió que cerrara la puerta.",
+    "Luis me pidió que cerrase la puerta."
+   ],
+   "ru": "Закрой дверь.",
+   "task": "Начните: Luis me pidió que…",
+   "why": "Pidió que + Imperfecto de Subjuntivo."
+  },
+  {
+   "id": "transform-008",
+   "sub": "transform",
+   "q": "No te preocupes.",
+   "a": [
+    "Luis me dijo que no me preocupara.",
+    "Luis me dijo que no me preocupase."
+   ],
+   "ru": "Не беспокойся.",
+   "task": "Начните: Luis me dijo que…",
+   "why": "Запрет тоже передаёт Subjuntivo; te → me."
+  }
+ ]
+}

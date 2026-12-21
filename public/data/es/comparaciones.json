@@ -1,0 +1,241 @@
+{
+ "id": "comparaciones",
+ "title": "Сравнения",
+ "blurb": "Más que, más de, tan como, tanto como, mejor, cuanto más: как сравнивать.",
+ "ref": {
+  "label": "Раздел 26",
+  "url": "https://spanish.f-y.name/26.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать слово"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Mi hermana es más alta ___ yo.",
+   "opts": [
+    "que",
+    "de",
+    "como"
+   ],
+   "a": [
+    "que"
+   ],
+   "ru": "Моя сестра выше меня.",
+   "why": "Сравниваем двух людей: más… que."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Hay más ___ cien personas.",
+   "opts": [
+    "de",
+    "que",
+    "como"
+   ],
+   "a": [
+    "de"
+   ],
+   "ru": "Здесь больше ста человек.",
+   "why": "Перед числом: más de."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Este piso es tan caro ___ el otro.",
+   "opts": [
+    "como",
+    "que",
+    "de"
+   ],
+   "a": [
+    "como"
+   ],
+   "ru": "Эта квартира такая же дорогая, как та.",
+   "why": "Равенство: tan… como."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "No tengo ___ tiempo como tú.",
+   "opts": [
+    "tanto",
+    "tan",
+    "más"
+   ],
+   "a": [
+    "tanto"
+   ],
+   "ru": "У меня не столько времени, сколько у тебя.",
+   "why": "Перед существительным — tanto, перед прилагательным — tan."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Es la ciudad más bonita ___ país.",
+   "opts": [
+    "del",
+    "que el",
+    "en el"
+   ],
+   "a": [
+    "del"
+   ],
+   "ru": "Это самый красивый город в стране.",
+   "why": "Группу после превосходной степени вводит de: del país."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Gasta más ___ gana.",
+   "opts": [
+    "de lo que",
+    "que",
+    "de"
+   ],
+   "a": [
+    "de lo que"
+   ],
+   "ru": "Он тратит больше, чем зарабатывает.",
+   "why": "Перед придаточным с глаголом — más de lo que."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Cuanto ___ practicas, mejor hablas.",
+   "opts": [
+    "más",
+    "mucho",
+    "tanto"
+   ],
+   "a": [
+    "más"
+   ],
+   "ru": "Чем больше практикуешься, тем лучше говоришь.",
+   "why": "Cuanto más…, más / mejor…"
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Hoy hace ___ frío que ayer.",
+   "opts": [
+    "menos",
+    "tan",
+    "tanto"
+   ],
+   "a": [
+    "menos"
+   ],
+   "ru": "Сегодня не так холодно, как вчера.",
+   "why": "После слова сравнения стоит que, значит, это menos… que."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Trabaja ___ como su padre.",
+   "opts": [
+    "tanto",
+    "tan",
+    "tantos"
+   ],
+   "a": [
+    "tanto"
+   ],
+   "ru": "Он работает столько же, сколько его отец.",
+   "why": "С глаголом — tanto como."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Este café es bueno, pero el otro es ___ (comparativo de bueno).",
+   "a": [
+    "mejor"
+   ],
+   "ru": "Этот кофе хороший, но другой лучше.",
+   "why": "Bueno → mejor."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Mi hermano ___ (comparativo de grande, edad) tiene cuarenta años.",
+   "a": [
+    "mayor"
+   ],
+   "ru": "Моему старшему брату сорок лет.",
+   "why": "О возрасте: mayor — старший."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Este hotel es malo, pero el otro era ___ (comparativo de malo).",
+   "a": [
+    "peor"
+   ],
+   "ru": "Эта гостиница плохая, но та была хуже.",
+   "why": "Malo → peor."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Tengo ___ (tanto) amigas como tú.",
+   "a": [
+    "tantas"
+   ],
+   "ru": "У меня столько же подруг, сколько у тебя.",
+   "why": "Tanto согласуется с существительным: tantas amigas."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Он выше меня.",
+   "a": [
+    "Es más alto que yo.",
+    "Él es más alto que yo."
+   ],
+   "why": "После que — yo, а не mí."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Это лучший ресторан в городе.",
+   "a": [
+    "Es el mejor restaurante de la ciudad.",
+    "Este es el mejor restaurante de la ciudad."
+   ],
+   "why": "El mejor + существительное + de."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Я устал больше, чем вчера.",
+   "a": [
+    "Estoy más cansado que ayer.",
+    "Estoy más cansada que ayer."
+   ],
+   "why": "Más + прилагательное + que."
+  },
+  {
+   "id": "translate-004",
+   "sub": "translate",
+   "q": "Он говорит по-испански так же хорошо, как ты.",
+   "a": [
+    "Habla español tan bien como tú.",
+    "Él habla español tan bien como tú.",
+    "Habla español igual de bien que tú."
+   ],
+   "why": "С наречием — tan bien como."
+  }
+ ]
+}

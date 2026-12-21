@@ -1,0 +1,212 @@
+{
+ "id": "peticiones",
+ "title": "Просьбы, советы, обещания",
+ "blurb": "¿Te importa…?, yo que tú, te lo prometo, ni se te ocurra: попросить, посоветовать, предупредить.",
+ "ref": {
+  "label": "Раздел 50",
+  "url": "https://spanish.f-y.name/50.html#просьбы-и-советы"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать форму"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "¿Te importa ___ la música?",
+   "opts": [
+    "bajar",
+    "bajas",
+    "bajando"
+   ],
+   "a": [
+    "bajar"
+   ],
+   "ru": "Не мог бы ты сделать музыку потише?",
+   "why": "Если действие делает собеседник, после te importa — инфинитив."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Yo ___ tú, hablaría con ella.",
+   "opts": [
+    "que",
+    "de",
+    "a"
+   ],
+   "a": [
+    "que"
+   ],
+   "ru": "На твоём месте я бы с ней поговорил.",
+   "why": "Yo que tú + Condicional — совет."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "¿Te importa que ___ aquí?",
+   "opts": [
+    "me siente",
+    "me siento",
+    "sentarme"
+   ],
+   "a": [
+    "me siente"
+   ],
+   "ru": "Ты не против, если я здесь сяду?",
+   "why": "Действие делаю я: que + Subjuntivo."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ni se te ___ tocarlo.",
+   "opts": [
+    "ocurra",
+    "ocurre",
+    "ocurrió"
+   ],
+   "a": [
+    "ocurra"
+   ],
+   "ru": "Даже не вздумай это трогать.",
+   "why": "Ni se te ocurra + инфинитив — строгий запрет."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ten cuidado, no te ___.",
+   "opts": [
+    "caigas",
+    "caes",
+    "caer"
+   ],
+   "a": [
+    "caigas"
+   ],
+   "ru": "Осторожно, не упади.",
+   "why": "Предостережение — запрет в Subjuntivo."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Te prometo que no ___ a pasar.",
+   "opts": [
+    "volverá",
+    "vuelva",
+    "volviera"
+   ],
+   "a": [
+    "volverá"
+   ],
+   "ru": "Обещаю, это не повторится.",
+   "why": "Prometer que о будущем — Futuro."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Te aconsejo que ___ (ir) al médico.",
+   "a": [
+    "vayas"
+   ],
+   "ru": "Советую тебе сходить к врачу.",
+   "why": "Aconsejar que + Subjuntivo."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Deberías ___ (descansar) un poco.",
+   "a": [
+    "descansar"
+   ],
+   "ru": "Тебе бы немного отдохнуть.",
+   "why": "Debería + инфинитив — мягкий совет."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "¿Me ___ (dejar, tú) tu bolígrafo un momento?",
+   "a": [
+    "dejas"
+   ],
+   "ru": "Одолжишь ручку на минуту?",
+   "why": "¿Me dejas…? — обычная просьба одолжить."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Podrías ___ (haber) avisado.",
+   "a": [
+    "haber"
+   ],
+   "ru": "Мог бы и предупредить.",
+   "why": "Podrías haber + причастие — упрёк."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Вы хотите попросить незнакомого человека сфотографировать вас.",
+   "opts": [
+    "¿Le importaría hacerme una foto?",
+    "Hágame una foto.",
+    "¿Le hago una foto?"
+   ],
+   "a": [
+    "¿Le importaría hacerme una foto?"
+   ],
+   "why": "¿Le importaría + инфинитив? — вежливо. Голый императив звучит как приказ, а в третьем варианте фотографируете вы."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Коллега расстроен из-за ошибки. Утешьте.",
+   "opts": [
+    "No pasa nada, a todos nos pasa.",
+    "Ya te lo dije.",
+    "Allá tú."
+   ],
+   "a": [
+    "No pasa nada, a todos nos pasa."
+   ],
+   "why": "«Ничего, со всеми бывает». Ya te lo dije — «я же говорил», allá tú — «дело твоё»."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Друг просит помочь с переездом. Согласитесь.",
+   "opts": [
+    "Claro, cuenta conmigo.",
+    "Cuento contigo.",
+    "No cuentes conmigo."
+   ],
+   "a": [
+    "Claro, cuenta conmigo."
+   ],
+   "why": "Cuenta conmigo — «рассчитывай на меня». Cuento contigo — «я рассчитываю на тебя»."
+  },
+  {
+   "id": "reply-004",
+   "sub": "reply",
+   "q": "Вы вежливо отказываете в просьбе.",
+   "opts": [
+    "Me encantaría, pero no puedo.",
+    "Ni hablar.",
+    "No me da la gana."
+   ],
+   "a": [
+    "Me encantaría, pero no puedo."
+   ],
+   "why": "«С радостью бы, но не могу». Ni hablar — «и речи быть не может», no me da la gana — «не хочу и не буду»."
+  }
+ ]
+}

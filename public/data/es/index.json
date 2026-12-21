@@ -26,6 +26,10 @@
   {
    "id": "rech",
    "title": "Живая речь"
+  },
+  {
+   "id": "practica",
+   "title": "Слух, порядок слов, ошибки"
   }
  ],
  "topics": [
@@ -292,6 +296,211 @@
    "slug": "disculpas",
    "count": 25,
    "group": "rech"
+  },
+  {
+   "id": "dictado",
+   "title": "Диктант",
+   "blurb": "Фраза звучит вслух, вы её записываете: ударения, h, b и v, слитно или раздельно.",
+   "ref": {
+    "label": "Раздел 40",
+    "url": "https://spanish.f-y.name/40.html#чтение-и-произношение"
+   },
+   "count": 20,
+   "slug": "dictado",
+   "group": "practica"
+  },
+  {
+   "id": "errores",
+   "title": "Найди ошибку",
+   "blurb": "Фразы с типичными ошибками русскоязычных: исправьте прямо в строке.",
+   "ref": {
+    "label": "Раздел 60",
+    "url": "https://spanish.f-y.name/60.html#типичные-ошибки"
+   },
+   "count": 22,
+   "slug": "errores",
+   "group": "practica"
+  },
+  {
+   "id": "transformar",
+   "title": "Преобразуй фразу",
+   "blurb": "Поставить в прошлое, заменить дополнения местоимениями, передать чужие слова, сделать вежливее.",
+   "ref": {
+    "label": "Раздел 6",
+    "url": "https://spanish.f-y.name/06.html#выбор-форм"
+   },
+   "count": 19,
+   "slug": "transformar",
+   "group": "practica"
+  },
+  {
+   "id": "ordenar",
+   "title": "Собери фразу",
+   "blurb": "Расставить слова по порядку: место местоимений, no, ya, прилагательных и вопросов.",
+   "ref": {
+    "label": "Раздел 17",
+    "url": "https://spanish.f-y.name/17.html"
+   },
+   "count": 18,
+   "slug": "ordenar",
+   "group": "practica"
+  },
+  {
+   "id": "pares-oido",
+   "title": "Похоже на слух",
+   "blurb": "Pero или perro, hablo или habló, caro или carro: одно слово звучит, два на экране.",
+   "ref": {
+    "label": "Раздел 40",
+    "url": "https://spanish.f-y.name/40.html#чтение-и-произношение"
+   },
+   "count": 21,
+   "slug": "pares",
+   "group": "practica"
+  },
+  {
+   "id": "genero",
+   "title": "Род существительных",
+   "blurb": "El mapa, la mano, el agua, el capital и la capital: слова, где окончание обманывает.",
+   "ref": {
+    "label": "Раздел 20",
+    "url": "https://spanish.f-y.name/20.html"
+   },
+   "count": 26,
+   "slug": "genero",
+   "group": "slova"
+  },
+  {
+   "id": "era-fue",
+   "title": "Era или fue: одна ситуация, две фразы",
+   "blurb": "Фон или событие: что меняется, если сказать era, а не fue, sabía, а не supe.",
+   "ref": {
+    "label": "Раздел 6",
+    "url": "https://spanish.f-y.name/06.html#выбор-форм"
+   },
+   "count": 19,
+   "slug": "era-fue",
+   "group": "vybor"
+  },
+  {
+   "id": "estilo-indirecto",
+   "title": "Косвенная речь",
+   "blurb": "Dice que, dijo que, me pidió que: как передать чужие слова, вопрос и просьбу.",
+   "ref": {
+    "label": "Раздел 15",
+    "url": "https://spanish.f-y.name/15.html"
+   },
+   "count": 17,
+   "slug": "estilo-indirecto",
+   "group": "vybor"
+  },
+  {
+   "id": "se",
+   "title": "Значения se",
+   "blurb": "Se vende, se me ha caído, se lo doy, se levanta: одна форма, разные конструкции.",
+   "ref": {
+    "label": "Раздел 12",
+    "url": "https://spanish.f-y.name/12.html"
+   },
+   "count": 15,
+   "slug": "se",
+   "group": "vybor"
+  },
+  {
+   "id": "comparaciones",
+   "title": "Сравнения",
+   "blurb": "Más que, más de, tan como, tanto como, mejor, cuanto más: как сравнивать.",
+   "ref": {
+    "label": "Раздел 26",
+    "url": "https://spanish.f-y.name/26.html"
+   },
+   "count": 17,
+   "slug": "comparaciones",
+   "group": "slova"
+  },
+  {
+   "id": "familia",
+   "title": "Семья и родство",
+   "blurb": "Suegro, cuñada, yerno, padrastro: кто кому кем приходится.",
+   "ref": {
+    "label": "Раздел 39",
+    "url": "https://spanish.f-y.name/39.html"
+   },
+   "count": 16,
+   "slug": "familia",
+   "group": "slova"
+  },
+  {
+   "id": "cortesia",
+   "title": "Tú или usted, вежливость",
+   "blurb": "Кому говорить usted, как смягчить просьбу и как начать и закончить письмо.",
+   "ref": {
+    "label": "Раздел 38",
+    "url": "https://spanish.f-y.name/38.html"
+   },
+   "count": 13,
+   "slug": "cortesia",
+   "group": "rech"
+  },
+  {
+   "id": "modismos",
+   "title": "Идиомы",
+   "blurb": "Meter la pata, estar en las nubes, costar un ojo de la cara: узнать и вставить.",
+   "ref": {
+    "label": "Раздел 56",
+    "url": "https://spanish.f-y.name/56.html#идиомы"
+   },
+   "count": 15,
+   "slug": "modismos",
+   "group": "rech"
+  },
+  {
+   "id": "peticiones",
+   "title": "Просьбы, советы, обещания",
+   "blurb": "¿Te importa…?, yo que tú, te lo prometo, ni se te ocurra: попросить, посоветовать, предупредить.",
+   "ref": {
+    "label": "Раздел 50",
+    "url": "https://spanish.f-y.name/50.html#просьбы-и-советы"
+   },
+   "count": 14,
+   "slug": "peticiones",
+   "group": "rech"
+  },
+  {
+   "id": "emociones",
+   "title": "Эмоции и настроение",
+   "blurb": "Me alegro de que, me da rabia, estoy harto, qué susto: сказать, что чувствуешь.",
+   "ref": {
+    "label": "Раздел 51",
+    "url": "https://spanish.f-y.name/51.html#эмоции"
+   },
+   "count": 14,
+   "slug": "emociones",
+   "group": "rech"
+  },
+  {
+   "id": "conversacion",
+   "title": "Как вести разговор",
+   "blurb": "Oye, por cierto, o sea, ¿me explico?: начать, перебить, сменить тему и попрощаться.",
+   "ref": {
+    "label": "Раздел 52",
+    "url": "https://spanish.f-y.name/52.html#вести-разговор"
+   },
+   "count": 12,
+   "slug": "conversacion",
+   "group": "rech"
+  },
+  {
+   "id": "dialogos",
+   "title": "Диалоги по ситуациям",
+   "blurb": "В кафе, у врача, в магазине, по телефону: выберите уместный ответ.",
+   "ref": {
+    "label": "Раздел 48",
+    "url": "https://spanish.f-y.name/48.html"
+   },
+   "count": 17,
+   "slug": "dialogos",
+   "group": "rech"
   }
- ]
+ ],
+ "speed": "verbos"
 }

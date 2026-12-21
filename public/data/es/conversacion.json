@@ -1,0 +1,197 @@
+{
+ "id": "conversacion",
+ "title": "Как вести разговор",
+ "blurb": "Oye, por cierto, o sea, ¿me explico?: начать, перебить, сменить тему и попрощаться.",
+ "ref": {
+  "label": "Раздел 52",
+  "url": "https://spanish.f-y.name/52.html#вести-разговор"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___, ¿sabes qué hora es?",
+   "opts": [
+    "Oye",
+    "Oiga",
+    "Oigo"
+   ],
+   "a": [
+    "Oye"
+   ],
+   "ru": "Слушай, не знаешь, который час?",
+   "why": "К другу — oye, на usted — oiga."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Por ___, ¿cómo está tu madre?",
+   "opts": [
+    "cierto",
+    "seguro",
+    "verdad"
+   ],
+   "a": [
+    "cierto"
+   ],
+   "ru": "Кстати, как твоя мама?",
+   "why": "Por cierto — кстати."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "¿Por dónde ___? — Me hablabas del viaje.",
+   "opts": [
+    "íbamos",
+    "fuimos",
+    "vamos a ir"
+   ],
+   "a": [
+    "íbamos"
+   ],
+   "ru": "На чём мы остановились? — Ты рассказывал о поездке.",
+   "why": "¿Por dónde íbamos? — «на чём мы остановились»."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "¿Me ___? — Sí, te sigo.",
+   "opts": [
+    "explico",
+    "explicas",
+    "entiendo"
+   ],
+   "a": [
+    "explico"
+   ],
+   "ru": "Я понятно объясняю? — Да, понимаю.",
+   "why": "¿Me explico? мягче, чем ¿me entiendes?"
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Bueno, te ___, que tengo prisa.",
+   "opts": [
+    "dejo",
+    "dejas",
+    "quedo"
+   ],
+   "a": [
+    "dejo"
+   ],
+   "ru": "Ладно, мне пора, я спешу.",
+   "why": "Te dejo — обычный способ закончить разговор, особенно по телефону."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Perdona que te ___, pero hay un problema.",
+   "opts": [
+    "interrumpa",
+    "interrumpo",
+    "interrumpir"
+   ],
+   "a": [
+    "interrumpa"
+   ],
+   "ru": "Извини, что перебиваю, но есть проблема.",
+   "why": "Perdona que + Subjuntivo."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Quería decir martes, ___, miércoles.",
+   "opts": [
+    "digo",
+    "dice",
+    "dicho"
+   ],
+   "a": [
+    "digo"
+   ],
+   "ru": "Я хотел сказать во вторник, то есть в среду.",
+   "why": "Digo — «то есть», когда исправляете оговорку."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Вы не расслышали собеседника.",
+   "opts": [
+    "¿Cómo dices?",
+    "¿Qué tal?",
+    "¡No me digas!"
+   ],
+   "a": [
+    "¿Cómo dices?"
+   ],
+   "why": "¿Cómo dices? — «что ты говоришь?», просьба повторить. ¡No me digas! — «да что ты!»."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Вы хотите вступить в общий разговор.",
+   "opts": [
+    "¿Puedo decir una cosa?",
+    "Cállate ya.",
+    "Lo dicho."
+   ],
+   "a": [
+    "¿Puedo decir una cosa?"
+   ],
+   "why": "«Можно мне сказать?» Lo dicho — «как договорились», в конце разговора."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Друг рассказывает удивительную новость. Покажите интерес.",
+   "opts": [
+    "¿En serio? ¡Cuéntame!",
+    "Me da igual.",
+    "Pues nada, hasta luego."
+   ],
+   "a": [
+    "¿En serio? ¡Cuéntame!"
+   ],
+   "why": "«Серьёзно? Рассказывай!» Me da igual — «мне всё равно»."
+  },
+  {
+   "id": "reply-004",
+   "sub": "reply",
+   "q": "Нужна пара секунд, чтобы подобрать слово.",
+   "opts": [
+    "A ver, ¿cómo te lo explico?",
+    "Ya está.",
+    "Ni idea."
+   ],
+   "a": [
+    "A ver, ¿cómo te lo explico?"
+   ],
+   "why": "A ver — «так, сейчас», заполняет паузу. Ni idea — «понятия не имею»."
+  },
+  {
+   "id": "reply-005",
+   "sub": "reply",
+   "q": "Закончите разговор и договоритесь созвониться.",
+   "opts": [
+    "Bueno, hablamos mañana.",
+    "Oye, una cosa.",
+    "¿Y eso?"
+   ],
+   "a": [
+    "Bueno, hablamos mañana."
+   ],
+   "why": "Hablamos — «созвонимся». Oye, una cosa — начало разговора, ¿y eso? — «а почему?»."
+  }
+ ]
+}

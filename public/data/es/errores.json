@@ -1,0 +1,248 @@
+{
+ "id": "errores",
+ "title": "Найди ошибку",
+ "blurb": "Фразы с типичными ошибками русскоязычных: исправьте прямо в строке.",
+ "ref": {
+  "label": "Раздел 60",
+  "url": "https://spanish.f-y.name/60.html#типичные-ошибки"
+ },
+ "subs": [
+  {
+   "id": "error",
+   "label": "Исправить фразу",
+   "kind": "error"
+  }
+ ],
+ "items": [
+  {
+   "id": "error-001",
+   "sub": "error",
+   "q": "Yo gusto el café.",
+   "a": [
+    "Me gusta el café.",
+    "A mí me gusta el café."
+   ],
+   "ru": "Мне нравится кофе.",
+   "why": "Кофе нравится мне: подлежащее — el café, поэтому me gusta."
+  },
+  {
+   "id": "error-002",
+   "sub": "error",
+   "q": "Me gusta los gatos.",
+   "a": [
+    "Me gustan los gatos.",
+    "A mí me gustan los gatos."
+   ],
+   "ru": "Мне нравятся кошки.",
+   "why": "Глагол согласуется с тем, что нравится: los gatos → gustan."
+  },
+  {
+   "id": "error-003",
+   "sub": "error",
+   "q": "Soy treinta años.",
+   "a": [
+    "Tengo treinta años."
+   ],
+   "ru": "Мне тридцать лет.",
+   "why": "Возраст выражает tener."
+  },
+  {
+   "id": "error-004",
+   "sub": "error",
+   "q": "Hoy soy muy cansado.",
+   "a": [
+    "Hoy estoy muy cansado."
+   ],
+   "ru": "Сегодня я очень устал.",
+   "why": "Состояние — estar."
+  },
+  {
+   "id": "error-005",
+   "sub": "error",
+   "q": "En la mesa está un libro.",
+   "a": [
+    "En la mesa hay un libro.",
+    "Hay un libro en la mesa."
+   ],
+   "ru": "На столе лежит книга.",
+   "why": "Новый предмет, о котором ещё не говорили, вводит hay."
+  },
+  {
+   "id": "error-006",
+   "sub": "error",
+   "q": "La gente son muy amables.",
+   "a": [
+    "La gente es muy amable."
+   ],
+   "ru": "Люди очень приветливые.",
+   "why": "Gente — единственное число женского рода."
+  },
+  {
+   "id": "error-007",
+   "sub": "error",
+   "q": "Cuando vendrás, hablamos.",
+   "a": [
+    "Cuando vengas, hablamos."
+   ],
+   "ru": "Когда придёшь, поговорим.",
+   "why": "После cuando о будущем — Subjuntivo."
+  },
+  {
+   "id": "error-008",
+   "sub": "error",
+   "q": "Si tendría tiempo, iría contigo.",
+   "a": [
+    "Si tuviera tiempo, iría contigo.",
+    "Si tuviese tiempo, iría contigo."
+   ],
+   "ru": "Если бы у меня было время, я бы пошёл с тобой.",
+   "why": "После si не ставят Condicional: si tuviera."
+  },
+  {
+   "id": "error-009",
+   "sub": "error",
+   "q": "Quiero que vienes a mi casa.",
+   "a": [
+    "Quiero que vengas a mi casa."
+   ],
+   "ru": "Хочу, чтобы ты пришёл ко мне.",
+   "why": "Querer que требует Subjuntivo."
+  },
+  {
+   "id": "error-010",
+   "sub": "error",
+   "q": "Le lo doy mañana.",
+   "a": [
+    "Se lo doy mañana."
+   ],
+   "ru": "Я отдам ему это завтра.",
+   "why": "Le перед lo превращается в se."
+  },
+  {
+   "id": "error-011",
+   "sub": "error",
+   "q": "Me lavo mis manos.",
+   "a": [
+    "Me lavo las manos."
+   ],
+   "ru": "Я мою руки.",
+   "why": "Чьи руки, уже ясно из me: с частями тела нужен артикль."
+  },
+  {
+   "id": "error-012",
+   "sub": "error",
+   "q": "Este regalo es para tú.",
+   "a": [
+    "Este regalo es para ti."
+   ],
+   "ru": "Этот подарок для тебя.",
+   "why": "После предлога — ti."
+  },
+  {
+   "id": "error-013",
+   "sub": "error",
+   "q": "Sueño sobre un viaje a Japón.",
+   "a": [
+    "Sueño con un viaje a Japón."
+   ],
+   "ru": "Мечтаю о поездке в Японию.",
+   "why": "Soñar con — мечтать о."
+  },
+  {
+   "id": "error-014",
+   "sub": "error",
+   "q": "Conozco Marta desde hace años.",
+   "a": [
+    "Conozco a Marta desde hace años."
+   ],
+   "ru": "Я знаю Марту много лет.",
+   "why": "Перед человеком в роли прямого дополнения нужно a."
+  },
+  {
+   "id": "error-015",
+   "sub": "error",
+   "q": "No quiero té, pero café.",
+   "a": [
+    "No quiero té, sino café."
+   ],
+   "ru": "Я хочу не чай, а кофе.",
+   "why": "Одно исправляем другим — sino."
+  },
+  {
+   "id": "error-016",
+   "sub": "error",
+   "q": "Este vino es más mejor.",
+   "a": [
+    "Este vino es mejor."
+   ],
+   "ru": "Это вино лучше.",
+   "why": "Mejor уже сравнительная степень, más не нужно."
+  },
+  {
+   "id": "error-017",
+   "sub": "error",
+   "q": "Tengo muy trabajo esta semana.",
+   "a": [
+    "Tengo mucho trabajo esta semana."
+   ],
+   "ru": "На этой неделе у меня много работы.",
+   "why": "Перед существительным — mucho."
+  },
+  {
+   "id": "error-018",
+   "sub": "error",
+   "q": "Vino nadie a la reunión.",
+   "a": [
+    "No vino nadie a la reunión.",
+    "Nadie vino a la reunión.",
+    "A la reunión no vino nadie."
+   ],
+   "ru": "На собрание никто не пришёл.",
+   "why": "Если nadie стоит после глагола, перед глаголом нужно no."
+  },
+  {
+   "id": "error-019",
+   "sub": "error",
+   "q": "Vivo aquí por cinco años.",
+   "a": [
+    "Vivo aquí desde hace cinco años.",
+    "Llevo cinco años viviendo aquí.",
+    "Hace cinco años que vivo aquí.",
+    "Llevo viviendo aquí cinco años.",
+    "Vivo aquí hace cinco años."
+   ],
+   "ru": "Я живу здесь уже пять лет.",
+   "why": "Действие продолжается: desde hace или llevar + gerundio."
+  },
+  {
+   "id": "error-020",
+   "sub": "error",
+   "q": "¿Qué es tu número de teléfono?",
+   "a": [
+    "¿Cuál es tu número de teléfono?"
+   ],
+   "ru": "Какой у тебя номер телефона?",
+   "why": "Выбираем один из возможных номеров — cuál. ¿Qué es? просит определение."
+  },
+  {
+   "id": "error-021",
+   "sub": "error",
+   "q": "Quiero otro un café.",
+   "a": [
+    "Quiero otro café."
+   ],
+   "ru": "Хочу ещё один кофе.",
+   "why": "Перед otro и после него нет un."
+  },
+  {
+   "id": "error-022",
+   "sub": "error",
+   "q": "La problema es grave.",
+   "a": [
+    "El problema es grave."
+   ],
+   "ru": "Проблема серьёзная.",
+   "why": "Problema — мужского рода."
+  }
+ ]
+}

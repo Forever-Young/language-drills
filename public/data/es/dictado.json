@@ -1,0 +1,198 @@
+{
+ "id": "dictado",
+ "title": "Диктант",
+ "blurb": "Фраза звучит вслух, вы её записываете: ударения, h, b и v, слитно или раздельно.",
+ "ref": {
+  "label": "Раздел 40",
+  "url": "https://spanish.f-y.name/40.html#чтение-и-произношение"
+ },
+ "subs": [
+  {
+   "id": "dictation",
+   "label": "Записать на слух",
+   "kind": "dictation"
+  }
+ ],
+ "items": [
+  {
+   "id": "dictation-001",
+   "sub": "dictation",
+   "a": [
+    "Ayer hablé con mi hermano."
+   ],
+   "ru": "Вчера я говорил с братом.",
+   "why": "Hablé — ударение на последнем слоге: это прошедшее «я говорил». Hable без ударения — Subjuntivo."
+  },
+  {
+   "id": "dictation-002",
+   "sub": "dictation",
+   "a": [
+    "¿Dónde vives ahora?"
+   ],
+   "ru": "Где ты сейчас живёшь?",
+   "why": "Вопросительное dónde пишется с ударением; ahora — с немой h внутри."
+  },
+  {
+   "id": "dictation-003",
+   "sub": "dictation",
+   "a": [
+    "Vamos a ver una película."
+   ],
+   "ru": "Мы посмотрим фильм.",
+   "why": "Ver и vamos — через v, хотя звук такой же, как у b. В película ударение на третьем слоге с конца."
+  },
+  {
+   "id": "dictation-004",
+   "sub": "dictation",
+   "a": [
+    "Hay mucha gente en la calle."
+   ],
+   "ru": "На улице много людей.",
+   "why": "Hay (есть) — с h; gente — через g; calle — через ll."
+  },
+  {
+   "id": "dictation-005",
+   "sub": "dictation",
+   "a": [
+    "No sé si mañana lloverá."
+   ],
+   "ru": "Не знаю, будет ли завтра дождь.",
+   "why": "Sé (знаю) — с ударением, чтобы не спутать с se. Lloverá — будущее время, ударение в конце."
+  },
+  {
+   "id": "dictation-006",
+   "sub": "dictation",
+   "a": [
+    "Mi abuelo vive en un pueblo pequeño."
+   ],
+   "ru": "Мой дедушка живёт в маленькой деревне.",
+   "why": "Abuelo и pueblo — через b, vive — через v."
+  },
+  {
+   "id": "dictation-007",
+   "sub": "dictation",
+   "a": [
+    "Quiero un kilo de naranjas."
+   ],
+   "ru": "Хочу килограмм апельсинов.",
+   "why": "Звук /k/ перед ie пишется qu: quiero."
+  },
+  {
+   "id": "dictation-008",
+   "sub": "dictation",
+   "a": [
+    "He olvidado las llaves en casa."
+   ],
+   "ru": "Я забыл ключи дома.",
+   "why": "He — форма haber, поэтому с h; olvidado — через v."
+  },
+  {
+   "id": "dictation-009",
+   "sub": "dictation",
+   "a": [
+    "¿Por qué no me llamaste?"
+   ],
+   "ru": "Почему ты мне не позвонил?",
+   "why": "В вопросе por qué пишется раздельно и с ударением."
+  },
+  {
+   "id": "dictation-010",
+   "sub": "dictation",
+   "a": [
+    "Él siempre llega tarde."
+   ],
+   "ru": "Он всегда опаздывает.",
+   "why": "Él (он) — с ударением, el (артикль) — без него."
+  },
+  {
+   "id": "dictation-011",
+   "sub": "dictation",
+   "a": [
+    "Trabajo aquí desde hace tres años."
+   ],
+   "ru": "Я работаю здесь три года.",
+   "why": "Hace — с h; aquí — ударение на последнем слоге; años — через ñ."
+  },
+  {
+   "id": "dictation-012",
+   "sub": "dictation",
+   "a": [
+    "Necesito que me ayudes."
+   ],
+   "ru": "Мне нужно, чтобы ты мне помог.",
+   "why": "Necesito: сначала c, потом s. После necesito que — Subjuntivo: ayudes."
+  },
+  {
+   "id": "dictation-013",
+   "sub": "dictation",
+   "a": [
+    "La cocina está sucia."
+   ],
+   "ru": "Кухня грязная.",
+   "why": "Está (находится в состоянии) — с ударением, esta (эта) — без него."
+  },
+  {
+   "id": "dictation-014",
+   "sub": "dictation",
+   "a": [
+    "Compré zapatos y una camisa azul."
+   ],
+   "ru": "Я купил ботинки и синюю рубашку.",
+   "why": "Zapatos и azul — через z; compré — прошедшее, с ударением."
+  },
+  {
+   "id": "dictation-015",
+   "sub": "dictation",
+   "a": [
+    "Todavía no han vuelto."
+   ],
+   "ru": "Они ещё не вернулись.",
+   "why": "Todavía: ударение разделяет i и a. Vuelto и todavía — через v."
+  },
+  {
+   "id": "dictation-016",
+   "sub": "dictation",
+   "a": [
+    "El médico me dijo que descansara."
+   ],
+   "ru": "Врач сказал мне отдохнуть.",
+   "why": "Médico — ударение на третьем слоге с конца; dijo — через j."
+  },
+  {
+   "id": "dictation-017",
+   "sub": "dictation",
+   "a": [
+    "Haz lo que quieras."
+   ],
+   "ru": "Делай что хочешь.",
+   "why": "Haz — императив от hacer, поэтому с h и z."
+  },
+  {
+   "id": "dictation-018",
+   "sub": "dictation",
+   "a": [
+    "Sería mejor ir a pie."
+   ],
+   "ru": "Лучше было бы пойти пешком.",
+   "why": "В sería ударение разделяет i и a."
+  },
+  {
+   "id": "dictation-019",
+   "sub": "dictation",
+   "a": [
+    "Cierra la ventana, que hace frío."
+   ],
+   "ru": "Закрой окно, холодно.",
+   "why": "В frío ударение разделяет i и o; ventana — через v."
+  },
+  {
+   "id": "dictation-020",
+   "sub": "dictation",
+   "a": [
+    "¿Has visto mis gafas?"
+   ],
+   "ru": "Ты видел мои очки?",
+   "why": "Has — форма haber, с h; visto — через v."
+  }
+ ]
+}

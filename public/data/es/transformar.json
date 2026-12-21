@@ -1,0 +1,241 @@
+{
+ "id": "transformar",
+ "title": "Преобразуй фразу",
+ "blurb": "Поставить в прошлое, заменить дополнения местоимениями, передать чужие слова, сделать вежливее.",
+ "ref": {
+  "label": "Раздел 6",
+  "url": "https://spanish.f-y.name/06.html#выбор-форм"
+ },
+ "subs": [
+  {
+   "id": "time",
+   "label": "Другое время",
+   "kind": "transform"
+  },
+  {
+   "id": "pron",
+   "label": "Местоимения вместо слов",
+   "kind": "transform"
+  },
+  {
+   "id": "order",
+   "label": "Приказ, запрет, просьба",
+   "kind": "transform"
+  }
+ ],
+ "items": [
+  {
+   "id": "time-001",
+   "sub": "time",
+   "q": "Voy al mercado.",
+   "a": [
+    "Ayer fui al mercado."
+   ],
+   "ru": "Иду на рынок.",
+   "task": "Начните с ayer.",
+   "why": "Ayer — законченный день, поэтому Indefinido: fui."
+  },
+  {
+   "id": "time-002",
+   "sub": "time",
+   "q": "Hacemos la cena juntos.",
+   "a": [
+    "Ayer hicimos la cena juntos."
+   ],
+   "ru": "Готовим ужин вместе.",
+   "task": "Начните с ayer.",
+   "why": "Hacer в Indefinido: hice, hiciste, hizo, hicimos…"
+  },
+  {
+   "id": "time-003",
+   "sub": "time",
+   "q": "Marta me dice la verdad.",
+   "a": [
+    "Ayer Marta me dijo la verdad."
+   ],
+   "ru": "Марта говорит мне правду.",
+   "task": "Начните с ayer.",
+   "why": "Decir в Indefinido: dije, dijiste, dijo…"
+  },
+  {
+   "id": "time-004",
+   "sub": "time",
+   "q": "Juego al fútbol todos los días.",
+   "a": [
+    "Antes jugaba al fútbol todos los días."
+   ],
+   "ru": "Играю в футбол каждый день.",
+   "task": "Начните с antes: раньше так было всегда.",
+   "why": "Привычка в прошлом — Imperfecto."
+  },
+  {
+   "id": "time-005",
+   "sub": "time",
+   "q": "Vivimos en el centro.",
+   "a": [
+    "Antes vivíamos en el centro."
+   ],
+   "ru": "Живём в центре.",
+   "task": "Начните с antes.",
+   "why": "Прежнее положение дел — Imperfecto: vivíamos."
+  },
+  {
+   "id": "time-006",
+   "sub": "time",
+   "q": "Tengo tiempo.",
+   "a": [
+    "Mañana tendré tiempo."
+   ],
+   "ru": "У меня есть время.",
+   "task": "Начните с mañana, используйте Futuro Simple.",
+   "why": "Основа будущего у tener — tendr-."
+  },
+  {
+   "id": "time-007",
+   "sub": "time",
+   "q": "Salimos temprano.",
+   "a": [
+    "Mañana saldremos temprano."
+   ],
+   "ru": "Выходим рано.",
+   "task": "Начните с mañana, используйте Futuro Simple.",
+   "why": "Основа будущего у salir — saldr-."
+  },
+  {
+   "id": "pron-001",
+   "sub": "pron",
+   "q": "Doy el libro a Pedro.",
+   "a": [
+    "Se lo doy."
+   ],
+   "ru": "Даю книгу Педро.",
+   "task": "Замените оба дополнения местоимениями.",
+   "why": "Le + lo = se lo."
+  },
+  {
+   "id": "pron-002",
+   "sub": "pron",
+   "q": "Compro las flores.",
+   "a": [
+    "Las compro."
+   ],
+   "ru": "Покупаю цветы.",
+   "task": "Замените дополнение местоимением.",
+   "why": "Las flores — женский род, множественное число: las."
+  },
+  {
+   "id": "pron-003",
+   "sub": "pron",
+   "q": "Voy a llamar a mi madre.",
+   "a": [
+    "Voy a llamarla.",
+    "La voy a llamar."
+   ],
+   "ru": "Собираюсь позвонить маме.",
+   "task": "Замените дополнение местоимением.",
+   "why": "Местоимение стоит после инфинитива слитно или перед voy."
+  },
+  {
+   "id": "pron-004",
+   "sub": "pron",
+   "q": "Escribo una carta a mis amigos.",
+   "a": [
+    "Se la escribo."
+   ],
+   "ru": "Пишу письмо друзьям.",
+   "task": "Замените оба дополнения местоимениями.",
+   "why": "Les + la = se la."
+  },
+  {
+   "id": "pron-005",
+   "sub": "pron",
+   "q": "Abre la puerta.",
+   "a": [
+    "Ábrela."
+   ],
+   "ru": "Открой дверь.",
+   "task": "Замените дополнение местоимением.",
+   "why": "С утвердительным императивом местоимение пишется слитно, появляется ударение."
+  },
+  {
+   "id": "pron-006",
+   "sub": "pron",
+   "q": "No abras la puerta.",
+   "a": [
+    "No la abras."
+   ],
+   "ru": "Не открывай дверь.",
+   "task": "Замените дополнение местоимением.",
+   "why": "В запрете местоимение стоит перед глаголом."
+  },
+  {
+   "id": "order-001",
+   "sub": "order",
+   "q": "Ven aquí.",
+   "a": [
+    "No vengas aquí."
+   ],
+   "ru": "Иди сюда.",
+   "task": "Превратите в запрет.",
+   "why": "Запрет — это Presente de Subjuntivo: no vengas."
+  },
+  {
+   "id": "order-002",
+   "sub": "order",
+   "q": "Ponlo en la mesa.",
+   "a": [
+    "No lo pongas en la mesa."
+   ],
+   "ru": "Поставь это на стол.",
+   "task": "Превратите в запрет.",
+   "why": "В запрете — Subjuntivo, а местоимение переходит вперёд."
+  },
+  {
+   "id": "order-003",
+   "sub": "order",
+   "q": "Dime la verdad.",
+   "a": [
+    "Dígame la verdad."
+   ],
+   "ru": "Скажи мне правду.",
+   "task": "Скажите то же на usted.",
+   "why": "Форма usted: diga + me."
+  },
+  {
+   "id": "order-004",
+   "sub": "order",
+   "q": "Espera un momento.",
+   "a": [
+    "Espere un momento."
+   ],
+   "ru": "Подожди минуту.",
+   "task": "Скажите то же на usted.",
+   "why": "Форма usted у глаголов на -ar: espere."
+  },
+  {
+   "id": "order-005",
+   "sub": "order",
+   "q": "Quiero un café.",
+   "a": [
+    "Quería un café.",
+    "Quisiera un café.",
+    "Querría un café."
+   ],
+   "ru": "Хочу кофе.",
+   "task": "Сделайте просьбу вежливее, изменив только глагол.",
+   "why": "Quería и quisiera смягчают просьбу."
+  },
+  {
+   "id": "order-006",
+   "sub": "order",
+   "q": "¿Puedes ayudarme?",
+   "a": [
+    "¿Podrías ayudarme?",
+    "¿Podría ayudarme?"
+   ],
+   "ru": "Можешь мне помочь?",
+   "task": "Сделайте просьбу вежливее, изменив только глагол.",
+   "why": "Condicional звучит мягче."
+  }
+ ]
+}

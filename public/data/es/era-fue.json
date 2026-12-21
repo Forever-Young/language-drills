@@ -1,0 +1,279 @@
+{
+ "id": "era-fue",
+ "title": "Era или fue: одна ситуация, две фразы",
+ "blurb": "Фон или событие: что меняется, если сказать era, а не fue, sabía, а не supe.",
+ "ref": {
+  "label": "Раздел 6",
+  "url": "https://spanish.f-y.name/06.html#выбор-форм"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать по смыслу"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "La película ___ aburrida, así que nos fuimos a la mitad.",
+   "opts": [
+    "era",
+    "fue"
+   ],
+   "a": [
+    "era"
+   ],
+   "ru": "Фильм был скучный, и мы ушли с середины.",
+   "why": "Описываем фильм по ходу просмотра, он ещё не кончился: Imperfecto."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "El concierto ___ un éxito: aplaudieron diez minutos.",
+   "opts": [
+    "era",
+    "fue"
+   ],
+   "a": [
+    "fue"
+   ],
+   "ru": "Концерт имел успех: аплодировали десять минут.",
+   "why": "Итог всего события — Indefinido."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Cuando llegamos, ya ___ de noche.",
+   "opts": [
+    "era",
+    "fue"
+   ],
+   "a": [
+    "era"
+   ],
+   "ru": "Когда мы приехали, уже была ночь.",
+   "why": "Время суток как фон — Imperfecto."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ayer ___ mi cumpleaños y lo celebramos en casa.",
+   "opts": [
+    "era",
+    "fue"
+   ],
+   "a": [
+    "fue"
+   ],
+   "ru": "Вчера был мой день рождения, и мы отметили его дома.",
+   "why": "Событие вчерашнего дня рассматриваем целиком: Indefinido."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "De pequeña, Ana ___ muy tímida.",
+   "opts": [
+    "era",
+    "fue"
+   ],
+   "a": [
+    "era"
+   ],
+   "ru": "В детстве Ана была очень застенчивой.",
+   "why": "Описание в прошлом — Imperfecto."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Picasso ___ pintor toda su vida.",
+   "opts": [
+    "era",
+    "fue"
+   ],
+   "a": [
+    "fue"
+   ],
+   "ru": "Пикассо был художником всю жизнь.",
+   "why": "Срок назван целиком (toda su vida), поэтому Indefinido."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Me llamó Luis: ___ enfermo y no podía venir.",
+   "opts": [
+    "estaba",
+    "estuvo"
+   ],
+   "a": [
+    "estaba"
+   ],
+   "ru": "Мне позвонил Луис: он болел и не мог прийти.",
+   "why": "Состояние в момент звонка — Imperfecto."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "___ enfermo tres días y luego volvió al trabajo.",
+   "opts": [
+    "Estaba",
+    "Estuvo"
+   ],
+   "a": [
+    "Estuvo"
+   ],
+   "ru": "Он проболел три дня и вернулся на работу.",
+   "why": "Срок назван, состояние кончилось: Indefinido."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Había atasco, por eso ___ dos horas de camino.",
+   "opts": [
+    "teníamos",
+    "tuvimos"
+   ],
+   "a": [
+    "tuvimos"
+   ],
+   "ru": "Были пробки, поэтому мы ехали два часа.",
+   "why": "Длительность подсчитана до конца — Indefinido."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Mientras ___, sonó el teléfono.",
+   "opts": [
+    "cenábamos",
+    "cenamos"
+   ],
+   "a": [
+    "cenábamos"
+   ],
+   "ru": "Пока мы ужинали, зазвонил телефон.",
+   "why": "Действие, внутри которого произошло другое, — Imperfecto."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "Supe la verdad en marzo.",
+   "opts": [
+    "Я узнал правду в марте.",
+    "Я знал правду в марте."
+   ],
+   "a": [
+    "Я узнал правду в марте."
+   ],
+   "why": "Saber в Indefinido — момент, когда узнали. «Знал» — sabía."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Ya sabía la verdad.",
+   "opts": [
+    "Я уже знал правду.",
+    "Я уже узнал правду."
+   ],
+   "a": [
+    "Я уже знал правду."
+   ],
+   "why": "Sabía — состояние: знание уже было."
+  },
+  {
+   "id": "meaning-003",
+   "sub": "meaning",
+   "q": "No quiso venir.",
+   "opts": [
+    "Он отказался прийти.",
+    "Он не хотел приходить (пришёл или нет, не сказано)."
+   ],
+   "a": [
+    "Он отказался прийти."
+   ],
+   "why": "No quiso — решил и не пришёл. No quería — только нежелание."
+  },
+  {
+   "id": "meaning-004",
+   "sub": "meaning",
+   "q": "No quería venir.",
+   "opts": [
+    "Он отказался прийти.",
+    "Он не хотел приходить (пришёл или нет, не сказано)."
+   ],
+   "a": [
+    "Он не хотел приходить (пришёл или нет, не сказано)."
+   ],
+   "why": "Imperfecto описывает нежелание, а чем кончилось, не говорит."
+  },
+  {
+   "id": "meaning-005",
+   "sub": "meaning",
+   "q": "Conocí a tu hermano en Lugo.",
+   "opts": [
+    "Я познакомился с твоим братом в Луго.",
+    "Я был знаком с твоим братом в Луго."
+   ],
+   "a": [
+    "Я познакомился с твоим братом в Луго."
+   ],
+   "why": "Conocer в Indefinido — момент знакомства."
+  },
+  {
+   "id": "meaning-006",
+   "sub": "meaning",
+   "q": "Pudimos entrar.",
+   "opts": [
+    "Нам удалось войти.",
+    "Мы могли войти (вошли или нет, не сказано)."
+   ],
+   "a": [
+    "Нам удалось войти."
+   ],
+   "why": "Pudimos — возможность была и осуществилась."
+  },
+  {
+   "id": "meaning-007",
+   "sub": "meaning",
+   "q": "Iba a llamarte.",
+   "opts": [
+    "Я собирался тебе позвонить.",
+    "Я ходил тебе звонить."
+   ],
+   "a": [
+    "Я собирался тебе позвонить."
+   ],
+   "why": "Iba a + инфинитив — намерение, которое не осуществилось или прервалось."
+  },
+  {
+   "id": "meaning-008",
+   "sub": "meaning",
+   "q": "Cuando entré, Marta se iba.",
+   "opts": [
+    "Марта как раз уходила.",
+    "Марта ушла после того, как я вошёл."
+   ],
+   "a": [
+    "Марта как раз уходила."
+   ],
+   "why": "Imperfecto — действие шло в тот момент."
+  },
+  {
+   "id": "meaning-009",
+   "sub": "meaning",
+   "q": "Cuando entré, Marta se fue.",
+   "opts": [
+    "Марта как раз уходила.",
+    "Марта ушла после того, как я вошёл."
+   ],
+   "a": [
+    "Марта ушла после того, как я вошёл."
+   ],
+   "why": "Два Indefinido — два события подряд."
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "id": "pares-oido",
+ "title": "Похоже на слух",
+ "blurb": "Pero или perro, hablo или habló, caro или carro: одно слово звучит, два на экране.",
+ "ref": {
+  "label": "Раздел 40",
+  "url": "https://spanish.f-y.name/40.html#чтение-и-произношение"
+ },
+ "subs": [
+  {
+   "id": "acento",
+   "label": "Где ударение",
+   "kind": "hear"
+  },
+  {
+   "id": "sonido",
+   "label": "Какой звук",
+   "kind": "hear"
+  }
+ ],
+ "items": [
+  {
+   "id": "acento-001",
+   "sub": "acento",
+   "opts": [
+    "hablo",
+    "habló"
+   ],
+   "a": [
+    "habló"
+   ],
+   "ru": "он поговорил",
+   "why": "Habló — «он поговорил», ударение в конце. Hablo — «я говорю»."
+  },
+  {
+   "id": "acento-002",
+   "sub": "acento",
+   "opts": [
+    "hablo",
+    "habló"
+   ],
+   "a": [
+    "hablo"
+   ],
+   "ru": "я говорю",
+   "why": "Hablo — «я говорю», ударение на первом слоге. Habló — «он поговорил»."
+  },
+  {
+   "id": "acento-003",
+   "sub": "acento",
+   "opts": [
+    "llego",
+    "llegó"
+   ],
+   "a": [
+    "llegó"
+   ],
+   "ru": "он приехал",
+   "why": "Llegó — «он приехал», llego — «я приезжаю»."
+  },
+  {
+   "id": "acento-004",
+   "sub": "acento",
+   "opts": [
+    "compro",
+    "compró"
+   ],
+   "a": [
+    "compro"
+   ],
+   "ru": "я покупаю",
+   "why": "Compro — «я покупаю», compró — «он купил»."
+  },
+  {
+   "id": "acento-005",
+   "sub": "acento",
+   "opts": [
+    "papá",
+    "papa"
+   ],
+   "a": [
+    "papá"
+   ],
+   "ru": "папа",
+   "why": "Papá — папа, papa — картофель (в Латинской Америке) или Папа Римский."
+  },
+  {
+   "id": "acento-006",
+   "sub": "acento",
+   "opts": [
+    "esta",
+    "está"
+   ],
+   "a": [
+    "está"
+   ],
+   "ru": "находится",
+   "why": "Está — форма estar, esta — «эта»."
+  },
+  {
+   "id": "acento-007",
+   "sub": "acento",
+   "opts": [
+    "termino",
+    "término",
+    "terminó"
+   ],
+   "a": [
+    "término"
+   ],
+   "ru": "термин, срок",
+   "why": "Término — термин или срок, termino — «я заканчиваю», terminó — «он закончил»."
+  },
+  {
+   "id": "acento-008",
+   "sub": "acento",
+   "opts": [
+    "termino",
+    "término",
+    "terminó"
+   ],
+   "a": [
+    "terminó"
+   ],
+   "ru": "он закончил",
+   "why": "Terminó — «он закончил», ударение в конце."
+  },
+  {
+   "id": "acento-009",
+   "sub": "acento",
+   "opts": [
+    "hablara",
+    "hablará"
+   ],
+   "a": [
+    "hablará"
+   ],
+   "ru": "он будет говорить",
+   "why": "Hablará — будущее время, hablara — Imperfecto de Subjuntivo."
+  },
+  {
+   "id": "acento-010",
+   "sub": "acento",
+   "opts": [
+    "sabana",
+    "sábana"
+   ],
+   "a": [
+    "sábana"
+   ],
+   "ru": "простыня",
+   "why": "Sábana — простыня, sabana — саванна."
+  },
+  {
+   "id": "acento-011",
+   "sub": "acento",
+   "opts": [
+    "trabajo",
+    "trabajó"
+   ],
+   "a": [
+    "trabajó"
+   ],
+   "ru": "он поработал",
+   "why": "Trabajó — «он поработал», trabajo — «я работаю» или «работа»."
+  },
+  {
+   "id": "sonido-001",
+   "sub": "sonido",
+   "opts": [
+    "pero",
+    "perro"
+   ],
+   "a": [
+    "perro"
+   ],
+   "ru": "собака",
+   "why": "Rr — долгий раскатистый звук: perro. Pero — «но»."
+  },
+  {
+   "id": "sonido-002",
+   "sub": "sonido",
+   "opts": [
+    "pero",
+    "perro"
+   ],
+   "a": [
+    "pero"
+   ],
+   "ru": "но",
+   "why": "Одиночное r между гласными — короткий удар языка: pero."
+  },
+  {
+   "id": "sonido-003",
+   "sub": "sonido",
+   "opts": [
+    "caro",
+    "carro"
+   ],
+   "a": [
+    "carro"
+   ],
+   "ru": "телега; в Латинской Америке — машина",
+   "why": "Carro — с раскатистым rr, caro — «дорогой»."
+  },
+  {
+   "id": "sonido-004",
+   "sub": "sonido",
+   "opts": [
+    "cero",
+    "cerro"
+   ],
+   "a": [
+    "cero"
+   ],
+   "ru": "ноль",
+   "why": "Cero — ноль, cerro — холм или «я закрываю»."
+  },
+  {
+   "id": "sonido-005",
+   "sub": "sonido",
+   "opts": [
+    "ahora",
+    "ahorra"
+   ],
+   "a": [
+    "ahorra"
+   ],
+   "ru": "он экономит",
+   "why": "Ahorra — форма ahorrar, ahora — «сейчас»."
+  },
+  {
+   "id": "sonido-006",
+   "sub": "sonido",
+   "opts": [
+    "pelo",
+    "pero"
+   ],
+   "a": [
+    "pelo"
+   ],
+   "ru": "волосы",
+   "why": "L и r различаются: pelo — волосы, pero — «но»."
+  },
+  {
+   "id": "sonido-007",
+   "sub": "sonido",
+   "opts": [
+    "cana",
+    "caña"
+   ],
+   "a": [
+    "caña"
+   ],
+   "ru": "тростник; в Испании — стакан разливного пива",
+   "why": "Ñ — мягкий звук: caña. Cana — седой волос."
+  },
+  {
+   "id": "sonido-008",
+   "sub": "sonido",
+   "opts": [
+    "sueno",
+    "sueño"
+   ],
+   "a": [
+    "sueño"
+   ],
+   "ru": "сон; мечта",
+   "why": "Sueño — сон, sueno — «я звучу»."
+  },
+  {
+   "id": "sonido-009",
+   "sub": "sonido",
+   "opts": [
+    "jamón",
+    "jabón"
+   ],
+   "a": [
+    "jabón"
+   ],
+   "ru": "мыло",
+   "why": "Jabón — мыло, jamón — хамон. Различают их m и b."
+  },
+  {
+   "id": "sonido-010",
+   "sub": "sonido",
+   "opts": [
+    "coro",
+    "corro"
+   ],
+   "a": [
+    "corro"
+   ],
+   "ru": "я бегу",
+   "why": "Corro — «я бегу», coro — хор."
+  }
+ ]
+}

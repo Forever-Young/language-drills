@@ -1,0 +1,241 @@
+{
+ "id": "modismos",
+ "title": "Идиомы",
+ "blurb": "Meter la pata, estar en las nubes, costar un ojo de la cara: узнать и вставить.",
+ "ref": {
+  "label": "Раздел 56",
+  "url": "https://spanish.f-y.name/56.html#идиомы"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Вставить слово"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "He metido la ___: le he preguntado por su exmarido.",
+   "opts": [
+    "pata",
+    "mano",
+    "nariz"
+   ],
+   "a": [
+    "pata"
+   ],
+   "ru": "Я сел в лужу: спросил её о бывшем муже.",
+   "why": "Meter la pata — допустить неловкость, сесть в лужу."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "El coche me costó un ___ de la cara.",
+   "opts": [
+    "ojo",
+    "diente",
+    "pelo"
+   ],
+   "a": [
+    "ojo"
+   ],
+   "ru": "Машина обошлась мне в копеечку.",
+   "why": "Costar un ojo de la cara — стоить очень дорого."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Está lloviendo a ___.",
+   "opts": [
+    "cántaros",
+    "ríos",
+    "vasos"
+   ],
+   "a": [
+    "cántaros"
+   ],
+   "ru": "Льёт как из ведра.",
+   "why": "Llover a cántaros, дословно «кувшинами»."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "No me tomes el ___.",
+   "opts": [
+    "pelo",
+    "ojo",
+    "pie"
+   ],
+   "a": [
+    "pelo"
+   ],
+   "ru": "Не морочь мне голову.",
+   "why": "Tomar el pelo — дурачить, разыгрывать."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ese examen fue pan ___.",
+   "opts": [
+    "comido",
+    "duro",
+    "blanco"
+   ],
+   "a": [
+    "comido"
+   ],
+   "ru": "Экзамен был проще простого.",
+   "why": "Ser pan comido — быть пустяком."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "He dormido como un ___.",
+   "opts": [
+    "tronco",
+    "gato",
+    "río"
+   ],
+   "a": [
+    "tronco"
+   ],
+   "ru": "Я спал как убитый.",
+   "why": "Dormir como un tronco, дословно «как бревно»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Marta siempre está en las ___.",
+   "opts": [
+    "nubes",
+    "flores",
+    "calles"
+   ],
+   "a": [
+    "nubes"
+   ],
+   "ru": "Марта вечно витает в облаках.",
+   "why": "Estar en las nubes — быть рассеянным."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Me quedé en ___: no recordaba nada.",
+   "opts": [
+    "blanco",
+    "negro",
+    "azul"
+   ],
+   "a": [
+    "blanco"
+   ],
+   "ru": "У меня всё вылетело из головы.",
+   "why": "Quedarse en blanco — внезапно всё забыть."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Echa una ___ a tu hermano.",
+   "opts": [
+    "mano",
+    "pierna",
+    "boca"
+   ],
+   "a": [
+    "mano"
+   ],
+   "ru": "Помоги брату.",
+   "why": "Echar una mano — помочь."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "Se me hace la boca agua.",
+   "opts": [
+    "У меня слюнки текут.",
+    "Мне хочется пить.",
+    "Я проболтался."
+   ],
+   "a": [
+    "У меня слюнки текут."
+   ],
+   "why": "Дословно: «рот становится водой»."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Hay gato encerrado.",
+   "opts": [
+    "Здесь что-то нечисто.",
+    "Кошка потерялась.",
+    "Стало тесно."
+   ],
+   "a": [
+    "Здесь что-то нечисто."
+   ],
+   "why": "Дословно: «заперт кот». Говорят, когда подозревают обман."
+  },
+  {
+   "id": "meaning-003",
+   "sub": "meaning",
+   "q": "Me importa un pimiento.",
+   "opts": [
+    "Мне наплевать.",
+    "Мне это очень важно.",
+    "Это стоит дёшево."
+   ],
+   "a": [
+    "Мне наплевать."
+   ],
+   "why": "Дословно: «важно, как перец», то есть совсем не важно."
+  },
+  {
+   "id": "meaning-004",
+   "sub": "meaning",
+   "q": "Está como una cabra.",
+   "opts": [
+    "Он совсем чокнутый.",
+    "Он очень голоден.",
+    "Он упрямый."
+   ],
+   "a": [
+    "Он совсем чокнутый."
+   ],
+   "why": "Дословно: «он как коза»."
+  },
+  {
+   "id": "meaning-005",
+   "sub": "meaning",
+   "q": "No tiene pelos en la lengua.",
+   "opts": [
+    "Он говорит прямо.",
+    "Он молчалив.",
+    "Он врёт."
+   ],
+   "a": [
+    "Он говорит прямо."
+   ],
+   "why": "Дословно: «нет волос на языке»."
+  },
+  {
+   "id": "meaning-006",
+   "sub": "meaning",
+   "q": "Más vale tarde que nunca.",
+   "opts": [
+    "Лучше поздно, чем никогда.",
+    "Поздно уже не нужно.",
+    "Утро вечера мудренее."
+   ],
+   "a": [
+    "Лучше поздно, чем никогда."
+   ],
+   "why": "Más vale… que… — «лучше…, чем…»."
+  }
+ ]
+}

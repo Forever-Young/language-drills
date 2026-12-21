@@ -1,0 +1,191 @@
+{
+ "id": "ordenar",
+ "title": "Собери фразу",
+ "blurb": "Расставить слова по порядку: место местоимений, no, ya, прилагательных и вопросов.",
+ "ref": {
+  "label": "Раздел 17",
+  "url": "https://spanish.f-y.name/17.html"
+ },
+ "subs": [
+  {
+   "id": "build",
+   "label": "Собрать из слов",
+   "kind": "build"
+  }
+ ],
+ "items": [
+  {
+   "id": "build-001",
+   "sub": "build",
+   "a": [
+    "Nunca me lo has dicho."
+   ],
+   "ru": "Ты мне никогда этого не говорил.",
+   "why": "Nunca стоит перед глаголом, поэтому no не нужно; местоимения — перед has."
+  },
+  {
+   "id": "build-002",
+   "sub": "build",
+   "a": [
+    "No se lo digas a nadie."
+   ],
+   "ru": "Никому этого не говори.",
+   "why": "В запрете местоимения стоят перед глаголом: no se lo digas."
+  },
+  {
+   "id": "build-003",
+   "sub": "build",
+   "a": [
+    "¿Cuánto tiempo llevas esperando?"
+   ],
+   "ru": "Сколько времени ты уже ждёшь?",
+   "why": "Llevar + gerundio: сколько уже длится действие."
+  },
+  {
+   "id": "build-004",
+   "sub": "build",
+   "a": [
+    "Me gustaría reservar una mesa para dos."
+   ],
+   "ru": "Я бы хотел забронировать столик на двоих.",
+   "why": "Me gustaría + инфинитив — вежливая просьба."
+  },
+  {
+   "id": "build-005",
+   "sub": "build",
+   "a": [
+    "Ya no trabajo en esa empresa.",
+    "En esa empresa ya no trabajo."
+   ],
+   "ru": "Я больше не работаю в той компании.",
+   "why": "Ya no — больше не."
+  },
+  {
+   "id": "build-006",
+   "sub": "build",
+   "a": [
+    "Todavía no he terminado el informe.",
+    "No he terminado todavía el informe.",
+    "No he terminado el informe todavía."
+   ],
+   "ru": "Я ещё не закончил отчёт.",
+   "why": "Todavía no + Perfecto — «ещё не»."
+  },
+  {
+   "id": "build-007",
+   "sub": "build",
+   "a": [
+    "A mi hermana le encantan los gatos.",
+    "Los gatos le encantan a mi hermana.",
+    "Le encantan los gatos a mi hermana."
+   ],
+   "ru": "Моя сестра обожает кошек.",
+   "why": "A mi hermana поясняет le; глагол согласуется с los gatos."
+  },
+  {
+   "id": "build-008",
+   "sub": "build",
+   "a": [
+    "El libro que me prestaste es buenísimo."
+   ],
+   "ru": "Книга, которую ты мне одолжил, замечательная.",
+   "why": "Que вводит придаточное сразу после el libro."
+  },
+  {
+   "id": "build-009",
+   "sub": "build",
+   "a": [
+    "Se me ha olvidado tu nombre.",
+    "Tu nombre se me ha olvidado."
+   ],
+   "ru": "Я забыл, как тебя зовут.",
+   "why": "Se me ha olvidado: «у меня само забылось»."
+  },
+  {
+   "id": "build-010",
+   "sub": "build",
+   "a": [
+    "No creo que venga hoy.",
+    "No creo que hoy venga.",
+    "Hoy no creo que venga."
+   ],
+   "ru": "Не думаю, что он сегодня придёт.",
+   "why": "No creo que + Subjuntivo."
+  },
+  {
+   "id": "build-011",
+   "sub": "build",
+   "a": [
+    "¿Podrías decirme dónde está la salida?"
+   ],
+   "ru": "Не мог бы ты сказать, где выход?",
+   "why": "В косвенном вопросе dónde сохраняет ударение, глагол идёт сразу после него."
+  },
+  {
+   "id": "build-012",
+   "sub": "build",
+   "a": [
+    "Si lo hubiera sabido no habría venido.",
+    "No habría venido si lo hubiera sabido."
+   ],
+   "ru": "Если бы я это знал, я бы не пришёл.",
+   "why": "Упущенное условие: hubiera sabido + habría venido."
+  },
+  {
+   "id": "build-013",
+   "sub": "build",
+   "a": [
+    "Acabo de hablar con ella."
+   ],
+   "ru": "Я только что с ней говорил.",
+   "why": "Acabar de + инфинитив — только что."
+  },
+  {
+   "id": "build-014",
+   "sub": "build",
+   "a": [
+    "Es la mejor película que he visto."
+   ],
+   "ru": "Это лучший фильм, который я видел.",
+   "why": "La mejor стоит перед существительным."
+  },
+  {
+   "id": "build-015",
+   "sub": "build",
+   "a": [
+    "Cuanto más duermo más cansado estoy.",
+    "Más cansado estoy cuanto más duermo."
+   ],
+   "ru": "Чем больше я сплю, тем больше устаю.",
+   "why": "Cuanto más…, más…"
+  },
+  {
+   "id": "build-016",
+   "sub": "build",
+   "a": [
+    "Hace mucho que no nos vemos."
+   ],
+   "ru": "Мы давно не виделись.",
+   "why": "Hace mucho que no + Presente."
+  },
+  {
+   "id": "build-017",
+   "sub": "build",
+   "a": [
+    "Quiero que me lo expliques otra vez.",
+    "Quiero que otra vez me lo expliques."
+   ],
+   "ru": "Хочу, чтобы ты мне ещё раз это объяснил.",
+   "why": "Querer que + Subjuntivo; me lo — перед глаголом."
+  },
+  {
+   "id": "build-018",
+   "sub": "build",
+   "a": [
+    "No tengo ni idea de qué hacer."
+   ],
+   "ru": "Понятия не имею, что делать.",
+   "why": "No tener ni idea de + вопрос с инфинитивом."
+  }
+ ]
+}

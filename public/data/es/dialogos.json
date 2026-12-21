@@ -1,0 +1,281 @@
+{
+ "id": "dialogos",
+ "title": "Диалоги по ситуациям",
+ "blurb": "В кафе, у врача, в магазине, по телефону: выберите уместный ответ.",
+ "ref": {
+  "label": "Раздел 48",
+  "url": "https://spanish.f-y.name/48.html"
+ },
+ "subs": [
+  {
+   "id": "cafe",
+   "label": "Кафе и магазин",
+   "kind": "reply"
+  },
+  {
+   "id": "medico",
+   "label": "Врач, учреждения, жильё",
+   "kind": "reply"
+  },
+  {
+   "id": "amigos",
+   "label": "Телефон и друзья",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "cafe-001",
+   "sub": "cafe",
+   "q": "Camarero: ¿Qué le pongo?",
+   "opts": [
+    "Un café con leche, por favor.",
+    "Soy un café con leche.",
+    "Pongo un café."
+   ],
+   "a": [
+    "Un café con leche, por favor."
+   ],
+   "ru": "Официант: Что вам принести?",
+   "why": "¿Qué le pongo? — «что вам подать». Достаточно назвать заказ."
+  },
+  {
+   "id": "cafe-002",
+   "sub": "cafe",
+   "q": "Camarero: ¿Algo más?",
+   "opts": [
+    "Nada más, gracias.",
+    "Ya no más quiero.",
+    "De nada."
+   ],
+   "a": [
+    "Nada más, gracias."
+   ],
+   "ru": "Официант: Что-нибудь ещё?",
+   "why": "Nada más — «больше ничего»."
+  },
+  {
+   "id": "cafe-003",
+   "sub": "cafe",
+   "q": "Вы закончили есть и хотите заплатить.",
+   "opts": [
+    "¿Me trae la cuenta, por favor?",
+    "¿Cuánto cuento?",
+    "Deme la factura del piso."
+   ],
+   "a": [
+    "¿Me trae la cuenta, por favor?"
+   ],
+   "why": "Счёт в кафе — la cuenta."
+  },
+  {
+   "id": "cafe-004",
+   "sub": "cafe",
+   "q": "Dependienta: ¿Le puedo ayudar? — Вы просто смотрите.",
+   "opts": [
+    "No, gracias, solo estoy mirando.",
+    "No, solo soy mirando.",
+    "Sí, mírame."
+   ],
+   "a": [
+    "No, gracias, solo estoy mirando."
+   ],
+   "ru": "Продавщица: Вам помочь?",
+   "why": "Estoy mirando — «я просто смотрю»."
+  },
+  {
+   "id": "cafe-005",
+   "sub": "cafe",
+   "q": "Рубашка мала, нужен размер больше.",
+   "opts": [
+    "¿Tiene una talla más?",
+    "¿Tiene un número de teléfono más?",
+    "¿Es usted más grande?"
+   ],
+   "a": [
+    "¿Tiene una talla más?"
+   ],
+   "why": "Talla — размер одежды, número — размер обуви."
+  },
+  {
+   "id": "cafe-006",
+   "sub": "cafe",
+   "q": "Cajero: ¿En efectivo o con tarjeta?",
+   "opts": [
+    "Con tarjeta, por favor.",
+    "En tarjeta de visita.",
+    "Por la tarjeta."
+   ],
+   "a": [
+    "Con tarjeta, por favor."
+   ],
+   "ru": "Кассир: Наличными или картой?",
+   "why": "Pagar con tarjeta, но en efectivo."
+  },
+  {
+   "id": "medico-001",
+   "sub": "medico",
+   "q": "Médica: ¿Qué le pasa?",
+   "opts": [
+    "Me duele la garganta desde ayer.",
+    "Duelo la garganta.",
+    "Mi garganta es dolor."
+   ],
+   "a": [
+    "Me duele la garganta desde ayer."
+   ],
+   "ru": "Врач: Что вас беспокоит?",
+   "why": "Me duele + часть тела с артиклем."
+  },
+  {
+   "id": "medico-002",
+   "sub": "medico",
+   "q": "Médica: ¿Es alérgico a algo?",
+   "opts": [
+    "Sí, a la penicilina.",
+    "Sí, de penicilina.",
+    "Sí, con la penicilina."
+   ],
+   "a": [
+    "Sí, a la penicilina."
+   ],
+   "ru": "Врач: У вас есть на что-нибудь аллергия?",
+   "why": "Alérgico a."
+  },
+  {
+   "id": "medico-003",
+   "sub": "medico",
+   "q": "Funcionario: ¿Tiene cita previa?",
+   "opts": [
+    "Sí, a las diez y media.",
+    "Sí, tengo una cita romántica.",
+    "No, ayer comí."
+   ],
+   "a": [
+    "Sí, a las diez y media."
+   ],
+   "ru": "Служащий: Вы записаны?",
+   "why": "Cita previa — предварительная запись."
+  },
+  {
+   "id": "medico-004",
+   "sub": "medico",
+   "q": "Funcionaria: Le falta una fotocopia.",
+   "opts": [
+    "¿Dónde puedo hacerla?",
+    "Me falta usted.",
+    "No hay de qué."
+   ],
+   "a": [
+    "¿Dónde puedo hacerla?"
+   ],
+   "ru": "Служащая: У вас не хватает копии.",
+   "why": "Le falta — «вам не хватает»; hacer una fotocopia — сделать копию."
+  },
+  {
+   "id": "medico-005",
+   "sub": "medico",
+   "q": "Casero: ¿Algún problema con el piso? — Не работает отопление.",
+   "opts": [
+    "Sí, la calefacción no funciona.",
+    "Sí, la calefacción no trabaja.",
+    "Sí, el calor está cerrado."
+   ],
+   "a": [
+    "Sí, la calefacción no funciona."
+   ],
+   "ru": "Хозяин: Какие-то проблемы с квартирой?",
+   "why": "О технике — funcionar, а trabajar — о людях."
+  },
+  {
+   "id": "amigos-001",
+   "sub": "amigos",
+   "q": "(teléfono) ¿Está Marta? — Марты нет дома.",
+   "opts": [
+    "No, ha salido. ¿Quiere dejar un recado?",
+    "No, no es Marta.",
+    "Sí, ha salido."
+   ],
+   "a": [
+    "No, ha salido. ¿Quiere dejar un recado?"
+   ],
+   "ru": "(по телефону) Марта дома?",
+   "why": "Dejar un recado — оставить сообщение."
+  },
+  {
+   "id": "amigos-002",
+   "sub": "amigos",
+   "q": "(teléfono) ¿De parte de quién?",
+   "opts": [
+    "De Pavel, un compañero.",
+    "Parto mañana.",
+    "De nadie."
+   ],
+   "a": [
+    "De Pavel, un compañero."
+   ],
+   "ru": "(по телефону) Кто её спрашивает?",
+   "why": "¿De parte de quién? — «как вас представить»."
+  },
+  {
+   "id": "amigos-003",
+   "sub": "amigos",
+   "q": "¿Quedamos el sábado? — Вы заняты в субботу, предложите другой день.",
+   "opts": [
+    "El sábado no puedo. ¿Te viene bien el domingo?",
+    "Me quedo el sábado.",
+    "Quedo bien."
+   ],
+   "a": [
+    "El sábado no puedo. ¿Te viene bien el domingo?"
+   ],
+   "ru": "Встретимся в субботу?",
+   "why": "¿Te viene bien…? — «тебе удобно?»."
+  },
+  {
+   "id": "amigos-004",
+   "sub": "amigos",
+   "q": "¡Hombre, cuánto tiempo!",
+   "opts": [
+    "¡Ya ves! ¿Qué es de tu vida?",
+    "Dos horas.",
+    "Son las tres."
+   ],
+   "a": [
+    "¡Ya ves! ¿Qué es de tu vida?"
+   ],
+   "ru": "Ну надо же, сколько лет!",
+   "why": "Это приветствие, а не вопрос о времени. ¿Qué es de tu vida? — «как ты поживаешь?»."
+  },
+  {
+   "id": "amigos-005",
+   "sub": "amigos",
+   "q": "¿Te apetece ir al cine?",
+   "opts": [
+    "Vale, ¿a qué hora?",
+    "Sí, me apetezco.",
+    "Apetezco mucho."
+   ],
+   "a": [
+    "Vale, ¿a qué hora?"
+   ],
+   "ru": "Не хочешь сходить в кино?",
+   "why": "Apetecer работает как gustar: me apetece."
+  },
+  {
+   "id": "amigos-006",
+   "sub": "amigos",
+   "q": "Muchas gracias por todo.",
+   "opts": [
+    "De nada, para eso estamos.",
+    "Por favor.",
+    "Nada de gracias."
+   ],
+   "a": [
+    "De nada, para eso estamos."
+   ],
+   "ru": "Большое спасибо за всё.",
+   "why": "На gracias отвечают de nada; por favor — это «пожалуйста» в просьбе."
+  }
+ ]
+}

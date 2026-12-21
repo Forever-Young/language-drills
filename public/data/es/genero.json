@@ -1,0 +1,357 @@
+{
+ "id": "genero",
+ "title": "Род существительных",
+ "blurb": "El mapa, la mano, el agua, el capital и la capital: слова, где окончание обманывает.",
+ "ref": {
+  "label": "Раздел 20",
+  "url": "https://spanish.f-y.name/20.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать артикль"
+  },
+  {
+   "id": "form",
+   "label": "Вписать прилагательное"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ mapa está en la pared.",
+   "opts": [
+    "El",
+    "La"
+   ],
+   "a": [
+    "El"
+   ],
+   "ru": "Карта на стене.",
+   "why": "Mapa — мужского рода, хотя кончается на -a."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Me duele ___ mano.",
+   "opts": [
+    "el",
+    "la"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "У меня болит рука.",
+   "why": "Mano — женского рода, хотя кончается на -o."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___ agua está fría.",
+   "opts": [
+    "El",
+    "La"
+   ],
+   "a": [
+    "El"
+   ],
+   "ru": "Вода холодная.",
+   "why": "Перед ударным a- ставят el, но слово остаётся женским: el agua fría."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ problema tiene solución.",
+   "opts": [
+    "El",
+    "La"
+   ],
+   "a": [
+    "El"
+   ],
+   "ru": "У проблемы есть решение.",
+   "why": "Слова на -ma греческого происхождения — мужского рода."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Mañana es ___ día de la reunión.",
+   "opts": [
+    "el",
+    "la"
+   ],
+   "a": [
+    "el"
+   ],
+   "ru": "Завтра день собрания.",
+   "why": "Día — мужского рода: el día, buenos días."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ moto es de Javier.",
+   "opts": [
+    "El",
+    "La"
+   ],
+   "a": [
+    "La"
+   ],
+   "ru": "Мотоцикл — Хавьера.",
+   "why": "Moto — сокращение от motocicleta, женский род."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "¿Has visto ___ foto?",
+   "opts": [
+    "el",
+    "la"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "Ты видел фотографию?",
+   "why": "Foto — сокращение от fotografía, женский род."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "___ idioma más difícil es el primero.",
+   "opts": [
+    "El",
+    "La"
+   ],
+   "a": [
+    "El"
+   ],
+   "ru": "Самый трудный язык — первый.",
+   "why": "Idioma — мужского рода."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___ capital de Perú es Lima.",
+   "opts": [
+    "El",
+    "La"
+   ],
+   "a": [
+    "La"
+   ],
+   "ru": "Столица Перу — Лима.",
+   "why": "La capital — столица, el capital — капитал, деньги."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "No tenemos ___ capital para abrir otra tienda.",
+   "opts": [
+    "el",
+    "la"
+   ],
+   "a": [
+    "el"
+   ],
+   "ru": "У нас нет капитала, чтобы открыть ещё один магазин.",
+   "why": "El capital — капитал, la capital — столица."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ leche está en la nevera.",
+   "opts": [
+    "El",
+    "La"
+   ],
+   "a": [
+    "La"
+   ],
+   "ru": "Молоко в холодильнике.",
+   "why": "Leche — женского рода; окончание -e рода не подсказывает."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ sal, por favor.",
+   "opts": [
+    "El",
+    "La"
+   ],
+   "a": [
+    "La"
+   ],
+   "ru": "Соль, пожалуйста.",
+   "why": "Sal — женского рода: la sal."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Cruza ___ puente.",
+   "opts": [
+    "el",
+    "la"
+   ],
+   "a": [
+    "el"
+   ],
+   "ru": "Перейди мост.",
+   "why": "Puente — мужского рода."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "___ viaje fue largo.",
+   "opts": [
+    "El",
+    "La"
+   ],
+   "a": [
+    "El"
+   ],
+   "ru": "Поездка была долгой.",
+   "why": "Слова на -aje — мужского рода: el viaje, el garaje."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "___ sistema funciona.",
+   "opts": [
+    "El",
+    "La"
+   ],
+   "a": [
+    "El"
+   ],
+   "ru": "Система работает.",
+   "why": "Sistema — мужского рода, как problema и programa."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Tengo ___ costumbre de madrugar.",
+   "opts": [
+    "el",
+    "la"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "У меня привычка вставать рано.",
+   "why": "Слова на -umbre — женского рода."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "___ policía me ayudó: se llama Raúl.",
+   "opts": [
+    "El",
+    "La"
+   ],
+   "a": [
+    "El"
+   ],
+   "ru": "Полицейский помог мне, его зовут Рауль.",
+   "why": "El policía — полицейский, la policía — полиция или женщина-полицейский."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "___ cura del pueblo dice misa a las doce.",
+   "opts": [
+    "El",
+    "La"
+   ],
+   "a": [
+    "El"
+   ],
+   "ru": "Деревенский священник служит мессу в двенадцать.",
+   "why": "El cura — священник, la cura — лечение."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Cambia ___ orden de los capítulos: este va primero.",
+   "opts": [
+    "el",
+    "la"
+   ],
+   "a": [
+    "el"
+   ],
+   "ru": "Поменяй порядок глав: эта идёт первой.",
+   "why": "El orden — порядок, la orden — приказ."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "El agua está muy ___ (frío).",
+   "a": [
+    "fría"
+   ],
+   "ru": "Вода очень холодная.",
+   "why": "El — только из-за ударного a-; agua женского рода."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Tiene las manos ___ (pequeño).",
+   "a": [
+    "pequeñas"
+   ],
+   "ru": "У него маленькие руки.",
+   "why": "Mano — женского рода: las manos pequeñas."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Es un problema ___ (serio).",
+   "a": [
+    "serio"
+   ],
+   "ru": "Это серьёзная проблема.",
+   "why": "Problema — мужского рода."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Pasamos unos días ___ (estupendo).",
+   "a": [
+    "estupendos"
+   ],
+   "ru": "Мы провели несколько чудесных дней.",
+   "why": "Día — мужского рода."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "He hecho unas fotos ___ (precioso).",
+   "a": [
+    "preciosas"
+   ],
+   "ru": "Я сделал чудесные фотографии.",
+   "why": "Foto — женского рода."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Necesito un mapa ___ (nuevo).",
+   "a": [
+    "nuevo"
+   ],
+   "ru": "Мне нужна новая карта.",
+   "why": "Mapa — мужского рода."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "El águila es ___ (rápido).",
+   "a": [
+    "rápida"
+   ],
+   "ru": "Орёл быстрый.",
+   "why": "Águila — женского рода, el стоит из-за ударного a-."
+  }
+ ]
+}

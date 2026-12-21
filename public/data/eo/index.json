@@ -22,6 +22,14 @@
   {
    "id": "chisla",
    "title": "Написание и числа"
+  },
+  {
+   "id": "rech",
+   "title": "Живая речь"
+  },
+  {
+   "id": "practica",
+   "title": "Порядок слов и ошибки"
   }
  ],
  "topics": [
@@ -240,6 +248,155 @@
    "count": 31,
    "slug": "nombroj",
    "group": "chisla"
+  },
+  {
+   "id": "kunmetitaj-vortoj",
+   "title": "Составные слова",
+   "blurb": "Dormoĉambro, akvofalo, legolampo: собрать слово из корней и понять готовое.",
+   "ref": {
+    "label": "Раздел 18",
+    "url": "https://esperanto.f-y.name/18.html"
+   },
+   "count": 17,
+   "slug": "kunmetitaj-vortoj",
+   "group": "slova"
+  },
+  {
+   "id": "familio",
+   "title": "Семья и родство",
+   "blurb": "Bopatro, nevo, duonfrato, geonkloj: кто кому кем приходится.",
+   "ref": {
+    "label": "Раздел 37",
+    "url": "https://esperanto.f-y.name/37.html"
+   },
+   "count": 12,
+   "slug": "familio",
+   "group": "slova"
+  },
+  {
+   "id": "pardonpeto",
+   "title": "Извиниться и пожалеть о сделанном",
+   "blurb": "Pardonu, mi bedaŭras, mi devus esti farinta: извинения и сожаление.",
+   "ref": {
+    "label": "Раздел 31",
+    "url": "https://esperanto.f-y.name/31.html#извинения-и-сожаление"
+   },
+   "count": 12,
+   "slug": "pardonpeto",
+   "group": "rech"
+  },
+  {
+   "id": "petoj",
+   "title": "Просьбы, советы, обещания",
+   "blurb": "Bonvolu, vi devus, mi promesas, zorgu ke: попросить, посоветовать, предупредить.",
+   "ref": {
+    "label": "Раздел 32",
+    "url": "https://esperanto.f-y.name/32.html#просьбы-и-советы"
+   },
+   "count": 12,
+   "slug": "petoj",
+   "group": "rech"
+  },
+  {
+   "id": "emocioj",
+   "title": "Эмоции и настроение",
+   "blurb": "Mi ĝojas, mi enuas, tio tedas min, vi mankas al mi: сказать, что чувствуешь.",
+   "ref": {
+    "label": "Раздел 33",
+    "url": "https://esperanto.f-y.name/33.html#эмоции-и-настроение"
+   },
+   "count": 11,
+   "slug": "emocioj",
+   "group": "rech"
+  },
+  {
+   "id": "konversacio",
+   "title": "Как вести разговор",
+   "blurb": "Aŭskultu, cetere, kiel mi diru, ĝis: начать, перебить, сменить тему и попрощаться.",
+   "ref": {
+    "label": "Раздел 34",
+    "url": "https://esperanto.f-y.name/34.html#вести-разговор"
+   },
+   "count": 11,
+   "slug": "konversacio",
+   "group": "rech"
+  },
+  {
+   "id": "gxentileco",
+   "title": "Вежливость",
+   "blurb": "Bonvolu, mi ŝatus, bedaŭrinde, estimata: смягчить просьбу, отказать, начать письмо.",
+   "ref": {
+    "label": "Раздел 28",
+    "url": "https://esperanto.f-y.name/28.html"
+   },
+   "count": 10,
+   "slug": "gxentileco",
+   "group": "rech"
+  },
+  {
+   "id": "idiotismoj",
+   "title": "Идиомы и пословицы",
+   "blurb": "Krokodili, elefanto el muŝo, kato en sako: узнать и вставить.",
+   "ref": {
+    "label": "Раздел 34",
+    "url": "https://esperanto.f-y.name/34.html"
+   },
+   "count": 12,
+   "slug": "idiotismoj",
+   "group": "rech"
+  },
+  {
+   "id": "dialogoj",
+   "title": "Диалоги по ситуациям",
+   "blurb": "В кафе, у врача, в гостинице, на встрече: выберите уместный ответ.",
+   "ref": {
+    "label": "Раздел 29",
+    "url": "https://esperanto.f-y.name/29.html"
+   },
+   "count": 12,
+   "slug": "dialogoj",
+   "group": "rech"
+  },
+  {
+   "id": "eraroj",
+   "title": "Найди ошибку",
+   "blurb": "Фразы с типичными ошибками русскоязычных: исправьте прямо в строке.",
+   "ref": {
+    "label": "Раздел 43",
+    "url": "https://esperanto.f-y.name/43.html#ошибки-русскоязычных"
+   },
+   "count": 20,
+   "slug": "eraroj",
+   "group": "practica"
+  },
+  {
+   "id": "transformo",
+   "title": "Преобразуй фразу",
+   "blurb": "Другое время, вопрос, «бы», желание, пассив.",
+   "ref": {
+    "label": "Раздел 13",
+    "url": "https://esperanto.f-y.name/13.html"
+   },
+   "count": 13,
+   "slug": "transformo",
+   "group": "practica"
+  },
+  {
+   "id": "vortordo",
+   "title": "Собери фразу",
+   "blurb": "Расставить слова: ĉu, ne, nur, ju pli… des pli….",
+   "ref": {
+    "label": "Раздел 12",
+    "url": "https://esperanto.f-y.name/12.html"
+   },
+   "count": 10,
+   "slug": "vortordo",
+   "group": "practica"
   }
- ]
+ ],
+ "speed": {
+  "file": "afiksoj-speed",
+  "title": "Слова на время",
+  "text": "Приставки и суффиксы: сколько слов вы соберёте за минуту"
+ }
 }

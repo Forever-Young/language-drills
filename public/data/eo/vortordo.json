@@ -1,0 +1,110 @@
+{
+ "id": "vortordo",
+ "title": "Собери фразу",
+ "blurb": "Расставить слова: ĉu, ne, nur, ju pli… des pli….",
+ "ref": {
+  "label": "Раздел 12",
+  "url": "https://esperanto.f-y.name/12.html"
+ },
+ "subs": [
+  {
+   "id": "build",
+   "label": "Собрать из слов",
+   "kind": "build"
+  }
+ ],
+ "items": [
+  {
+   "id": "build-001",
+   "sub": "build",
+   "a": [
+    "Ĉu vi parolas Esperanton?"
+   ],
+   "ru": "Вы говорите на эсперанто?",
+   "why": "Ĉu — в начале."
+  },
+  {
+   "id": "build-002",
+   "sub": "build",
+   "a": [
+    "Mi ne plu loĝas tie."
+   ],
+   "ru": "Я там больше не живу.",
+   "why": "Ne plu — перед глаголом."
+  },
+  {
+   "id": "build-003",
+   "sub": "build",
+   "a": [
+    "Ju pli frue des pli bone."
+   ],
+   "ru": "Чем раньше, тем лучше.",
+   "why": "Ju… des…"
+  },
+  {
+   "id": "build-004",
+   "sub": "build",
+   "a": [
+    "Mi volas ke vi venu hejmen."
+   ],
+   "ru": "Хочу, чтобы ты пришёл домой.",
+   "why": "Voli, ke + -u."
+  },
+  {
+   "id": "build-005",
+   "sub": "build",
+   "a": [
+    "La libro kiun mi legas estas interesa."
+   ],
+   "ru": "Книга, которую я читаю, интересная.",
+   "why": "Kiun — сразу после libro."
+  },
+  {
+   "id": "build-006",
+   "sub": "build",
+   "a": [
+    "Ŝi demandis ĉu ni venos morgaŭ."
+   ],
+   "ru": "Она спросила, придём ли мы завтра.",
+   "why": "Ĉu вводит косвенный вопрос."
+  },
+  {
+   "id": "build-007",
+   "sub": "build",
+   "a": [
+    "Pardonu ke mi ĝenas vin."
+   ],
+   "ru": "Извините, что беспокою.",
+   "why": "Pardonu, ke…"
+  },
+  {
+   "id": "build-008",
+   "sub": "build",
+   "a": [
+    "Kiu ajn venos estos bonvena."
+   ],
+   "ru": "Кто бы ни пришёл, ему будут рады.",
+   "why": "Ajn — сразу после kiu."
+  },
+  {
+   "id": "build-009",
+   "sub": "build",
+   "a": [
+    "Kiel longe vi jam lernas Esperanton?",
+    "Kiel longe jam vi lernas Esperanton?"
+   ],
+   "ru": "Как давно ты уже учишь эсперанто?",
+   "why": "Kiel longe — в начале."
+  },
+  {
+   "id": "build-010",
+   "sub": "build",
+   "a": [
+    "Se mi havus tempon mi venus.",
+    "Mi venus se mi havus tempon."
+   ],
+   "ru": "Если бы у меня было время, я бы пришёл.",
+   "why": "-us в обеих частях."
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "id": "kunmetitaj-vortoj",
+ "title": "Составные слова",
+ "blurb": "Dormoĉambro, akvofalo, legolampo: собрать слово из корней и понять готовое.",
+ "ref": {
+  "label": "Раздел 18",
+  "url": "https://esperanto.f-y.name/18.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать слово"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  },
+  {
+   "id": "form",
+   "label": "Собрать слово"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Комната для сна — ___.",
+   "opts": [
+    "dormoĉambro",
+    "ĉambrodormo",
+    "dormejĉambra"
+   ],
+   "a": [
+    "dormoĉambro"
+   ],
+   "ru": "Главный корень справа: ĉambro — комната.",
+   "why": "Смысловой центр стоит справа."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Билет на поезд — ___.",
+   "opts": [
+    "trajnbileto",
+    "biletotrajno",
+    "trajnigo"
+   ],
+   "a": [
+    "trajnbileto"
+   ],
+   "ru": "Главный корень справа: bileto — билет.",
+   "why": "Trajno + bileto."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Водопад — ___.",
+   "opts": [
+    "akvofalo",
+    "falakvo",
+    "akvejo"
+   ],
+   "a": [
+    "akvofalo"
+   ],
+   "ru": "«Падение воды».",
+   "why": "Akvo + falo. Falakvo значило бы «падающая вода»."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Лампа для чтения — ___.",
+   "opts": [
+    "legolampo",
+    "lampolego",
+    "legilo"
+   ],
+   "a": [
+    "legolampo"
+   ],
+   "ru": "Lampo — лампа.",
+   "why": "Lego + lampo."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Словарь — ___.",
+   "opts": [
+    "vortaro",
+    "vortejo",
+    "vortisto"
+   ],
+   "a": [
+    "vortaro"
+   ],
+   "ru": "«Собрание слов».",
+   "why": "Суффикс -ar- — совокупность."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Вокзал — ___.",
+   "opts": [
+    "stacidomo",
+    "domstacio",
+    "staciisto"
+   ],
+   "a": [
+    "stacidomo"
+   ],
+   "ru": "Domo — дом, здание.",
+   "why": "Stacio + domo."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Школьный автобус — ___.",
+   "opts": [
+    "lerneja buso",
+    "buslernejo",
+    "lernobusejo"
+   ],
+   "a": [
+    "lerneja buso"
+   ],
+   "ru": "Можно и двумя словами.",
+   "why": "Прилагательное на -a часто проще длинного слова."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "ŝlosiltruo",
+   "opts": [
+    "замочная скважина",
+    "потерянный ключ",
+    "связка ключей"
+   ],
+   "a": [
+    "замочная скважина"
+   ],
+   "why": "Ŝlosilo — ключ, truo — дыра."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "tagmanĝo",
+   "opts": [
+    "обед",
+    "завтрак",
+    "ежедневник"
+   ],
+   "a": [
+    "обед"
+   ],
+   "why": "Tago — день, manĝo — еда."
+  },
+  {
+   "id": "meaning-003",
+   "sub": "meaning",
+   "q": "matenmanĝo",
+   "opts": [
+    "завтрак",
+    "ужин",
+    "утренник"
+   ],
+   "a": [
+    "завтрак"
+   ],
+   "why": "Mateno — утро."
+  },
+  {
+   "id": "meaning-004",
+   "sub": "meaning",
+   "q": "vaporŝipo",
+   "opts": [
+    "пароход",
+    "пар над водой",
+    "корабельная труба"
+   ],
+   "a": [
+    "пароход"
+   ],
+   "why": "Vaporo — пар, ŝipo — корабль: центр справа."
+  },
+  {
+   "id": "meaning-005",
+   "sub": "meaning",
+   "q": "poŝtelefono",
+   "opts": [
+    "мобильный телефон",
+    "почтовый телефон",
+    "телефон-автомат"
+   ],
+   "a": [
+    "мобильный телефон"
+   ],
+   "why": "Poŝo — карман. Почта — poŝto."
+  },
+  {
+   "id": "meaning-006",
+   "sub": "meaning",
+   "q": "retejo",
+   "opts": [
+    "сайт",
+    "рыбацкая сеть",
+    "ретушь"
+   ],
+   "a": [
+    "сайт"
+   ],
+   "why": "Reto — сеть, -ej- — место."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "tablo (стол) + tuko (кусок ткани) = ___",
+   "a": [
+    "tablotuko",
+    "tabltuko"
+   ],
+   "ru": "скатерть",
+   "why": "Соединительное -o- удобно для произношения, но не обязательно."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "nokto (ночь) + mezo (середина) = ___",
+   "a": [
+    "noktomezo"
+   ],
+   "ru": "полночь",
+   "why": "Nokto + mezo."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "akvo (вода) + melono (дыня) = ___",
+   "a": [
+    "akvomelono"
+   ],
+   "ru": "арбуз",
+   "why": "Akvo + melono."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "vento (ветер) + muelilo (мельница) = ___",
+   "a": [
+    "ventomuelilo",
+    "ventmuelilo"
+   ],
+   "ru": "ветряная мельница",
+   "why": "Соединительное -o- можно оставить или убрать."
+  }
+ ]
+}

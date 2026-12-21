@@ -1,0 +1,224 @@
+{
+ "id": "eraroj",
+ "title": "Найди ошибку",
+ "blurb": "Фразы с типичными ошибками русскоязычных: исправьте прямо в строке.",
+ "ref": {
+  "label": "Раздел 43",
+  "url": "https://esperanto.f-y.name/43.html#ошибки-русскоязычных"
+ },
+ "subs": [
+  {
+   "id": "error",
+   "label": "Исправить фразу",
+   "kind": "error"
+  }
+ ],
+ "items": [
+  {
+   "id": "error-001",
+   "sub": "error",
+   "q": "Mi vidas kato en la ĝardeno.",
+   "a": [
+    "Mi vidas katon en la ĝardeno."
+   ],
+   "ru": "Я вижу кота в саду.",
+   "why": "Дополнение — с -n."
+  },
+  {
+   "id": "error-002",
+   "sub": "error",
+   "q": "Mi estas studenton.",
+   "a": [
+    "Mi estas studento."
+   ],
+   "ru": "Я студент.",
+   "why": "После esti — без -n."
+  },
+  {
+   "id": "error-003",
+   "sub": "error",
+   "q": "Ŝi havas bela floroj.",
+   "a": [
+    "Ŝi havas belajn florojn."
+   ],
+   "ru": "У неё красивые цветы.",
+   "why": "И -j, и -n у обоих слов."
+  },
+  {
+   "id": "error-004",
+   "sub": "error",
+   "q": "La libroj estas interesa.",
+   "a": [
+    "La libroj estas interesaj."
+   ],
+   "ru": "Книги интересные.",
+   "why": "-j и после estas."
+  },
+  {
+   "id": "error-005",
+   "sub": "error",
+   "q": "Kie vi iras?",
+   "a": [
+    "Kien vi iras?"
+   ],
+   "ru": "Куда ты идёшь?",
+   "why": "Куда — kien."
+  },
+  {
+   "id": "error-006",
+   "sub": "error",
+   "q": "Petro kaj sia frato venis hieraŭ.",
+   "a": [
+    "Petro kaj lia frato venis hieraŭ."
+   ],
+   "ru": "Петро и его брат пришли вчера.",
+   "why": "Sia не входит в подлежащее."
+  },
+  {
+   "id": "error-007",
+   "sub": "error",
+   "q": "Ĉio venis al la festo.",
+   "a": [
+    "Ĉiuj venis al la festo."
+   ],
+   "ru": "На праздник пришли все.",
+   "why": "О людях — ĉiuj."
+  },
+  {
+   "id": "error-008",
+   "sub": "error",
+   "q": "Mi ne vidis neniun.",
+   "a": [
+    "Mi vidis neniun.",
+    "Mi neniun vidis.",
+    "Neniun mi vidis."
+   ],
+   "ru": "Я никого не видел.",
+   "why": "Одно отрицание."
+  },
+  {
+   "id": "error-009",
+   "sub": "error",
+   "q": "Ŝi parolas Esperanton tre bona.",
+   "a": [
+    "Ŝi parolas Esperanton tre bone.",
+    "Ŝi tre bone parolas Esperanton."
+   ],
+   "ru": "Она очень хорошо говорит на эсперанто.",
+   "why": "Как? — -e."
+  },
+  {
+   "id": "error-010",
+   "sub": "error",
+   "q": "Hodiaŭ estas malvarma.",
+   "a": [
+    "Hodiaŭ estas malvarme.",
+    "Estas malvarme hodiaŭ."
+   ],
+   "ru": "Сегодня холодно.",
+   "why": "Безличная фраза — -e."
+  },
+  {
+   "id": "error-011",
+   "sub": "error",
+   "q": "Mia frato estas pli alta kiel mi.",
+   "a": [
+    "Mia frato estas pli alta ol mi."
+   ],
+   "ru": "Мой брат выше меня.",
+   "why": "Pli… ol."
+  },
+  {
+   "id": "error-012",
+   "sub": "error",
+   "q": "Mi volas, ke vi venos kun mi.",
+   "a": [
+    "Mi volas, ke vi venu kun mi."
+   ],
+   "ru": "Хочу, чтобы ты пошёл со мной.",
+   "why": "После voli, ke — -u."
+  },
+  {
+   "id": "error-013",
+   "sub": "error",
+   "q": "Li demandis, se mi venos.",
+   "a": [
+    "Li demandis, ĉu mi venos."
+   ],
+   "ru": "Он спросил, приду ли я.",
+   "why": "«Ли» — ĉu."
+  },
+  {
+   "id": "error-014",
+   "sub": "error",
+   "q": "La pordo malfermas.",
+   "a": [
+    "La pordo malfermiĝas."
+   ],
+   "ru": "Дверь открывается.",
+   "why": "Сама — -iĝ-."
+  },
+  {
+   "id": "error-015",
+   "sub": "error",
+   "q": "Dankon por via helpo.",
+   "a": [
+    "Dankon pro via helpo."
+   ],
+   "ru": "Спасибо за помощь.",
+   "why": "За что — pro."
+  },
+  {
+   "id": "error-016",
+   "sub": "error",
+   "q": "Mi trinkis glason de akvo.",
+   "a": [
+    "Mi trinkis glason da akvo."
+   ],
+   "ru": "Я выпил стакан воды.",
+   "why": "Количество — da."
+  },
+  {
+   "id": "error-017",
+   "sub": "error",
+   "q": "La kunveno komencos en la dua horo.",
+   "a": [
+    "La kunveno komenciĝos je la dua.",
+    "La kunveno komenciĝos je la dua horo."
+   ],
+   "ru": "Встреча начнётся в два.",
+   "why": "Komenciĝi и je la."
+  },
+  {
+   "id": "error-018",
+   "sub": "error",
+   "q": "Mi interesiĝas per muziko.",
+   "a": [
+    "Mi interesiĝas pri muziko."
+   ],
+   "ru": "Я интересуюсь музыкой.",
+   "why": "Interesiĝi pri."
+  },
+  {
+   "id": "error-019",
+   "sub": "error",
+   "q": "Mi scias lin de infaneco.",
+   "a": [
+    "Mi konas lin de infaneco.",
+    "Mi konas lin ekde infaneco."
+   ],
+   "ru": "Я знаю его с детства.",
+   "why": "Знать человека — koni."
+  },
+  {
+   "id": "error-020",
+   "sub": "error",
+   "q": "Mi perdis la buson kaj malfruis.",
+   "a": [
+    "Mi maltrafis la buson kaj malfruis."
+   ],
+   "ru": "Я не успел на автобус и опоздал.",
+   "why": "Не успеть на автобус — maltrafi, perdi — потерять."
+  }
+ ]
+}

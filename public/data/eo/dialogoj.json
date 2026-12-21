@@ -1,0 +1,207 @@
+{
+ "id": "dialogoj",
+ "title": "Диалоги по ситуациям",
+ "blurb": "В кафе, у врача, в гостинице, на встрече: выберите уместный ответ.",
+ "ref": {
+  "label": "Раздел 29",
+  "url": "https://esperanto.f-y.name/29.html"
+ },
+ "subs": [
+  {
+   "id": "kafejo",
+   "label": "Кафе и магазин",
+   "kind": "reply"
+  },
+  {
+   "id": "kuracisto",
+   "label": "Врач и жильё",
+   "kind": "reply"
+  },
+  {
+   "id": "amikoj",
+   "label": "Телефон и встречи",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "kafejo-001",
+   "sub": "kafejo",
+   "q": "Kion vi deziras?",
+   "opts": [
+    "Kafon, mi petas.",
+    "Kafo mi.",
+    "Mi estas kafo."
+   ],
+   "a": [
+    "Kafon, mi petas."
+   ],
+   "ru": "Что вы желаете?",
+   "why": "Дополнение с -n: «(хочу) кофе»."
+  },
+  {
+   "id": "kafejo-002",
+   "sub": "kafejo",
+   "q": "Ĉu ankoraŭ ion?",
+   "opts": [
+    "Ne, tio estas ĉio, dankon.",
+    "Ne, nenio estas mi.",
+    "Jes, neniam."
+   ],
+   "a": [
+    "Ne, tio estas ĉio, dankon."
+   ],
+   "ru": "Что-нибудь ещё?",
+   "why": "«Это всё»."
+  },
+  {
+   "id": "kafejo-003",
+   "sub": "kafejo",
+   "q": "Вы хотите заплатить в кафе.",
+   "opts": [
+    "La fakturon, mi petas.",
+    "La kalkulilon, mi petas.",
+    "La monon, mi petas."
+   ],
+   "a": [
+    "La fakturon, mi petas."
+   ],
+   "why": "Fakturo — счёт, kalkulilo — калькулятор."
+  },
+  {
+   "id": "kafejo-004",
+   "sub": "kafejo",
+   "q": "Ĉu mi povas helpi vin? — Вы просто смотрите.",
+   "opts": [
+    "Dankon, mi nur rigardas.",
+    "Dankon, mi nur vidas.",
+    "Dankon, mi estas vidinda."
+   ],
+   "a": [
+    "Dankon, mi nur rigardas."
+   ],
+   "ru": "Могу вам помочь?",
+   "why": "Rigardi — смотреть, vidi — видеть."
+  },
+  {
+   "id": "kuracisto-001",
+   "sub": "kuracisto",
+   "q": "Kio doloras?",
+   "opts": [
+    "Mi havas dolorojn en la gorĝo ekde hieraŭ.",
+    "La gorĝo estas morgaŭ.",
+    "Mi doloras la kuraciston."
+   ],
+   "a": [
+    "Mi havas dolorojn en la gorĝo ekde hieraŭ."
+   ],
+   "ru": "Что болит?",
+   "why": "Ekde — с какого момента."
+  },
+  {
+   "id": "kuracisto-002",
+   "sub": "kuracisto",
+   "q": "Ĉu vi havas rendevuon?",
+   "opts": [
+    "Jes, je la deka kaj duono.",
+    "Jes, dek kaj duona jaro.",
+    "Jes, kun mia edzino."
+   ],
+   "a": [
+    "Jes, je la deka kaj duono."
+   ],
+   "ru": "Вы записаны?",
+   "why": "Время — je la."
+  },
+  {
+   "id": "kuracisto-003",
+   "sub": "kuracisto",
+   "q": "Ĉu estas problemoj en la ĉambro? — Не работает отопление.",
+   "opts": [
+    "Jes, la hejtado ne funkcias.",
+    "Jes, la hejtado ne laboras kun mi.",
+    "Jes, la hejmo ne iras."
+   ],
+   "a": [
+    "Jes, la hejtado ne funkcias."
+   ],
+   "ru": "Есть ли проблемы в номере?",
+   "why": "О технике — funkcii, а не labori."
+  },
+  {
+   "id": "amikoj-001",
+   "sub": "amikoj",
+   "q": "Halo?",
+   "opts": [
+    "Saluton, parolas Pavel. Ĉu Klara estas hejme?",
+    "Saluton, kiu mi estas?",
+    "Halo, mi telefono."
+   ],
+   "a": [
+    "Saluton, parolas Pavel. Ĉu Klara estas hejme?"
+   ],
+   "ru": "Алло?",
+   "why": "По телефону представляются: parolas…"
+  },
+  {
+   "id": "amikoj-002",
+   "sub": "amikoj",
+   "q": "Ĉu vi estas libera sabate? — Вы заняты, предложите другой день.",
+   "opts": [
+    "Sabate mi ne povas. Ĉu dimanĉe?",
+    "Sabate estas libera.",
+    "Mi estas sabato."
+   ],
+   "a": [
+    "Sabate mi ne povas. Ĉu dimanĉe?"
+   ],
+   "ru": "Ты свободен в субботу?",
+   "why": "Sabate — в субботу."
+  },
+  {
+   "id": "amikoj-003",
+   "sub": "amikoj",
+   "q": "De kie vi venas?",
+   "opts": [
+    "Mi venas el Kazano.",
+    "Mi venas al Kazano.",
+    "Mi venos morgaŭ."
+   ],
+   "a": [
+    "Mi venas el Kazano."
+   ],
+   "ru": "Откуда вы?",
+   "why": "Из — el."
+  },
+  {
+   "id": "amikoj-004",
+   "sub": "amikoj",
+   "q": "Kiel longe vi lernas Esperanton?",
+   "opts": [
+    "Jam du jarojn.",
+    "Antaŭ du jaroj finis.",
+    "Je la dua."
+   ],
+   "a": [
+    "Jam du jarojn."
+   ],
+   "ru": "Как давно ты учишь эсперанто?",
+   "why": "Мера времени — с -n."
+  },
+  {
+   "id": "amikoj-005",
+   "sub": "amikoj",
+   "q": "Vi ne venos hodiaŭ, ĉu? — Вы придёте.",
+   "opts": [
+    "Tamen jes, mi venos!",
+    "Ne, mi venos ne!",
+    "Jes, mi ne venos!"
+   ],
+   "a": [
+    "Tamen jes, mi venos!"
+   ],
+   "ru": "Ты сегодня не придёшь, да?",
+   "why": "Tamen jes снимает двусмысленность."
+  }
+ ]
+}

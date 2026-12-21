@@ -1,0 +1,181 @@
+{
+ "id": "familio",
+ "title": "Семья и родство",
+ "blurb": "Bopatro, nevo, duonfrato, geonkloj: кто кому кем приходится.",
+ "ref": {
+  "label": "Раздел 37",
+  "url": "https://esperanto.f-y.name/37.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать слово"
+  },
+  {
+   "id": "form",
+   "label": "Вписать слово"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "La frato de mia patrino estas mia ___.",
+   "opts": [
+    "onklo",
+    "kuzo",
+    "nevo"
+   ],
+   "a": [
+    "onklo"
+   ],
+   "ru": "Брат моей мамы — мой дядя.",
+   "why": "Onklo — дядя."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "La filino de mia onklo estas mia ___.",
+   "opts": [
+    "kuzino",
+    "nevino",
+    "nepino"
+   ],
+   "a": [
+    "kuzino"
+   ],
+   "ru": "Дочь моего дяди — моя двоюродная сестра.",
+   "why": "Kuzino."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "La filo de mia fratino estas mia ___.",
+   "opts": [
+    "nevo",
+    "nepo",
+    "kuzo"
+   ],
+   "a": [
+    "nevo"
+   ],
+   "ru": "Сын моей сестры — мой племянник.",
+   "why": "Nevo — племянник, nepo — внук."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "La filo de mia filino estas mia ___.",
+   "opts": [
+    "nepo",
+    "nevo",
+    "bofilo"
+   ],
+   "a": [
+    "nepo"
+   ],
+   "ru": "Сын моей дочери — мой внук.",
+   "why": "Nepo — внук."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "La patro de mia edzino estas mia ___.",
+   "opts": [
+    "bopatro",
+    "duonpatro",
+    "baptopatro"
+   ],
+   "a": [
+    "bopatro"
+   ],
+   "ru": "Отец моей жены — мой тесть.",
+   "why": "Bo- — родство через брак, duon- — через новый брак родителя."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "La edzo de mia filino estas mia ___.",
+   "opts": [
+    "bofilo",
+    "bofrato",
+    "duonfilo"
+   ],
+   "a": [
+    "bofilo"
+   ],
+   "ru": "Муж моей дочери — мой зять.",
+   "why": "Bofilo."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "La nova edzo de mia patrino estas mia ___.",
+   "opts": [
+    "duonpatro",
+    "bopatro",
+    "avo"
+   ],
+   "a": [
+    "duonpatro"
+   ],
+   "ru": "Новый муж моей мамы — мой отчим.",
+   "why": "Duonpatro."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Mi havas fraton kaj fratinon. Ili estas miaj ___.",
+   "opts": [
+    "gefratoj",
+    "fratoj",
+    "fratinoj"
+   ],
+   "a": [
+    "gefratoj"
+   ],
+   "ru": "У меня брат и сестра.",
+   "why": "Ge- — люди обоих полов вместе."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "La patrino de mia patro estas mia ___.",
+   "a": [
+    "avino"
+   ],
+   "ru": "Мать моего отца — моя бабушка.",
+   "why": "Avo + -in-."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Mia patro kaj mia patrino estas miaj ___.",
+   "a": [
+    "gepatroj"
+   ],
+   "ru": "Мой отец и моя мать — мои родители.",
+   "why": "Ge- + patroj."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "La fratino de mia patro estas mia ___.",
+   "a": [
+    "onklino"
+   ],
+   "ru": "Сестра моего отца — моя тётя.",
+   "why": "Onklo + -in-."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "La frato de mia edzo estas mia ___.",
+   "a": [
+    "bofrato"
+   ],
+   "ru": "Брат моего мужа — мой деверь.",
+   "why": "Bo- + frato."
+  }
+ ]
+}

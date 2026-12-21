@@ -1,0 +1,181 @@
+{
+ "id": "pardonpeto",
+ "title": "Извиниться и пожалеть о сделанном",
+ "blurb": "Pardonu, mi bedaŭras, mi devus esti farinta: извинения и сожаление.",
+ "ref": {
+  "label": "Раздел 31",
+  "url": "https://esperanto.f-y.name/31.html#извинения-и-сожаление"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать слово"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___, kie estas la stacidomo?",
+   "opts": [
+    "Pardonu",
+    "Bedaŭras",
+    "Domaĝe"
+   ],
+   "a": [
+    "Pardonu"
+   ],
+   "ru": "Извините, где вокзал?",
+   "why": "Обратиться к незнакомому — pardonu."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Pardonu ___ la malfruo.",
+   "opts": [
+    "pro",
+    "por ke",
+    "da"
+   ],
+   "a": [
+    "pro"
+   ],
+   "ru": "Извините за опоздание.",
+   "why": "Причина — pro."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Pardonu, ___ mi malfruis.",
+   "opts": [
+    "ke",
+    "kiu",
+    "por"
+   ],
+   "a": [
+    "ke"
+   ],
+   "ru": "Извините, что я опоздал.",
+   "why": "Перед предложением — ke."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Mi bedaŭras, ke vi ne ___ veni.",
+   "opts": [
+    "povas",
+    "povi",
+    "povu"
+   ],
+   "a": [
+    "povas"
+   ],
+   "ru": "Жаль, что ты не можешь прийти.",
+   "why": "О факте — -as, а не -u."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "___ ne plu estas lokoj.",
+   "opts": [
+    "Bedaŭrinde",
+    "Bedaŭri",
+    "Pardono"
+   ],
+   "a": [
+    "Bedaŭrinde"
+   ],
+   "ru": "К сожалению, мест больше нет.",
+   "why": "Bedaŭrinde — «к сожалению»."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Pardonu! — ___.",
+   "opts": [
+    "Ne gravas",
+    "Ne dankinde vi",
+    "Bonvolu ne"
+   ],
+   "a": [
+    "Ne gravas"
+   ],
+   "ru": "Извини! — Ничего страшного.",
+   "why": "На спасибо отвечают nedankinde, на извинение — ne gravas."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Mi petas ___ pro mia eraro.",
+   "opts": [
+    "pardonon",
+    "pardono",
+    "pardoni"
+   ],
+   "a": [
+    "pardonon"
+   ],
+   "ru": "Прошу прощения за свою ошибку.",
+   "why": "Дополнение — с -n."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Mi ___ (devi) esti aŭskultinta vin.",
+   "a": [
+    "devus"
+   ],
+   "ru": "Надо было тебя послушать.",
+   "why": "Упрёк себе: devus esti + -inta."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Se mi nur ___ (esti) sciinta tion!",
+   "a": [
+    "estus"
+   ],
+   "ru": "Если бы я только это знал!",
+   "why": "Воображаемое — -us."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Mi bedaŭras, ke mi ___ (vendi) ĝin.",
+   "a": [
+    "vendis"
+   ],
+   "ru": "Я жалею, что продал его.",
+   "why": "О факте в прошлом — -is."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Прости меня.",
+   "a": [
+    "Pardonu min.",
+    "Pardonu al mi.",
+    "Mi petas pardonon."
+   ],
+   "why": "Pardoni iun или al iu."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мне очень жаль.",
+   "a": [
+    "Mi tre bedaŭras.",
+    "Mi tre bedaŭras tion."
+   ],
+   "why": "Bedaŭri — сожалеть."
+  }
+ ]
+}

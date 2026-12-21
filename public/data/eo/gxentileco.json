@@ -1,0 +1,168 @@
+{
+ "id": "gxentileco",
+ "title": "Вежливость",
+ "blurb": "Bonvolu, mi ŝatus, bedaŭrinde, estimata: смягчить просьбу, отказать, начать письмо.",
+ "ref": {
+  "label": "Раздел 28",
+  "url": "https://esperanto.f-y.name/28.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что звучит вежливо",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Mi ___ kafon, mi petas.",
+   "opts": [
+    "ŝatus",
+    "ŝatu",
+    "ŝati"
+   ],
+   "a": [
+    "ŝatus"
+   ],
+   "ru": "Мне кофе, пожалуйста.",
+   "why": "-us смягчает желание."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Dankon! — ___.",
+   "opts": [
+    "Nedankinde",
+    "Bonvenon",
+    "Pardonu"
+   ],
+   "a": [
+    "Nedankinde"
+   ],
+   "ru": "Спасибо! — Не за что.",
+   "why": "На спасибо — nedankinde."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___ sinjorino Novak,",
+   "opts": [
+    "Estimata",
+    "Estimi",
+    "Respekto"
+   ],
+   "a": [
+    "Estimata"
+   ],
+   "ru": "Уважаемая госпожа Новак! (Начало письма)",
+   "why": "Estimata — уважаемая."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Kun ___, Pavel Orlov",
+   "opts": [
+    "respekto",
+    "respekton",
+    "respekta"
+   ],
+   "a": [
+    "respekto"
+   ],
+   "ru": "С уважением, Павел Орлов. (Конец письма)",
+   "why": "После kun — без -n."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "___ sidiĝi.",
+   "opts": [
+    "Bonvolu",
+    "Bonvenu",
+    "Bonvolas"
+   ],
+   "a": [
+    "Bonvolu"
+   ],
+   "ru": "Садитесь, пожалуйста.",
+   "why": "Bonvolu + инфинитив."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Tre ___ renkonti vin.",
+   "opts": [
+    "agrable",
+    "agrabla",
+    "agrablo"
+   ],
+   "a": [
+    "agrable"
+   ],
+   "ru": "Очень приятно познакомиться.",
+   "why": "При инфинитиве — -e."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Вас зовут в гости, а вы заняты.",
+   "opts": [
+    "Dankon, bedaŭrinde mi ne povas.",
+    "Ne.",
+    "Mi ne volas veni al vi."
+   ],
+   "a": [
+    "Dankon, bedaŭrinde mi ne povas."
+   ],
+   "why": "Благодарность и «к сожалению»."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Вы не согласны с собеседником.",
+   "opts": [
+    "Mi komprenas vin, sed mi ne tute konsentas.",
+    "Vi eraras!",
+    "Silentu!"
+   ],
+   "a": [
+    "Mi komprenas vin, sed mi ne tute konsentas."
+   ],
+   "why": "Сначала признать мысль, потом возразить."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Попросите незнакомого человека говорить медленнее.",
+   "opts": [
+    "Ĉu vi povus paroli pli malrapide?",
+    "Parolu malrapide!",
+    "Kial vi parolas tiel?"
+   ],
+   "a": [
+    "Ĉu vi povus paroli pli malrapide?"
+   ],
+   "why": "Povus вежливее, чем приказ на -u."
+  },
+  {
+   "id": "reply-004",
+   "sub": "reply",
+   "q": "Вам предлагают добавку, вы сыты.",
+   "opts": [
+    "Ne, dankon, estis tre bongusta!",
+    "Ne, sufiĉas!",
+    "Mi ne volas vian supon."
+   ],
+   "a": [
+    "Ne, dankon, estis tre bongusta!"
+   ],
+   "why": "Отказ с благодарностью."
+  }
+ ]
+}

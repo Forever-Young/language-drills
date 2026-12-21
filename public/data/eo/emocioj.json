@@ -1,0 +1,184 @@
+{
+ "id": "emocioj",
+ "title": "Эмоции и настроение",
+ "blurb": "Mi ĝojas, mi enuas, tio tedas min, vi mankas al mi: сказать, что чувствуешь.",
+ "ref": {
+  "label": "Раздел 33",
+  "url": "https://esperanto.f-y.name/33.html#эмоции-и-настроение"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Mi ___. Ni faru ion!",
+   "opts": [
+    "enuas",
+    "enuigas",
+    "enuiga"
+   ],
+   "a": [
+    "enuas"
+   ],
+   "ru": "Мне скучно. Давай что-нибудь сделаем!",
+   "why": "Чувствую сам — enui."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "La filmo estas ___.",
+   "opts": [
+    "enuiga",
+    "enuanta min",
+    "enui"
+   ],
+   "a": [
+    "enuiga"
+   ],
+   "ru": "Фильм скучный.",
+   "why": "То, что вызывает скуку, — enuiga."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Vi mankas ___ mi.",
+   "opts": [
+    "al",
+    "de",
+    "pri"
+   ],
+   "a": [
+    "al"
+   ],
+   "ru": "Я по тебе скучаю.",
+   "why": "Manki al — «не хватать кому»."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Mi timas ___.",
+   "opts": [
+    "hundojn",
+    "hundoj",
+    "de hundoj"
+   ],
+   "a": [
+    "hundojn"
+   ],
+   "ru": "Я боюсь собак.",
+   "why": "Timi + дополнение с -n."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Vi ___ min!",
+   "opts": [
+    "timigis",
+    "timis",
+    "timiĝis"
+   ],
+   "a": [
+    "timigis"
+   ],
+   "ru": "Ты меня напугал!",
+   "why": "Вызвать страх — timigi."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Mi fieras ___ vi.",
+   "opts": [
+    "pri",
+    "al",
+    "per"
+   ],
+   "a": [
+    "pri"
+   ],
+   "ru": "Я тобой горжусь.",
+   "why": "Fieri pri."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Mi koleras ___ vi.",
+   "opts": [
+    "kontraŭ",
+    "per",
+    "da"
+   ],
+   "a": [
+    "kontraŭ"
+   ],
+   "ru": "Я на тебя сержусь.",
+   "why": "Koleri kontraŭ."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Mi ĝojas, ke vi ___.",
+   "opts": [
+    "venis",
+    "venu",
+    "veni"
+   ],
+   "a": [
+    "venis"
+   ],
+   "ru": "Я рад, что ты пришёл.",
+   "why": "О факте — -is."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Подруга получила работу.",
+   "opts": [
+    "Gratulon! Mi ĝojas pri vi!",
+    "Domaĝe!",
+    "Kia ĝeno!"
+   ],
+   "a": [
+    "Gratulon! Mi ĝojas pri vi!"
+   ],
+   "why": "Domaĝe — «жаль»."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Друг сидит грустный. Спросите, что случилось.",
+   "opts": [
+    "Kio okazis?",
+    "Kio estas tio?",
+    "Kien vi iras?"
+   ],
+   "a": [
+    "Kio okazis?"
+   ],
+   "why": "«Что случилось?»"
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Шутка повторяется в десятый раз.",
+   "opts": [
+    "Sufiĉas!",
+    "Bonvenon!",
+    "Volonte!"
+   ],
+   "a": [
+    "Sufiĉas!"
+   ],
+   "why": "«Хватит!»"
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "id": "konversacio",
+ "title": "Как вести разговор",
+ "blurb": "Aŭskultu, cetere, kiel mi diru, ĝis: начать, перебить, сменить тему и попрощаться.",
+ "ref": {
+  "label": "Раздел 34",
+  "url": "https://esperanto.f-y.name/34.html#вести-разговор"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___, kiel fartas via patrino?",
+   "opts": [
+    "Cetere",
+    "Ĉar",
+    "Kvankam"
+   ],
+   "a": [
+    "Cetere"
+   ],
+   "ru": "Кстати, как твоя мама?",
+   "why": "Cetere — кстати."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Mi ___ diris tion!",
+   "opts": [
+    "ja",
+    "ĉu",
+    "des"
+   ],
+   "a": [
+    "ja"
+   ],
+   "ru": "Я же это говорил!",
+   "why": "Ja — «ведь, же»."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Pardonu, ke mi ___, sed ni malfruas.",
+   "opts": [
+    "interrompas",
+    "interrompu",
+    "interrompi"
+   ],
+   "a": [
+    "interrompas"
+   ],
+   "ru": "Извини, что перебиваю, но мы опаздываем.",
+   "why": "О факте — -as."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Kiel mi ___…",
+   "opts": [
+    "diru",
+    "diris",
+    "diri"
+   ],
+   "a": [
+    "diru"
+   ],
+   "ru": "Как бы это сказать…",
+   "why": "Вопрос «как мне…» — -u."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "___, kion ni faros?",
+   "opts": [
+    "Do",
+    "Ĉar",
+    "Ol"
+   ],
+   "a": [
+    "Do"
+   ],
+   "ru": "Так что будем делать?",
+   "why": "Do — вывод, возврат к теме."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Bela tago, ___?",
+   "opts": [
+    "ĉu ne",
+    "ĉu jes",
+    "ne ĉu"
+   ],
+   "a": [
+    "ĉu ne"
+   ],
+   "ru": "Хороший день, правда?",
+   "why": "Ĉu ne? — «не так ли?»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___, mi estas laca.",
+   "opts": [
+    "Verdire",
+    "Vere ĉu",
+    "Diru"
+   ],
+   "a": [
+    "Verdire"
+   ],
+   "ru": "По правде говоря, я устал.",
+   "why": "Verdire — «по правде говоря»."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Вы не расслышали собеседника.",
+   "opts": [
+    "Pardonu, mi ne bone aŭdis.",
+    "Pardonu, mi ne volas.",
+    "Silentu!"
+   ],
+   "a": [
+    "Pardonu, mi ne bone aŭdis."
+   ],
+   "why": "«Извините, я не расслышал»."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Друг рассказывает историю. Покажите интерес.",
+   "opts": [
+    "Ĉu vere? Kaj poste?",
+    "Ne gravas.",
+    "Lasu min fini."
+   ],
+   "a": [
+    "Ĉu vere? Kaj poste?"
+   ],
+   "why": "«Правда? И что потом?»"
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Нужна пара секунд, чтобы подумать.",
+   "opts": [
+    "Nu, lasu min pensi…",
+    "Ĝis revido!",
+    "Bonan apetiton!"
+   ],
+   "a": [
+    "Nu, lasu min pensi…"
+   ],
+   "why": "«Ну, дай подумать…»"
+  },
+  {
+   "id": "reply-004",
+   "sub": "reply",
+   "q": "Закончите разговор.",
+   "opts": [
+    "Nu, mi devas iri. Ĝis!",
+    "Kiu vi estas?",
+    "Ni komencu!"
+   ],
+   "a": [
+    "Nu, mi devas iri. Ĝis!"
+   ],
+   "why": "Ĝis — «пока»."
+  }
+ ]
+}

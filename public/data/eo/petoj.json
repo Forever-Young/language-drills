@@ -1,0 +1,198 @@
+{
+ "id": "petoj",
+ "title": "Просьбы, советы, обещания",
+ "blurb": "Bonvolu, vi devus, mi promesas, zorgu ke: попросить, посоветовать, предупредить.",
+ "ref": {
+  "label": "Раздел 32",
+  "url": "https://esperanto.f-y.name/32.html#просьбы-и-советы"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Bonvolu ___ tion.",
+   "opts": [
+    "ripeti",
+    "ripetu",
+    "ripetas"
+   ],
+   "a": [
+    "ripeti"
+   ],
+   "ru": "Повторите это, пожалуйста.",
+   "why": "После bonvolu — инфинитив."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ĉu vi ___ helpi min?",
+   "opts": [
+    "povus",
+    "povu",
+    "povi"
+   ],
+   "a": [
+    "povus"
+   ],
+   "ru": "Не могли бы вы мне помочь?",
+   "why": "Вежливо — -us."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ĉu mi ___ malfermi la fenestron?",
+   "opts": [
+    "rajtas",
+    "kapablas",
+    "volas"
+   ],
+   "a": [
+    "rajtas"
+   ],
+   "ru": "Можно мне открыть окно?",
+   "why": "Разрешение — rajti."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Vi ___ iom ripozi.",
+   "opts": [
+    "devus",
+    "devu",
+    "rajtus ke"
+   ],
+   "a": [
+    "devus"
+   ],
+   "ru": "Тебе надо бы отдохнуть.",
+   "why": "Мягкий совет — devus."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Se mi estus vi, mi ne ___.",
+   "opts": [
+    "subskribus",
+    "subskribos",
+    "subskribu"
+   ],
+   "a": [
+    "subskribus"
+   ],
+   "ru": "На твоём месте я бы не подписывал.",
+   "why": "-us в обеих частях."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Zorgu, ke vi ne ___.",
+   "opts": [
+    "falu",
+    "falas",
+    "fali"
+   ],
+   "a": [
+    "falu"
+   ],
+   "ru": "Осторожно, не упади.",
+   "why": "После zorgu, ke — -u."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Mi promesas, ke tio ne plu ___.",
+   "opts": [
+    "okazos",
+    "okazu",
+    "okazi"
+   ],
+   "a": [
+    "okazos"
+   ],
+   "ru": "Обещаю, это больше не повторится.",
+   "why": "Обещание о будущем — -os."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ĉu mi ___ vin?",
+   "opts": [
+    "helpu",
+    "helpis",
+    "helpi"
+   ],
+   "a": [
+    "helpu"
+   ],
+   "ru": "Помочь тебе?",
+   "why": "Предложение помощи — ĉu mi + -u."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Предложите друзьям пойти в кино.",
+   "opts": [
+    "Ĉu ni iru al kinejo?",
+    "Ĉu ni iris al kinejo?",
+    "Mi estas kinejo."
+   ],
+   "a": [
+    "Ĉu ni iru al kinejo?"
+   ],
+   "why": "Ni + -u — «давайте»."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Друг расстроен из-за ошибки. Утешьте.",
+   "opts": [
+    "Tio povas okazi al ĉiu.",
+    "Mi ja avertis vin.",
+    "Tio ne estas justa."
+   ],
+   "a": [
+    "Tio povas okazi al ĉiu."
+   ],
+   "why": "«С каждым может случиться»."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Никто не хочет покупать билеты. Возьмите это на себя.",
+   "opts": [
+    "Lasu tion al mi.",
+    "Lasu min.",
+    "Ĉesu tion."
+   ],
+   "a": [
+    "Lasu tion al mi."
+   ],
+   "why": "«Предоставь это мне»."
+  },
+  {
+   "id": "reply-004",
+   "sub": "reply",
+   "q": "Друг не сказал вам о встрече. Упрекните.",
+   "opts": [
+    "Vi povus esti dirinta tion al mi!",
+    "Dankon pro la informo!",
+    "Vi rajtas diri tion."
+   ],
+   "a": [
+    "Vi povus esti dirinta tion al mi!"
+   ],
+   "why": "Povus esti + -inta — «мог бы и…»."
+  }
+ ]
+}

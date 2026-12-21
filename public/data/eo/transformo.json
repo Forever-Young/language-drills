@@ -1,0 +1,172 @@
+{
+ "id": "transformo",
+ "title": "Преобразуй фразу",
+ "blurb": "Другое время, вопрос, «бы», желание, пассив.",
+ "ref": {
+  "label": "Раздел 13",
+  "url": "https://esperanto.f-y.name/13.html"
+ },
+ "subs": [
+  {
+   "id": "tempo",
+   "label": "Время, вопрос, отрицание",
+   "kind": "transform"
+  },
+  {
+   "id": "modo",
+   "label": "Желание, условие, пассив",
+   "kind": "transform"
+  }
+ ],
+ "items": [
+  {
+   "id": "tempo-001",
+   "sub": "tempo",
+   "q": "Mi legas libron.",
+   "a": [
+    "Hieraŭ mi legis libron.",
+    "Mi legis libron hieraŭ."
+   ],
+   "ru": "Я читаю книгу.",
+   "task": "Скажите о вчерашнем дне, добавьте hieraŭ.",
+   "why": "-as → -is."
+  },
+  {
+   "id": "tempo-002",
+   "sub": "tempo",
+   "q": "Ŝi aĉetas bileton.",
+   "a": [
+    "Morgaŭ ŝi aĉetos bileton.",
+    "Ŝi aĉetos bileton morgaŭ."
+   ],
+   "ru": "Она покупает билет.",
+   "task": "Скажите о завтрашнем дне, добавьте morgaŭ.",
+   "why": "-as → -os."
+  },
+  {
+   "id": "tempo-003",
+   "sub": "tempo",
+   "q": "Li loĝas ĉi tie.",
+   "a": [
+    "Ĉu li loĝas ĉi tie?"
+   ],
+   "ru": "Он живёт здесь.",
+   "task": "Превратите в вопрос.",
+   "why": "Ĉu в начале."
+  },
+  {
+   "id": "tempo-004",
+   "sub": "tempo",
+   "q": "Mi vidas iun.",
+   "a": [
+    "Mi vidas neniun.",
+    "Mi neniun vidas.",
+    "Mi ne vidas iun."
+   ],
+   "ru": "Я кого-то вижу.",
+   "task": "Скажите, что никого не видите.",
+   "why": "Neniu без ne."
+  },
+  {
+   "id": "tempo-005",
+   "sub": "tempo",
+   "q": "Mi ankoraŭ laboras tie.",
+   "a": [
+    "Mi ne plu laboras tie.",
+    "Mi ne laboras plu tie."
+   ],
+   "ru": "Я всё ещё там работаю.",
+   "task": "Скажите, что больше там не работаете.",
+   "why": "Ankoraŭ → ne plu."
+  },
+  {
+   "id": "tempo-006",
+   "sub": "tempo",
+   "q": "La kato dormas.",
+   "a": [
+    "La katoj dormas."
+   ],
+   "ru": "Кот спит.",
+   "task": "Поставьте во множественное число.",
+   "why": "Глагол не меняется."
+  },
+  {
+   "id": "modo-001",
+   "sub": "modo",
+   "q": "Vi restas.",
+   "a": [
+    "Mi volas, ke vi restu."
+   ],
+   "ru": "Ты остаёшься.",
+   "task": "Начните: Mi volas, ke…",
+   "why": "После voli, ke — -u."
+  },
+  {
+   "id": "modo-002",
+   "sub": "modo",
+   "q": "Mi ne havas tempon, do mi ne venos.",
+   "a": [
+    "Se mi havus tempon, mi venus."
+   ],
+   "ru": "У меня нет времени, поэтому я не приду.",
+   "task": "Начните: Se mi…",
+   "why": "-us в обеих частях."
+  },
+  {
+   "id": "modo-003",
+   "sub": "modo",
+   "q": "Helpu min.",
+   "a": [
+    "Ĉu vi povus helpi min?",
+    "Ĉu vi povus helpi al mi?"
+   ],
+   "ru": "Помоги мне.",
+   "task": "Начните: Ĉu vi povus…",
+   "why": "Povus — вежливо."
+  },
+  {
+   "id": "modo-004",
+   "sub": "modo",
+   "q": "Li diris: «Mi estas laca».",
+   "a": [
+    "Li diris, ke li estas laca."
+   ],
+   "ru": "Он сказал: «Я устал».",
+   "task": "Передайте косвенной речью.",
+   "why": "Время не меняется."
+  },
+  {
+   "id": "modo-005",
+   "sub": "modo",
+   "q": "Ŝi demandis: «Ĉu vi venos?»",
+   "a": [
+    "Ŝi demandis, ĉu mi venos."
+   ],
+   "ru": "Она спросила: «Ты придёшь?»",
+   "task": "Передайте косвенной речью: спрашивали вас.",
+   "why": "Ĉu остаётся, меняется лицо."
+  },
+  {
+   "id": "modo-006",
+   "sub": "modo",
+   "q": "Mi fermas la pordon.",
+   "a": [
+    "La pordo fermiĝas."
+   ],
+   "ru": "Я закрываю дверь.",
+   "task": "Скажите, что дверь закрывается.",
+   "why": "-iĝ-: дверь закрывается сама."
+  },
+  {
+   "id": "modo-007",
+   "sub": "modo",
+   "q": "Oni konstruis la ponton.",
+   "a": [
+    "La ponto estis konstruita."
+   ],
+   "ru": "Мост построили.",
+   "task": "Скажите в пассиве, начните с la ponto.",
+   "why": "Estis + -ita."
+  }
+ ]
+}

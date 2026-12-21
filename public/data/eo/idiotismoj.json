@@ -1,0 +1,197 @@
+{
+ "id": "idiotismoj",
+ "title": "Идиомы и пословицы",
+ "blurb": "Krokodili, elefanto el muŝo, kato en sako: узнать и вставить.",
+ "ref": {
+  "label": "Раздел 34",
+  "url": "https://esperanto.f-y.name/34.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Вставить слово"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ne faru elefanton el ___!",
+   "opts": [
+    "muŝo",
+    "kato",
+    "hundo"
+   ],
+   "a": [
+    "muŝo"
+   ],
+   "ru": "Не делай из мухи слона!",
+   "why": "Muŝo — муха."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Mi ne volas aĉeti katon en ___.",
+   "opts": [
+    "sako",
+    "domo",
+    "akvo"
+   ],
+   "a": [
+    "sako"
+   ],
+   "ru": "Не хочу покупать кота в мешке.",
+   "why": "Sako — мешок."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Li ĵetas polvon en la ___.",
+   "opts": [
+    "okulojn",
+    "orelojn",
+    "nazojn"
+   ],
+   "a": [
+    "okulojn"
+   ],
+   "ru": "Он пускает пыль в глаза.",
+   "why": "Куда — с -n."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ŝi estas en la sepa ___.",
+   "opts": [
+    "ĉielo",
+    "domo",
+    "tago"
+   ],
+   "a": [
+    "ĉielo"
+   ],
+   "ru": "Она на седьмом небе.",
+   "why": "Ĉielo — небо."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Pli bone malfrue ol ___.",
+   "opts": [
+    "neniam",
+    "ĉiam",
+    "iam"
+   ],
+   "a": [
+    "neniam"
+   ],
+   "ru": "Лучше поздно, чем никогда.",
+   "why": "Pli bone… ol…"
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Unu hirundo ne faras ___.",
+   "opts": [
+    "printempon",
+    "vintron",
+    "feston"
+   ],
+   "a": [
+    "printempon"
+   ],
+   "ru": "Одна ласточка весны не делает.",
+   "why": "Printempo — весна."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Kia patro, ___ filo.",
+   "opts": [
+    "tia",
+    "kia",
+    "tiu"
+   ],
+   "a": [
+    "tia"
+   ],
+   "ru": "Каков отец, таков и сын.",
+   "why": "Kia… tia…"
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "Ne krokodilu!",
+   "opts": [
+    "Не говори на родном языке среди эсперантистов!",
+    "Не кусайся!",
+    "Не плачь!"
+   ],
+   "a": [
+    "Не говори на родном языке среди эсперантистов!"
+   ],
+   "why": "Krokodili — говорить не на эсперанто, когда вокруг эсперантисты."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Tio estas volapukaĵo.",
+   "opts": [
+    "Это тарабарщина.",
+    "Это старинная вещь.",
+    "Это вкусное блюдо."
+   ],
+   "a": [
+    "Это тарабарщина."
+   ],
+   "why": "От названия языка волапюк."
+  },
+  {
+   "id": "meaning-003",
+   "sub": "meaning",
+   "q": "Li rompas al si la kapon.",
+   "opts": [
+    "Он ломает голову над задачей.",
+    "Он ударился головой.",
+    "Он упрямится."
+   ],
+   "a": [
+    "Он ломает голову над задачей."
+   ],
+   "why": "Образ тот же, что в русском."
+  },
+  {
+   "id": "meaning-004",
+   "sub": "meaning",
+   "q": "Li kabeis.",
+   "opts": [
+    "Он бросил движение эсперанто.",
+    "Он сел в такси.",
+    "Он разбогател."
+   ],
+   "a": [
+    "Он бросил движение эсперанто."
+   ],
+   "why": "От псевдонима Kabe: известный автор внезапно ушёл из движения."
+  },
+  {
+   "id": "meaning-005",
+   "sub": "meaning",
+   "q": "Via jako estas mojosa!",
+   "opts": [
+    "У тебя классная куртка!",
+    "У тебя мокрая куртка!",
+    "У тебя старая куртка!"
+   ],
+   "a": [
+    "У тебя классная куртка!"
+   ],
+   "why": "Mojosa — «классный»."
+  }
+ ]
+}

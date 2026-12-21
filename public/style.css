@@ -122,3 +122,10 @@ table.stats td .pbar { max-width: 12rem; }
   table.stats th, table.stats td { padding: .35rem .3rem; }
   table.stats th { white-space: nowrap; }
 }
+
+/* Kinds of tasks */
+.starts { margin: 1rem 0; }
+.opts.column { flex-direction: column; align-items: stretch; }
+.opts.column > button { text-align: left; }
+.opts > .opts { width: 100%; }
+.built { display: flex; flex-wrap: wrap; gap: .6rem; width: 100%; min-height: 3.2rem; padding-bottom: .5rem; border-bottom: 2px solid var(--accent); }

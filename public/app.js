@@ -396,15 +396,17 @@ function check(item, answer) {
   const a = norm(answer);
   if (!a) return null;
   for (const right of item.a) if (norm(right) === a) return { ok: true, exact: true };
-  if (!item.strict) for (const right of item.a) if (stripAccents(norm(right)) === stripAccents(a)) return { ok: true, exact: false, right };
+  // An option is clicked, not typed: hablo and habló are different answers there.
+  if (!item.strict && !item.opts) for (const right of item.a) if (stripAccents(norm(right)) === stripAccents(a)) return { ok: true, exact: false, right };
   return { ok: false };
 }
 
-function pickItems(items, n) {
+function pickItems(items, n, extra) {
   const now = Date.now();
   const scored = items.map((it) => {
     const s = Store.stats(it.key);
     let w = Math.random();
+    if (extra) w += extra(it);
     if (!s) w += 1;
     else {
       w += Math.min(s.wrong, 5) * 0.3;
@@ -416,19 +418,48 @@ function pickItems(items, n) {
     return { it, w };
   });
   scored.sort((x, y) => y.w - x.w);
-  const chosen = scored.slice(0, n).map((x) => x.it);
-  for (let i = chosen.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [chosen[i], chosen[j]] = [chosen[j], chosen[i]];
+  return shuffle(scored.slice(0, n).map((x) => x.it));
+}
+
+function shuffle(list, random = Math.random) {
+  const out = [...list];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
   }
-  return chosen;
+  return out;
+}
+
+// The same sequence for the same text, so everybody gets the same daily task.
+function seeded(text) {
+  let h = 2166136261;
+  for (const c of text) h = Math.imul(h ^ c.codePointAt(0), 16777619);
+  return () => {
+    h = (h + 0x6d2b79f5) | 0;
+    let t = Math.imul(h ^ (h >>> 15), 1 | h);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
 }
 
 // "—" as an answer means "nothing goes here" (e.g. no article): drop the gap.
 const sentenceWith = (item, answer) => answer === "—"
   ? item.q.replace(/\s*___(\s*\([^)]*\))?/, "").replace(/^\s+/, "").replace(/^\p{Ll}/u, (c) => c.toUpperCase())
   : item.q.replace(/___(\s*\([^)]*\))?/, answer);
-const fullAnswer = (item) => (item.sub === "translate" ? item.a[0] : sentenceWith(item, item.a[0]));
+// What a task asks for. A sub-topic may name its kind; without one it is a gap
+// to fill, except "translate".
+//   gap        fill ___ (typed, or chosen when there are options)
+//   translate  q is Russian, the answer is typed
+//   dictation  the first answer is read aloud and typed
+//   hear       the first answer is read aloud and found among the options
+//   error      q has a mistake; the person edits it
+//   transform  q is rewritten as "task" says
+//   build      the first answer is put together from its shuffled words
+//   reply      q is a line or a situation, the options are whole phrases
+const subOf = (item) => item.topic.subs.find((s) => s.id === item.sub);
+const kindOf = (item) => subOf(item).kind || (item.sub === "translate" ? "translate" : "gap");
+const isAudio = (item) => ["dictation", "hear"].includes(kindOf(item));
+const fullAnswer = (item) => (kindOf(item) === "gap" ? sentenceWith(item, item.a[0]) : item.a[0]);
 
 // ---------- screens and routing ----------
 
@@ -460,13 +491,22 @@ async function route() {
   }
   if (!topicId) return renderTopics();
   if (topicId === "stats") return renderStats();
+  if (Object.hasOwn(SPECIAL, topicId) && (topicId !== "speed" || State.topics.speed)) return SPECIAL[topicId]();
   const meta = State.topics.topics.find((t) => t.slug === topicId) || State.topics.topics.find((t) => t.id === topicId);
   if (!meta) return renderTopics();
   if (meta.slug !== topicId) history.replaceState(null, "", `/${lang}/${meta.slug}`); // old long address
-  const topic = await getJSON(`/data/${lang}/${meta.id}.json`);
-  topic.items.forEach((it) => { it.key = `${topic.id}/${it.id}`; it.strict = Boolean(topic.strict); });
-  renderSetup(topic);
+  renderSetup(await loadTopic(meta));
 }
+
+async function loadTopic(meta) {
+  const topic = await getJSON(`/data/${State.lang}/${meta.id}.json`);
+  topic.items.forEach((it) => { it.key = `${topic.id}/${it.id}`; it.strict = Boolean(topic.strict); it.topic = topic; });
+  return topic;
+}
+
+const loadAll = () => Promise.all(State.topics.topics.map(loadTopic));
+const canSpeak = () => "speechSynthesis" in window;
+
 
 async function renderHome() {
   const langs = (await getJSON("/data/languages.json")).languages;
@@ -485,6 +525,12 @@ function renderTopics() {
     <p><a data-link href="/">←&nbsp;Языки</a></p>
     <h1>${esc(State.langInfo.name)}</h1>
     <p class="lead">Правила — в <a href="${esc(t.reference)}" target="_blank" rel="noopener">справочнике</a>.</p>
+    <div class="cards starts">${[
+      ["today", "Задание дня", "10 вопросов из разных тем, каждый день новые"],
+      ["training", "Общая тренировка", "Все темы сразу, чаще — где вы ошибаетесь"],
+      ["test", "С чего начать", "20 вопросов покажут, какие темы стоит пройти"],
+      ...(t.speed ? [["speed", "Спряжения на время", "Сколько форм вы назовёте за минуту"]] : []),
+    ].map(([path, title, text]) => `<a class="card" data-link href="/${State.lang}/${path}"><b>${title}</b><small>${text}</small></a>`).join("")}</div>
     <nav class="groups" aria-label="Группы тем">${t.groups.map((g) => `<button type="button" class="link" data-group="${esc(g.id)}">${esc(g.title)}</button>`).join("")}</nav>
     ${t.groups.map((g) => `<h2 id="group-${esc(g.id)}" tabindex="-1">${esc(g.title)}</h2>
     <div class="cards">${t.topics.filter((tp) => tp.group === g.id).map((tp) => {
@@ -629,16 +675,20 @@ function renderSetup(topic) {
       hard: (s) => isHard(s),
       new: (s) => !s,
     }[mode];
-    const pool = topic.items.filter((i) => chosen.includes(i.sub) && keep(Store.stats(i.key)));
-    if (!pool.length) { notice("В этом режиме для выбранных заданий упражнений нет."); return; }
-    start(topic, pool, Math.min(n, pool.length));
+    const pool = topic.items.filter((i) => chosen.includes(i.sub) && keep(Store.stats(i.key)) && (canSpeak() || !isAudio(i)));
+    if (!pool.length) {
+      notice(canSpeak() ? "В этом режиме для выбранных заданий упражнений нет." : "Этот браузер не умеет читать вслух, а задания здесь на слух. Откройте тему в другом браузере.");
+      return;
+    }
+    start(topic, pickItems(pool, n));
   };
   document.title = `${topic.title} · Тренажёр`;
   show("setup");
 }
 
-function start(topic, pool, n) {
-  State.session = { topic, items: pickItems(pool, n), i: 0, right: 0, count: 0, mistakes: [], answered: false };
+// "from" is the topic, or one of the SPECIAL pages: { title, again, after }.
+function start(from, items) {
+  State.session = { from, items, i: 0, right: 0, count: 0, mistakes: [], answered: false };
   const acc = $("q-accents");
   acc.innerHTML = "";
   for (const ch of ACCENTS[State.lang] || []) {
@@ -659,18 +709,33 @@ function renderQuestion() {
   $("q-count").textContent = `${S.i + 1} / ${S.items.length}`;
   $("q-score").textContent = `Верно: ${S.right}`;
   $("q-progress").style.width = `${(S.i / S.items.length) * 100}%`;
-  $("q-sub").textContent = S.topic.subs.find((s) => s.id === item.sub).label;
-  const isTr = item.sub === "translate";
-  $("q-text").innerHTML = isTr ? esc(item.q) : esc(item.q).replace("___", '<span class="gap">&nbsp;</span>');
-  $("q-ru").textContent = isTr ? "Переведите." : (item.ru || "");
+  const kind = kindOf(item);
+  const label = subOf(item).label;
+  $("q-sub").textContent = S.from.subs ? label : `${item.topic.title} · ${label}`;
+  $("q-text").innerHTML = isAudio(item)
+    ? `<button type="button" class="ghost" id="q-play">🔊 Прослушать ещё раз</button>`
+    : esc(kind === "build" ? item.ru : item.q).replace("___", '<span class="gap">&nbsp;</span>');
+  // The translation would give a dictation away; it comes with the answer.
+  $("q-ru").textContent = {
+    translate: "Переведите.", dictation: "Запишите, что услышали.", hear: "Что вы услышали?",
+    error: `Исправьте ошибку. ${item.ru || ""}`, transform: `${item.task || ""} ${item.ru || ""}`.trim(), build: "Соберите фразу из слов.",
+  }[kind] || item.ru || "";
   $("q-feedback").hidden = true;
   $("q-next").hidden = true;
   $("q-speak").hidden = true;
   const opts = $("q-opts");
   opts.innerHTML = "";
-  if (item.opts) {
+  opts.classList.toggle("column", kind === "reply");
+  if (isAudio(item)) {
+    $("q-play").onclick = speak;
+    speak();
+  }
+  if (kind === "build") {
     $("q-form").hidden = true;
-    for (const o of item.opts) {
+    renderBuild(item, opts);
+  } else if (item.opts) {
+    $("q-form").hidden = true;
+    for (const o of kind === "gap" ? item.opts : shuffle(item.opts)) {
       const b = document.createElement("button");
       b.type = "button"; b.textContent = o;
       b.onclick = () => answer(o, b);
@@ -678,11 +743,36 @@ function renderQuestion() {
     }
   } else {
     $("q-form").hidden = false;
-    $("q-input").value = "";
+    $("q-input").value = kind === "error" ? item.q : "";
     $("q-input").disabled = false;
     $("q-form").querySelector("button[type=submit]").disabled = false;
     $("q-input").focus();
   }
+}
+
+// Words to tap in order; a tap on a chosen word puts it back.
+function renderBuild(item, box) {
+  const words = item.a[0].replace(/[.!?¡¿,]/g, "").split(" ");
+  let bank = shuffle(words);
+  if (bank.join(" ") === words.join(" ")) bank = [...bank.slice(1), bank[0]];
+  const line = document.createElement("div");
+  const rest = document.createElement("div");
+  line.className = "built"; rest.className = "opts";
+  line.setAttribute("aria-label", "Ваша фраза");
+  const done = document.createElement("button");
+  done.type = "button"; done.className = "btn"; done.textContent = "Проверить"; done.disabled = true;
+  done.onclick = () => answer([...line.children].map((b) => b.textContent).join(" "));
+  for (const w of bank) {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = w;
+    b.onclick = () => {
+      (b.parentNode === rest ? line : rest).appendChild(b);
+      done.disabled = rest.children.length > 0;
+      b.focus();
+    };
+    rest.appendChild(b);
+  }
+  box.append(line, rest, done);
 }
 
 function answer(value, button) {
@@ -695,7 +785,10 @@ function answer(value, button) {
   Store.record(item.key, res.ok);
   if (res.ok) S.right++; else S.mistakes.push({ item, given: value });
 
-  if (item.opts) {
+  const kind = kindOf(item);
+  if (kind === "build") {
+    for (const b of $("q-opts").querySelectorAll("button")) b.disabled = true;
+  } else if (item.opts) {
     for (const b of $("q-opts").children) {
       b.disabled = true;
       if (item.a.includes(b.textContent)) b.classList.add("right");
@@ -711,10 +804,11 @@ function answer(value, button) {
   else if (res.ok) html = `<p><b>Верно, но проверьте ударение:</b> ${esc(res.right)}</p>`;
   else html = `<p><b>Правильно:</b> ${esc(main)}</p>`;
   if (item.a.length > 1) {
-    const rest = item.sub === "translate" ? item.a.slice(1, 4).join(" · ") : item.a.slice(1).join(", ");
-    html += `<p class="muted">${item.sub === "translate" ? "Другие варианты" : "Также подходит"}: ${esc(rest)}</p>`;
+    const rest = kind === "gap" ? item.a.slice(1).join(", ") : item.a.slice(1, 4).join(" · ");
+    html += `<p class="muted">${kind === "gap" ? "Также подходит" : "Другие варианты"}: ${esc(rest)}</p>`;
   }
-  html += `<p>${esc(item.why)} <a href="${esc(S.topic.ref.url)}" target="_blank" rel="noopener">Правило&nbsp;→</a></p>
+  if (isAudio(item) && item.ru) html += `<p class="muted">${esc(item.ru)}</p>`;
+  html += `<p>${esc(item.why)} <a href="${esc(item.topic.ref.url)}" target="_blank" rel="noopener">Правило&nbsp;→</a></p>
     <p class="report"><button type="button" class="link" id="q-report">Сообщить об ошибке</button></p>`;
   const fb = $("q-feedback");
   fb.innerHTML = html;
@@ -722,7 +816,7 @@ function answer(value, button) {
   fb.className = `feedback ${res.ok ? "ok" : "bad"}`;
   fb.hidden = false;
   $("q-next").hidden = false;
-  $("q-speak").hidden = !("speechSynthesis" in window);
+  $("q-speak").hidden = !canSpeak() || isAudio(item);
   $("q-score").textContent = `Верно: ${S.right}`;
   $("q-next").focus();
 }
@@ -755,7 +849,9 @@ async function report(item, given) {
 
 function speak() {
   const S = State.session;
-  const u = new SpeechSynthesisUtterance(fullAnswer(S.items[S.i]));
+  const item = S.items[S.i];
+  // "What does it mean" has a Russian answer: read the Spanish question instead.
+  const u = new SpeechSynthesisUtterance(/[а-яё]/i.test(fullAnswer(item)) ? item.q : fullAnswer(item));
   const tag = SPEECH[State.lang] || State.lang;
   u.lang = tag;
   const voices = speechSynthesis.getVoices();
@@ -774,24 +870,161 @@ function next() {
 
 function renderResult() {
   const S = State.session;
-  if (!S.count) { renderSetup(S.topic); return; }
+  const again = S.from.again || (() => renderSetup(S.from));
+  if (!S.count) { if (S.from.again) go(`/${State.lang}/`); else again(); return; }
   Store.flush();
   const list = S.mistakes.map(({ item, given }) => {
-    const main = item.sub === "translate" ? `${item.q} → ${item.a[0]}` : fullAnswer(item);
+    const main = ["translate", "error", "transform", "reply"].includes(kindOf(item)) ? `${item.q} → ${item.a[0]}` : fullAnswer(item);
     return `<li><b>${esc(main)}</b><br><span class="muted">Ваш ответ: ${esc(given)}</span><br>${esc(item.why)}</li>`;
   }).join("");
   $("screen-result").innerHTML = `
     <p class="score">${S.right} / ${S.count}</p>
     <p class="lead">${S.right === S.count ? "Без ошибок." : `Ошибок: ${S.mistakes.length}. Они вернутся чаще в следующих подходах.`}</p>
+    ${S.from.after ? S.from.after(S) : ""}
     ${list ? `<h2>Разбор ошибок</h2><ol class="mistakes">${list}</ol>` : ""}
     <div class="row">
       ${S.mistakes.length ? `<button class="btn" id="r-retry">Повторить ошибки</button>` : ""}
-      <button class="ghost" id="r-again">Ещё подход</button>
+      ${S.from.once ? "" : `<button class="ghost" id="r-again">Ещё подход</button>`}
       <a class="ghost" data-link href="/${State.lang}/">Все темы</a>
     </div>`;
-  if (S.mistakes.length) $("r-retry").onclick = () => start(S.topic, S.mistakes.map((m) => m.item), S.mistakes.length);
-  $("r-again").onclick = () => renderSetup(S.topic);
+  if (S.mistakes.length) $("r-retry").onclick = () => start(S.from, shuffle(S.mistakes.map((m) => m.item)));
+  if ($("r-again")) $("r-again").onclick = again;
   show("result");
+}
+
+// ---------- pages that mix topics ----------
+
+const SPECIAL = { today: renderToday, training: renderTraining, test: renderTest, speed: renderSpeed };
+
+function renderIntro(title, text, extra, onStart) {
+  $("screen-setup").innerHTML = `
+    <p><a data-link href="/${State.lang}/">←&nbsp;Все темы</a></p>
+    <h1>${esc(title)}</h1>
+    <p>${esc(text)}</p>
+    <form id="setup-form">${extra}<button class="btn" type="submit">Начать&nbsp;→</button></form>`;
+  $("setup-form").onsubmit = (e) => { e.preventDefault(); onStart(e.target); };
+  document.title = `${title} · ${State.langInfo.name} · Тренажёр`;
+  show("setup");
+}
+
+const COUNTS = `<fieldset><legend>Сколько вопросов</legend><div class="seg">
+  ${[10, 20, 40].map((n, i) => `<label><input type="radio" name="n" value="${n}" ${i === 0 ? "checked" : ""}><span>${n}</span></label>`).join("")}
+</div></fieldset>`;
+
+async function renderToday() {
+  const topics = await loadAll();
+  const date = today();
+  const random = seeded(`${State.lang} ${date}`);
+  const items = shuffle(topics, random)
+    .map((t) => t.items.filter((i) => !isAudio(i)))
+    .filter((list) => list.length).slice(0, 10)
+    .map((list) => list[Math.floor(random() * list.length)]);
+  const title = `Задание дня, ${date.split("-").reverse().slice(0, 2).join(".")}`;
+  renderIntro(title, "Десять вопросов из разных тем. Сегодня они одинаковые у всех, завтра будут другие. Страницу можно добавить в закладки.", "",
+    () => start({ title, again: renderToday, once: true }, items));
+}
+
+async function renderTraining() {
+  const topics = await loadAll();
+  // The share of mistakes in a topic, so weak topics come up more often.
+  const weak = new Map(topics.map((t) => {
+    const st = topicStats(t.id, t.items.length);
+    return [t, st.answers ? st.wrong / st.answers : 0];
+  }));
+  renderIntro("Общая тренировка", "Вопросы из всех тем. Сначала то, что пора повторить; темы, где вы чаще ошибаетесь, попадаются чаще.", COUNTS, (form) => {
+    const n = Number(form.querySelector("input[name=n]:checked").value);
+    const pool = topics.flatMap((t) => t.items).filter((i) => canSpeak() || !isAudio(i));
+    start({ title: "Общая тренировка", again: renderTraining }, pickItems(pool, n, (it) => weak.get(it.topic)));
+  });
+}
+
+async function renderTest() {
+  // The index lists the basic topics first; topics on hearing and rewriting are left out.
+  const topics = (await loadAll()).filter((t) => t.items.some((i) => kindOf(i) === "gap")).slice(0, 20);
+  renderIntro("С чего начать", `${topics.length} вопросов, по одному из каждой основной темы. В конце — список тем, с которых стоит начать. Один вопрос не измеряет уровень, но слабые места видны.`, "", () => {
+    const items = topics.map((t) => shuffle(t.items.filter((i) => kindOf(i) === "gap"))[0]);
+    start({ title: "С чего начать", again: renderTest, after: testResult }, items);
+  });
+}
+
+function testResult(S) {
+  const wrong = new Set(S.mistakes.map((m) => m.item.topic.id));
+  const done = S.items.slice(0, S.count).map((i) => i.topic.id);
+  const link = (t) => `<li><a data-link href="/${State.lang}/${t.slug}">${esc(t.title)}</a></li>`;
+  const pick = (f) => State.topics.topics.filter((t) => done.includes(t.id) && f(t.id)).map(link).join("");
+  const start = pick((id) => wrong.has(id)), later = pick((id) => !wrong.has(id));
+  return `${start ? `<h2>Начните с этих тем</h2><ul>${start}</ul>` : ""}
+    ${later ? `<h2>Эти можно отложить</h2><ul>${later}</ul>` : ""}`;
+}
+
+// ---------- conjugations against the clock ----------
+// No spaced repetition here: only the best result, kept in this browser.
+
+const SPEED_SECONDS = 60;
+
+async function renderSpeed() {
+  const data = await getJSON(`/data/${State.lang}/${State.topics.speed}.json`);
+  const bestKey = `drills:speed:${State.lang}`;
+  const best = () => { try { return Number(localStorage.getItem(bestKey)) || 0; } catch { return 0; } };
+  const extra = `<fieldset><legend>Времена</legend>${data.tenses.map((t, i) =>
+    `<label class="check"><input type="checkbox" name="tense" value="${esc(t.id)}" ${i < 3 ? "checked" : ""}> ${esc(t.label)}</label>`).join("")}</fieldset>
+    ${best() ? `<p class="muted">Лучший результат: ${best()}</p>` : ""}`;
+  renderIntro("Спряжения на время", "Минута на то, чтобы назвать как можно больше форм. Пишите форму и нажимайте Enter. Без ударения ответ не засчитывается.", extra, (form) => {
+    const tenses = [...form.querySelectorAll("input[name=tense]:checked")].map((x) => x.value);
+    if (tenses.length) runSpeed(data, tenses, bestKey, best());
+  });
+}
+
+function runSpeed(data, tenses, bestKey, best) {
+  const cards = [];
+  for (const v of data.verbs) for (const t of data.tenses) {
+    if (tenses.includes(t.id)) data.persons.forEach((p, i) => cards.push({ verb: v, tense: t, person: p, form: v.forms[t.id][i] }));
+  }
+  let deck = shuffle(cards), card, right = 0;
+  const missed = [];
+  const until = Date.now() + SPEED_SECONDS * 1000;
+  const box = $("screen-setup");
+  box.innerHTML = `
+    <div class="bar"><span id="s-time" role="timer"></span><span id="s-score"></span></div>
+    <p class="sub-label" id="s-tense"></p><p class="question" id="s-q"></p>
+    <form id="s-form" autocomplete="off"><input id="s-input" class="field" type="text" spellcheck="false" autocapitalize="off" aria-label="Форма глагола" lang="${State.lang}">
+      <div class="accents">${(ACCENTS[State.lang] || []).filter((c) => /\p{L}/u.test(c)).map((c) => `<button type="button">${c}</button>`).join("")}</div>
+      <button class="btn" type="submit">Дальше&nbsp;→</button></form>
+    <p id="s-last" class="muted" aria-live="polite">&nbsp;</p>`;
+  const input = $("s-input");
+  for (const b of box.querySelectorAll(".accents button")) b.onclick = () => insertAtCursor(input, b.textContent);
+  const draw = () => {
+    if (!deck.length) deck = shuffle(cards);
+    card = deck.pop();
+    $("s-tense").textContent = card.tense.label;
+    $("s-q").textContent = `${card.person} · ${card.verb.inf}`;
+    $("s-score").textContent = `Верно: ${right}`;
+    input.value = ""; input.focus();
+  };
+  const tick = () => {
+    if (!document.contains(input)) return clearInterval(timer); // the person left the page
+    const left = Math.ceil((until - Date.now()) / 1000);
+    if (left <= 0) { clearInterval(timer); return finish(); }
+    $("s-time").textContent = `${left} с`;
+  };
+  const finish = () => {
+    if (right > best) try { localStorage.setItem(bestKey, String(right)); } catch {}
+    box.innerHTML = `<p class="score">${right}</p>
+      <p class="lead">${right > best && best ? `Новый рекорд, раньше было ${best}.` : right > best ? "Первый результат записан." : `Лучший результат: ${best}.`}</p>
+      ${missed.length ? `<h2>Что не вышло</h2><ul class="mistakes">${missed.map((m) => `<li><b>${esc(m.person)} ${esc(m.form)}</b> <span class="muted">— ${esc(m.verb.inf)}, ${esc(m.tense.label)}. Ваш ответ: ${esc(m.given || "—")}</span></li>`).join("")}</ul>` : ""}
+      <div class="row"><button class="btn" id="s-again">Ещё раз</button><a class="ghost" data-link href="/${State.lang}/">Все темы</a></div>`;
+    $("s-again").onclick = renderSpeed;
+  };
+  $("s-form").onsubmit = (e) => {
+    e.preventDefault();
+    const given = input.value.trim();
+    const ok = norm(given) === norm(card.form);
+    if (ok) right++; else missed.push({ ...card, given });
+    $("s-last").textContent = ok ? `✓ ${card.form}` : `✗ ${card.person} ${card.form}`;
+    draw();
+  };
+  const timer = setInterval(tick, 250);
+  draw(); tick();
 }
 
 function insertAtCursor(input, ch) {
@@ -830,7 +1063,7 @@ async function init() {
     if ($("screen-quiz").hidden || !S || $("dlg").open) return;
     if (e.key === "Enter" && S.answered && e.target.tagName !== "BUTTON") { e.preventDefault(); next(); }
     const item = S.items[S.i];
-    if (!S.answered && item && item.opts && /^[1-9]$/.test(e.key)) {
+    if (!S.answered && item && item.opts && e.target.tagName !== "INPUT" && /^[1-9]$/.test(e.key)) {
       const b = $("q-opts").children[Number(e.key) - 1];
       if (b) b.click();
     }

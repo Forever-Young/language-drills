@@ -69,7 +69,7 @@ export async function sendReports(env, origin) {
     const found = await findItem(env, r.lang, r.item_id, cache);
     const lines = [`${blocks.length + 1}. ${REASONS[r.reason] || r.reason}`, `Задание: ${r.lang}/${r.item_id}`];
     if (found) {
-      lines.push(`Вопрос: ${found.item.q}`);
+      if (found.item.q) lines.push(`Вопрос: ${found.item.q}`);
       if (found.item.ru) lines.push(`Перевод: ${found.item.ru}`);
       lines.push(`Верные ответы: ${found.item.a.join(" | ")}`);
     } else {

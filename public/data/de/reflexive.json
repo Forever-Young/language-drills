@@ -1,0 +1,216 @@
+{
+ "id": "reflexive",
+ "title": "Возвратные глаголы",
+ "blurb": "Ich freue mich, ich wasche mir die Hände, wir treffen uns: sich и падеж.",
+ "ref": {
+  "label": "Раздел 7",
+  "url": "https://german.f-y.name/07.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать местоимение"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ich wasche ___ die Hände.",
+   "opts": [
+    "mir",
+    "mich",
+    "sich"
+   ],
+   "a": [
+    "mir"
+   ],
+   "ru": "Я мою руки.",
+   "why": "Есть дополнение die Hände, значит «себе» — Dativ."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ich wasche ___ jeden Morgen.",
+   "opts": [
+    "mich",
+    "mir",
+    "sich"
+   ],
+   "a": [
+    "mich"
+   ],
+   "ru": "Я умываюсь каждое утро.",
+   "why": "Другого дополнения нет — Akkusativ."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ich habe ___ verspätet.",
+   "opts": [
+    "mich",
+    "mir",
+    "—"
+   ],
+   "a": [
+    "mich"
+   ],
+   "ru": "Я опоздал.",
+   "why": "Sich verspäten — с Akkusativ и haben."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Wir ___ um acht vor dem Kino.",
+   "opts": [
+    "treffen uns",
+    "treffen",
+    "uns treffen"
+   ],
+   "a": [
+    "treffen uns"
+   ],
+   "ru": "Мы встречаемся в восемь у кино.",
+   "why": "Sich treffen — «встретиться» друг с другом."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ich ___ mich sehr gefreut.",
+   "opts": [
+    "habe",
+    "bin",
+    "werde"
+   ],
+   "a": [
+    "habe"
+   ],
+   "ru": "Я очень обрадовался.",
+   "why": "Возвратные глаголы — всегда с haben."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Kannst du ___ das vorstellen?",
+   "opts": [
+    "dir",
+    "dich",
+    "sich"
+   ],
+   "a": [
+    "dir"
+   ],
+   "ru": "Можешь себе это представить?",
+   "why": "Sich etwas vorstellen — Dativ."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Die Tür ___ automatisch.",
+   "opts": [
+    "öffnet sich",
+    "öffnet",
+    "wird öffnen"
+   ],
+   "a": [
+    "öffnet sich"
+   ],
+   "ru": "Дверь открывается автоматически.",
+   "why": "«-ся» здесь — sich."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Der Film ___ um acht.",
+   "opts": [
+    "beginnt",
+    "beginnt sich",
+    "sich beginnt"
+   ],
+   "a": [
+    "beginnt"
+   ],
+   "ru": "Фильм начинается в восемь.",
+   "why": "«Начинаться» — beginnen без sich."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Was ist ___?",
+   "opts": [
+    "passiert",
+    "sich passiert",
+    "gepassiert"
+   ],
+   "a": [
+    "passiert"
+   ],
+   "ru": "Что случилось?",
+   "why": "Passieren — без sich, причастие без ge-."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Setzen Sie ___ bitte!",
+   "a": [
+    "sich"
+   ],
+   "ru": "Садитесь, пожалуйста!",
+   "why": "Sie → sich."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Beeil ___!",
+   "a": [
+    "dich"
+   ],
+   "ru": "Поторопись!",
+   "why": "Du → dich."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Ich interessiere ___ für Musik.",
+   "a": [
+    "mich"
+   ],
+   "ru": "Я интересуюсь музыкой.",
+   "why": "Sich interessieren für."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Habt ihr ___ gut erholt?",
+   "a": [
+    "euch"
+   ],
+   "ru": "Вы хорошо отдохнули?",
+   "why": "Ihr → euch."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Wir kennen ___ seit fünf Jahren.",
+   "a": [
+    "uns"
+   ],
+   "ru": "Мы знакомы пять лет.",
+   "why": "«Друг друга» — uns."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Ich putze ___ die Zähne.",
+   "a": [
+    "mir"
+   ],
+   "ru": "Я чищу зубы.",
+   "why": "Есть дополнение die Zähne — Dativ."
+  }
+ ]
+}

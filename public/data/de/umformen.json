@@ -1,0 +1,217 @@
+{
+ "id": "umformen",
+ "title": "Преобразуй фразу",
+ "blurb": "Другое время, другое начало, придаточное, вежливая просьба.",
+ "ref": {
+  "label": "Раздел 8",
+  "url": "https://german.f-y.name/08.html"
+ },
+ "subs": [
+  {
+   "id": "time",
+   "label": "Другое время",
+   "kind": "transform"
+  },
+  {
+   "id": "order",
+   "label": "Другой порядок слов",
+   "kind": "transform"
+  },
+  {
+   "id": "tone",
+   "label": "Отрицание, просьба, пассив",
+   "kind": "transform"
+  }
+ ],
+ "items": [
+  {
+   "id": "time-001",
+   "sub": "time",
+   "q": "Ich fahre nach Berlin.",
+   "a": [
+    "Ich bin nach Berlin gefahren."
+   ],
+   "ru": "Еду в Берлин.",
+   "task": "Поставьте в Perfekt.",
+   "why": "Fahren — с sein."
+  },
+  {
+   "id": "time-002",
+   "sub": "time",
+   "q": "Wir kochen zusammen.",
+   "a": [
+    "Wir haben zusammen gekocht."
+   ],
+   "ru": "Мы вместе готовим.",
+   "task": "Поставьте в Perfekt.",
+   "why": "Kochen → gekocht."
+  },
+  {
+   "id": "time-003",
+   "sub": "time",
+   "q": "Jana ruft mich an.",
+   "a": [
+    "Jana hat mich angerufen."
+   ],
+   "ru": "Яна мне звонит.",
+   "task": "Поставьте в Perfekt.",
+   "why": "Ge- встаёт после приставки: angerufen."
+  },
+  {
+   "id": "time-004",
+   "sub": "time",
+   "q": "Ich bezahle die Rechnung.",
+   "a": [
+    "Ich habe die Rechnung bezahlt."
+   ],
+   "ru": "Я оплачиваю счёт.",
+   "task": "Поставьте в Perfekt.",
+   "why": "После be- нет ge-."
+  },
+  {
+   "id": "time-005",
+   "sub": "time",
+   "q": "Ich muss arbeiten.",
+   "a": [
+    "Ich musste arbeiten."
+   ],
+   "ru": "Мне надо работать.",
+   "task": "Поставьте в Präteritum.",
+   "why": "Модальные — обычно в Präteritum: musste, без умлаута."
+  },
+  {
+   "id": "time-006",
+   "sub": "time",
+   "q": "Er ist müde.",
+   "a": [
+    "Er war müde."
+   ],
+   "ru": "Он устал.",
+   "task": "Поставьте в Präteritum.",
+   "why": "Sein → war."
+  },
+  {
+   "id": "order-001",
+   "sub": "order",
+   "q": "Ich arbeite heute nicht.",
+   "a": [
+    "Heute arbeite ich nicht."
+   ],
+   "ru": "Сегодня я не работаю.",
+   "task": "Начните с heute.",
+   "why": "Глагол остаётся вторым."
+  },
+  {
+   "id": "order-002",
+   "sub": "order",
+   "q": "Er ist krank.",
+   "a": [
+    "Ich glaube, dass er krank ist."
+   ],
+   "ru": "Он болен.",
+   "task": "Начните: Ich glaube, dass…",
+   "why": "После dass глагол в конце."
+  },
+  {
+   "id": "order-003",
+   "sub": "order",
+   "q": "Ich habe keine Zeit.",
+   "a": [
+    "Ich komme nicht, weil ich keine Zeit habe."
+   ],
+   "ru": "У меня нет времени.",
+   "task": "Начните: Ich komme nicht, weil…",
+   "why": "После weil глагол в конце."
+  },
+  {
+   "id": "order-004",
+   "sub": "order",
+   "q": "Ich bleibe zu Hause.",
+   "a": [
+    "Wenn es regnet, bleibe ich zu Hause."
+   ],
+   "ru": "Я останусь дома.",
+   "task": "Начните: Wenn es regnet,…",
+   "why": "После придаточного сразу глагол."
+  },
+  {
+   "id": "order-005",
+   "sub": "order",
+   "q": "Ich kaufe Brot.",
+   "a": [
+    "Ich will Brot kaufen."
+   ],
+   "ru": "Я покупаю хлеб.",
+   "task": "Добавьте will.",
+   "why": "Инфинитив — в конец."
+  },
+  {
+   "id": "order-006",
+   "sub": "order",
+   "q": "Ich gebe meiner Mutter das Buch.",
+   "a": [
+    "Ich gebe es ihr."
+   ],
+   "ru": "Я даю маме книгу.",
+   "task": "Замените оба дополнения местоимениями.",
+   "why": "Akkusativ (es) перед Dativ (ihr)."
+  },
+  {
+   "id": "tone-001",
+   "sub": "tone",
+   "q": "Ich habe ein Auto.",
+   "a": [
+    "Ich habe kein Auto."
+   ],
+   "ru": "У меня есть машина.",
+   "task": "Сделайте фразу отрицательной.",
+   "why": "Ein → kein."
+  },
+  {
+   "id": "tone-002",
+   "sub": "tone",
+   "q": "Warte einen Moment!",
+   "a": [
+    "Warten Sie einen Moment!"
+   ],
+   "ru": "Подожди минуту!",
+   "task": "Скажите то же на Sie.",
+   "why": "Вежливый императив: глагол + Sie."
+  },
+  {
+   "id": "tone-003",
+   "sub": "tone",
+   "q": "Ich will einen Kaffee.",
+   "a": [
+    "Ich möchte einen Kaffee.",
+    "Ich hätte gern einen Kaffee."
+   ],
+   "ru": "Хочу кофе.",
+   "task": "Сделайте просьбу вежливее.",
+   "why": "Möchte, hätte gern — вежливо."
+  },
+  {
+   "id": "tone-004",
+   "sub": "tone",
+   "q": "Man baut hier ein Haus.",
+   "a": [
+    "Hier wird ein Haus gebaut.",
+    "Ein Haus wird hier gebaut."
+   ],
+   "ru": "Здесь строят дом.",
+   "task": "Скажите в пассиве.",
+   "why": "Passiv: werden + Partizip II."
+  },
+  {
+   "id": "tone-005",
+   "sub": "tone",
+   "q": "Können Sie mir helfen?",
+   "a": [
+    "Könnten Sie mir helfen?"
+   ],
+   "ru": "Вы можете мне помочь?",
+   "task": "Сделайте просьбу вежливее, изменив только глагол.",
+   "why": "Konjunktiv II: könnten."
+  }
+ ]
+}

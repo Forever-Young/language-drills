@@ -1,0 +1,198 @@
+{
+ "id": "partikeln",
+ "title": "Модальные частицы",
+ "blurb": "Doch, ja, mal, denn, eben, wohl: маленькие слова, которые меняют тон.",
+ "ref": {
+  "label": "Раздел 30",
+  "url": "https://german.f-y.name/30.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать частицу"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Komm ___ her!",
+   "opts": [
+    "mal",
+    "denn",
+    "wohl"
+   ],
+   "a": [
+    "mal"
+   ],
+   "ru": "Подойди-ка!",
+   "why": "Mal смягчает просьбу."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Wie heißt du ___?",
+   "opts": [
+    "denn",
+    "doch mal",
+    "eben"
+   ],
+   "a": [
+    "denn"
+   ],
+   "ru": "А как тебя зовут?",
+   "why": "Denn делает вопрос живым и дружелюбным."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Kommst du nicht mit? — ___!",
+   "opts": [
+    "Doch",
+    "Ja",
+    "Eben"
+   ],
+   "a": [
+    "Doch"
+   ],
+   "ru": "Ты не пойдёшь? — Пойду!",
+   "why": "Возражение на отрицание — doch."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Er ist ___ noch im Büro.",
+   "opts": [
+    "wohl",
+    "denn",
+    "mal"
+   ],
+   "a": [
+    "wohl"
+   ],
+   "ru": "Он, наверное, ещё на работе.",
+   "why": "Wohl — предположение."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "So ist das Leben ___.",
+   "opts": [
+    "eben",
+    "denn",
+    "mal doch"
+   ],
+   "a": [
+    "eben"
+   ],
+   "ru": "Такова уж жизнь.",
+   "why": "Eben (южнее halt): ничего не поделаешь."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Das ist ___ schön hier!",
+   "opts": [
+    "aber",
+    "denn",
+    "mal"
+   ],
+   "a": [
+    "aber"
+   ],
+   "ru": "Как же здесь красиво!",
+   "why": "Aber в восклицании — приятное удивление."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Das wird ___ klappen.",
+   "opts": [
+    "schon",
+    "denn",
+    "mal"
+   ],
+   "a": [
+    "schon"
+   ],
+   "ru": "Да получится, не волнуйся.",
+   "why": "Schon успокаивает."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Du weißt ___, dass ich keinen Kaffee trinke.",
+   "opts": [
+    "ja",
+    "denn",
+    "mal"
+   ],
+   "a": [
+    "ja"
+   ],
+   "ru": "Ты же знаешь, что я не пью кофе.",
+   "why": "Ja: оба это знают."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "Setz dich doch!",
+   "opts": [
+    "Да садись же!",
+    "Садись, но ненадолго.",
+    "Ты всё-таки сел."
+   ],
+   "a": [
+    "Да садись же!"
+   ],
+   "why": "Doch в приглашении — дружеское «ну же»."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Das hast du ja toll gemacht!",
+   "opts": [
+    "Как здорово ты это сделал!",
+    "Да, ты это сделал.",
+    "Ты правда это сделал?"
+   ],
+   "a": [
+    "Как здорово ты это сделал!"
+   ],
+   "why": "Ja в восклицании — удивление."
+  },
+  {
+   "id": "meaning-003",
+   "sub": "meaning",
+   "q": "Hättest du das doch gesagt!",
+   "opts": [
+    "Что же ты этого не сказал!",
+    "Ты всё-таки это сказал.",
+    "Ты бы это сказал?"
+   ],
+   "a": [
+    "Что же ты этого не сказал!"
+   ],
+   "why": "Konjunktiv II + doch — упрёк или сожаление."
+  },
+  {
+   "id": "meaning-004",
+   "sub": "meaning",
+   "q": "Dann gehen wir eben zu Fuß.",
+   "opts": [
+    "Что ж, тогда пойдём пешком.",
+    "Тогда пойдём именно пешком, это быстрее.",
+    "Мы только что пошли пешком."
+   ],
+   "a": [
+    "Что ж, тогда пойдём пешком."
+   ],
+   "why": "Eben — смирение с обстоятельствами."
+  }
+ ]
+}

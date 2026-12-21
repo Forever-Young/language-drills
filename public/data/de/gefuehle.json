@@ -1,0 +1,184 @@
+{
+ "id": "gefuehle",
+ "title": "Эмоции и настроение",
+ "blurb": "Ich freue mich auf, mir ist langweilig, ich hab die Nase voll: сказать, что чувствуешь.",
+ "ref": {
+  "label": "Раздел 47",
+  "url": "https://german.f-y.name/47.html#эмоции-и-настроение"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ich freue mich ___ den Urlaub nächste Woche.",
+   "opts": [
+    "auf",
+    "über",
+    "für"
+   ],
+   "a": [
+    "auf"
+   ],
+   "ru": "Жду отпуска на следующей неделе.",
+   "why": "О будущем — sich freuen auf."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ich habe mich sehr ___ dein Geschenk gefreut.",
+   "opts": [
+    "über",
+    "auf",
+    "von"
+   ],
+   "a": [
+    "über"
+   ],
+   "ru": "Я очень обрадовался твоему подарку.",
+   "why": "О том, что уже есть, — über."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___ ist langweilig.",
+   "opts": [
+    "Mir",
+    "Ich",
+    "Mich"
+   ],
+   "a": [
+    "Mir"
+   ],
+   "ru": "Мне скучно.",
+   "why": "Ich bin langweilig значит «я зануда»."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ich habe Angst ___ Hunden.",
+   "opts": [
+    "vor",
+    "von",
+    "für"
+   ],
+   "a": [
+    "vor"
+   ],
+   "ru": "Я боюсь собак.",
+   "why": "Angst vor + Dativ."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ich bin sauer ___ dich.",
+   "opts": [
+    "auf",
+    "an",
+    "mit"
+   ],
+   "a": [
+    "auf"
+   ],
+   "ru": "Я на тебя сержусь.",
+   "why": "Sauer auf + Akkusativ."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ich habe die ___ voll!",
+   "opts": [
+    "Nase",
+    "Hand",
+    "Tasse"
+   ],
+   "a": [
+    "Nase"
+   ],
+   "ru": "Я сыт по горло!",
+   "why": "Die Nase voll haben — дословно «полный нос»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Du ___ mir. Wann kommst du zurück?",
+   "opts": [
+    "fehlst",
+    "fehle",
+    "vermisst"
+   ],
+   "a": [
+    "fehlst"
+   ],
+   "ru": "Мне тебя не хватает. Когда вернёшься?",
+   "why": "Fehlen: подлежащее — тот, кого нет."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ich bin stolz ___ dich.",
+   "opts": [
+    "auf",
+    "für",
+    "über"
+   ],
+   "a": [
+    "auf"
+   ],
+   "ru": "Я тобой горжусь.",
+   "why": "Stolz auf + Akkusativ."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Друг получил работу мечты.",
+   "opts": [
+    "Super, das freut mich für dich!",
+    "Schade!",
+    "Wie peinlich!"
+   ],
+   "a": [
+    "Super, das freut mich für dich!"
+   ],
+   "why": "Schade — «жаль», wie peinlich — «как неловко»."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Ключи нашлись, хотя вы уже испугались.",
+   "opts": [
+    "Gott sei Dank!",
+    "Jetzt reicht's!",
+    "Mir ist langweilig."
+   ],
+   "a": [
+    "Gott sei Dank!"
+   ],
+   "why": "Jetzt reicht's — «ну всё, хватит»."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Подруга сидит грустная. Спросите, что случилось.",
+   "opts": [
+    "Was hast du?",
+    "Was willst du?",
+    "Was hab ich?"
+   ],
+   "a": [
+    "Was hast du?"
+   ],
+   "why": "Was hast du? — «что с тобой?»."
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "id": "fehler",
+ "title": "Найди ошибку",
+ "blurb": "Фразы с типичными ошибками русскоязычных: исправьте прямо в строке.",
+ "ref": {
+  "label": "Раздел 57",
+  "url": "https://german.f-y.name/57.html#ошибки-русскоязычных"
+ },
+ "subs": [
+  {
+   "id": "error",
+   "label": "Исправить фразу",
+   "kind": "error"
+  }
+ ],
+ "items": [
+  {
+   "id": "error-001",
+   "sub": "error",
+   "q": "Heute ich arbeite nicht.",
+   "a": [
+    "Heute arbeite ich nicht.",
+    "Ich arbeite heute nicht."
+   ],
+   "ru": "Сегодня я не работаю.",
+   "why": "Глагол — на втором месте."
+  },
+  {
+   "id": "error-002",
+   "sub": "error",
+   "q": "Ich glaube, dass er ist krank.",
+   "a": [
+    "Ich glaube, dass er krank ist."
+   ],
+   "ru": "Думаю, он болен.",
+   "why": "После dass глагол в конце."
+  },
+  {
+   "id": "error-003",
+   "sub": "error",
+   "q": "Ich habe nach Hause gegangen.",
+   "a": [
+    "Ich bin nach Hause gegangen."
+   ],
+   "ru": "Я пошёл домой.",
+   "why": "Движение — sein."
+  },
+  {
+   "id": "error-004",
+   "sub": "error",
+   "q": "Ich helfe dich gern.",
+   "a": [
+    "Ich helfe dir gern."
+   ],
+   "ru": "Я охотно тебе помогу.",
+   "why": "Helfen + Dativ."
+  },
+  {
+   "id": "error-005",
+   "sub": "error",
+   "q": "Ich habe nicht ein Auto.",
+   "a": [
+    "Ich habe kein Auto."
+   ],
+   "ru": "У меня нет машины.",
+   "why": "Nicht ein → kein."
+  },
+  {
+   "id": "error-006",
+   "sub": "error",
+   "q": "Ich wohne hier vor fünf Jahren und will nicht umziehen.",
+   "a": [
+    "Ich wohne hier seit fünf Jahren und will nicht umziehen.",
+    "Ich wohne seit fünf Jahren hier und will nicht umziehen."
+   ],
+   "ru": "Живу здесь пять лет и не хочу переезжать.",
+   "why": "Продолжается — seit."
+  },
+  {
+   "id": "error-007",
+   "sub": "error",
+   "q": "Wenn ich klein war, wohnten wir in Kassel.",
+   "a": [
+    "Als ich klein war, wohnten wir in Kassel."
+   ],
+   "ru": "Когда я был маленьким, мы жили в Касселе.",
+   "why": "Один период в прошлом — als."
+  },
+  {
+   "id": "error-008",
+   "sub": "error",
+   "q": "Er ist größer wie ich.",
+   "a": [
+    "Er ist größer als ich."
+   ],
+   "ru": "Он выше меня.",
+   "why": "После сравнительной степени — als."
+  },
+  {
+   "id": "error-009",
+   "sub": "error",
+   "q": "Ich warte dich am Bahnhof.",
+   "a": [
+    "Ich warte auf dich am Bahnhof.",
+    "Ich warte am Bahnhof auf dich."
+   ],
+   "ru": "Жду тебя на вокзале.",
+   "why": "Warten auf + Akkusativ."
+  },
+  {
+   "id": "error-010",
+   "sub": "error",
+   "q": "Ich will zu schlafen.",
+   "a": [
+    "Ich will schlafen."
+   ],
+   "ru": "Я хочу спать.",
+   "why": "После модальных нет zu."
+  },
+  {
+   "id": "error-011",
+   "sub": "error",
+   "q": "Ich aufstehe um sieben.",
+   "a": [
+    "Ich stehe um sieben auf."
+   ],
+   "ru": "Я встаю в семь.",
+   "why": "Приставка отделяется."
+  },
+  {
+   "id": "error-012",
+   "sub": "error",
+   "q": "Wissen Sie, wo ist der Bahnhof?",
+   "a": [
+    "Wissen Sie, wo der Bahnhof ist?"
+   ],
+   "ru": "Вы не знаете, где вокзал?",
+   "why": "Косвенный вопрос: глагол в конце."
+  },
+  {
+   "id": "error-013",
+   "sub": "error",
+   "q": "Ich bleibe zu Hause, weil ich bin müde.",
+   "a": [
+    "Ich bleibe zu Hause, weil ich müde bin."
+   ],
+   "ru": "Останусь дома, потому что устал.",
+   "why": "После weil глагол в конце."
+  },
+  {
+   "id": "error-014",
+   "sub": "error",
+   "q": "Ich kenne nicht, wo er wohnt.",
+   "a": [
+    "Ich weiß nicht, wo er wohnt."
+   ],
+   "ru": "Не знаю, где он живёт.",
+   "why": "Факт, придаточное — wissen."
+  },
+  {
+   "id": "error-015",
+   "sub": "error",
+   "q": "Wir treffen um acht vor dem Kino.",
+   "a": [
+    "Wir treffen uns um acht vor dem Kino."
+   ],
+   "ru": "Встречаемся в восемь у кино.",
+   "why": "Sich treffen."
+  },
+  {
+   "id": "error-016",
+   "sub": "error",
+   "q": "Ich gehe zu Hause, es ist spät.",
+   "a": [
+    "Ich gehe nach Hause, es ist spät."
+   ],
+   "ru": "Иду домой, уже поздно.",
+   "why": "Куда — nach Hause."
+  },
+  {
+   "id": "error-017",
+   "sub": "error",
+   "q": "Ich sehe der Mann am Fenster.",
+   "a": [
+    "Ich sehe den Mann am Fenster."
+   ],
+   "ru": "Вижу мужчину у окна.",
+   "why": "Akkusativ мужского рода — den."
+  },
+  {
+   "id": "error-018",
+   "sub": "error",
+   "q": "Mit mein Bruder spiele ich Schach.",
+   "a": [
+    "Mit meinem Bruder spiele ich Schach.",
+    "Ich spiele mit meinem Bruder Schach."
+   ],
+   "ru": "С братом я играю в шахматы.",
+   "why": "Mit + Dativ."
+  },
+  {
+   "id": "error-019",
+   "sub": "error",
+   "q": "Ich bin kalt, mach bitte das Fenster zu.",
+   "a": [
+    "Mir ist kalt, mach bitte das Fenster zu."
+   ],
+   "ru": "Мне холодно, закрой, пожалуйста, окно.",
+   "why": "Ощущение — Dativ: mir ist kalt."
+  }
+ ]
+}

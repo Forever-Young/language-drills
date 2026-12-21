@@ -1,0 +1,184 @@
+{
+ "id": "familie",
+ "title": "Семья и родство",
+ "blurb": "Schwiegermutter, Schwager, Neffe, Enkel: кто кому кем приходится.",
+ "ref": {
+  "label": "Раздел 51",
+  "url": "https://german.f-y.name/51.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать слово"
+  },
+  {
+   "id": "form",
+   "label": "Вписать слово"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Der Bruder meiner Mutter ist mein ___.",
+   "opts": [
+    "Onkel",
+    "Cousin",
+    "Neffe"
+   ],
+   "a": [
+    "Onkel"
+   ],
+   "ru": "Брат моей мамы — мой дядя.",
+   "why": "Der Onkel."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Die Tochter meines Onkels ist meine ___.",
+   "opts": [
+    "Cousine",
+    "Nichte",
+    "Schwägerin"
+   ],
+   "a": [
+    "Cousine"
+   ],
+   "ru": "Дочь моего дяди — моя двоюродная сестра.",
+   "why": "Die Cousine (также Kusine)."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Der Sohn meiner Schwester ist mein ___.",
+   "opts": [
+    "Neffe",
+    "Enkel",
+    "Cousin"
+   ],
+   "a": [
+    "Neffe"
+   ],
+   "ru": "Сын моей сестры — мой племянник.",
+   "why": "Der Neffe; внук — der Enkel."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Die Mutter meiner Frau ist meine ___.",
+   "opts": [
+    "Schwiegermutter",
+    "Schwiegertochter",
+    "Stiefmutter"
+   ],
+   "a": [
+    "Schwiegermutter"
+   ],
+   "ru": "Мать моей жены — моя тёща.",
+   "why": "Schwieger- — родство через брак; Stief- — «сводный»."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Der Mann meiner Tochter ist mein ___.",
+   "opts": [
+    "Schwiegersohn",
+    "Schwager",
+    "Schwiegervater"
+   ],
+   "a": [
+    "Schwiegersohn"
+   ],
+   "ru": "Муж моей дочери — мой зять.",
+   "why": "Der Schwiegersohn."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Der Bruder meines Mannes ist mein ___.",
+   "opts": [
+    "Schwager",
+    "Schwiegersohn",
+    "Onkel"
+   ],
+   "a": [
+    "Schwager"
+   ],
+   "ru": "Брат моего мужа — мой деверь.",
+   "why": "Der Schwager."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ich habe zwei ___: Paul und Jana.",
+   "opts": [
+    "Geschwister",
+    "Brüder",
+    "Verwandten"
+   ],
+   "a": [
+    "Geschwister"
+   ],
+   "ru": "У меня есть брат и сестра: Пауль и Яна.",
+   "why": "Geschwister — братья и сёстры вместе."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Meine ___ sind schon in Rente: Mutter und Vater.",
+   "opts": [
+    "Eltern",
+    "Großeltern",
+    "Verwandte"
+   ],
+   "a": [
+    "Eltern"
+   ],
+   "ru": "Мои родители, мама и папа, уже на пенсии.",
+   "why": "Die Eltern — только во множественном числе."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Der Vater meines Vaters ist mein ___.",
+   "a": [
+    "Großvater",
+    "Opa"
+   ],
+   "ru": "Отец моего отца — мой дедушка.",
+   "why": "Der Großvater, разговорно Opa."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Die Schwester meines Vaters ist meine ___.",
+   "a": [
+    "Tante"
+   ],
+   "ru": "Сестра моего отца — моя тётя.",
+   "why": "Die Tante."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Die Tochter meines Bruders ist meine ___.",
+   "a": [
+    "Nichte"
+   ],
+   "ru": "Дочь моего брата — моя племянница.",
+   "why": "Die Nichte."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Der Sohn meiner Tochter ist mein ___.",
+   "a": [
+    "Enkel",
+    "Enkelsohn",
+    "Enkelkind"
+   ],
+   "ru": "Сын моей дочери — мой внук.",
+   "why": "Der Enkel; внучка — die Enkelin."
+  }
+ ]
+}

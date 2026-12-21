@@ -1,0 +1,154 @@
+{
+ "id": "ordnen",
+ "title": "Собери фразу",
+ "blurb": "Расставить слова по порядку: рамка, придаточные, вопросы.",
+ "ref": {
+  "label": "Раздел 14",
+  "url": "https://german.f-y.name/14.html"
+ },
+ "subs": [
+  {
+   "id": "build",
+   "label": "Собрать из слов",
+   "kind": "build"
+  }
+ ],
+ "items": [
+  {
+   "id": "build-001",
+   "sub": "build",
+   "a": [
+    "Ich habe gestern ein Buch gekauft.",
+    "Gestern habe ich ein Buch gekauft.",
+    "Ein Buch habe ich gestern gekauft."
+   ],
+   "ru": "Вчера я купил книгу.",
+   "why": "Рамка: habe … gekauft."
+  },
+  {
+   "id": "build-002",
+   "sub": "build",
+   "a": [
+    "Kannst du mich morgen anrufen?"
+   ],
+   "ru": "Можешь мне завтра позвонить?",
+   "why": "Вопрос: глагол первый, инфинитив последний."
+  },
+  {
+   "id": "build-003",
+   "sub": "build",
+   "a": [
+    "Ich weiß nicht wann er kommt.",
+    "Wann er kommt weiß ich nicht."
+   ],
+   "ru": "Не знаю, когда он придёт.",
+   "why": "Косвенный вопрос: глагол в конце."
+  },
+  {
+   "id": "build-004",
+   "sub": "build",
+   "a": [
+    "Ich möchte einen Tisch für zwei Personen reservieren."
+   ],
+   "ru": "Я бы хотел забронировать столик на двоих.",
+   "why": "Инфинитив — в конец."
+  },
+  {
+   "id": "build-005",
+   "sub": "build",
+   "a": [
+    "Er arbeitet nicht mehr in dieser Firma.",
+    "In dieser Firma arbeitet er nicht mehr."
+   ],
+   "ru": "Он больше не работает в этой фирме.",
+   "why": "Nicht mehr — больше не."
+  },
+  {
+   "id": "build-006",
+   "sub": "build",
+   "a": [
+    "Ich habe das Buch noch nicht gelesen.",
+    "Das Buch habe ich noch nicht gelesen."
+   ],
+   "ru": "Я ещё не читал эту книгу.",
+   "why": "Noch nicht — перед причастием."
+  },
+  {
+   "id": "build-007",
+   "sub": "build",
+   "a": [
+    "Das ist der Film den du mir empfohlen hast."
+   ],
+   "ru": "Это фильм, который ты мне посоветовал.",
+   "why": "Den — Akkusativ; hast в самом конце."
+  },
+  {
+   "id": "build-008",
+   "sub": "build",
+   "a": [
+    "Wenn ich Zeit hätte würde ich mitkommen.",
+    "Ich würde mitkommen wenn ich Zeit hätte."
+   ],
+   "ru": "Было бы у меня время, я бы пошёл с вами.",
+   "why": "Два глагола встречаются на границе."
+  },
+  {
+   "id": "build-009",
+   "sub": "build",
+   "a": [
+    "Je mehr ich lerne desto besser verstehe ich."
+   ],
+   "ru": "Чем больше учусь, тем лучше понимаю.",
+   "why": "Je + глагол в конце; desto + глагол сразу."
+  },
+  {
+   "id": "build-010",
+   "sub": "build",
+   "a": [
+    "Wir kennen uns schon seit zehn Jahren.",
+    "Schon seit zehn Jahren kennen wir uns."
+   ],
+   "ru": "Мы знакомы уже десять лет.",
+   "why": "Seit + Präsens."
+  },
+  {
+   "id": "build-011",
+   "sub": "build",
+   "a": [
+    "Er ist mit dem Zug nach Köln gefahren.",
+    "Mit dem Zug ist er nach Köln gefahren.",
+    "Nach Köln ist er mit dem Zug gefahren."
+   ],
+   "ru": "Он уехал в Кёльн поездом.",
+   "why": "Как — перед куда."
+  },
+  {
+   "id": "build-012",
+   "sub": "build",
+   "a": [
+    "Das hättest du mir früher sagen können.",
+    "Du hättest mir das früher sagen können."
+   ],
+   "ru": "Ты мог бы сказать мне это раньше.",
+   "why": "Hättest … sagen können."
+  },
+  {
+   "id": "build-013",
+   "sub": "build",
+   "a": [
+    "Ich freue mich darauf dich zu sehen."
+   ],
+   "ru": "Жду встречи с тобой.",
+   "why": "Darauf указывает на инфинитивный оборот."
+  },
+  {
+   "id": "build-014",
+   "sub": "build",
+   "a": [
+    "Können Sie mir sagen wo der Bahnhof ist?"
+   ],
+   "ru": "Не скажете, где вокзал?",
+   "why": "Косвенный вопрос: глагол в конце."
+  }
+ ]
+}

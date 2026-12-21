@@ -1,0 +1,197 @@
+{
+ "id": "idiome",
+ "title": "Идиомы",
+ "blurb": "Daumen drücken, nur Bahnhof verstehen, Tomaten auf den Augen: узнать и вставить.",
+ "ref": {
+  "label": "Раздел 52",
+  "url": "https://german.f-y.name/52.html#идиомы"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Вставить слово"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ich drücke dir die ___!",
+   "opts": [
+    "Daumen",
+    "Hände",
+    "Finger"
+   ],
+   "a": [
+    "Daumen"
+   ],
+   "ru": "Я держу за тебя кулаки!",
+   "why": "По-немецки «жмут большие пальцы»."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ich verstehe nur ___.",
+   "opts": [
+    "Bahnhof",
+    "Flughafen",
+    "Kino"
+   ],
+   "a": [
+    "Bahnhof"
+   ],
+   "ru": "Я ничего не понимаю.",
+   "why": "Дословно «понимаю только „вокзал“»."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ich habe geschlafen wie ein ___.",
+   "opts": [
+    "Stein",
+    "Fisch",
+    "Vogel"
+   ],
+   "a": [
+    "Stein"
+   ],
+   "ru": "Я спал как убитый.",
+   "why": "Wie ein Stein; также wie ein Murmeltier — «как сурок»."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Du nimmst mich auf den ___!",
+   "opts": [
+    "Arm",
+    "Kopf",
+    "Fuß"
+   ],
+   "a": [
+    "Arm"
+   ],
+   "ru": "Ты надо мной смеёшься!",
+   "why": "Jemanden auf den Arm nehmen."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Es regnet in ___.",
+   "opts": [
+    "Strömen",
+    "Flüssen",
+    "Tassen"
+   ],
+   "a": [
+    "Strömen"
+   ],
+   "ru": "Льёт как из ведра.",
+   "why": "Дословно «потоками»."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Das ist nicht mein ___.",
+   "opts": [
+    "Bier",
+    "Wein",
+    "Tee"
+   ],
+   "a": [
+    "Bier"
+   ],
+   "ru": "Это не моё дело.",
+   "why": "[разг.] Дословно «не моё пиво»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Das ist mir ___.",
+   "opts": [
+    "Wurst",
+    "Käse",
+    "Brot"
+   ],
+   "a": [
+    "Wurst"
+   ],
+   "ru": "Мне всё равно.",
+   "why": "[разг.] Дословно «мне это колбаса»."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "Du hast Tomaten auf den Augen.",
+   "opts": [
+    "Ты не видишь очевидного.",
+    "У тебя красные глаза.",
+    "Ты голоден."
+   ],
+   "a": [
+    "Ты не видишь очевидного."
+   ],
+   "why": "Дословно «у тебя помидоры на глазах»."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Er ist pleite.",
+   "opts": [
+    "Он без денег.",
+    "Он устал.",
+    "Он в отпуске."
+   ],
+   "a": [
+    "Он без денег."
+   ],
+   "why": "Pleite sein — разориться, остаться на мели."
+  },
+  {
+   "id": "meaning-003",
+   "sub": "meaning",
+   "q": "Jetzt haben wir den Salat.",
+   "opts": [
+    "Ну вот, доигрались.",
+    "Ужин готов.",
+    "Мы на диете."
+   ],
+   "a": [
+    "Ну вот, доигрались."
+   ],
+   "why": "Дословно «теперь у нас есть салат»."
+  },
+  {
+   "id": "meaning-004",
+   "sub": "meaning",
+   "q": "Da steppt der Bär.",
+   "opts": [
+    "Там очень весело.",
+    "Там опасно.",
+    "Там никого нет."
+   ],
+   "a": [
+    "Там очень весело."
+   ],
+   "why": "Дословно «там медведь бьёт чечётку»."
+  },
+  {
+   "id": "meaning-005",
+   "sub": "meaning",
+   "q": "Besser spät als nie.",
+   "opts": [
+    "Лучше поздно, чем никогда.",
+    "Поздно уже не нужно.",
+    "Утро вечера мудренее."
+   ],
+   "a": [
+    "Лучше поздно, чем никогда."
+   ],
+   "why": "Besser … als … — «лучше…, чем…»."
+  }
+ ]
+}

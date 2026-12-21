@@ -1,0 +1,168 @@
+{
+ "id": "gespraech",
+ "title": "Как вести разговор",
+ "blurb": "Hör mal, übrigens, ich meine, ach so: начать, перебить, сменить тему и попрощаться.",
+ "ref": {
+  "label": "Раздел 48",
+  "url": "https://german.f-y.name/48.html#вести-разговор"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___, wie geht's deiner Mutter?",
+   "opts": [
+    "Übrigens",
+    "Überhaupt nicht",
+    "Trotzdem"
+   ],
+   "a": [
+    "Übrigens"
+   ],
+   "ru": "Кстати, как твоя мама?",
+   "why": "Übrigens — кстати."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Es liegt mir auf der ___.",
+   "opts": [
+    "Zunge",
+    "Lippe",
+    "Hand"
+   ],
+   "a": [
+    "Zunge"
+   ],
+   "ru": "Вертится на языке.",
+   "why": "Auf der Zunge liegen."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Verstehst du, was ich ___?",
+   "opts": [
+    "meine",
+    "denke dir",
+    "sage zu"
+   ],
+   "a": [
+    "meine"
+   ],
+   "ru": "Понимаешь, о чём я?",
+   "why": "Meinen — иметь в виду."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Lass mich bitte ___!",
+   "opts": [
+    "ausreden",
+    "reden aus",
+    "auszureden"
+   ],
+   "a": [
+    "ausreden"
+   ],
+   "ru": "Дай мне договорить!",
+   "why": "Lassen + инфинитив без zu."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "So, ich muss ___.",
+   "opts": [
+    "los",
+    "weg gehen zu",
+    "ab"
+   ],
+   "a": [
+    "los"
+   ],
+   "ru": "Ну, мне пора.",
+   "why": "Ich muss los — обычное начало прощания."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Wo waren wir ___?",
+   "opts": [
+    "stehen geblieben",
+    "gestanden",
+    "stehen bleiben"
+   ],
+   "a": [
+    "stehen geblieben"
+   ],
+   "ru": "На чём мы остановились?",
+   "why": "Stehen bleiben → stehen geblieben."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Вы не расслышали собеседника.",
+   "opts": [
+    "Wie bitte?",
+    "Wie geht's?",
+    "Wieso nicht?"
+   ],
+   "a": [
+    "Wie bitte?"
+   ],
+   "why": "Wie bitte? — «простите, что?»."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Вам объяснили, и вы поняли.",
+   "opts": [
+    "Ach so!",
+    "Ach was!",
+    "Ach je!"
+   ],
+   "a": [
+    "Ach so!"
+   ],
+   "why": "Ach so — «а, понятно»; ach was — «да ну, ерунда»; ach je — «ой-ой»."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Нужна пара секунд, чтобы подумать.",
+   "opts": [
+    "Also, mal sehen …",
+    "Na bitte!",
+    "Macht nichts."
+   ],
+   "a": [
+    "Also, mal sehen …"
+   ],
+   "why": "Mal sehen — «посмотрим»."
+  },
+  {
+   "id": "reply-004",
+   "sub": "reply",
+   "q": "Закончите разговор по телефону с незнакомым человеком.",
+   "opts": [
+    "Vielen Dank, auf Wiederhören!",
+    "Bis gleich, tschüssi!",
+    "Auf Wiedersehen, wir sehen uns nie!"
+   ],
+   "a": [
+    "Vielen Dank, auf Wiederhören!"
+   ],
+   "why": "По телефону официально — auf Wiederhören."
+  }
+ ]
+}

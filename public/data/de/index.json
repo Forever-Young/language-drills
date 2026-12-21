@@ -22,6 +22,14 @@
   {
    "id": "chisla",
    "title": "Слова, написание и числа"
+  },
+  {
+   "id": "rech",
+   "title": "Живая речь"
+  },
+  {
+   "id": "practica",
+   "title": "Слух, порядок слов, ошибки"
   }
  ],
  "topics": [
@@ -264,6 +272,227 @@
    "count": 30,
    "slug": "zahlen",
    "group": "chisla"
+  },
+  {
+   "id": "indirekte-rede",
+   "title": "Косвенная речь",
+   "blurb": "Er sagt, dass…, sie fragt, ob…, er sei krank: как передать чужие слова, вопрос и просьбу.",
+   "ref": {
+    "label": "Раздел 17",
+    "url": "https://german.f-y.name/17.html"
+   },
+   "count": 14,
+   "slug": "indirekte-rede",
+   "group": "predlozhenie"
+  },
+  {
+   "id": "reflexive",
+   "title": "Возвратные глаголы",
+   "blurb": "Ich freue mich, ich wasche mir die Hände, wir treffen uns: sich и падеж.",
+   "ref": {
+    "label": "Раздел 7",
+    "url": "https://german.f-y.name/07.html"
+   },
+   "count": 15,
+   "slug": "sich",
+   "group": "glagol"
+  },
+  {
+   "id": "vergleich",
+   "title": "Сравнения",
+   "blurb": "Größer als, so groß wie, am besten, je… desto: степени сравнения.",
+   "ref": {
+    "label": "Раздел 26",
+    "url": "https://german.f-y.name/26.html"
+   },
+   "count": 14,
+   "slug": "vergleich",
+   "group": "imena"
+  },
+  {
+   "id": "zeit",
+   "title": "Время: seit, vor, in, für",
+   "blurb": "Живу здесь пять лет, два года назад, через час: какой предлог выбрать.",
+   "ref": {
+    "label": "Раздел 33",
+    "url": "https://german.f-y.name/33.html"
+   },
+   "count": 13,
+   "slug": "seit-vor-in",
+   "group": "imena"
+  },
+  {
+   "id": "partikeln",
+   "title": "Модальные частицы",
+   "blurb": "Doch, ja, mal, denn, eben, wohl: маленькие слова, которые меняют тон.",
+   "ref": {
+    "label": "Раздел 30",
+    "url": "https://german.f-y.name/30.html"
+   },
+   "count": 12,
+   "slug": "partikeln",
+   "group": "chisla"
+  },
+  {
+   "id": "familie",
+   "title": "Семья и родство",
+   "blurb": "Schwiegermutter, Schwager, Neffe, Enkel: кто кому кем приходится.",
+   "ref": {
+    "label": "Раздел 51",
+    "url": "https://german.f-y.name/51.html"
+   },
+   "count": 12,
+   "slug": "familie",
+   "group": "chisla"
+  },
+  {
+   "id": "entschuldigung",
+   "title": "Извиниться и пожалеть о сделанном",
+   "blurb": "Entschuldigung, tut mir leid; ich hätte sollen, ich bereue: извинения и сожаление.",
+   "ref": {
+    "label": "Раздел 45",
+    "url": "https://german.f-y.name/45.html#извинения-и-сожаление"
+   },
+   "count": 11,
+   "slug": "entschuldigung",
+   "group": "rech"
+  },
+  {
+   "id": "bitten",
+   "title": "Просьбы, советы, обещания",
+   "blurb": "Könnten Sie…, an deiner Stelle, soll ich…, du hättest können: попросить, посоветовать, упрекнуть.",
+   "ref": {
+    "label": "Раздел 46",
+    "url": "https://german.f-y.name/46.html#просьбы-и-советы"
+   },
+   "count": 12,
+   "slug": "bitten",
+   "group": "rech"
+  },
+  {
+   "id": "gefuehle",
+   "title": "Эмоции и настроение",
+   "blurb": "Ich freue mich auf, mir ist langweilig, ich hab die Nase voll: сказать, что чувствуешь.",
+   "ref": {
+    "label": "Раздел 47",
+    "url": "https://german.f-y.name/47.html#эмоции-и-настроение"
+   },
+   "count": 11,
+   "slug": "gefuehle",
+   "group": "rech"
+  },
+  {
+   "id": "gespraech",
+   "title": "Как вести разговор",
+   "blurb": "Hör mal, übrigens, ich meine, ach so: начать, перебить, сменить тему и попрощаться.",
+   "ref": {
+    "label": "Раздел 48",
+    "url": "https://german.f-y.name/48.html#вести-разговор"
+   },
+   "count": 10,
+   "slug": "gespraech",
+   "group": "rech"
+  },
+  {
+   "id": "hoeflichkeit",
+   "title": "Du или Sie, вежливость",
+   "blurb": "Как обратиться, как смягчить просьбу, как начать и закончить письмо.",
+   "ref": {
+    "label": "Раздел 37",
+    "url": "https://german.f-y.name/37.html"
+   },
+   "count": 11,
+   "slug": "du-sie",
+   "group": "rech"
+  },
+  {
+   "id": "idiome",
+   "title": "Идиомы",
+   "blurb": "Daumen drücken, nur Bahnhof verstehen, Tomaten auf den Augen: узнать и вставить.",
+   "ref": {
+    "label": "Раздел 52",
+    "url": "https://german.f-y.name/52.html#идиомы"
+   },
+   "count": 12,
+   "slug": "idiome",
+   "group": "rech"
+  },
+  {
+   "id": "dialoge",
+   "title": "Диалоги по ситуациям",
+   "blurb": "В кафе, у врача, в магазине, по телефону: выберите уместный ответ.",
+   "ref": {
+    "label": "Раздел 44",
+    "url": "https://german.f-y.name/44.html#живая-речь"
+   },
+   "count": 14,
+   "slug": "dialoge",
+   "group": "rech"
+  },
+  {
+   "id": "diktat",
+   "title": "Диктант",
+   "blurb": "Фраза звучит вслух, вы её записываете: большие буквы, умлауты, ß и ss.",
+   "ref": {
+    "label": "Раздел 38",
+    "url": "https://german.f-y.name/38.html"
+   },
+   "count": 15,
+   "slug": "diktat",
+   "group": "practica"
+  },
+  {
+   "id": "fehler",
+   "title": "Найди ошибку",
+   "blurb": "Фразы с типичными ошибками русскоязычных: исправьте прямо в строке.",
+   "ref": {
+    "label": "Раздел 57",
+    "url": "https://german.f-y.name/57.html#ошибки-русскоязычных"
+   },
+   "count": 19,
+   "slug": "fehler",
+   "group": "practica"
+  },
+  {
+   "id": "umformen",
+   "title": "Преобразуй фразу",
+   "blurb": "Другое время, другое начало, придаточное, вежливая просьба.",
+   "ref": {
+    "label": "Раздел 8",
+    "url": "https://german.f-y.name/08.html"
+   },
+   "count": 17,
+   "slug": "umformen",
+   "group": "practica"
+  },
+  {
+   "id": "ordnen",
+   "title": "Собери фразу",
+   "blurb": "Расставить слова по порядку: рамка, придаточные, вопросы.",
+   "ref": {
+    "label": "Раздел 14",
+    "url": "https://german.f-y.name/14.html"
+   },
+   "count": 14,
+   "slug": "ordnen",
+   "group": "practica"
+  },
+  {
+   "id": "paare",
+   "title": "Похоже на слух",
+   "blurb": "Schon или schön, Bett или Beet, Kirche или Kirsche: одно слово звучит, два на экране.",
+   "ref": {
+    "label": "Раздел 38",
+    "url": "https://german.f-y.name/38.html"
+   },
+   "count": 18,
+   "slug": "paare",
+   "group": "practica"
   }
- ]
+ ],
+ "speed": {
+  "file": "verben",
+  "title": "Три формы на время",
+  "text": "Сильные и неправильные глаголы: сколько форм за минуту"
+ }
 }

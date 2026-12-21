@@ -1,0 +1,203 @@
+{
+ "id": "zeit",
+ "title": "Время: seit, vor, in, für",
+ "blurb": "Живу здесь пять лет, два года назад, через час: какой предлог выбрать.",
+ "ref": {
+  "label": "Раздел 33",
+  "url": "https://german.f-y.name/33.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Ich wohne ___ fünf Jahren hier.",
+   "opts": [
+    "seit",
+    "vor",
+    "für"
+   ],
+   "a": [
+    "seit"
+   ],
+   "ru": "Живу здесь пять лет.",
+   "why": "Продолжается сейчас: seit + Dativ."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Ich habe ihn ___ zwei Tagen gesehen.",
+   "opts": [
+    "vor",
+    "seit",
+    "in"
+   ],
+   "a": [
+    "vor"
+   ],
+   "ru": "Я видел его два дня назад.",
+   "why": "«Назад» — vor + Dativ."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Ich bin ___ einer Stunde zurück.",
+   "opts": [
+    "in",
+    "nach",
+    "seit"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "Вернусь через час.",
+   "why": "«Через» от сейчас — in + Dativ."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Ich fahre ___ zwei Wochen nach Wien.",
+   "opts": [
+    "für",
+    "seit",
+    "vor"
+   ],
+   "a": [
+    "für"
+   ],
+   "ru": "Еду в Вену на две недели.",
+   "why": "Срок на будущее — für."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ich habe zwei Jahre ___ in Bonn gewohnt.",
+   "opts": [
+    "lang",
+    "seit",
+    "für"
+   ],
+   "a": [
+    "lang"
+   ],
+   "ru": "Я прожил в Бонне два года.",
+   "why": "Законченный срок: zwei Jahre (lang)."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ich arbeite ___ neun bis sechs.",
+   "opts": [
+    "von",
+    "ab von",
+    "seit"
+   ],
+   "a": [
+    "von"
+   ],
+   "ru": "Работаю с девяти до шести.",
+   "why": "Von… bis…"
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ Montag habe ich frei.",
+   "opts": [
+    "Am",
+    "Im",
+    "Um"
+   ],
+   "a": [
+    "Am"
+   ],
+   "ru": "В понедельник у меня выходной.",
+   "why": "День недели — am."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Wir fahren ___ Sommer ans Meer.",
+   "opts": [
+    "im",
+    "am",
+    "um"
+   ],
+   "a": [
+    "im"
+   ],
+   "ru": "Летом мы едем на море.",
+   "why": "Месяц, время года — im."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Der Film beginnt ___ acht Uhr.",
+   "opts": [
+    "um",
+    "am",
+    "in"
+   ],
+   "a": [
+    "um"
+   ],
+   "ru": "Фильм начинается в восемь.",
+   "why": "Часы — um."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "___ wann lernst du Deutsch?",
+   "opts": [
+    "Seit",
+    "Von",
+    "Ab dem"
+   ],
+   "a": [
+    "Seit"
+   ],
+   "ru": "С каких пор ты учишь немецкий?",
+   "why": "Seit wann + Präsens."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Жду уже час.",
+   "a": [
+    "Ich warte seit einer Stunde.",
+    "Ich warte schon seit einer Stunde.",
+    "Ich warte schon eine Stunde."
+   ],
+   "why": "Продолжается: seit + Präsens."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Он уехал год назад.",
+   "a": [
+    "Er ist vor einem Jahr weggefahren.",
+    "Er ist vor einem Jahr abgereist.",
+    "Er ist vor einem Jahr weggezogen.",
+    "Er ist vor einem Jahr gegangen."
+   ],
+   "why": "Vor + Dativ."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Увидимся через неделю.",
+   "a": [
+    "Wir sehen uns in einer Woche."
+   ],
+   "why": "In + Dativ."
+  }
+ ]
+}

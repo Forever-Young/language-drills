@@ -1,0 +1,201 @@
+{
+ "id": "vergleich",
+ "title": "Сравнения",
+ "blurb": "Größer als, so groß wie, am besten, je… desto: степени сравнения.",
+ "ref": {
+  "label": "Раздел 26",
+  "url": "https://german.f-y.name/26.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать форму"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Er ist größer ___ ich.",
+   "opts": [
+    "als",
+    "wie",
+    "dann"
+   ],
+   "a": [
+    "als"
+   ],
+   "ru": "Он выше меня.",
+   "why": "После сравнительной степени — als."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Sie ist so alt ___ ich.",
+   "opts": [
+    "wie",
+    "als",
+    "so"
+   ],
+   "a": [
+    "wie"
+   ],
+   "ru": "Ей столько же лет, сколько мне.",
+   "why": "So… wie — равенство."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Je früher, ___ besser.",
+   "opts": [
+    "desto",
+    "als",
+    "wie"
+   ],
+   "a": [
+    "desto"
+   ],
+   "ru": "Чем раньше, тем лучше.",
+   "why": "Je…, desto…"
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Es wird ___ kälter.",
+   "opts": [
+    "immer",
+    "mehr",
+    "je"
+   ],
+   "a": [
+    "immer"
+   ],
+   "ru": "Становится всё холоднее.",
+   "why": "Immer + сравнительная степень."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Das ist der ___ Film des Jahres.",
+   "opts": [
+    "beste",
+    "am besten",
+    "besser"
+   ],
+   "a": [
+    "beste"
+   ],
+   "ru": "Это лучший фильм года.",
+   "why": "Перед существительным — der beste."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ich esse ___ Pizza.",
+   "opts": [
+    "am liebsten",
+    "liebste",
+    "am gernsten als"
+   ],
+   "a": [
+    "am liebsten"
+   ],
+   "ru": "Больше всего я люблю пиццу.",
+   "why": "Gern — lieber — am liebsten."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Tee trinke ich ___ als Kaffee.",
+   "opts": [
+    "lieber",
+    "mehr gern",
+    "besser gern"
+   ],
+   "a": [
+    "lieber"
+   ],
+   "ru": "Чай я люблю больше, чем кофе.",
+   "why": "Gern → lieber."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Ich habe ___ Zeit als du.",
+   "opts": [
+    "mehr",
+    "vieler",
+    "mehrere"
+   ],
+   "a": [
+    "mehr"
+   ],
+   "ru": "У меня больше времени, чем у тебя.",
+   "why": "Mehr не склоняется; mehrere — «несколько»."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Heute ist es ___ (warm) als gestern.",
+   "a": [
+    "wärmer"
+   ],
+   "ru": "Сегодня теплее, чем вчера.",
+   "why": "Умлаут: warm → wärmer."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Dein Vorschlag ist ___ (gut) als meiner.",
+   "a": [
+    "besser"
+   ],
+   "ru": "Твоё предложение лучше моего.",
+   "why": "Gut → besser."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Berlin ist ___ (groß) als Hamburg.",
+   "a": [
+    "größer"
+   ],
+   "ru": "Берлин больше Гамбурга.",
+   "why": "Groß → größer."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Der Turm ist ___ (hoch) als die Kirche.",
+   "a": [
+    "höher"
+   ],
+   "ru": "Башня выше церкви.",
+   "why": "Hoch → höher, без c."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Er läuft am ___ (schnell).",
+   "a": [
+    "schnellsten"
+   ],
+   "ru": "Он бегает быстрее всех.",
+   "why": "Am … -sten."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "Das ist der ___ (lang) Fluss Europas.",
+   "a": [
+    "längste"
+   ],
+   "ru": "Это самая длинная река Европы.",
+   "why": "Lang → der längste."
+  }
+ ]
+}

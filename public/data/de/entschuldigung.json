@@ -1,0 +1,175 @@
+{
+ "id": "entschuldigung",
+ "title": "Извиниться и пожалеть о сделанном",
+ "blurb": "Entschuldigung, tut mir leid; ich hätte sollen, ich bereue: извинения и сожаление.",
+ "ref": {
+  "label": "Раздел 45",
+  "url": "https://german.f-y.name/45.html#извинения-и-сожаление"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать слово"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___, wo ist der Bahnhof?",
+   "opts": [
+    "Entschuldigung",
+    "Tut mir leid",
+    "Bitte schön"
+   ],
+   "a": [
+    "Entschuldigung"
+   ],
+   "ru": "Извините, где вокзал?",
+   "why": "Обращение к незнакомому — Entschuldigung."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___, es gibt keine Karten mehr.",
+   "opts": [
+    "Tut mir leid",
+    "Kein Problem",
+    "Bitte"
+   ],
+   "a": [
+    "Tut mir leid"
+   ],
+   "ru": "Мне жаль, билетов больше нет.",
+   "why": "Отказ и сочувствие — tut mir leid."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Entschuldigung ___ die Verspätung.",
+   "opts": [
+    "für",
+    "wegen von",
+    "über"
+   ],
+   "a": [
+    "für"
+   ],
+   "ru": "Извините за опоздание.",
+   "why": "Entschuldigung für + Akkusativ."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Es tut mir leid, ___ du nicht kommen kannst.",
+   "opts": [
+    "dass",
+    "ob",
+    "wenn"
+   ],
+   "a": [
+    "dass"
+   ],
+   "ru": "Жаль, что ты не можешь прийти.",
+   "why": "Es tut mir leid, dass…"
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ich ___, dass ich es verkauft habe.",
+   "opts": [
+    "bereue",
+    "leide",
+    "entschuldige"
+   ],
+   "a": [
+    "bereue"
+   ],
+   "ru": "Я жалею, что продал это.",
+   "why": "Bereuen — жалеть о сделанном."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Entschuldigung! — ___.",
+   "opts": [
+    "Macht nichts",
+    "Gern geschehen",
+    "Bitte sehr, danke"
+   ],
+   "a": [
+    "Macht nichts"
+   ],
+   "ru": "Извините! — Ничего страшного.",
+   "why": "Gern geschehen — ответ на спасибо."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Ich ___ (haben) auf dich hören sollen.",
+   "a": [
+    "hätte"
+   ],
+   "ru": "Надо было тебя послушать.",
+   "why": "Hätte … sollen — упрёк себе."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "___ (haben) ich das nur gewusst!",
+   "a": [
+    "Hätte"
+   ],
+   "ru": "Если бы я только знал!",
+   "why": "Без wenn глагол выходит на первое место."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Es tut ___ (ich) wirklich leid.",
+   "a": [
+    "mir"
+   ],
+   "ru": "Мне правда жаль.",
+   "why": "Leidtun + Dativ."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Прости за вчерашнее.",
+   "a": [
+    "Entschuldige wegen gestern.",
+    "Entschuldigung wegen gestern.",
+    "Entschuldigung für gestern.",
+    "Tut mir leid wegen gestern.",
+    "Es tut mir leid wegen gestern.",
+    "Sorry wegen gestern.",
+    "Verzeih mir wegen gestern."
+   ],
+   "why": "Wegen gestern — «по поводу вчерашнего»."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Мне очень жаль.",
+   "a": [
+    "Es tut mir sehr leid.",
+    "Tut mir sehr leid.",
+    "Es tut mir wirklich leid.",
+    "Das tut mir sehr leid.",
+    "Es tut mir so leid.",
+    "Das tut mir wirklich leid.",
+    "Tut mir wirklich leid."
+   ],
+   "why": "Leidtun + Dativ."
+  }
+ ]
+}

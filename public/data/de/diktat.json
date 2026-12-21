@@ -1,0 +1,153 @@
+{
+ "id": "diktat",
+ "title": "Диктант",
+ "blurb": "Фраза звучит вслух, вы её записываете: большие буквы, умлауты, ß и ss.",
+ "ref": {
+  "label": "Раздел 38",
+  "url": "https://german.f-y.name/38.html"
+ },
+ "subs": [
+  {
+   "id": "dictation",
+   "label": "Записать на слух",
+   "kind": "dictation"
+  }
+ ],
+ "items": [
+  {
+   "id": "dictation-001",
+   "sub": "dictation",
+   "a": [
+    "Ich habe meine Schlüssel verloren."
+   ],
+   "ru": "Я потерял ключи.",
+   "why": "Schlüssel — ü и ss; существительные — с большой буквы."
+  },
+  {
+   "id": "dictation-002",
+   "sub": "dictation",
+   "a": [
+    "Die Straße ist sehr lang."
+   ],
+   "ru": "Улица очень длинная.",
+   "why": "Straße — ß после долгой гласной."
+  },
+  {
+   "id": "dictation-003",
+   "sub": "dictation",
+   "a": [
+    "Meine Schwester wohnt in München."
+   ],
+   "ru": "Моя сестра живёт в Мюнхене.",
+   "why": "Wohnt — немая h; München — ü."
+  },
+  {
+   "id": "dictation-004",
+   "sub": "dictation",
+   "a": [
+    "Heute ist es zu heiß."
+   ],
+   "ru": "Сегодня слишком жарко.",
+   "why": "Heiß — ß после дифтонга; ei читается «ай»."
+  },
+  {
+   "id": "dictation-005",
+   "sub": "dictation",
+   "a": [
+    "Wir fahren nächste Woche ans Meer."
+   ],
+   "ru": "На следующей неделе едем на море.",
+   "why": "Nächste — ä и ch; Meer — ee, mehr — «больше»."
+  },
+  {
+   "id": "dictation-006",
+   "sub": "dictation",
+   "a": [
+    "Können Sie mir bitte helfen?"
+   ],
+   "ru": "Не могли бы вы мне помочь?",
+   "why": "Können — ö и nn; Sie — с большой буквы."
+  },
+  {
+   "id": "dictation-007",
+   "sub": "dictation",
+   "a": [
+    "Ich weiß nicht, ob er kommt."
+   ],
+   "ru": "Не знаю, придёт ли он.",
+   "why": "Weiß — ß; перед ob — запятая."
+  },
+  {
+   "id": "dictation-008",
+   "sub": "dictation",
+   "a": [
+    "Das Kind isst einen Apfel."
+   ],
+   "ru": "Ребёнок ест яблоко.",
+   "why": "Isst — от essen; ist — «есть, является»."
+  },
+  {
+   "id": "dictation-009",
+   "sub": "dictation",
+   "a": [
+    "Es hat die ganze Nacht geregnet."
+   ],
+   "ru": "Всю ночь шёл дождь.",
+   "why": "Ganze — z читается «ц»."
+  },
+  {
+   "id": "dictation-010",
+   "sub": "dictation",
+   "a": [
+    "Vielleicht bleiben wir zu Hause."
+   ],
+   "ru": "Может быть, мы останемся дома.",
+   "why": "Vielleicht — v читается «ф», два l; zu Hause — с большой буквы."
+  },
+  {
+   "id": "dictation-011",
+   "sub": "dictation",
+   "a": [
+    "Der Zug hat fünfzehn Minuten Verspätung."
+   ],
+   "ru": "Поезд опаздывает на пятнадцать минут.",
+   "why": "Fünfzehn — ü; Verspätung — ä."
+  },
+  {
+   "id": "dictation-012",
+   "sub": "dictation",
+   "a": [
+    "Ich möchte ein Glas Wasser."
+   ],
+   "ru": "Я хотел бы стакан воды.",
+   "why": "Glas — одна s, Wasser — ss после краткой гласной."
+  },
+  {
+   "id": "dictation-013",
+   "sub": "dictation",
+   "a": [
+    "Gestern waren wir im Theater."
+   ],
+   "ru": "Вчера мы были в театре.",
+   "why": "Waren — без h; Theater — th."
+  },
+  {
+   "id": "dictation-014",
+   "sub": "dictation",
+   "a": [
+    "Seid ihr schon fertig?"
+   ],
+   "ru": "Вы уже готовы?",
+   "why": "Seid — от sein; seit — «с тех пор»."
+  },
+  {
+   "id": "dictation-015",
+   "sub": "dictation",
+   "a": [
+    "Er spricht gut Deutsch."
+   ],
+   "ru": "Он хорошо говорит по-немецки.",
+   "why": "Sp в начале — «шп»; Deutsch — с большой буквы."
+  }
+ ]
+}

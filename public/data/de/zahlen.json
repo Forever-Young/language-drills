@@ -39,7 +39,7 @@
   {
    "id": "choose-002",
    "sub": "choose",
-   "q": "1 — eins, но 21 — einundzwanzig, а 101 — ___",
+   "q": "1 — eins, aber 21 — einundzwanzig und 101 — ___",
    "opts": [
     "hunderteins",
     "hundertelf",

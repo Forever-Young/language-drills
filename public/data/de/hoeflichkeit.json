@@ -1,0 +1,167 @@
+{
+ "id": "hoeflichkeit",
+ "title": "Du или Sie, вежливость",
+ "blurb": "Как обратиться, как смягчить просьбу, как начать и закончить письмо.",
+ "ref": {
+  "label": "Раздел 37",
+  "url": "https://german.f-y.name/37.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать форму"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Guten Tag, Herr Kern. Wie geht es ___?",
+   "opts": [
+    "Ihnen",
+    "dir",
+    "Sie"
+   ],
+   "a": [
+    "Ihnen"
+   ],
+   "ru": "Добрый день, господин Керн. Как у вас дела?",
+   "why": "Sie → Ihnen в Dativ."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Frau Lehmann, ist das ___ Schirm?",
+   "opts": [
+    "Ihr",
+    "dein",
+    "euer"
+   ],
+   "a": [
+    "Ihr"
+   ],
+   "ru": "Госпожа Леман, это ваш зонт?",
+   "why": "К Sie относится Ihr."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Kinder, was ___ ihr trinken?",
+   "opts": [
+    "möchtet",
+    "möchten",
+    "möchtest"
+   ],
+   "a": [
+    "möchtet"
+   ],
+   "ru": "Дети, что будете пить?",
+   "why": "К детям и друзьям — ihr."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Wollen wir uns ___?",
+   "opts": [
+    "duzen",
+    "siezen du",
+    "dusagen"
+   ],
+   "a": [
+    "duzen"
+   ],
+   "ru": "Может, перейдём на «ты»?",
+   "why": "Duzen — быть на «ты», siezen — на «вы»."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "___ Damen und Herren,",
+   "opts": [
+    "Sehr geehrte",
+    "Sehr geehrter",
+    "Liebe"
+   ],
+   "a": [
+    "Sehr geehrte"
+   ],
+   "ru": "Уважаемые дамы и господа! (Начало официального письма)",
+   "why": "Множественное число — geehrte."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ Herr Winter,",
+   "opts": [
+    "Sehr geehrter",
+    "Sehr geehrte",
+    "Sehr geehrten"
+   ],
+   "a": [
+    "Sehr geehrter"
+   ],
+   "ru": "Уважаемый господин Винтер! (Начало официального письма)",
+   "why": "Мужской род — geehrter."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Mit freundlichen ___, Irina Sokolowa",
+   "opts": [
+    "Grüßen",
+    "Gruß",
+    "Grüße"
+   ],
+   "a": [
+    "Grüßen"
+   ],
+   "ru": "С уважением, Ирина Соколова. (Конец делового письма)",
+   "why": "Mit + Dativ множественного числа: Grüßen."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Ich ___ (haben, Konjunktiv II) gern einen Kaffee.",
+   "a": [
+    "hätte"
+   ],
+   "ru": "Я бы хотел кофе.",
+   "why": "Ich hätte gern — вежливый заказ."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "___ (können, Konjunktiv II) Sie mir helfen?",
+   "a": [
+    "Könnten"
+   ],
+   "ru": "Не могли бы вы мне помочь?",
+   "why": "Könnten Sie…"
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Nehmen ___ bitte Platz!",
+   "a": [
+    "Sie"
+   ],
+   "ru": "Садитесь, пожалуйста!",
+   "why": "Вежливый императив: глагол + Sie."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "Vielen Dank! — ___ geschehen!",
+   "a": [
+    "Gern",
+    "Gerne"
+   ],
+   "ru": "Большое спасибо! — Не за что!",
+   "why": "Gern geschehen."
+  }
+ ]
+}

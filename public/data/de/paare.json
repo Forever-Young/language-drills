@@ -1,0 +1,257 @@
+{
+ "id": "paare",
+ "title": "Похоже на слух",
+ "blurb": "Schon или schön, Bett или Beet, Kirche или Kirsche: одно слово звучит, два на экране.",
+ "ref": {
+  "label": "Раздел 38",
+  "url": "https://german.f-y.name/38.html"
+ },
+ "subs": [
+  {
+   "id": "vokale",
+   "label": "Гласные",
+   "kind": "hear"
+  },
+  {
+   "id": "konsonanten",
+   "label": "Согласные",
+   "kind": "hear"
+  }
+ ],
+ "items": [
+  {
+   "id": "vokale-001",
+   "sub": "vokale",
+   "opts": [
+    "schon",
+    "schön"
+   ],
+   "a": [
+    "schön"
+   ],
+   "ru": "красивый",
+   "why": "Schön — ö: язык как для «э», губы как для «о». Schon — «уже»."
+  },
+  {
+   "id": "vokale-002",
+   "sub": "vokale",
+   "opts": [
+    "schon",
+    "schön"
+   ],
+   "a": [
+    "schon"
+   ],
+   "ru": "уже",
+   "why": "Schon — «о»."
+  },
+  {
+   "id": "vokale-003",
+   "sub": "vokale",
+   "opts": [
+    "Mutter",
+    "Mütter"
+   ],
+   "a": [
+    "Mütter"
+   ],
+   "ru": "матери",
+   "why": "Mütter — ü, множественное число."
+  },
+  {
+   "id": "vokale-004",
+   "sub": "vokale",
+   "opts": [
+    "Mutter",
+    "Mütter"
+   ],
+   "a": [
+    "Mutter"
+   ],
+   "ru": "мать",
+   "why": "Mutter — «у»."
+  },
+  {
+   "id": "vokale-005",
+   "sub": "vokale",
+   "opts": [
+    "konnte",
+    "könnte"
+   ],
+   "a": [
+    "könnte"
+   ],
+   "ru": "мог бы",
+   "why": "Könnte — ö: Konjunktiv II. Konnte — «мог»."
+  },
+  {
+   "id": "vokale-006",
+   "sub": "vokale",
+   "opts": [
+    "konnte",
+    "könnte"
+   ],
+   "a": [
+    "konnte"
+   ],
+   "ru": "мог",
+   "why": "Konnte — «о»."
+  },
+  {
+   "id": "vokale-007",
+   "sub": "vokale",
+   "opts": [
+    "Bett",
+    "Beet"
+   ],
+   "a": [
+    "Beet"
+   ],
+   "ru": "грядка",
+   "why": "Beet — долгое [e:]. Bett — «кровать», краткое."
+  },
+  {
+   "id": "vokale-008",
+   "sub": "vokale",
+   "opts": [
+    "Bett",
+    "Beet"
+   ],
+   "a": [
+    "Bett"
+   ],
+   "ru": "кровать",
+   "why": "Bett — краткое e."
+  },
+  {
+   "id": "vokale-009",
+   "sub": "vokale",
+   "opts": [
+    "Stadt",
+    "Staat"
+   ],
+   "a": [
+    "Staat"
+   ],
+   "ru": "государство",
+   "why": "Staat — долгое а. Stadt — «город», краткое."
+  },
+  {
+   "id": "vokale-010",
+   "sub": "vokale",
+   "opts": [
+    "Stadt",
+    "Staat"
+   ],
+   "a": [
+    "Stadt"
+   ],
+   "ru": "город",
+   "why": "Stadt — краткое а."
+  },
+  {
+   "id": "vokale-011",
+   "sub": "vokale",
+   "opts": [
+    "Miete",
+    "Mitte"
+   ],
+   "a": [
+    "Miete"
+   ],
+   "ru": "квартплата",
+   "why": "Miete — долгое и. Mitte — «середина», краткое."
+  },
+  {
+   "id": "vokale-012",
+   "sub": "vokale",
+   "opts": [
+    "offen",
+    "Ofen"
+   ],
+   "a": [
+    "Ofen"
+   ],
+   "ru": "печь",
+   "why": "Ofen — долгое о. Offen — «открытый», краткое."
+  },
+  {
+   "id": "vokale-013",
+   "sub": "vokale",
+   "opts": [
+    "vier",
+    "für"
+   ],
+   "a": [
+    "für"
+   ],
+   "ru": "для",
+   "why": "Für — ü. Vier — «четыре», «и»."
+  },
+  {
+   "id": "konsonanten-001",
+   "sub": "konsonanten",
+   "opts": [
+    "Kirche",
+    "Kirsche"
+   ],
+   "a": [
+    "Kirche"
+   ],
+   "ru": "церковь",
+   "why": "Kirche — мягкое ch, как «хь». Kirsche — «вишня», «ш»."
+  },
+  {
+   "id": "konsonanten-002",
+   "sub": "konsonanten",
+   "opts": [
+    "Kirche",
+    "Kirsche"
+   ],
+   "a": [
+    "Kirsche"
+   ],
+   "ru": "вишня",
+   "why": "Kirsche — «ш»."
+  },
+  {
+   "id": "konsonanten-003",
+   "sub": "konsonanten",
+   "opts": [
+    "reisen",
+    "reißen"
+   ],
+   "a": [
+    "reißen"
+   ],
+   "ru": "рвать",
+   "why": "Reißen — «с». Reisen — «путешествовать», «з»."
+  },
+  {
+   "id": "konsonanten-004",
+   "sub": "konsonanten",
+   "opts": [
+    "reisen",
+    "reißen"
+   ],
+   "a": [
+    "reisen"
+   ],
+   "ru": "путешествовать",
+   "why": "Reisen — «з»."
+  },
+  {
+   "id": "konsonanten-005",
+   "sub": "konsonanten",
+   "opts": [
+    "Haus",
+    "aus"
+   ],
+   "a": [
+    "Haus"
+   ],
+   "ru": "дом",
+   "why": "Haus — слышно придыхание h. Aus — «из»."
+  }
+ ]
+}

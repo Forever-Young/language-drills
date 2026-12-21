@@ -1,0 +1,208 @@
+{
+ "id": "indirekte-rede",
+ "title": "Косвенная речь",
+ "blurb": "Er sagt, dass…, sie fragt, ob…, er sei krank: как передать чужие слова, вопрос и просьбу.",
+ "ref": {
+  "label": "Раздел 17",
+  "url": "https://german.f-y.name/17.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать форму"
+  },
+  {
+   "id": "transform",
+   "label": "Передать чужие слова",
+   "kind": "transform"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Anna sagt, dass sie müde ___.",
+   "opts": [
+    "ist",
+    "sein",
+    "war gewesen"
+   ],
+   "a": [
+    "ist"
+   ],
+   "ru": "Анна говорит, что устала.",
+   "why": "После dass глагол в конце, время то же."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Er fragt, ___ ich Hunger habe.",
+   "opts": [
+    "ob",
+    "dass",
+    "wenn"
+   ],
+   "a": [
+    "ob"
+   ],
+   "ru": "Он спрашивает, голоден ли я.",
+   "why": "Вопрос без вопросительного слова вводит ob."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Wissen Sie, wann der Zug ___?",
+   "opts": [
+    "abfährt",
+    "fährt ab",
+    "ab fährt"
+   ],
+   "a": [
+    "abfährt"
+   ],
+   "ru": "Вы не знаете, когда отходит поезд?",
+   "why": "В придаточном глагол с приставкой в конце, слитно."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Der Minister sagt, er ___ davon nichts gewusst.",
+   "opts": [
+    "habe",
+    "hat gehabt",
+    "sei"
+   ],
+   "a": [
+    "habe"
+   ],
+   "ru": "Министр говорит, что ничего об этом не знал. (В новостях)",
+   "why": "Konjunktiv I: чужие слова в прессе."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Sie sagt, sie ___ krank.",
+   "opts": [
+    "sei",
+    "ist sie",
+    "seien"
+   ],
+   "a": [
+    "sei"
+   ],
+   "ru": "Она говорит, что больна. (Письменная речь)",
+   "why": "Konjunktiv I от sein — sei. Без dass порядок прямой."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Er hat mir gesagt, ich ___ warten.",
+   "opts": [
+    "soll",
+    "muss zu",
+    "will"
+   ],
+   "a": [
+    "soll"
+   ],
+   "ru": "Он сказал мне подождать.",
+   "why": "Чужая просьба или приказ — sollen."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Frag ihn, ___ er wohnt.",
+   "opts": [
+    "wo",
+    "ob wo",
+    "dass"
+   ],
+   "a": [
+    "wo"
+   ],
+   "ru": "Спроси его, где он живёт.",
+   "why": "Вопросительное слово остаётся."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Er ___ sehr reich sein.",
+   "opts": [
+    "soll",
+    "will sagen",
+    "muss man"
+   ],
+   "a": [
+    "soll"
+   ],
+   "ru": "Говорят, он очень богат.",
+   "why": "Sollen — слух: «говорят»."
+  },
+  {
+   "id": "transform-001",
+   "sub": "transform",
+   "q": "Ich bin zu Hause.",
+   "a": [
+    "Lukas sagt, dass er zu Hause ist."
+   ],
+   "ru": "Я дома.",
+   "task": "Начните: Lukas sagt, dass…",
+   "why": "Ich bin → er ist, глагол в конце."
+  },
+  {
+   "id": "transform-002",
+   "sub": "transform",
+   "q": "Ich habe kein Geld.",
+   "a": [
+    "Lukas sagt, dass er kein Geld hat."
+   ],
+   "ru": "У меня нет денег.",
+   "task": "Начните: Lukas sagt, dass…",
+   "why": "Глагол в конце."
+  },
+  {
+   "id": "transform-003",
+   "sub": "transform",
+   "q": "Ich habe meine Schlüssel verloren.",
+   "a": [
+    "Lukas sagt, dass er seine Schlüssel verloren hat."
+   ],
+   "ru": "Я потерял ключи.",
+   "task": "Начните: Lukas sagt, dass…",
+   "why": "Meine → seine; hat — самым последним."
+  },
+  {
+   "id": "transform-004",
+   "sub": "transform",
+   "q": "Kommst du mit?",
+   "a": [
+    "Lukas fragt, ob ich mitkomme."
+   ],
+   "ru": "Ты пойдёшь с нами?",
+   "task": "Начните: Lukas fragt, ob…",
+   "why": "Ob + глагол в конце, приставка слитно."
+  },
+  {
+   "id": "transform-005",
+   "sub": "transform",
+   "q": "Wo ist der Bahnhof?",
+   "a": [
+    "Er fragt, wo der Bahnhof ist."
+   ],
+   "ru": "Где вокзал?",
+   "task": "Начните: Er fragt, wo…",
+   "why": "Глагол уходит в конец."
+  },
+  {
+   "id": "transform-006",
+   "sub": "transform",
+   "q": "Mach die Tür zu!",
+   "a": [
+    "Er sagt, ich soll die Tür zumachen."
+   ],
+   "ru": "Закрой дверь!",
+   "task": "Начните: Er sagt, ich soll…",
+   "why": "Приказ передаёт sollen."
+  }
+ ]
+}

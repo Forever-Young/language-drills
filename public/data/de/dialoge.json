@@ -1,0 +1,236 @@
+{
+ "id": "dialoge",
+ "title": "Диалоги по ситуациям",
+ "blurb": "В кафе, у врача, в магазине, по телефону: выберите уместный ответ.",
+ "ref": {
+  "label": "Раздел 44",
+  "url": "https://german.f-y.name/44.html#живая-речь"
+ },
+ "subs": [
+  {
+   "id": "cafe",
+   "label": "Кафе и магазин",
+   "kind": "reply"
+  },
+  {
+   "id": "arzt",
+   "label": "Врач, учреждения, жильё",
+   "kind": "reply"
+  },
+  {
+   "id": "freunde",
+   "label": "Телефон и друзья",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "cafe-001",
+   "sub": "cafe",
+   "q": "Kellnerin: Was darf es sein?",
+   "opts": [
+    "Ich hätte gern einen Cappuccino.",
+    "Ich bin ein Cappuccino.",
+    "Es darf ein Cappuccino."
+   ],
+   "a": [
+    "Ich hätte gern einen Cappuccino."
+   ],
+   "ru": "Официантка: Что будете?",
+   "why": "Ich hätte gern — обычная формула заказа."
+  },
+  {
+   "id": "cafe-002",
+   "sub": "cafe",
+   "q": "Verkäufer: Sonst noch etwas?",
+   "opts": [
+    "Nein danke, das wär's.",
+    "Nein, es reicht mir jetzt!",
+    "Sonst nie."
+   ],
+   "a": [
+    "Nein danke, das wär's."
+   ],
+   "ru": "Продавец: Что-нибудь ещё?",
+   "why": "Das wär's — «это всё». Es reicht mir jetzt! — «с меня хватит!»."
+  },
+  {
+   "id": "cafe-003",
+   "sub": "cafe",
+   "q": "Вы закончили есть и хотите заплатить.",
+   "opts": [
+    "Zahlen, bitte!",
+    "Die Quittung für Musik, bitte!",
+    "Das Konto, bitte!"
+   ],
+   "a": [
+    "Zahlen, bitte!"
+   ],
+   "why": "Zahlen, bitte или Die Rechnung, bitte. Konto — счёт в банке."
+  },
+  {
+   "id": "cafe-004",
+   "sub": "cafe",
+   "q": "Kellner: Zusammen oder getrennt? — Каждый платит сам.",
+   "opts": [
+    "Getrennt, bitte.",
+    "Zusammen, bitte.",
+    "Allein, danke."
+   ],
+   "a": [
+    "Getrennt, bitte."
+   ],
+   "ru": "Официант: Вместе или раздельно?",
+   "why": "Getrennt — раздельно."
+  },
+  {
+   "id": "cafe-005",
+   "sub": "cafe",
+   "q": "Рубашка мала, нужен размер больше.",
+   "opts": [
+    "Haben Sie das eine Nummer größer?",
+    "Sind Sie größer?",
+    "Haben Sie eine große Nummer?"
+   ],
+   "a": [
+    "Haben Sie das eine Nummer größer?"
+   ],
+   "why": "Eine Nummer größer — «на размер больше»."
+  },
+  {
+   "id": "arzt-001",
+   "sub": "arzt",
+   "q": "Ärztin: Was fehlt Ihnen?",
+   "opts": [
+    "Ich habe seit gestern Halsschmerzen.",
+    "Mir fehlt nichts zu essen.",
+    "Ich bin Hals krank."
+   ],
+   "a": [
+    "Ich habe seit gestern Halsschmerzen."
+   ],
+   "ru": "Врач: Что вас беспокоит?",
+   "why": "Was fehlt Ihnen? — вопрос врача, буквально «чего вам не хватает»."
+  },
+  {
+   "id": "arzt-002",
+   "sub": "arzt",
+   "q": "Arzt: Sind Sie gegen etwas allergisch?",
+   "opts": [
+    "Ja, gegen Penizillin.",
+    "Ja, auf Penizillin zu.",
+    "Ja, von Penizillin."
+   ],
+   "a": [
+    "Ja, gegen Penizillin."
+   ],
+   "ru": "Врач: У вас есть на что-нибудь аллергия?",
+   "why": "Allergisch gegen + Akkusativ."
+  },
+  {
+   "id": "arzt-003",
+   "sub": "arzt",
+   "q": "Beamtin: Haben Sie einen Termin?",
+   "opts": [
+    "Ja, um halb elf.",
+    "Ja, am halb elf.",
+    "Ja, mit Freunden im Café."
+   ],
+   "a": [
+    "Ja, um halb elf."
+   ],
+   "ru": "Служащая: Вы записаны?",
+   "why": "Halb elf — 10:30, то есть «половина одиннадцатого»."
+  },
+  {
+   "id": "arzt-004",
+   "sub": "arzt",
+   "q": "Vermieter: Gibt es ein Problem mit der Wohnung? — Не работает отопление.",
+   "opts": [
+    "Ja, die Heizung funktioniert nicht.",
+    "Ja, die Heizung arbeitet nicht mehr hier.",
+    "Ja, die Hitze ist zu."
+   ],
+   "a": [
+    "Ja, die Heizung funktioniert nicht."
+   ],
+   "ru": "Хозяин: Проблема с квартирой?",
+   "why": "О технике — funktionieren."
+  },
+  {
+   "id": "freunde-001",
+   "sub": "freunde",
+   "q": "Lehmann?",
+   "opts": [
+    "Guten Tag, hier ist Pawel Orlow. Ist Jana da?",
+    "Guten Tag, ich bin hier.",
+    "Hallo, wer bin ich?"
+   ],
+   "a": [
+    "Guten Tag, hier ist Pawel Orlow. Ist Jana da?"
+   ],
+   "ru": "Леман слушает?",
+   "why": "В Германии отвечают фамилией; представляются: hier ist…"
+  },
+  {
+   "id": "freunde-002",
+   "sub": "freunde",
+   "q": "Sehen wir uns am Samstag? — Вы заняты, предложите другой день.",
+   "opts": [
+    "Samstag geht's leider nicht. Passt dir Sonntag?",
+    "Samstag sehe ich mich.",
+    "Samstag geht weg."
+   ],
+   "a": [
+    "Samstag geht's leider nicht. Passt dir Sonntag?"
+   ],
+   "ru": "Увидимся в субботу?",
+   "why": "Passt dir…? — «тебе подходит?»."
+  },
+  {
+   "id": "freunde-003",
+   "sub": "freunde",
+   "q": "Hast du Lust, ins Kino zu gehen?",
+   "opts": [
+    "Ja, gern! Um wie viel Uhr?",
+    "Ja, ich bin lustig.",
+    "Ja, das Kino hat Lust."
+   ],
+   "a": [
+    "Ja, gern! Um wie viel Uhr?"
+   ],
+   "ru": "Не хочешь сходить в кино?",
+   "why": "Lust haben — хотеть; lustig — весёлый."
+  },
+  {
+   "id": "freunde-004",
+   "sub": "freunde",
+   "q": "Kommst du heute nicht? — Вы придёте.",
+   "opts": [
+    "Doch, ich komme!",
+    "Ja, ich komme!",
+    "Nein, ich komme!"
+   ],
+   "a": [
+    "Doch, ich komme!"
+   ],
+   "ru": "Ты сегодня не придёшь?",
+   "why": "Возразить на отрицание — doch."
+  },
+  {
+   "id": "freunde-005",
+   "sub": "freunde",
+   "q": "Vielen Dank für alles!",
+   "opts": [
+    "Gern geschehen!",
+    "Bitte nicht!",
+    "Macht nichts, danke!"
+   ],
+   "a": [
+    "Gern geschehen!"
+   ],
+   "ru": "Большое спасибо за всё!",
+   "why": "Gern geschehen — «не за что»."
+  }
+ ]
+}

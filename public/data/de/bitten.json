@@ -1,0 +1,198 @@
+{
+ "id": "bitten",
+ "title": "Просьбы, советы, обещания",
+ "blurb": "Könnten Sie…, an deiner Stelle, soll ich…, du hättest können: попросить, посоветовать, упрекнуть.",
+ "ref": {
+  "label": "Раздел 46",
+  "url": "https://german.f-y.name/46.html#просьбы-и-советы"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ Sie das bitte wiederholen?",
+   "opts": [
+    "Könnten",
+    "Konnten",
+    "Können zu"
+   ],
+   "a": [
+    "Könnten"
+   ],
+   "ru": "Не могли бы вы повторить?",
+   "why": "Konjunktiv II с умлаутом; konnten — «могли» в прошлом."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Stört es Sie, ___ ich das Fenster aufmache?",
+   "opts": [
+    "wenn",
+    "ob",
+    "als"
+   ],
+   "a": [
+    "wenn"
+   ],
+   "ru": "Вы не против, если я открою окно?",
+   "why": "Stört es Sie, wenn…"
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "An deiner Stelle ___ ich nicht unterschreiben.",
+   "opts": [
+    "würde",
+    "werde",
+    "wurde"
+   ],
+   "a": [
+    "würde"
+   ],
+   "ru": "На твоём месте я бы не подписывал.",
+   "why": "Совет: würde + инфинитив."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Du ___ dich ausruhen.",
+   "opts": [
+    "solltest",
+    "sollst zu",
+    "solltet"
+   ],
+   "a": [
+    "solltest"
+   ],
+   "ru": "Тебе бы отдохнуть.",
+   "why": "Solltest — мягкий совет."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Ich rate dir, einen Tisch ___.",
+   "opts": [
+    "zu reservieren",
+    "reservieren",
+    "reserviert"
+   ],
+   "a": [
+    "zu reservieren"
+   ],
+   "ru": "Советую забронировать столик.",
+   "why": "Raten + zu + инфинитив."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ ich dir helfen?",
+   "opts": [
+    "Soll",
+    "Will",
+    "Werde"
+   ],
+   "a": [
+    "Soll"
+   ],
+   "ru": "Тебе помочь?",
+   "why": "Soll ich…? — предложить помощь."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Ich verspreche, dich ___.",
+   "opts": [
+    "anzurufen",
+    "zu anrufen",
+    "anrufen"
+   ],
+   "a": [
+    "anzurufen"
+   ],
+   "ru": "Обещаю тебе позвонить.",
+   "why": "Zu встаёт между приставкой и корнем."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Du ___ Bescheid sagen können!",
+   "opts": [
+    "hättest",
+    "hast",
+    "wärst"
+   ],
+   "a": [
+    "hättest"
+   ],
+   "ru": "Мог бы и предупредить!",
+   "why": "Hättest … können — упрёк."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Вы хотите попросить прохожего вас сфотографировать.",
+   "opts": [
+    "Entschuldigung, könnten Sie ein Foto von uns machen?",
+    "Mach mal ein Foto!",
+    "Dürfen wir ein Foto von Ihnen machen?"
+   ],
+   "a": [
+    "Entschuldigung, könnten Sie ein Foto von uns machen?"
+   ],
+   "why": "Незнакомому — Sie и Konjunktiv II. В третьем варианте фотографируете вы."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Коллега расстроен из-за ошибки. Утешьте.",
+   "opts": [
+    "Das kann jedem passieren.",
+    "Ich hab's dir doch gesagt.",
+    "Selbst schuld."
+   ],
+   "a": [
+    "Das kann jedem passieren."
+   ],
+   "why": "«С каждым может случиться». Selbst schuld — «сам виноват»."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Друг просит помочь с переездом. Согласитесь.",
+   "opts": [
+    "Klar, du kannst dich auf mich verlassen!",
+    "Klar, ich verlasse mich auf dich!",
+    "Mal sehen, eher nicht."
+   ],
+   "a": [
+    "Klar, du kannst dich auf mich verlassen!"
+   ],
+   "why": "«Можешь на меня положиться»."
+  },
+  {
+   "id": "reply-004",
+   "sub": "reply",
+   "q": "Никто не знает, кто закажет пиццу. Возьмите это на себя.",
+   "opts": [
+    "Ich kümmere mich darum.",
+    "Kümmere dich um deinen Kram.",
+    "Das kümmert mich nicht."
+   ],
+   "a": [
+    "Ich kümmere mich darum."
+   ],
+   "why": "Sich kümmern um — «заняться»; das kümmert mich nicht — «мне всё равно»."
+  }
+ ]
+}

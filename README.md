@@ -13,6 +13,7 @@
 - **Режимы подхода**: вперемешку, к повторению, трудные, новые.
 - **Прогресс и статистика**: полоска на карточке темы, страница `/<язык>/stats` с календарём занятий и точностью по типам заданий.
 - **Группы тем** на странице языка: формы глагола, предлоги, живая речь и другие.
+- **«Сообщить об ошибке»** под ответом: сообщения копятся в базе и раз в день уходят владельцу одним письмом.
 - Адреса вида `/<язык>/<тема>`, например `/es/ser-estar`; после входа человек возвращается на ту же страницу.
 - Светлая и тёмная тема, десктоп и телефон.
 - Для поисковиков и предпросмотра ссылок (Telegram и др.) у каждой страницы свои заголовок, описание и Open Graph; есть `sitemap.xml`, `robots.txt` и `llms.txt`.
@@ -25,8 +26,9 @@
 - `public/data/languages.json` — языки.
 - `public/data/<язык>/index.json` — группы (`groups`: `id`, `title`) и темы языка: `group`, `id`, `slug` (часть адреса), название, ссылка на раздел справочника, число упражнений.
 - `public/data/<язык>/<id темы>.json` — упражнения темы.
-- `src/worker.js` — API: `/api/me`, `/api/progress`, `/api/account`, `/api/auth/*`.
-- `src/mail.js` — письма со ссылкой для входа через Gmail API (сервисный аккаунт с делегированием на домен).
+- `src/worker.js` — API: `/api/me`, `/api/progress`, `/api/report`, `/api/account`, `/api/auth/*`.
+- `src/reports.js` — сообщения об ошибках и ежедневное письмо с ними (`triggers.crons`).
+- `src/mail.js` — письма через Gmail API (сервисный аккаунт с делегированием на домен).
 - `src/apple.js` — вход через Apple.
 - `src/seo.js` — мета-теги страниц, `sitemap.xml`, `robots.txt`, `llms.txt`.
 - `migrations/` — схема D1.
@@ -62,7 +64,7 @@ npm run check
 
 ## Настройка и деплой
 
-Переменные (`vars` в `wrangler.jsonc`): `PUBLIC_ORIGIN`, `GOOGLE_CLIENT_ID`, `MAIL_SENDER`, `MAIL_FROM`, `GMAIL_SA_EMAIL`, `APPLE_SERVICES_ID`, `APPLE_TEAM_ID`, `APPLE_KEY_ID`.
+Переменные (`vars` в `wrangler.jsonc`): `PUBLIC_ORIGIN`, `GOOGLE_CLIENT_ID`, `MAIL_SENDER`, `MAIL_FROM`, `REPORTS_TO` (кому слать сообщения об ошибках), `GMAIL_SA_EMAIL`, `APPLE_SERVICES_ID`, `APPLE_TEAM_ID`, `APPLE_KEY_ID`.
 
 Секреты (`npx wrangler secret put <имя>`):
 

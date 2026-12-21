@@ -58,6 +58,9 @@ a.ghost { text-decoration: none; display: inline-block; }
 .groups { display: flex; flex-wrap: wrap; gap: .3rem 1rem; justify-content: center; margin: 1rem 0; }
 #screen-topics h2 { scroll-margin-top: .5rem; }
 #screen-topics h2:focus { outline: none; }
+.feedback .report { font-size: .85rem; color: var(--muted); margin-top: .5rem; }
+.report button.link { color: var(--muted); }
+textarea.field { resize: vertical; }
 .notice { background: var(--soft); border: 1px solid var(--line); border-radius: .5rem; padding: .5rem .8rem; margin: .8rem 0; }
 dialog { max-width: 30rem; border: 1px solid var(--line); border-radius: .7rem; color: var(--fg); background: var(--bg); padding: 1rem 1.2rem; }
 dialog::backdrop { background: rgba(0, 0, 0, .4); }

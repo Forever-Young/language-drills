@@ -14,6 +14,8 @@
     "not_found_handling": "single-page-application",
     "run_worker_first": ["/*", "!/data/*", "!/*.js", "!/*.css", "!/*.png", "!/*.svg", "!/*.ico", "!/*.html"]
   },
+  // Daily e-mail with reported mistakes, 07:00 UTC; nothing is sent when there are none.
+  "triggers": { "crons": ["0 7 * * *"] },
   "d1_databases": [
     {
       "binding": "DB",
@@ -30,6 +32,8 @@
     // GMAIL_SA_KEY secret (the service account's private key).
     "MAIL_SENDER": "gmail",
     "MAIL_FROM": "bot@f-y.name",
+    // Where the daily list of reported mistakes goes.
+    "REPORTS_TO": "support+drills@f-y.name",
     "GMAIL_SA_EMAIL": "drills-mailer@language-drills.iam.gserviceaccount.com",
     "APPLE_SERVICES_ID": "name.f-y.drills.web",
     "APPLE_TEAM_ID": "VZL367HYP8",

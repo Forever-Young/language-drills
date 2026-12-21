@@ -714,15 +714,43 @@ function answer(value, button) {
     const rest = item.sub === "translate" ? item.a.slice(1, 4).join(" · ") : item.a.slice(1).join(", ");
     html += `<p class="muted">${item.sub === "translate" ? "Другие варианты" : "Также подходит"}: ${esc(rest)}</p>`;
   }
-  html += `<p>${esc(item.why)} <a href="${esc(S.topic.ref.url)}" target="_blank" rel="noopener">Правило&nbsp;→</a></p>`;
+  html += `<p>${esc(item.why)} <a href="${esc(S.topic.ref.url)}" target="_blank" rel="noopener">Правило&nbsp;→</a></p>
+    <p class="report"><button type="button" class="link" id="q-report">Сообщить об ошибке</button></p>`;
   const fb = $("q-feedback");
   fb.innerHTML = html;
+  $("q-report").onclick = () => report(item, value);
   fb.className = `feedback ${res.ok ? "ok" : "bad"}`;
   fb.hidden = false;
   $("q-next").hidden = false;
   $("q-speak").hidden = !("speechSynthesis" in window);
   $("q-score").textContent = `Верно: ${S.right}`;
   $("q-next").focus();
+}
+
+// A mistake in the exercise itself. The answer and the exercise go along, so
+// the person only picks a reason.
+async function report(item, given) {
+  const link = $("q-report");
+  const reasons = [["answer", "Мой ответ тоже верный"], ["translation", "Ошибка в переводе"], ["explanation", "Ошибка в объяснении"], ["other", "Другое"]];
+  const choice = await dialog("Сообщить об ошибке",
+    `<p class="muted">Ваш ответ: ${esc(given)}</p>
+     ${reasons.map(([id, label], i) => `<label class="check"><input type="radio" name="report-reason" value="${id}" ${i === 0 ? "checked" : ""}> ${label}</label>`).join("")}
+     <p><label for="report-comment">Комментарий, если нужен</label>
+     <textarea id="report-comment" class="field" rows="3" maxlength="500"></textarea></p>`,
+    [{ value: "send", label: "Отправить", primary: true }, { value: "cancel", label: "Отмена" }]);
+  if (choice !== "send") return;
+  const body = {
+    lang: State.lang, item: item.key, answer: given,
+    reason: document.querySelector("input[name=report-reason]:checked").value,
+    comment: $("report-comment").value,
+  };
+  link.disabled = true;
+  const res = await fetch("/api/report", {
+    method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body),
+  }).catch(() => null);
+  if (res && res.ok) { link.replaceWith("Спасибо, сообщение отправлено."); return; }
+  link.disabled = false;
+  notice(res && res.status === 429 ? "Слишком много сообщений. Попробуйте позже." : "Не удалось отправить сообщение. Попробуйте позже.");
 }
 
 function speak() {

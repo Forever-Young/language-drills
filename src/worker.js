@@ -3,6 +3,7 @@
 
 import { mailMode, sendLoginMail } from "./mail.js";
 import { page, sitemap, robots, llms } from "./seo.js";
+import { addReport, sendReports } from "./reports.js";
 import { appleEnabled, appleStart, appleCallback, clearAppleState } from "./apple.js";
 
 const SESSION_COOKIE = "drills_session";
@@ -54,6 +55,12 @@ export default {
       if (/^\/api\/auth\/[a-z]+\/(callback|verify)$/.test(url.pathname)) return redirectHome(url, "login_failed");
       return json({ error: "server_error" }, 500);
     }
+  },
+
+  // Once a day (triggers.crons): reported mistakes go to the owner.
+  async scheduled(controller, env) {
+    const n = await sendReports(env, env.PUBLIC_ORIGIN);
+    console.log(`reports sent: ${n}`);
   },
 };
 
@@ -158,6 +165,12 @@ async function api(request, env, url) {
       if (stmts.length) await env.DB.batch(stmts);
       return json({ ok: true, count: Object.keys(items).length });
     }
+  }
+
+  if (path === "/api/report" && method === "POST") {
+    if (!sameOrigin(request, url)) return json({ error: "bad_origin" }, 403);
+    const result = await addReport(env, await request.json().catch(() => null), clientIp(request, env));
+    return json(result.body, result.status);
   }
 
   if (path === "/api/account" && method === "DELETE") {

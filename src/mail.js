@@ -1,6 +1,7 @@
-// Sends the sign-in e-mail. "gmail" uses the Gmail API as MAIL_FROM through a
-// Google service account with domain-wide delegation (scope gmail.send only).
-// "log" is for local tests: nothing is sent, the link is returned to the caller.
+// Sends e-mail: sign-in links and the daily list of reported mistakes.
+// "gmail" uses the Gmail API as MAIL_FROM through a Google service account with
+// domain-wide delegation (scope gmail.send only). "log" is for local tests:
+// nothing is sent, and the sign-in link is returned to the caller.
 
 export function mailMode(env) {
   if (env.MAIL_SENDER === "gmail" && env.MAIL_FROM && env.GMAIL_SA_EMAIL && env.GMAIL_SA_KEY) return "gmail";
@@ -9,7 +10,6 @@ export function mailMode(env) {
 }
 
 export async function sendLoginMail(env, to, link) {
-  const mode = mailMode(env);
   const subject = "Вход в тренажёр";
   const text = [
     "Здравствуйте!",
@@ -19,9 +19,15 @@ export async function sendLoginMail(env, to, link) {
     "",
     "Если вы не запрашивали вход, просто удалите это письмо.",
   ].join("\n");
+  await sendMail(env, to, subject, text);
+  return mailMode(env) === "log" ? { devLink: link } : {};
+}
+
+export async function sendMail(env, to, subject, text) {
+  const mode = mailMode(env);
   if (mode === "log") {
-    console.log(`login link for ${to}: ${link}`);
-    return { devLink: link };
+    console.log(`mail to ${to}: ${subject}\n${text}`);
+    return;
   }
   if (mode !== "gmail") throw new Error("mail is not configured");
   const token = await gmailAccessToken(env);
@@ -41,7 +47,6 @@ export async function sendLoginMail(env, to, link) {
     body: JSON.stringify({ raw: b64url(utf8(raw)) }),
   });
   if (!res.ok) throw new Error(`gmail send failed: ${res.status} ${await res.text()}`);
-  return {};
 }
 
 async function gmailAccessToken(env) {

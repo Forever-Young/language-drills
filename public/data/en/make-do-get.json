@@ -1,0 +1,246 @@
+{
+ "id": "make-do-get",
+ "title": "Get, make, do и «стать»",
+ "blurb": "Do homework, make a mistake, get tired, go grey, turn green: частые глаголы в готовых сочетаниях.",
+ "ref": {
+  "label": "Раздел 18",
+  "url": "https://english.f-y.name/18.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать глагол"
+  },
+  {
+   "id": "become",
+   "label": "«Стать»"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "I have to ___ my homework.",
+   "opts": [
+    "do",
+    "make",
+    "get"
+   ],
+   "a": [
+    "do"
+   ],
+   "ru": "Мне надо сделать домашнее задание.",
+   "why": "Работа и занятия — do."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Everybody ___ mistakes.",
+   "opts": [
+    "makes",
+    "does",
+    "gets"
+   ],
+   "a": [
+    "makes"
+   ],
+   "ru": "Все ошибаются.",
+   "why": "Make a mistake."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Could you ___ me a favour?",
+   "opts": [
+    "do",
+    "make",
+    "get"
+   ],
+   "a": [
+    "do"
+   ],
+   "ru": "Не окажешь мне услугу?",
+   "why": "Do a favour."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Don't ___ so much noise!",
+   "opts": [
+    "make",
+    "do",
+    "get"
+   ],
+   "a": [
+    "make"
+   ],
+   "ru": "Не шуми так!",
+   "why": "Make a noise."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "What time do you ___ home?",
+   "opts": [
+    "get",
+    "do",
+    "make"
+   ],
+   "a": [
+    "get"
+   ],
+   "ru": "Во сколько ты приходишь домой?",
+   "why": "Get home — добраться домой, без to."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "She ___ a lot of money.",
+   "opts": [
+    "makes",
+    "does",
+    "gets done"
+   ],
+   "a": [
+    "makes"
+   ],
+   "ru": "Она много зарабатывает.",
+   "why": "Make money."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "I'll ___ the washing-up.",
+   "opts": [
+    "do",
+    "make",
+    "get"
+   ],
+   "a": [
+    "do"
+   ],
+   "ru": "Я помою посуду.",
+   "why": "Дела по дому — do."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "I need to ___ my hair cut.",
+   "opts": [
+    "get",
+    "do",
+    "make"
+   ],
+   "a": [
+    "get"
+   ],
+   "ru": "Мне надо подстричься.",
+   "why": "Get / have something done — чужими руками."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "He always ___ me laugh.",
+   "opts": [
+    "makes",
+    "does",
+    "gets"
+   ],
+   "a": [
+    "makes"
+   ],
+   "ru": "Он всегда меня смешит.",
+   "why": "Make + кого + глагол без to."
+  },
+  {
+   "id": "become-001",
+   "sub": "become",
+   "q": "It's ___ dark.",
+   "opts": [
+    "getting",
+    "becoming to",
+    "going to"
+   ],
+   "a": [
+    "getting"
+   ],
+   "ru": "Темнеет.",
+   "why": "О постепенной перемене в речи — get."
+  },
+  {
+   "id": "become-002",
+   "sub": "become",
+   "q": "She ___ a doctor.",
+   "opts": [
+    "became",
+    "got",
+    "turned to"
+   ],
+   "a": [
+    "became"
+   ],
+   "ru": "Она стала врачом.",
+   "why": "Профессия — become; после get существительное не ставят."
+  },
+  {
+   "id": "become-003",
+   "sub": "become",
+   "q": "The leaves are ___ yellow.",
+   "opts": [
+    "turning",
+    "doing",
+    "making"
+   ],
+   "a": [
+    "turning"
+   ],
+   "ru": "Листья желтеют.",
+   "why": "Цвет — turn, go."
+  },
+  {
+   "id": "become-004",
+   "sub": "become",
+   "q": "My grandfather ___ deaf.",
+   "opts": [
+    "went",
+    "made",
+    "did"
+   ],
+   "a": [
+    "went"
+   ],
+   "ru": "Дедушка оглох.",
+   "why": "Потеря, ухудшение — go: go deaf, go mad."
+  },
+  {
+   "id": "become-005",
+   "sub": "become",
+   "q": "The milk has ___ off.",
+   "opts": [
+    "gone",
+    "got",
+    "become"
+   ],
+   "a": [
+    "gone"
+   ],
+   "ru": "Молоко прокисло.",
+   "why": "Go off — испортиться. [UK]"
+  },
+  {
+   "id": "become-006",
+   "sub": "become",
+   "q": "He ___ ill on holiday.",
+   "opts": [
+    "fell",
+    "turned",
+    "did"
+   ],
+   "a": [
+    "fell"
+   ],
+   "ru": "Он заболел в отпуске.",
+   "why": "Fall ill; также get ill."
+  }
+ ]
+}

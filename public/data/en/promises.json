@@ -1,0 +1,183 @@
+{
+ "id": "promises",
+ "title": "Просьбы, советы, обещания",
+ "blurb": "Would you mind, if I were you, leave it to me, you could have told me: попросить, посоветовать, упрекнуть.",
+ "ref": {
+  "label": "Раздел 59",
+  "url": "https://english.f-y.name/59.html#обещания-и-упрёки"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Would you mind ___ the music down?",
+   "opts": [
+    "turning",
+    "to turn",
+    "turn"
+   ],
+   "a": [
+    "turning"
+   ],
+   "ru": "Вас не затруднит сделать музыку потише?",
+   "why": "Would you mind + -ing."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Do you mind if I ___ the window?",
+   "opts": [
+    "open",
+    "opening",
+    "to open"
+   ],
+   "a": [
+    "open"
+   ],
+   "ru": "Вы не против, если я открою окно?",
+   "why": "Do you mind if I + Present Simple."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "If I ___ you, I wouldn't sign it.",
+   "opts": [
+    "were",
+    "am",
+    "will be"
+   ],
+   "a": [
+    "were"
+   ],
+   "ru": "На твоём месте я бы это не подписывал.",
+   "why": "If I were you + would."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Why don't we ___ the train?",
+   "opts": [
+    "take",
+    "taking",
+    "to take"
+   ],
+   "a": [
+    "take"
+   ],
+   "ru": "Может, поедем поездом?",
+   "why": "Why don't we + глагол."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "I promise I ___ tell anyone.",
+   "opts": [
+    "won't",
+    "don't",
+    "am not"
+   ],
+   "a": [
+    "won't"
+   ],
+   "ru": "Обещаю, никому не скажу.",
+   "why": "Обещание о будущем — will / won't."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "You ___ have told me!",
+   "opts": [
+    "could",
+    "can",
+    "must"
+   ],
+   "a": [
+    "could"
+   ],
+   "ru": "Мог бы и сказать!",
+   "why": "Could have + V3 — упрёк."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "You'd better ___ now.",
+   "opts": [
+    "go",
+    "to go",
+    "going"
+   ],
+   "a": [
+    "go"
+   ],
+   "ru": "Лучше иди сейчас.",
+   "why": "Had better + глагол без to."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Вы хотите попросить прохожего вас сфотографировать.",
+   "opts": [
+    "Excuse me, could you take a photo of us?",
+    "Take a photo of us!",
+    "Can we take a photo of you?"
+   ],
+   "a": [
+    "Excuse me, could you take a photo of us?"
+   ],
+   "why": "Незнакомому — could you. В третьем варианте фотографируете вы."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Коллега расстроен из-за ошибки. Утешьте.",
+   "opts": [
+    "It could happen to anyone.",
+    "I told you so.",
+    "Serves you right."
+   ],
+   "a": [
+    "It could happen to anyone."
+   ],
+   "why": "«С каждым может случиться». Serves you right — «так тебе и надо»."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Друг просит помочь с переездом. Согласитесь.",
+   "opts": [
+    "Sure, you can count on me!",
+    "Sure, I'm counting on you!",
+    "Don't count on me."
+   ],
+   "a": [
+    "Sure, you can count on me!"
+   ],
+   "why": "«Можешь на меня рассчитывать»."
+  },
+  {
+   "id": "reply-004",
+   "sub": "reply",
+   "q": "Никто не знает, кто закажет пиццу. Возьмите это на себя.",
+   "opts": [
+    "Leave it to me.",
+    "Leave me alone.",
+    "Leave it out."
+   ],
+   "a": [
+    "Leave it to me."
+   ],
+   "why": "Leave it to me — «предоставь мне», leave me alone — «оставь меня в покое»."
+  }
+ ]
+}

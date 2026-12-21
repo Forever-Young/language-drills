@@ -1,0 +1,202 @@
+{
+ "id": "comparisons",
+ "title": "Сравнения",
+ "blurb": "Better, as… as, the most, the more… the more: степени сравнения.",
+ "ref": {
+  "label": "Раздел 31",
+  "url": "https://english.f-y.name/31.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Вписать форму"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "He's taller ___ me.",
+   "opts": [
+    "than",
+    "as",
+    "then"
+   ],
+   "a": [
+    "than"
+   ],
+   "ru": "Он выше меня.",
+   "why": "После сравнительной степени — than."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "She's as old ___ me.",
+   "opts": [
+    "as",
+    "than",
+    "like"
+   ],
+   "a": [
+    "as"
+   ],
+   "ru": "Ей столько же лет, сколько мне.",
+   "why": "As… as — равенство."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "The sooner, ___ better.",
+   "opts": [
+    "the",
+    "so",
+    "than"
+   ],
+   "a": [
+    "the"
+   ],
+   "ru": "Чем раньше, тем лучше.",
+   "why": "The…, the…"
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "It's getting ___.",
+   "opts": [
+    "colder and colder",
+    "more and more cold",
+    "colder than colder"
+   ],
+   "a": [
+    "colder and colder"
+   ],
+   "ru": "Становится всё холоднее.",
+   "why": "Короткое прилагательное повторяют в сравнительной степени."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "This is ___ film I've ever seen.",
+   "opts": [
+    "the best",
+    "the better",
+    "best"
+   ],
+   "a": [
+    "the best"
+   ],
+   "ru": "Это лучший фильм, который я видел.",
+   "why": "Превосходная степень — с the."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "This bag is ___ than that one.",
+   "opts": [
+    "much cheaper",
+    "very cheaper",
+    "more cheaper"
+   ],
+   "a": [
+    "much cheaper"
+   ],
+   "ru": "Эта сумка намного дешевле той.",
+   "why": "Усиление сравнительной степени — much, а не very."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "I have ___ time than you.",
+   "opts": [
+    "less",
+    "fewer",
+    "little"
+   ],
+   "a": [
+    "less"
+   ],
+   "ru": "У меня меньше времени, чем у тебя.",
+   "why": "Неисчисляемое — less, исчисляемое — fewer."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "It isn't ___ difficult as it looks.",
+   "opts": [
+    "as",
+    "than",
+    "more"
+   ],
+   "a": [
+    "as"
+   ],
+   "ru": "Это не так трудно, как кажется.",
+   "why": "Not as… as."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Today is ___ (hot) than yesterday.",
+   "a": [
+    "hotter"
+   ],
+   "ru": "Сегодня жарче, чем вчера.",
+   "why": "Удвоение согласной: hotter."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Your idea is ___ (good) than mine.",
+   "a": [
+    "better"
+   ],
+   "ru": "Твоя идея лучше моей.",
+   "why": "Good → better."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "The traffic is ___ (bad) than last year.",
+   "a": [
+    "worse"
+   ],
+   "ru": "Движение хуже, чем в прошлом году.",
+   "why": "Bad → worse."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "This exercise is ___ (easy) than the last one.",
+   "a": [
+    "easier"
+   ],
+   "ru": "Это упражнение легче предыдущего.",
+   "why": "Y → i: easier."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "He lives ___ (far) away than we do.",
+   "a": [
+    "further",
+    "farther"
+   ],
+   "ru": "Он живёт дальше, чем мы.",
+   "why": "Far → further или farther."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "That's the ___ (happy) day of my life.",
+   "a": [
+    "happiest"
+   ],
+   "ru": "Это самый счастливый день в моей жизни.",
+   "why": "Happy → the happiest."
+  }
+ ]
+}

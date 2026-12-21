@@ -1,0 +1,222 @@
+{
+ "id": "did-was-done",
+ "title": "Did, was doing или have done: одна ситуация, разные фразы",
+ "blurb": "Что меняется, если сказать I was reading, I read или I've read: выбрать по смыслу и понять готовую фразу.",
+ "ref": {
+  "label": "Раздел 3",
+  "url": "https://english.f-y.name/03.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать по смыслу"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "I ___ a book when you called.",
+   "opts": [
+    "was reading",
+    "read",
+    "have read"
+   ],
+   "a": [
+    "was reading"
+   ],
+   "ru": "Я читал книгу, когда ты позвонил.",
+   "why": "Процесс, внутри которого случился звонок, — Past Continuous."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "I ___ this book last year.",
+   "opts": [
+    "read",
+    "have read",
+    "was reading"
+   ],
+   "a": [
+    "read"
+   ],
+   "ru": "Я прочитал эту книгу в прошлом году.",
+   "why": "Время названо и закончилось — Past Simple."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "I ___ this book, I can lend it to you.",
+   "opts": [
+    "'ve read",
+    "was reading",
+    "read last year"
+   ],
+   "a": [
+    "'ve read"
+   ],
+   "ru": "Я прочитал эту книгу, могу одолжить.",
+   "why": "Важен результат сейчас — Present Perfect."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "When we got home, it ___ to rain.",
+   "opts": [
+    "started",
+    "has started",
+    "was starting to have"
+   ],
+   "a": [
+    "started"
+   ],
+   "ru": "Когда мы пришли домой, начался дождь.",
+   "why": "События друг за другом — Past Simple."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "___ you ever ___ to Scotland?",
+   "opts": [
+    "Have … been",
+    "Did … be",
+    "Were … being"
+   ],
+   "a": [
+    "Have … been"
+   ],
+   "ru": "Ты когда-нибудь был в Шотландии?",
+   "why": "Опыт за всю жизнь — Present Perfect."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "When ___ you ___ to Scotland?",
+   "opts": [
+    "did … go",
+    "have … gone",
+    "were … gone"
+   ],
+   "a": [
+    "did … go"
+   ],
+   "ru": "Когда ты ездил в Шотландию?",
+   "why": "When о прошлом — Past Simple."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "I ___ my keys, I can't get in.",
+   "opts": [
+    "'ve lost",
+    "lost yesterday",
+    "was losing"
+   ],
+   "a": [
+    "'ve lost"
+   ],
+   "ru": "Я потерял ключи и не могу войти.",
+   "why": "Ключей нет до сих пор — Present Perfect."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "While they ___, someone stole the car.",
+   "opts": [
+    "were sleeping",
+    "have slept",
+    "slept in"
+   ],
+   "a": [
+    "were sleeping"
+   ],
+   "ru": "Пока они спали, кто-то угнал машину.",
+   "why": "Фон — Past Continuous."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "She's gone to Paris.",
+   "opts": [
+    "Она уехала в Париж и сейчас там.",
+    "Она бывала в Париже.",
+    "Она уехала из Парижа."
+   ],
+   "a": [
+    "Она уехала в Париж и сейчас там."
+   ],
+   "why": "Have gone — уехал и не вернулся."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "She's been to Paris.",
+   "opts": [
+    "Она уехала в Париж и сейчас там.",
+    "Она бывала в Париже.",
+    "Она живёт в Париже."
+   ],
+   "a": [
+    "Она бывала в Париже."
+   ],
+   "why": "Have been to — съездил и вернулся."
+  },
+  {
+   "id": "meaning-003",
+   "sub": "meaning",
+   "q": "He lived here for ten years.",
+   "opts": [
+    "Он жил здесь десять лет, теперь уже нет.",
+    "Он живёт здесь уже десять лет."
+   ],
+   "a": [
+    "Он жил здесь десять лет, теперь уже нет."
+   ],
+   "why": "Past Simple: срок закончился."
+  },
+  {
+   "id": "meaning-004",
+   "sub": "meaning",
+   "q": "He's lived here for ten years.",
+   "opts": [
+    "Он жил здесь десять лет, теперь уже нет.",
+    "Он живёт здесь уже десять лет."
+   ],
+   "a": [
+    "Он живёт здесь уже десять лет."
+   ],
+   "why": "Present Perfect: продолжается."
+  },
+  {
+   "id": "meaning-005",
+   "sub": "meaning",
+   "q": "When I arrived, they had left.",
+   "opts": [
+    "Они ушли до моего прихода.",
+    "Они ушли сразу после моего прихода."
+   ],
+   "a": [
+    "Они ушли до моего прихода."
+   ],
+   "why": "Past Perfect — раньше другого прошлого."
+  },
+  {
+   "id": "meaning-006",
+   "sub": "meaning",
+   "q": "When I arrived, they left.",
+   "opts": [
+    "Они ушли до моего прихода.",
+    "Они ушли, когда я пришёл."
+   ],
+   "a": [
+    "Они ушли, когда я пришёл."
+   ],
+   "why": "Past Simple + Past Simple: одно за другим."
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "id": "linkers",
+ "title": "Связки: although, however, so, because of",
+ "blurb": "Although и however, because и because of, so that: как соединить части фразы.",
+ "ref": {
+  "label": "Раздел 37",
+  "url": "https://english.f-y.name/37.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать связку"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ it was raining, we went out.",
+   "opts": [
+    "Although",
+    "Despite",
+    "However"
+   ],
+   "a": [
+    "Although"
+   ],
+   "ru": "Хотя шёл дождь, мы вышли.",
+   "why": "После although — целое предложение."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___ the rain, we went out.",
+   "opts": [
+    "Despite",
+    "Although",
+    "Even though"
+   ],
+   "a": [
+    "Despite"
+   ],
+   "ru": "Несмотря на дождь, мы вышли.",
+   "why": "После despite — существительное или -ing."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "It was raining. ___, we went out.",
+   "opts": [
+    "However",
+    "Although",
+    "Despite"
+   ],
+   "a": [
+    "However"
+   ],
+   "ru": "Шёл дождь. Тем не менее мы вышли.",
+   "why": "However начинает новое предложение, после него запятая."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "The flight was cancelled ___ the storm.",
+   "opts": [
+    "because of",
+    "because",
+    "so"
+   ],
+   "a": [
+    "because of"
+   ],
+   "ru": "Рейс отменили из-за бури.",
+   "why": "Because of + существительное."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "I'm tired ___ I didn't sleep.",
+   "opts": [
+    "because",
+    "because of",
+    "due to"
+   ],
+   "a": [
+    "because"
+   ],
+   "ru": "Я устал, потому что не спал.",
+   "why": "Because + предложение."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "It was late, ___ we took a taxi.",
+   "opts": [
+    "so",
+    "because",
+    "although"
+   ],
+   "a": [
+    "so"
+   ],
+   "ru": "Было поздно, поэтому мы взяли такси.",
+   "why": "So — следствие."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Speak louder ___ everyone can hear.",
+   "opts": [
+    "so that",
+    "in order to",
+    "for"
+   ],
+   "a": [
+    "so that"
+   ],
+   "ru": "Говори громче, чтобы все слышали.",
+   "why": "«Чтобы кто-то мог» — so that + предложение."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Take a map ___ you get lost.",
+   "opts": [
+    "in case",
+    "unless",
+    "so that"
+   ],
+   "a": [
+    "in case"
+   ],
+   "ru": "Возьми карту на случай, если заблудишься.",
+   "why": "In case — на всякий случай."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "You won't pass ___ you study.",
+   "opts": [
+    "unless",
+    "if",
+    "in case"
+   ],
+   "a": [
+    "unless"
+   ],
+   "ru": "Не сдашь, если не будешь заниматься.",
+   "why": "Unless = if not."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "I like tea, ___ my brother prefers coffee.",
+   "opts": [
+    "while",
+    "despite",
+    "however that"
+   ],
+   "a": [
+    "while"
+   ],
+   "ru": "Я люблю чай, а мой брат предпочитает кофе.",
+   "why": "«А» при сравнении — while, whereas."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ the food, the service was great too.",
+   "opts": [
+    "As well as",
+    "As good as",
+    "Also"
+   ],
+   "a": [
+    "As well as"
+   ],
+   "ru": "Помимо еды, и обслуживание было отличным.",
+   "why": "As well as — «помимо»."
+  }
+ ]
+}

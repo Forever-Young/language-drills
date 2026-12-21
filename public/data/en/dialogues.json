@@ -1,0 +1,236 @@
+{
+ "id": "dialogues",
+ "title": "Диалоги по ситуациям",
+ "blurb": "В кафе, у врача, в магазине, по телефону: выберите уместный ответ.",
+ "ref": {
+  "label": "Раздел 57",
+  "url": "https://english.f-y.name/57.html"
+ },
+ "subs": [
+  {
+   "id": "cafe",
+   "label": "Кафе и магазин",
+   "kind": "reply"
+  },
+  {
+   "id": "doctor",
+   "label": "Врач, учреждения, жильё",
+   "kind": "reply"
+  },
+  {
+   "id": "friends",
+   "label": "Телефон и друзья",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "cafe-001",
+   "sub": "cafe",
+   "q": "Barista: What can I get you?",
+   "opts": [
+    "Can I have a cappuccino, please?",
+    "I am a cappuccino.",
+    "You can get."
+   ],
+   "a": [
+    "Can I have a cappuccino, please?"
+   ],
+   "ru": "Бариста: Что вам?",
+   "why": "Can I have…, please? — обычный заказ."
+  },
+  {
+   "id": "cafe-002",
+   "sub": "cafe",
+   "q": "Waiter: Anything else?",
+   "opts": [
+    "No, that's all, thanks.",
+    "No, enough!",
+    "Nothing else matters."
+   ],
+   "a": [
+    "No, that's all, thanks."
+   ],
+   "ru": "Официант: Что-нибудь ещё?",
+   "why": "That's all — «это всё»."
+  },
+  {
+   "id": "cafe-003",
+   "sub": "cafe",
+   "q": "Вы закончили есть и хотите заплатить.",
+   "opts": [
+    "Could we have the bill, please?",
+    "Could we have the score, please?",
+    "Give me the account."
+   ],
+   "a": [
+    "Could we have the bill, please?"
+   ],
+   "why": "The bill [UK], the check [US]. Score — счёт в игре, account — в банке."
+  },
+  {
+   "id": "cafe-004",
+   "sub": "cafe",
+   "q": "Shop assistant: Can I help you? — Вы просто смотрите.",
+   "opts": [
+    "I'm just looking, thanks.",
+    "I'm just watching, thanks.",
+    "Yes, look at me."
+   ],
+   "a": [
+    "I'm just looking, thanks."
+   ],
+   "ru": "Продавец: Вам помочь?",
+   "why": "Just looking; watch — наблюдать за движением."
+  },
+  {
+   "id": "cafe-005",
+   "sub": "cafe",
+   "q": "Рубашка мала, нужен размер больше.",
+   "opts": [
+    "Do you have this in a bigger size?",
+    "Are you bigger?",
+    "Do you have a big number?"
+   ],
+   "a": [
+    "Do you have this in a bigger size?"
+   ],
+   "why": "In a bigger size — «на размер больше»."
+  },
+  {
+   "id": "doctor-001",
+   "sub": "doctor",
+   "q": "Doctor: What seems to be the problem?",
+   "opts": [
+    "I've had a sore throat since yesterday.",
+    "I have a sore throat since yesterday.",
+    "My throat is problem."
+   ],
+   "a": [
+    "I've had a sore throat since yesterday."
+   ],
+   "ru": "Врач: Что вас беспокоит?",
+   "why": "Началось и продолжается: Present Perfect + since."
+  },
+  {
+   "id": "doctor-002",
+   "sub": "doctor",
+   "q": "Doctor: Are you allergic to anything?",
+   "opts": [
+    "Yes, to penicillin.",
+    "Yes, on penicillin.",
+    "Yes, from penicillin."
+   ],
+   "a": [
+    "Yes, to penicillin."
+   ],
+   "ru": "Врач: У вас есть на что-нибудь аллергия?",
+   "why": "Allergic to."
+  },
+  {
+   "id": "doctor-003",
+   "sub": "doctor",
+   "q": "Receptionist: Do you have an appointment?",
+   "opts": [
+    "Yes, at half past ten.",
+    "Yes, with my boyfriend tonight.",
+    "Yes, I'm disappointed."
+   ],
+   "a": [
+    "Yes, at half past ten."
+   ],
+   "ru": "Администратор: Вы записаны?",
+   "why": "Appointment — деловая встреча, приём; свидание — date."
+  },
+  {
+   "id": "doctor-004",
+   "sub": "doctor",
+   "q": "Landlord: Any problems with the flat? — Не работает отопление.",
+   "opts": [
+    "Yes, the heating isn't working.",
+    "Yes, the heating doesn't have work.",
+    "Yes, the hot is closed."
+   ],
+   "a": [
+    "Yes, the heating isn't working."
+   ],
+   "ru": "Хозяин: Есть проблемы с квартирой?",
+   "why": "О технике тоже говорят work."
+  },
+  {
+   "id": "friends-001",
+   "sub": "friends",
+   "q": "Hello?",
+   "opts": [
+    "Hi, it's Pavel. Is Kate there?",
+    "Hi, I'm Pavel here Kate?",
+    "Hello, here is Pavel."
+   ],
+   "a": [
+    "Hi, it's Pavel. Is Kate there?"
+   ],
+   "ru": "Алло?",
+   "why": "По телефону представляются: it's… или this is…"
+  },
+  {
+   "id": "friends-002",
+   "sub": "friends",
+   "q": "Are you free on Saturday? — Вы заняты, предложите другой день.",
+   "opts": [
+    "Saturday's no good, I'm afraid. How about Sunday?",
+    "Saturday is free.",
+    "I'm not freedom."
+   ],
+   "a": [
+    "Saturday's no good, I'm afraid. How about Sunday?"
+   ],
+   "ru": "Ты свободен в субботу?",
+   "why": "How about…? — «как насчёт…?»."
+  },
+  {
+   "id": "friends-003",
+   "sub": "friends",
+   "q": "Do you fancy going to the cinema?",
+   "opts": [
+    "I'd love to! What time?",
+    "Yes, I'm fancy.",
+    "Yes, I like it going."
+   ],
+   "a": [
+    "I'd love to! What time?"
+   ],
+   "ru": "Не хочешь сходить в кино?",
+   "why": "[UK] Do you fancy + -ing — «хочется ли»."
+  },
+  {
+   "id": "friends-004",
+   "sub": "friends",
+   "q": "How are you doing?",
+   "opts": [
+    "Good, thanks. You?",
+    "I'm doing homework.",
+    "By bus."
+   ],
+   "a": [
+    "Good, thanks. You?"
+   ],
+   "ru": "Как дела?",
+   "why": "Это приветствие: короткий ответ и встречный вопрос."
+  },
+  {
+   "id": "friends-005",
+   "sub": "friends",
+   "q": "You're not coming tonight, are you? — Вы придёте.",
+   "opts": [
+    "Yes, I am!",
+    "No, I am!",
+    "Yes, I'm not!"
+   ],
+   "a": [
+    "Yes, I am!"
+   ],
+   "ru": "Ты же сегодня не придёшь?",
+   "why": "Yes, если придёте: ответ зависит от факта."
+  }
+ ]
+}

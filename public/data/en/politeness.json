@@ -1,0 +1,184 @@
+{
+ "id": "politeness",
+ "title": "Вежливость",
+ "blurb": "Could you, I'd like, I'm afraid, Dear Sir or Madam: смягчить просьбу, отказать, написать письмо.",
+ "ref": {
+  "label": "Раздел 13",
+  "url": "https://english.f-y.name/13.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что звучит вежливо",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "I'd ___ a coffee, please.",
+   "opts": [
+    "like",
+    "want",
+    "love to"
+   ],
+   "a": [
+    "like"
+   ],
+   "ru": "Мне кофе, пожалуйста.",
+   "why": "I'd like вежливее, чем I want."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___ you help me, please?",
+   "opts": [
+    "Could",
+    "Must",
+    "Should"
+   ],
+   "a": [
+    "Could"
+   ],
+   "ru": "Не могли бы вы мне помочь?",
+   "why": "Could you — вежливая просьба."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "I'm ___ we're closed.",
+   "opts": [
+    "afraid",
+    "scared",
+    "sorry for"
+   ],
+   "a": [
+    "afraid"
+   ],
+   "ru": "К сожалению, мы закрыты.",
+   "why": "I'm afraid смягчает отказ."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Would you like ___ tea?",
+   "opts": [
+    "some",
+    "any of",
+    "much"
+   ],
+   "a": [
+    "some"
+   ],
+   "ru": "Хотите чаю?",
+   "why": "В предложении угостить — some."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "___ Ms Turner,",
+   "opts": [
+    "Dear",
+    "Respected",
+    "Hello dear"
+   ],
+   "a": [
+    "Dear"
+   ],
+   "ru": "Уважаемая госпожа Тёрнер! (Начало письма)",
+   "why": "Dear — обычное обращение, respected — калька."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Dear Ms Turner, … Yours ___, Pavel Orlov",
+   "opts": [
+    "sincerely",
+    "friendly",
+    "respectful"
+   ],
+   "a": [
+    "sincerely"
+   ],
+   "ru": "С уважением, Павел Орлов. (Конец письма, имя адресата известно)",
+   "why": "После имени — Yours sincerely."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Thanks a lot! — You're ___!",
+   "opts": [
+    "welcome",
+    "please",
+    "pleasure"
+   ],
+   "a": [
+    "welcome"
+   ],
+   "ru": "Большое спасибо! — Не за что!",
+   "why": "Please на спасибо не отвечают."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "I was ___ if you could help me.",
+   "opts": [
+    "wondering",
+    "wonder",
+    "asked"
+   ],
+   "a": [
+    "wondering"
+   ],
+   "ru": "Я хотел спросить, не могли бы вы мне помочь.",
+   "why": "I was wondering if — очень вежливо."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Вы не согласны с коллегой на совещании.",
+   "opts": [
+    "I see your point, but I'm not sure I agree.",
+    "You're wrong.",
+    "Nonsense!"
+   ],
+   "a": [
+    "I see your point, but I'm not sure I agree."
+   ],
+   "why": "Сначала признать мысль, потом возразить."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Незнакомый человек наступил вам на ногу и извинился.",
+   "opts": [
+    "That's all right.",
+    "Yes, you should be sorry.",
+    "You're welcome."
+   ],
+   "a": [
+    "That's all right."
+   ],
+   "why": "You're welcome — ответ на спасибо."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Вам предлагают ещё торта, вы сыты.",
+   "opts": [
+    "No, thank you, it was delicious.",
+    "No.",
+    "I don't want your cake."
+   ],
+   "a": [
+    "No, thank you, it was delicious."
+   ],
+   "why": "Отказ с благодарностью и похвалой."
+  }
+ ]
+}

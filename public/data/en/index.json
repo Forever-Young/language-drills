@@ -26,6 +26,14 @@
   {
    "id": "pisat",
    "title": "Написание"
+  },
+  {
+   "id": "rech",
+   "title": "Живая речь"
+  },
+  {
+   "id": "practica",
+   "title": "Слух, порядок слов, ошибки"
   }
  ],
  "topics": [
@@ -280,6 +288,239 @@
    "count": 34,
    "slug": "spelling",
    "group": "pisat"
+  },
+  {
+   "id": "did-was-done",
+   "title": "Did, was doing или have done: одна ситуация, разные фразы",
+   "blurb": "Что меняется, если сказать I was reading, I read или I've read: выбрать по смыслу и понять готовую фразу.",
+   "ref": {
+    "label": "Раздел 3",
+    "url": "https://english.f-y.name/03.html"
+   },
+   "count": 14,
+   "slug": "did-was-done",
+   "group": "vremena"
+  },
+  {
+   "id": "comparisons",
+   "title": "Сравнения",
+   "blurb": "Better, as… as, the most, the more… the more: степени сравнения.",
+   "ref": {
+    "label": "Раздел 31",
+    "url": "https://english.f-y.name/31.html"
+   },
+   "count": 14,
+   "slug": "comparisons",
+   "group": "slova"
+  },
+  {
+   "id": "linkers",
+   "title": "Связки: although, however, so, because of",
+   "blurb": "Although и however, because и because of, so that: как соединить части фразы.",
+   "ref": {
+    "label": "Раздел 37",
+    "url": "https://english.f-y.name/37.html"
+   },
+   "count": 11,
+   "slug": "linkers",
+   "group": "slova"
+  },
+  {
+   "id": "collocations",
+   "title": "Коллокации: какие слова сочетаются",
+   "blurb": "Heavy rain, strong coffee, make a decision, highly recommend: привычные пары слов.",
+   "ref": {
+    "label": "Раздел 41",
+    "url": "https://english.f-y.name/41.html"
+   },
+   "count": 13,
+   "slug": "collocations",
+   "group": "slova"
+  },
+  {
+   "id": "make-do-get",
+   "title": "Get, make, do и «стать»",
+   "blurb": "Do homework, make a mistake, get tired, go grey, turn green: частые глаголы в готовых сочетаниях.",
+   "ref": {
+    "label": "Раздел 18",
+    "url": "https://english.f-y.name/18.html"
+   },
+   "count": 15,
+   "slug": "make-do-get",
+   "group": "glagoly"
+  },
+  {
+   "id": "numbers",
+   "title": "Числа, даты и время",
+   "blurb": "Twenty-first, half past two, two hundred: числительные, даты и часы.",
+   "ref": {
+    "label": "Раздел 51",
+    "url": "https://english.f-y.name/51.html"
+   },
+   "count": 14,
+   "slug": "numbers",
+   "group": "pisat"
+  },
+  {
+   "id": "family",
+   "title": "Семья и родство",
+   "blurb": "Mother-in-law, nephew, stepfather, siblings: кто кому кем приходится.",
+   "ref": {
+    "label": "Раздел 63",
+    "url": "https://english.f-y.name/63.html"
+   },
+   "count": 12,
+   "slug": "family",
+   "group": "slova"
+  },
+  {
+   "id": "apologies",
+   "title": "Извиниться и пожалеть о сделанном",
+   "blurb": "Excuse me, sorry, I regret, I should have: извинения и сожаление.",
+   "ref": {
+    "label": "Раздел 58",
+    "url": "https://english.f-y.name/58.html#извинения-и-сожаление"
+   },
+   "count": 12,
+   "slug": "sorry",
+   "group": "rech"
+  },
+  {
+   "id": "promises",
+   "title": "Просьбы, советы, обещания",
+   "blurb": "Would you mind, if I were you, leave it to me, you could have told me: попросить, посоветовать, упрекнуть.",
+   "ref": {
+    "label": "Раздел 59",
+    "url": "https://english.f-y.name/59.html#обещания-и-упрёки"
+   },
+   "count": 11,
+   "slug": "promises",
+   "group": "rech"
+  },
+  {
+   "id": "emotions",
+   "title": "Эмоции и настроение",
+   "blurb": "Bored или boring, look forward to, fed up with, proud of: сказать, что чувствуешь.",
+   "ref": {
+    "label": "Раздел 60",
+    "url": "https://english.f-y.name/60.html#эмоции-и-настроение"
+   },
+   "count": 11,
+   "slug": "emotions",
+   "group": "rech"
+  },
+  {
+   "id": "conversation",
+   "title": "Как вести разговор",
+   "blurb": "By the way, I mean, actually, Oh, did you?: начать, перебить, сменить тему и попрощаться.",
+   "ref": {
+    "label": "Раздел 61",
+    "url": "https://english.f-y.name/61.html#вести-разговор"
+   },
+   "count": 11,
+   "slug": "conversation",
+   "group": "rech"
+  },
+  {
+   "id": "politeness",
+   "title": "Вежливость",
+   "blurb": "Could you, I'd like, I'm afraid, Dear Sir or Madam: смягчить просьбу, отказать, написать письмо.",
+   "ref": {
+    "label": "Раздел 13",
+    "url": "https://english.f-y.name/13.html"
+   },
+   "count": 11,
+   "slug": "politeness",
+   "group": "rech"
+  },
+  {
+   "id": "idioms",
+   "title": "Идиомы",
+   "blurb": "Break a leg, piece of cake, under the weather: узнать и вставить.",
+   "ref": {
+    "label": "Раздел 44",
+    "url": "https://english.f-y.name/44.html"
+   },
+   "count": 12,
+   "slug": "idioms",
+   "group": "rech"
+  },
+  {
+   "id": "dialogues",
+   "title": "Диалоги по ситуациям",
+   "blurb": "В кафе, у врача, в магазине, по телефону: выберите уместный ответ.",
+   "ref": {
+    "label": "Раздел 57",
+    "url": "https://english.f-y.name/57.html"
+   },
+   "count": 14,
+   "slug": "dialogues",
+   "group": "rech"
+  },
+  {
+   "id": "dictation",
+   "title": "Диктант",
+   "blurb": "Фраза звучит вслух, вы её записываете: немые буквы, омофоны, сокращения.",
+   "ref": {
+    "label": "Раздел 47",
+    "url": "https://english.f-y.name/47.html"
+   },
+   "count": 15,
+   "slug": "dictation",
+   "group": "practica"
+  },
+  {
+   "id": "mistakes",
+   "title": "Найди ошибку",
+   "blurb": "Фразы с типичными ошибками русскоязычных: исправьте прямо в строке.",
+   "ref": {
+    "label": "Раздел 69",
+    "url": "https://english.f-y.name/69.html#ошибки-русскоязычных"
+   },
+   "count": 19,
+   "slug": "mistakes",
+   "group": "practica"
+  },
+  {
+   "id": "transform",
+   "title": "Преобразуй фразу",
+   "blurb": "Другое время, вопрос, отрицание, пассив, вежливая просьба.",
+   "ref": {
+    "label": "Раздел 5",
+    "url": "https://english.f-y.name/05.html"
+   },
+   "count": 17,
+   "slug": "transform",
+   "group": "practica"
+  },
+  {
+   "id": "word-order",
+   "title": "Собери фразу",
+   "blurb": "Расставить слова по порядку: наречия, вопросы, дополнения.",
+   "ref": {
+    "label": "Раздел 17",
+    "url": "https://english.f-y.name/17.html"
+   },
+   "count": 14,
+   "slug": "word-order",
+   "group": "practica"
+  },
+  {
+   "id": "pairs",
+   "title": "Похоже на слух",
+   "blurb": "Ship или sheep, bed или bad, thirteen или thirty: одно слово звучит, два на экране.",
+   "ref": {
+    "label": "Раздел 47",
+    "url": "https://english.f-y.name/47.html"
+   },
+   "count": 19,
+   "slug": "pairs",
+   "group": "practica"
   }
- ]
+ ],
+ "speed": {
+  "file": "irregular",
+  "title": "Три формы на время",
+  "text": "Неправильные глаголы: сколько форм за минуту"
+ }
 }

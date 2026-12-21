@@ -1,0 +1,186 @@
+{
+ "id": "family",
+ "title": "Семья и родство",
+ "blurb": "Mother-in-law, nephew, stepfather, siblings: кто кому кем приходится.",
+ "ref": {
+  "label": "Раздел 63",
+  "url": "https://english.f-y.name/63.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать слово"
+  },
+  {
+   "id": "form",
+   "label": "Вписать слово"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "My mother's brother is my ___.",
+   "opts": [
+    "uncle",
+    "cousin",
+    "nephew"
+   ],
+   "a": [
+    "uncle"
+   ],
+   "ru": "Брат моей мамы — мой дядя.",
+   "why": "Uncle."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "My uncle's daughter is my ___.",
+   "opts": [
+    "cousin",
+    "niece",
+    "sister-in-law"
+   ],
+   "a": [
+    "cousin"
+   ],
+   "ru": "Дочь моего дяди — моя двоюродная сестра.",
+   "why": "Cousin — и брат, и сестра."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "My sister's son is my ___.",
+   "opts": [
+    "nephew",
+    "cousin",
+    "son-in-law"
+   ],
+   "a": [
+    "nephew"
+   ],
+   "ru": "Сын моей сестры — мой племянник.",
+   "why": "Nephew; внук — grandson."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "My wife's mother is my ___.",
+   "opts": [
+    "mother-in-law",
+    "stepmother",
+    "grandmother"
+   ],
+   "a": [
+    "mother-in-law"
+   ],
+   "ru": "Мать моей жены — моя тёща.",
+   "why": "-in-law — родство через брак, step- — через новый брак родителя."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "My daughter's husband is my ___.",
+   "opts": [
+    "son-in-law",
+    "stepson",
+    "brother-in-law"
+   ],
+   "a": [
+    "son-in-law"
+   ],
+   "ru": "Муж моей дочери — мой зять.",
+   "why": "Son-in-law."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "My husband's brother is my ___.",
+   "opts": [
+    "brother-in-law",
+    "son-in-law",
+    "uncle"
+   ],
+   "a": [
+    "brother-in-law"
+   ],
+   "ru": "Брат моего мужа — мой деверь.",
+   "why": "Brother-in-law."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Do you have any ___? — Yes, a brother and a sister.",
+   "opts": [
+    "siblings",
+    "relatives",
+    "parents"
+   ],
+   "a": [
+    "siblings"
+   ],
+   "ru": "У тебя есть братья или сёстры? — Да, брат и сестра.",
+   "why": "Siblings — братья и сёстры вместе."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "My ___ live in York: Mum doesn't want to move.",
+   "opts": [
+    "parents",
+    "relatives",
+    "fathers"
+   ],
+   "a": [
+    "parents"
+   ],
+   "ru": "Мои родители живут в Йорке: мама не хочет переезжать.",
+   "why": "Parents — родители, relatives — родственники."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "My father's father is my ___.",
+   "a": [
+    "grandfather",
+    "granddad",
+    "grandad",
+    "grandpa"
+   ],
+   "ru": "Отец моего отца — мой дедушка.",
+   "why": "Grandfather, разговорно grandad."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "My father's sister is my ___.",
+   "a": [
+    "aunt",
+    "auntie"
+   ],
+   "ru": "Сестра моего отца — моя тётя.",
+   "why": "Aunt."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "My brother's daughter is my ___.",
+   "a": [
+    "niece"
+   ],
+   "ru": "Дочь моего брата — моя племянница.",
+   "why": "Niece: i перед e."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "My mother's new husband is my ___.",
+   "a": [
+    "stepfather",
+    "stepdad"
+   ],
+   "ru": "Новый муж моей мамы — мой отчим.",
+   "why": "Stepfather."
+  }
+ ]
+}

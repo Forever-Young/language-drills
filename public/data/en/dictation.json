@@ -1,0 +1,159 @@
+{
+ "id": "dictation",
+ "title": "Диктант",
+ "blurb": "Фраза звучит вслух, вы её записываете: немые буквы, омофоны, сокращения.",
+ "ref": {
+  "label": "Раздел 47",
+  "url": "https://english.f-y.name/47.html"
+ },
+ "subs": [
+  {
+   "id": "dictation",
+   "label": "Записать на слух",
+   "kind": "dictation"
+  }
+ ],
+ "items": [
+  {
+   "id": "dictation-001",
+   "sub": "dictation",
+   "a": [
+    "I've lost my keys.",
+    "I have lost my keys."
+   ],
+   "ru": "Я потерял ключи.",
+   "why": "I've — с апострофом; lost, не last."
+  },
+  {
+   "id": "dictation-002",
+   "sub": "dictation",
+   "a": [
+    "They're waiting for their friends.",
+    "They are waiting for their friends."
+   ],
+   "ru": "Они ждут своих друзей.",
+   "why": "They're = they are, their — «их», there — «там»."
+  },
+  {
+   "id": "dictation-003",
+   "sub": "dictation",
+   "a": [
+    "Whose bag is this?"
+   ],
+   "ru": "Чья это сумка?",
+   "why": "Whose — «чей», who's — who is."
+  },
+  {
+   "id": "dictation-004",
+   "sub": "dictation",
+   "a": [
+    "I don't know where he lives.",
+    "I do not know where he lives."
+   ],
+   "ru": "Не знаю, где он живёт.",
+   "why": "Know — немая k; where — с h."
+  },
+  {
+   "id": "dictation-005",
+   "sub": "dictation",
+   "a": [
+    "It's too hot today.",
+    "It is too hot today."
+   ],
+   "ru": "Сегодня слишком жарко.",
+   "why": "Too — «слишком», to — предлог, two — «два»."
+  },
+  {
+   "id": "dictation-006",
+   "sub": "dictation",
+   "a": [
+    "Could you write it down, please?"
+   ],
+   "ru": "Запишите, пожалуйста.",
+   "why": "Could — немая l; write — немая w."
+  },
+  {
+   "id": "dictation-007",
+   "sub": "dictation",
+   "a": [
+    "We bought a beautiful house."
+   ],
+   "ru": "Мы купили красивый дом.",
+   "why": "Bought — немое gh; beautiful — eau."
+  },
+  {
+   "id": "dictation-008",
+   "sub": "dictation",
+   "a": [
+    "She has two daughters."
+   ],
+   "ru": "У неё две дочери.",
+   "why": "Daughters — немое gh."
+  },
+  {
+   "id": "dictation-009",
+   "sub": "dictation",
+   "a": [
+    "The weather was quite nice."
+   ],
+   "ru": "Погода была довольно хорошая.",
+   "why": "Weather — погода, whether — «ли»; quite — «довольно», quiet — «тихий»."
+  },
+  {
+   "id": "dictation-010",
+   "sub": "dictation",
+   "a": [
+    "I would like a piece of cake.",
+    "I'd like a piece of cake."
+   ],
+   "ru": "Я хотел бы кусочек торта.",
+   "why": "Piece — кусок, peace — мир; would — немая l."
+  },
+  {
+   "id": "dictation-011",
+   "sub": "dictation",
+   "a": [
+    "He answered the phone immediately."
+   ],
+   "ru": "Он сразу ответил на звонок.",
+   "why": "Answered — немая w; immediately — две m."
+  },
+  {
+   "id": "dictation-012",
+   "sub": "dictation",
+   "a": [
+    "Listen to me for a minute."
+   ],
+   "ru": "Послушай меня минутку.",
+   "why": "Listen — немая t; minute — u."
+  },
+  {
+   "id": "dictation-013",
+   "sub": "dictation",
+   "a": [
+    "You're right, I should have asked.",
+    "You are right, I should have asked."
+   ],
+   "ru": "Ты прав, надо было спросить.",
+   "why": "You're — ты есть, your — твой; should have, не should of."
+  },
+  {
+   "id": "dictation-014",
+   "sub": "dictation",
+   "a": [
+    "My brother works in a foreign company."
+   ],
+   "ru": "Мой брат работает в иностранной компании.",
+   "why": "Foreign — немая g, e перед i."
+  },
+  {
+   "id": "dictation-015",
+   "sub": "dictation",
+   "a": [
+    "How much does it weigh?"
+   ],
+   "ru": "Сколько это весит?",
+   "why": "Weigh — весить, way — путь."
+  }
+ ]
+}

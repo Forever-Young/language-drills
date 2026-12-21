@@ -1,0 +1,223 @@
+{
+ "id": "mistakes",
+ "title": "Найди ошибку",
+ "blurb": "Фразы с типичными ошибками русскоязычных: исправьте прямо в строке.",
+ "ref": {
+  "label": "Раздел 69",
+  "url": "https://english.f-y.name/69.html#ошибки-русскоязычных"
+ },
+ "subs": [
+  {
+   "id": "error",
+   "label": "Исправить фразу",
+   "kind": "error"
+  }
+ ],
+ "items": [
+  {
+   "id": "error-001",
+   "sub": "error",
+   "q": "I live here for five years and I don't want to move.",
+   "a": [
+    "I've lived here for five years and I don't want to move.",
+    "I have lived here for five years and I don't want to move.",
+    "I've been living here for five years and I don't want to move.",
+    "I have been living here for five years and I don't want to move."
+   ],
+   "ru": "Живу здесь пять лет и не хочу переезжать.",
+   "why": "Продолжается до сих пор — Present Perfect."
+  },
+  {
+   "id": "error-002",
+   "sub": "error",
+   "q": "I have seen him yesterday.",
+   "a": [
+    "I saw him yesterday."
+   ],
+   "ru": "Я видел его вчера.",
+   "why": "Yesterday — только Past Simple."
+  },
+  {
+   "id": "error-003",
+   "sub": "error",
+   "q": "When I will come home, I'll call you.",
+   "a": [
+    "When I come home, I'll call you.",
+    "When I come home, I will call you."
+   ],
+   "ru": "Когда приду домой, позвоню тебе.",
+   "why": "После when нет will."
+  },
+  {
+   "id": "error-004",
+   "sub": "error",
+   "q": "If I would have time, I'd help you.",
+   "a": [
+    "If I had time, I'd help you.",
+    "If I had time, I would help you."
+   ],
+   "ru": "Если бы у меня было время, я бы тебе помог.",
+   "why": "После if нет would."
+  },
+  {
+   "id": "error-005",
+   "sub": "error",
+   "q": "I want that you come with me.",
+   "a": [
+    "I want you to come with me."
+   ],
+   "ru": "Хочу, чтобы ты пошёл со мной.",
+   "why": "Want + кого + to."
+  },
+  {
+   "id": "error-006",
+   "sub": "error",
+   "q": "He said me the truth.",
+   "a": [
+    "He told me the truth."
+   ],
+   "ru": "Он сказал мне правду.",
+   "why": "Tell + кому."
+  },
+  {
+   "id": "error-007",
+   "sub": "error",
+   "q": "I enjoy to read in bed.",
+   "a": [
+    "I enjoy reading in bed."
+   ],
+   "ru": "Мне нравится читать в постели.",
+   "why": "Enjoy + -ing."
+  },
+  {
+   "id": "error-008",
+   "sub": "error",
+   "q": "I didn't went to school today.",
+   "a": [
+    "I didn't go to school today.",
+    "I did not go to school today."
+   ],
+   "ru": "Я сегодня не ходил в школу.",
+   "why": "После did — начальная форма."
+  },
+  {
+   "id": "error-009",
+   "sub": "error",
+   "q": "I'm agree with you.",
+   "a": [
+    "I agree with you."
+   ],
+   "ru": "Я с тобой согласен.",
+   "why": "Agree — глагол."
+  },
+  {
+   "id": "error-010",
+   "sub": "error",
+   "q": "I have car and two bikes.",
+   "a": [
+    "I have a car and two bikes."
+   ],
+   "ru": "У меня есть машина и два велосипеда.",
+   "why": "Исчисляемое в единственном числе — с артиклем."
+  },
+  {
+   "id": "error-011",
+   "sub": "error",
+   "q": "Is cold today.",
+   "a": [
+    "It's cold today.",
+    "It is cold today.",
+    "Today it's cold.",
+    "Today it is cold."
+   ],
+   "ru": "Сегодня холодно.",
+   "why": "Подлежащее обязательно."
+  },
+  {
+   "id": "error-012",
+   "sub": "error",
+   "q": "I need some informations about trains.",
+   "a": [
+    "I need some information about trains."
+   ],
+   "ru": "Мне нужна информация о поездах.",
+   "why": "Information — без множественного числа."
+  },
+  {
+   "id": "error-013",
+   "sub": "error",
+   "q": "I like very much coffee.",
+   "a": [
+    "I like coffee very much.",
+    "I really like coffee."
+   ],
+   "ru": "Я очень люблю кофе.",
+   "why": "Дополнение — сразу после глагола."
+  },
+  {
+   "id": "error-014",
+   "sub": "error",
+   "q": "Can you tell me where is the station?",
+   "a": [
+    "Can you tell me where the station is?"
+   ],
+   "ru": "Не скажете, где вокзал?",
+   "why": "Косвенный вопрос — прямой порядок."
+  },
+  {
+   "id": "error-015",
+   "sub": "error",
+   "q": "I'm waiting you at the entrance.",
+   "a": [
+    "I'm waiting for you at the entrance.",
+    "I am waiting for you at the entrance."
+   ],
+   "ru": "Жду тебя у входа.",
+   "why": "Wait for."
+  },
+  {
+   "id": "error-016",
+   "sub": "error",
+   "q": "It depends from the weather.",
+   "a": [
+    "It depends on the weather."
+   ],
+   "ru": "Это зависит от погоды.",
+   "why": "Depend on."
+  },
+  {
+   "id": "error-017",
+   "sub": "error",
+   "q": "I don't know nobody here.",
+   "a": [
+    "I don't know anybody here.",
+    "I don't know anyone here.",
+    "I know nobody here.",
+    "I do not know anybody here.",
+    "I know no one here."
+   ],
+   "ru": "Я здесь никого не знаю.",
+   "why": "Одно отрицание."
+  },
+  {
+   "id": "error-018",
+   "sub": "error",
+   "q": "You must to see this film.",
+   "a": [
+    "You must see this film."
+   ],
+   "ru": "Ты должен посмотреть этот фильм.",
+   "why": "После must нет to."
+  },
+  {
+   "id": "error-019",
+   "sub": "error",
+   "q": "She work in a bank.",
+   "a": [
+    "She works in a bank."
+   ],
+   "ru": "Она работает в банке.",
+   "why": "Третье лицо — -s."
+  }
+ ]
+}

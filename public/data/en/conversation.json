@@ -1,0 +1,183 @@
+{
+ "id": "conversation",
+ "title": "Как вести разговор",
+ "blurb": "By the way, I mean, actually, Oh, did you?: начать, перебить, сменить тему и попрощаться.",
+ "ref": {
+  "label": "Раздел 61",
+  "url": "https://english.f-y.name/61.html#вести-разговор"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "By the ___, how's your mum?",
+   "opts": [
+    "way",
+    "side",
+    "road"
+   ],
+   "a": [
+    "way"
+   ],
+   "ru": "Кстати, как твоя мама?",
+   "why": "By the way — кстати."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "It's on the ___ of my tongue.",
+   "opts": [
+    "tip",
+    "end",
+    "top"
+   ],
+   "a": [
+    "tip"
+   ],
+   "ru": "Вертится на языке.",
+   "why": "On the tip of my tongue."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Do you see what I ___?",
+   "opts": [
+    "mean",
+    "think you",
+    "tell"
+   ],
+   "a": [
+    "mean"
+   ],
+   "ru": "Понимаешь, о чём я?",
+   "why": "Mean — иметь в виду."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Sorry to ___, but there's a problem.",
+   "opts": [
+    "interrupt",
+    "interrupting",
+    "interrupted"
+   ],
+   "a": [
+    "interrupt"
+   ],
+   "ru": "Извини, что перебиваю, но есть проблема.",
+   "why": "Sorry to + глагол."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "I've moved to Leeds. — Oh, ___ you?",
+   "opts": [
+    "have",
+    "did",
+    "do"
+   ],
+   "a": [
+    "have"
+   ],
+   "ru": "Я переехал в Лидс. — Да ты что?",
+   "why": "Короткий вопрос повторяет вспомогательный глагол."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "I went to Rome. — Oh, ___ you?",
+   "opts": [
+    "did",
+    "have",
+    "do"
+   ],
+   "a": [
+    "did"
+   ],
+   "ru": "Я съездил в Рим. — Да? Правда?",
+   "why": "Past Simple → did."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Right, I'd ___ be going.",
+   "opts": [
+    "better",
+    "best",
+    "rather to"
+   ],
+   "a": [
+    "better"
+   ],
+   "ru": "Ладно, мне пора.",
+   "why": "I'd better be going."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Вы не расслышали собеседника.",
+   "opts": [
+    "Sorry, I didn't catch that.",
+    "Sorry, I don't care.",
+    "How do you do?"
+   ],
+   "a": [
+    "Sorry, I didn't catch that."
+   ],
+   "why": "«Извините, не расслышал»."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Друг рассказывает удивительную новость. Покажите интерес.",
+   "opts": [
+    "Really? And then what?",
+    "Whatever.",
+    "So what?"
+   ],
+   "a": [
+    "Really? And then what?"
+   ],
+   "why": "Whatever — «мне всё равно», so what? — «ну и что?»."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Нужна пара секунд, чтобы подумать.",
+   "opts": [
+    "Well, let me think…",
+    "Never mind.",
+    "Well done!"
+   ],
+   "a": [
+    "Well, let me think…"
+   ],
+   "why": "Never mind — «неважно», well done — «молодец»."
+  },
+  {
+   "id": "reply-004",
+   "sub": "reply",
+   "q": "Закончите разговор и договоритесь созвониться.",
+   "opts": [
+    "I'll give you a call. Bye!",
+    "I'll call you names.",
+    "Who's calling?"
+   ],
+   "a": [
+    "I'll give you a call. Bye!"
+   ],
+   "why": "Call someone names — «обзывать»."
+  }
+ ]
+}

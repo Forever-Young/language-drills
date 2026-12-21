@@ -1,0 +1,184 @@
+{
+ "id": "emotions",
+ "title": "Эмоции и настроение",
+ "blurb": "Bored или boring, look forward to, fed up with, proud of: сказать, что чувствуешь.",
+ "ref": {
+  "label": "Раздел 60",
+  "url": "https://english.f-y.name/60.html#эмоции-и-настроение"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "reply",
+   "label": "Что сказать",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "I'm ___. Let's do something.",
+   "opts": [
+    "bored",
+    "boring",
+    "bore"
+   ],
+   "a": [
+    "bored"
+   ],
+   "ru": "Мне скучно. Давай чем-нибудь займёмся.",
+   "why": "Чувство — -ed, причина — -ing."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "The film was really ___.",
+   "opts": [
+    "boring",
+    "bored",
+    "bore"
+   ],
+   "a": [
+    "boring"
+   ],
+   "ru": "Фильм был очень скучный.",
+   "why": "То, что вызывает скуку, — boring."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "I'm looking forward to ___ you.",
+   "opts": [
+    "seeing",
+    "see",
+    "saw"
+   ],
+   "a": [
+    "seeing"
+   ],
+   "ru": "Жду встречи с тобой.",
+   "why": "Look forward to + -ing."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "I'm tired ___ waiting.",
+   "opts": [
+    "of",
+    "from",
+    "with"
+   ],
+   "a": [
+    "of"
+   ],
+   "ru": "Мне надоело ждать.",
+   "why": "Tired of."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "I'm fed up ___ this weather.",
+   "opts": [
+    "with",
+    "of it",
+    "from"
+   ],
+   "a": [
+    "with"
+   ],
+   "ru": "Мне надоела эта погода.",
+   "why": "Fed up with."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "I'm proud ___ you.",
+   "opts": [
+    "of",
+    "for",
+    "with"
+   ],
+   "a": [
+    "of"
+   ],
+   "ru": "Я тобой горжусь.",
+   "why": "Proud of."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "I'm scared ___ dogs.",
+   "opts": [
+    "of",
+    "from",
+    "by of"
+   ],
+   "a": [
+    "of"
+   ],
+   "ru": "Я боюсь собак.",
+   "why": "Scared of, afraid of."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "He gets on my ___.",
+   "opts": [
+    "nerves",
+    "head",
+    "soul"
+   ],
+   "a": [
+    "nerves"
+   ],
+   "ru": "Он действует мне на нервы.",
+   "why": "Get on someone's nerves."
+  },
+  {
+   "id": "reply-001",
+   "sub": "reply",
+   "q": "Друг получил работу мечты.",
+   "opts": [
+    "That's great, I'm so happy for you!",
+    "What a shame!",
+    "Not again!"
+   ],
+   "a": [
+    "That's great, I'm so happy for you!"
+   ],
+   "why": "What a shame — «как жаль»."
+  },
+  {
+   "id": "reply-002",
+   "sub": "reply",
+   "q": "Ключи нашлись, хотя вы уже испугались.",
+   "opts": [
+    "What a relief!",
+    "What a pity!",
+    "How dare you!"
+   ],
+   "a": [
+    "What a relief!"
+   ],
+   "why": "«Какое облегчение!» How dare you — «как ты смеешь»."
+  },
+  {
+   "id": "reply-003",
+   "sub": "reply",
+   "q": "Подруга сидит грустная. Спросите, что случилось, мягко.",
+   "opts": [
+    "What's wrong?",
+    "What's wrong with you?",
+    "What do you want?"
+   ],
+   "a": [
+    "What's wrong?"
+   ],
+   "why": "С with you вопрос звучит как упрёк."
+  }
+ ]
+}

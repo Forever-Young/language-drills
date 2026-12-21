@@ -1,0 +1,146 @@
+{
+ "id": "word-order",
+ "title": "Собери фразу",
+ "blurb": "Расставить слова по порядку: наречия, вопросы, дополнения.",
+ "ref": {
+  "label": "Раздел 17",
+  "url": "https://english.f-y.name/17.html"
+ },
+ "subs": [
+  {
+   "id": "build",
+   "label": "Собрать из слов",
+   "kind": "build"
+  }
+ ],
+ "items": [
+  {
+   "id": "build-001",
+   "sub": "build",
+   "a": [
+    "I have never been to Japan."
+   ],
+   "ru": "Я никогда не был в Японии.",
+   "why": "Never — между have и been."
+  },
+  {
+   "id": "build-002",
+   "sub": "build",
+   "a": [
+    "She always drinks coffee in the morning.",
+    "In the morning she always drinks coffee."
+   ],
+   "ru": "По утрам она всегда пьёт кофе.",
+   "why": "Always — перед основным глаголом."
+  },
+  {
+   "id": "build-003",
+   "sub": "build",
+   "a": [
+    "I like this song very much."
+   ],
+   "ru": "Мне очень нравится эта песня.",
+   "why": "Дополнение — сразу после глагола."
+  },
+  {
+   "id": "build-004",
+   "sub": "build",
+   "a": [
+    "How long have you lived here?"
+   ],
+   "ru": "Сколько ты здесь живёшь?",
+   "why": "How long + Present Perfect."
+  },
+  {
+   "id": "build-005",
+   "sub": "build",
+   "a": [
+    "Do you know where he lives?"
+   ],
+   "ru": "Ты знаешь, где он живёт?",
+   "why": "Косвенный вопрос — прямой порядок."
+  },
+  {
+   "id": "build-006",
+   "sub": "build",
+   "a": [
+    "I haven't finished the book yet."
+   ],
+   "ru": "Я ещё не дочитал книгу.",
+   "why": "Yet — в конце."
+  },
+  {
+   "id": "build-007",
+   "sub": "build",
+   "a": [
+    "The film you recommended was great."
+   ],
+   "ru": "Фильм, который ты посоветовал, был отличный.",
+   "why": "That можно опустить."
+  },
+  {
+   "id": "build-008",
+   "sub": "build",
+   "a": [
+    "If I had known I wouldn't have come.",
+    "I wouldn't have come if I had known."
+   ],
+   "ru": "Если бы я знал, я бы не пришёл.",
+   "why": "Упущенное условие."
+  },
+  {
+   "id": "build-009",
+   "sub": "build",
+   "a": [
+    "Could you tell me the way to the station?"
+   ],
+   "ru": "Не подскажете дорогу к вокзалу?",
+   "why": "Tell + кому + что."
+  },
+  {
+   "id": "build-010",
+   "sub": "build",
+   "a": [
+    "He doesn't work here any more."
+   ],
+   "ru": "Он здесь больше не работает.",
+   "why": "Not… any more."
+  },
+  {
+   "id": "build-011",
+   "sub": "build",
+   "a": [
+    "What are you looking for?"
+   ],
+   "ru": "Что ты ищешь?",
+   "why": "Предлог остаётся в конце."
+  },
+  {
+   "id": "build-012",
+   "sub": "build",
+   "a": [
+    "I want you to help me."
+   ],
+   "ru": "Хочу, чтобы ты мне помог.",
+   "why": "Want + кого + to."
+  },
+  {
+   "id": "build-013",
+   "sub": "build",
+   "a": [
+    "She gave me a beautiful old Italian ring."
+   ],
+   "ru": "Она подарила мне красивое старинное итальянское кольцо.",
+   "why": "Мнение — возраст — происхождение."
+  },
+  {
+   "id": "build-014",
+   "sub": "build",
+   "a": [
+    "It takes me an hour to get to work."
+   ],
+   "ru": "Дорога до работы занимает у меня час.",
+   "why": "It takes + кому + время + to."
+  }
+ ]
+}

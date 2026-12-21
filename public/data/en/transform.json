@@ -1,0 +1,231 @@
+{
+ "id": "transform",
+ "title": "Преобразуй фразу",
+ "blurb": "Другое время, вопрос, отрицание, пассив, вежливая просьба.",
+ "ref": {
+  "label": "Раздел 5",
+  "url": "https://english.f-y.name/05.html"
+ },
+ "subs": [
+  {
+   "id": "time",
+   "label": "Другое время",
+   "kind": "transform"
+  },
+  {
+   "id": "order",
+   "label": "Вопрос и отрицание",
+   "kind": "transform"
+  },
+  {
+   "id": "tone",
+   "label": "Пассив, просьба, условие",
+   "kind": "transform"
+  }
+ ],
+ "items": [
+  {
+   "id": "time-001",
+   "sub": "time",
+   "q": "I go to the market.",
+   "a": [
+    "Yesterday I went to the market.",
+    "I went to the market yesterday."
+   ],
+   "ru": "Иду на рынок.",
+   "task": "Скажите о вчерашнем дне, добавьте yesterday.",
+   "why": "Go → went."
+  },
+  {
+   "id": "time-002",
+   "sub": "time",
+   "q": "She buys a ticket.",
+   "a": [
+    "Yesterday she bought a ticket.",
+    "She bought a ticket yesterday."
+   ],
+   "ru": "Она покупает билет.",
+   "task": "Скажите о вчерашнем дне, добавьте yesterday.",
+   "why": "Buy → bought."
+  },
+  {
+   "id": "time-003",
+   "sub": "time",
+   "q": "I write a letter.",
+   "a": [
+    "I've written a letter.",
+    "I have written a letter.",
+    "I've already written a letter."
+   ],
+   "ru": "Пишу письмо.",
+   "task": "Поставьте в Present Perfect.",
+   "why": "Write → written."
+  },
+  {
+   "id": "time-004",
+   "sub": "time",
+   "q": "It rains.",
+   "a": [
+    "It's raining.",
+    "It is raining.",
+    "It's raining now."
+   ],
+   "ru": "Идёт дождь (вообще).",
+   "task": "Скажите, что это происходит сейчас.",
+   "why": "Be + -ing."
+  },
+  {
+   "id": "time-005",
+   "sub": "time",
+   "q": "We lived in Leeds.",
+   "a": [
+    "We used to live in Leeds."
+   ],
+   "ru": "Мы жили в Лидсе.",
+   "task": "Скажите с used to.",
+   "why": "Used to — раньше, теперь нет."
+  },
+  {
+   "id": "time-006",
+   "sub": "time",
+   "q": "I can swim.",
+   "a": [
+    "I'll be able to swim.",
+    "I will be able to swim."
+   ],
+   "ru": "Я умею плавать.",
+   "task": "Поставьте в будущее с will.",
+   "why": "У can нет будущего: will be able to."
+  },
+  {
+   "id": "order-001",
+   "sub": "order",
+   "q": "He works here.",
+   "a": [
+    "Does he work here?"
+   ],
+   "ru": "Он здесь работает.",
+   "task": "Превратите в вопрос.",
+   "why": "Does забирает -s."
+  },
+  {
+   "id": "order-002",
+   "sub": "order",
+   "q": "They went home.",
+   "a": [
+    "Did they go home?"
+   ],
+   "ru": "Они пошли домой.",
+   "task": "Превратите в вопрос.",
+   "why": "После did — go."
+  },
+  {
+   "id": "order-003",
+   "sub": "order",
+   "q": "She has a car.",
+   "a": [
+    "She doesn't have a car.",
+    "She does not have a car."
+   ],
+   "ru": "У неё есть машина.",
+   "task": "Сделайте фразу отрицательной.",
+   "why": "Doesn't have."
+  },
+  {
+   "id": "order-004",
+   "sub": "order",
+   "q": "You must pay.",
+   "a": [
+    "You don't have to pay.",
+    "You do not have to pay.",
+    "You don't need to pay.",
+    "You needn't pay."
+   ],
+   "ru": "Ты должен заплатить.",
+   "task": "Скажите, что платить не обязательно.",
+   "why": "Mustn't значило бы «нельзя»."
+  },
+  {
+   "id": "order-005",
+   "sub": "order",
+   "q": "Where is the station?",
+   "a": [
+    "Can you tell me where the station is?"
+   ],
+   "ru": "Где вокзал?",
+   "task": "Начните: Can you tell me…",
+   "why": "Прямой порядок в косвенном вопросе."
+  },
+  {
+   "id": "tone-001",
+   "sub": "tone",
+   "q": "They built this bridge in 1900.",
+   "a": [
+    "This bridge was built in 1900."
+   ],
+   "ru": "Этот мост построили в 1900 году.",
+   "task": "Скажите в пассиве, начните с this bridge.",
+   "why": "Was + V3."
+  },
+  {
+   "id": "tone-002",
+   "sub": "tone",
+   "q": "Someone has stolen my bike.",
+   "a": [
+    "My bike has been stolen.",
+    "My bike's been stolen."
+   ],
+   "ru": "Кто-то украл мой велосипед.",
+   "task": "Скажите в пассиве, начните с my bike.",
+   "why": "Has been + V3."
+  },
+  {
+   "id": "tone-003",
+   "sub": "tone",
+   "q": "I want a coffee.",
+   "a": [
+    "I'd like a coffee.",
+    "I would like a coffee."
+   ],
+   "ru": "Хочу кофе.",
+   "task": "Сделайте просьбу вежливее.",
+   "why": "I'd like — вежливая просьба."
+  },
+  {
+   "id": "tone-004",
+   "sub": "tone",
+   "q": "Open the window.",
+   "a": [
+    "Could you open the window?",
+    "Could you open the window, please?",
+    "Could you please open the window?"
+   ],
+   "ru": "Открой окно.",
+   "task": "Начните с could you.",
+   "why": "Could you…?"
+  },
+  {
+   "id": "tone-005",
+   "sub": "tone",
+   "q": "I don't have time, so I won't come.",
+   "a": [
+    "If I had time, I'd come.",
+    "If I had time, I would come."
+   ],
+   "ru": "У меня нет времени, поэтому я не приду.",
+   "task": "Начните: If I had…",
+   "why": "If + Past Simple, would."
+  },
+  {
+   "id": "tone-006",
+   "sub": "tone",
+   "q": "I don't know the answer.",
+   "a": [
+    "I wish I knew the answer."
+   ],
+   "ru": "Я не знаю ответа.",
+   "task": "Начните с I wish.",
+   "why": "Wish + Past Simple."
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "id": "numbers",
+ "title": "Числа, даты и время",
+ "blurb": "Twenty-first, half past two, two hundred: числительные, даты и часы.",
+ "ref": {
+  "label": "Раздел 51",
+  "url": "https://english.f-y.name/51.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Написать словами"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "It cost two ___ pounds.",
+   "opts": [
+    "hundred",
+    "hundreds",
+    "hundred of"
+   ],
+   "a": [
+    "hundred"
+   ],
+   "ru": "Это стоило двести фунтов.",
+   "why": "После числа hundred не меняется."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "There were ___ of people.",
+   "opts": [
+    "hundreds",
+    "hundred",
+    "two hundreds"
+   ],
+   "a": [
+    "hundreds"
+   ],
+   "ru": "Там были сотни людей.",
+   "why": "«Сотни» — hundreds of."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "I was born ___ 1990.",
+   "opts": [
+    "in",
+    "on",
+    "at"
+   ],
+   "a": [
+    "in"
+   ],
+   "ru": "Я родился в 1990 году.",
+   "why": "Год — in."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "My birthday is ___ 3 May.",
+   "opts": [
+    "on",
+    "in",
+    "at"
+   ],
+   "a": [
+    "on"
+   ],
+   "ru": "Мой день рождения третьего мая.",
+   "why": "Дата — on."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "It's half ___ two.",
+   "opts": [
+    "past",
+    "to",
+    "after of"
+   ],
+   "a": [
+    "past"
+   ],
+   "ru": "Половина третьего.",
+   "why": "Half past two — 2:30, а не 1:30."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "It's a ___ to six.",
+   "opts": [
+    "quarter",
+    "half",
+    "fifteen"
+   ],
+   "a": [
+    "quarter"
+   ],
+   "ru": "Без четверти шесть.",
+   "why": "A quarter to."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "He's a ___-year-old boy.",
+   "opts": [
+    "ten",
+    "tens",
+    "ten years"
+   ],
+   "a": [
+    "ten"
+   ],
+   "ru": "Это десятилетний мальчик.",
+   "why": "В определении без -s: ten-year-old."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Two ___ of the class are absent.",
+   "opts": [
+    "thirds",
+    "third",
+    "three"
+   ],
+   "a": [
+    "thirds"
+   ],
+   "ru": "Двух третей класса нет.",
+   "why": "Знаменатель во множественном числе: thirds."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "40 — ___",
+   "a": [
+    "forty"
+   ],
+   "ru": "сорок",
+   "why": "Forty пишется без u, в отличие от four."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "15 — ___",
+   "a": [
+    "fifteen"
+   ],
+   "ru": "пятнадцать",
+   "why": "Fifteen, не fiveteen."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "90 — ___",
+   "a": [
+    "ninety"
+   ],
+   "ru": "девяносто",
+   "why": "Ninety сохраняет e."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "12th — ___",
+   "a": [
+    "twelfth"
+   ],
+   "ru": "двенадцатый",
+   "why": "Twelve → twelfth."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "21st — ___",
+   "a": [
+    "twenty-first",
+    "twenty first"
+   ],
+   "ru": "двадцать первый",
+   "why": "Порядковым становится последнее слово."
+  },
+  {
+   "id": "form-006",
+   "sub": "form",
+   "q": "9th — ___",
+   "a": [
+    "ninth"
+   ],
+   "ru": "девятый",
+   "why": "Ninth — без e."
+  }
+ ]
+}

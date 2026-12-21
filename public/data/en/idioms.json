@@ -1,0 +1,197 @@
+{
+ "id": "idioms",
+ "title": "Идиомы",
+ "blurb": "Break a leg, piece of cake, under the weather: узнать и вставить.",
+ "ref": {
+  "label": "Раздел 44",
+  "url": "https://english.f-y.name/44.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Вставить слово"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Break a ___! You'll be great.",
+   "opts": [
+    "leg",
+    "arm",
+    "neck"
+   ],
+   "a": [
+    "leg"
+   ],
+   "ru": "Ни пуха ни пера! У тебя всё получится.",
+   "why": "Break a leg — пожелание удачи, обычно перед выступлением."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "It costs an arm and a ___.",
+   "opts": [
+    "leg",
+    "head",
+    "hand"
+   ],
+   "a": [
+    "leg"
+   ],
+   "ru": "Это стоит бешеных денег.",
+   "why": "Cost an arm and a leg."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "You're pulling my ___!",
+   "opts": [
+    "leg",
+    "arm",
+    "nose"
+   ],
+   "a": [
+    "leg"
+   ],
+   "ru": "Ты меня разыгрываешь!",
+   "why": "Pull someone's leg — шутить над кем-то."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "It's raining cats and ___.",
+   "opts": [
+    "dogs",
+    "mice",
+    "birds"
+   ],
+   "a": [
+    "dogs"
+   ],
+   "ru": "Льёт как из ведра.",
+   "why": "Выражение знают все, но в речи чаще it's pouring."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "The exam was a piece of ___.",
+   "opts": [
+    "cake",
+    "bread",
+    "pie chart"
+   ],
+   "a": [
+    "cake"
+   ],
+   "ru": "Экзамен был проще простого.",
+   "why": "A piece of cake."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "I slept like a ___.",
+   "opts": [
+    "log",
+    "fish",
+    "table"
+   ],
+   "a": [
+    "log"
+   ],
+   "ru": "Я спал как убитый.",
+   "why": "Sleep like a log."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "He always has his head in the ___.",
+   "opts": [
+    "clouds",
+    "stars",
+    "sky"
+   ],
+   "a": [
+    "clouds"
+   ],
+   "ru": "Он вечно витает в облаках.",
+   "why": "Have your head in the clouds."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "I'm feeling under the weather.",
+   "opts": [
+    "Мне нездоровится.",
+    "Я промок.",
+    "Мне надоела погода."
+   ],
+   "a": [
+    "Мне нездоровится."
+   ],
+   "why": "Under the weather — слегка болен."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "It's not my cup of tea.",
+   "opts": [
+    "Это не в моём вкусе.",
+    "Это не моя чашка.",
+    "Я не пью чай."
+   ],
+   "a": [
+    "Это не в моём вкусе."
+   ],
+   "why": "О занятиях, книгах, музыке."
+  },
+  {
+   "id": "meaning-003",
+   "sub": "meaning",
+   "q": "Once in a blue moon.",
+   "opts": [
+    "Очень редко.",
+    "Каждую ночь.",
+    "Раз в месяц."
+   ],
+   "a": [
+    "Очень редко."
+   ],
+   "why": "Примерно «раз в сто лет»."
+  },
+  {
+   "id": "meaning-004",
+   "sub": "meaning",
+   "q": "I'm broke.",
+   "opts": [
+    "Я на мели.",
+    "Я сломал ногу.",
+    "Мне грустно."
+   ],
+   "a": [
+    "Я на мели."
+   ],
+   "why": "[разг.] Broke — без денег."
+  },
+  {
+   "id": "meaning-005",
+   "sub": "meaning",
+   "q": "Better late than never.",
+   "opts": [
+    "Лучше поздно, чем никогда.",
+    "Поздно уже не нужно.",
+    "Утро вечера мудренее."
+   ],
+   "a": [
+    "Лучше поздно, чем никогда."
+   ],
+   "why": "Better… than… — «лучше…, чем…»."
+  }
+ ]
+}

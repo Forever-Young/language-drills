@@ -1,0 +1,270 @@
+{
+ "id": "pairs",
+ "title": "Похоже на слух",
+ "blurb": "Ship или sheep, bed или bad, thirteen или thirty: одно слово звучит, два на экране.",
+ "ref": {
+  "label": "Раздел 47",
+  "url": "https://english.f-y.name/47.html"
+ },
+ "subs": [
+  {
+   "id": "vowels",
+   "label": "Гласные",
+   "kind": "hear"
+  },
+  {
+   "id": "consonants",
+   "label": "Согласные и ударение",
+   "kind": "hear"
+  }
+ ],
+ "items": [
+  {
+   "id": "vowels-001",
+   "sub": "vowels",
+   "opts": [
+    "ship",
+    "sheep"
+   ],
+   "a": [
+    "ship"
+   ],
+   "ru": "корабль",
+   "why": "Ship — краткий звук. Sheep — «овца», долгое «и»."
+  },
+  {
+   "id": "vowels-002",
+   "sub": "vowels",
+   "opts": [
+    "ship",
+    "sheep"
+   ],
+   "a": [
+    "sheep"
+   ],
+   "ru": "овца",
+   "why": "Sheep — долгое «и»."
+  },
+  {
+   "id": "vowels-003",
+   "sub": "vowels",
+   "opts": [
+    "live",
+    "leave"
+   ],
+   "a": [
+    "leave"
+   ],
+   "ru": "уходить",
+   "why": "Leave — долгое «и». Live — «жить», краткий звук."
+  },
+  {
+   "id": "vowels-004",
+   "sub": "vowels",
+   "opts": [
+    "live",
+    "leave"
+   ],
+   "a": [
+    "live"
+   ],
+   "ru": "жить",
+   "why": "Live — краткий звук."
+  },
+  {
+   "id": "vowels-005",
+   "sub": "vowels",
+   "opts": [
+    "bed",
+    "bad"
+   ],
+   "a": [
+    "bad"
+   ],
+   "ru": "плохой",
+   "why": "Bad — открытое [æ]. Bed — «кровать», [e]."
+  },
+  {
+   "id": "vowels-006",
+   "sub": "vowels",
+   "opts": [
+    "bed",
+    "bad"
+   ],
+   "a": [
+    "bed"
+   ],
+   "ru": "кровать",
+   "why": "Bed — [e], рот открыт меньше."
+  },
+  {
+   "id": "vowels-007",
+   "sub": "vowels",
+   "opts": [
+    "men",
+    "man"
+   ],
+   "a": [
+    "men"
+   ],
+   "ru": "мужчины",
+   "why": "Men — [e]. Man — «мужчина», [æ]."
+  },
+  {
+   "id": "vowels-008",
+   "sub": "vowels",
+   "opts": [
+    "cut",
+    "cat"
+   ],
+   "a": [
+    "cut"
+   ],
+   "ru": "резать",
+   "why": "Cut — краткое «а». Cat — «кошка», [æ]."
+  },
+  {
+   "id": "vowels-009",
+   "sub": "vowels",
+   "opts": [
+    "full",
+    "fool"
+   ],
+   "a": [
+    "fool"
+   ],
+   "ru": "дурак",
+   "why": "Fool — долгое «у». Full — «полный», краткое."
+  },
+  {
+   "id": "vowels-010",
+   "sub": "vowels",
+   "opts": [
+    "walk",
+    "work"
+   ],
+   "a": [
+    "work"
+   ],
+   "ru": "работать",
+   "why": "Work — [ɜː]. Walk — «идти пешком», [ɔː]."
+  },
+  {
+   "id": "vowels-011",
+   "sub": "vowels",
+   "opts": [
+    "walk",
+    "work"
+   ],
+   "a": [
+    "walk"
+   ],
+   "ru": "идти пешком",
+   "why": "Walk — [ɔː], l немая."
+  },
+  {
+   "id": "vowels-012",
+   "sub": "vowels",
+   "opts": [
+    "won't",
+    "want"
+   ],
+   "a": [
+    "won't"
+   ],
+   "ru": "не буду",
+   "why": "Won't — «оу». Want — «хотеть», [ɒ] или [ɑː]."
+  },
+  {
+   "id": "consonants-001",
+   "sub": "consonants",
+   "opts": [
+    "think",
+    "sink"
+   ],
+   "a": [
+    "think"
+   ],
+   "ru": "думать",
+   "why": "Think — язык между зубами. Sink — «тонуть; раковина»."
+  },
+  {
+   "id": "consonants-002",
+   "sub": "consonants",
+   "opts": [
+    "think",
+    "sink"
+   ],
+   "a": [
+    "sink"
+   ],
+   "ru": "тонуть; раковина",
+   "why": "Sink — [s]."
+  },
+  {
+   "id": "consonants-003",
+   "sub": "consonants",
+   "opts": [
+    "west",
+    "vest"
+   ],
+   "a": [
+    "west"
+   ],
+   "ru": "запад",
+   "why": "West — губы округлены. Vest — «майка» [UK], «жилет» [US]."
+  },
+  {
+   "id": "consonants-004",
+   "sub": "consonants",
+   "opts": [
+    "bag",
+    "back"
+   ],
+   "a": [
+    "bag"
+   ],
+   "ru": "сумка",
+   "why": "Bag — звонкая g, гласная длиннее. Back — «спина»."
+  },
+  {
+   "id": "consonants-005",
+   "sub": "consonants",
+   "opts": [
+    "thirteen",
+    "thirty"
+   ],
+   "a": [
+    "thirteen"
+   ],
+   "ru": "тринадцать",
+   "why": "Thirteen — ударение в конце, слышно n."
+  },
+  {
+   "id": "consonants-006",
+   "sub": "consonants",
+   "opts": [
+    "thirteen",
+    "thirty"
+   ],
+   "a": [
+    "thirty"
+   ],
+   "ru": "тридцать",
+   "why": "Thirty — ударение в начале."
+  },
+  {
+   "id": "consonants-007",
+   "sub": "consonants",
+   "opts": [
+    "sing",
+    "thing"
+   ],
+   "a": [
+    "thing"
+   ],
+   "ru": "вещь",
+   "why": "Thing — [θ]. Sing — «петь»."
+  }
+ ]
+}

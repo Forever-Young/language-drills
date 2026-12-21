@@ -2,6 +2,32 @@
  "lang": "en",
  "name": "Английский",
  "reference": "https://english.f-y.name/",
+ "groups": [
+  {
+   "id": "vremena",
+   "title": "Времена"
+  },
+  {
+   "id": "formy",
+   "title": "Условия, модальность и формы глагола"
+  },
+  {
+   "id": "predlozhenie",
+   "title": "Вопросы и придаточные"
+  },
+  {
+   "id": "glagoly",
+   "title": "Похожие и фразовые глаголы"
+  },
+  {
+   "id": "slova",
+   "title": "Слова и предлоги"
+  },
+  {
+   "id": "pisat",
+   "title": "Написание"
+  }
+ ],
  "topics": [
   {
    "id": "present",
@@ -12,7 +38,8 @@
     "url": "https://english.f-y.name/02.html"
    },
    "count": 30,
-   "slug": "present"
+   "slug": "present",
+   "group": "vremena"
   },
   {
    "id": "past-perfect",
@@ -23,7 +50,8 @@
     "url": "https://english.f-y.name/03.html"
    },
    "count": 30,
-   "slug": "past-perfect"
+   "slug": "past-perfect",
+   "group": "vremena"
   },
   {
    "id": "perfect-continuous",
@@ -34,7 +62,8 @@
     "url": "https://english.f-y.name/04.html"
    },
    "count": 27,
-   "slug": "perfect-continuous"
+   "slug": "perfect-continuous",
+   "group": "vremena"
   },
   {
    "id": "past",
@@ -45,7 +74,8 @@
     "url": "https://english.f-y.name/05.html"
    },
    "count": 28,
-   "slug": "past"
+   "slug": "past",
+   "group": "vremena"
   },
   {
    "id": "future",
@@ -56,7 +86,8 @@
     "url": "https://english.f-y.name/06.html"
    },
    "count": 27,
-   "slug": "future"
+   "slug": "future",
+   "group": "vremena"
   },
   {
    "id": "reported",
@@ -67,7 +98,8 @@
     "url": "https://english.f-y.name/07.html"
    },
    "count": 27,
-   "slug": "reported"
+   "slug": "reported",
+   "group": "vremena"
   },
   {
    "id": "conditionals",
@@ -78,7 +110,8 @@
     "url": "https://english.f-y.name/08.html"
    },
    "count": 27,
-   "slug": "conditionals"
+   "slug": "conditionals",
+   "group": "formy"
   },
   {
    "id": "modals",
@@ -89,7 +122,8 @@
     "url": "https://english.f-y.name/11.html"
    },
    "count": 28,
-   "slug": "modals"
+   "slug": "modals",
+   "group": "formy"
   },
   {
    "id": "gerund",
@@ -100,7 +134,8 @@
     "url": "https://english.f-y.name/14.html"
    },
    "count": 30,
-   "slug": "gerund"
+   "slug": "gerund",
+   "group": "formy"
   },
   {
    "id": "participles",
@@ -111,7 +146,8 @@
     "url": "https://english.f-y.name/15.html"
    },
    "count": 28,
-   "slug": "participles"
+   "slug": "participles",
+   "group": "formy"
   },
   {
    "id": "passive",
@@ -122,7 +158,8 @@
     "url": "https://english.f-y.name/16.html"
    },
    "count": 27,
-   "slug": "passive"
+   "slug": "passive",
+   "group": "formy"
   },
   {
    "id": "questions",
@@ -133,51 +170,8 @@
     "url": "https://english.f-y.name/17.html"
    },
    "count": 30,
-   "slug": "questions"
-  },
-  {
-   "id": "verbs",
-   "title": "Похожие глаголы",
-   "blurb": "Say / tell / speak / talk, borrow / lend, bring / take, rise / raise, lie / lay, look / see / watch, remember / remind, win / earn, wear / carry, steal / rob, lose / miss.",
-   "ref": {
-    "label": "Разделы 19–20",
-    "url": "https://english.f-y.name/19.html"
-   },
-   "count": 35,
-   "slug": "verbs"
-  },
-  {
-   "id": "phrasal",
-   "title": "Фразовые глаголы",
-   "blurb": "Частицы up, down, out, off, in, on, over, away, back: give up, find out, turn off, put on, look after, get over, take off.",
-   "ref": {
-    "label": "Разделы 22–23",
-    "url": "https://english.f-y.name/22.html"
-   },
-   "count": 32,
-   "slug": "phrasal"
-  },
-  {
-   "id": "articles",
-   "title": "Артикли",
-   "blurb": "A, the или ничего (вариант «—»): первое упоминание и уже известное, профессии, уникальные предметы, места (go to school, the cinema), страны и реки, обобщение.",
-   "ref": {
-    "label": "Раздел 25",
-    "url": "https://english.f-y.name/25.html"
-   },
-   "count": 31,
-   "slug": "articles"
-  },
-  {
-   "id": "countable",
-   "title": "Исчисляемые и количество",
-   "blurb": "Advice, information, news, furniture без a и -s; much / many, few / little, a few / a little, a lot of, some / any, too much / enough.",
-   "ref": {
-    "label": "Разделы 26–27",
-    "url": "https://english.f-y.name/26.html"
-   },
-   "count": 30,
-   "slug": "countable"
+   "slug": "questions",
+   "group": "predlozhenie"
   },
   {
    "id": "relative",
@@ -188,7 +182,56 @@
     "url": "https://english.f-y.name/30.html"
    },
    "count": 27,
-   "slug": "relative"
+   "slug": "relative",
+   "group": "predlozhenie"
+  },
+  {
+   "id": "verbs",
+   "title": "Похожие глаголы",
+   "blurb": "Say / tell / speak / talk, borrow / lend, bring / take, rise / raise, lie / lay, look / see / watch, remember / remind, win / earn, wear / carry, steal / rob, lose / miss.",
+   "ref": {
+    "label": "Разделы 19–20",
+    "url": "https://english.f-y.name/19.html"
+   },
+   "count": 35,
+   "slug": "verbs",
+   "group": "glagoly"
+  },
+  {
+   "id": "phrasal",
+   "title": "Фразовые глаголы",
+   "blurb": "Частицы up, down, out, off, in, on, over, away, back: give up, find out, turn off, put on, look after, get over, take off.",
+   "ref": {
+    "label": "Разделы 22–23",
+    "url": "https://english.f-y.name/22.html"
+   },
+   "count": 32,
+   "slug": "phrasal",
+   "group": "glagoly"
+  },
+  {
+   "id": "articles",
+   "title": "Артикли",
+   "blurb": "A, the или ничего (вариант «—»): первое упоминание и уже известное, профессии, уникальные предметы, места (go to school, the cinema), страны и реки, обобщение.",
+   "ref": {
+    "label": "Раздел 25",
+    "url": "https://english.f-y.name/25.html"
+   },
+   "count": 31,
+   "slug": "articles",
+   "group": "slova"
+  },
+  {
+   "id": "countable",
+   "title": "Исчисляемые и количество",
+   "blurb": "Advice, information, news, furniture без a и -s; much / many, few / little, a few / a little, a lot of, some / any, too much / enough.",
+   "ref": {
+    "label": "Разделы 26–27",
+    "url": "https://english.f-y.name/26.html"
+   },
+   "count": 30,
+   "slug": "countable",
+   "group": "slova"
   },
   {
    "id": "still-yet",
@@ -199,7 +242,8 @@
     "url": "https://english.f-y.name/33.html"
    },
    "count": 33,
-   "slug": "still-yet"
+   "slug": "still-yet",
+   "group": "slova"
   },
   {
    "id": "prepositions",
@@ -210,7 +254,8 @@
     "url": "https://english.f-y.name/35.html"
    },
    "count": 33,
-   "slug": "prepositions"
+   "slug": "prepositions",
+   "group": "slova"
   },
   {
    "id": "false-friends",
@@ -221,7 +266,8 @@
     "url": "https://english.f-y.name/42.html"
    },
    "count": 30,
-   "slug": "false-friends"
+   "slug": "false-friends",
+   "group": "slova"
   },
   {
    "id": "spelling",
@@ -232,7 +278,8 @@
     "url": "https://english.f-y.name/49.html"
    },
    "count": 34,
-   "slug": "spelling"
+   "slug": "spelling",
+   "group": "pisat"
   }
  ]
 }

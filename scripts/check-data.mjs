@@ -7,7 +7,14 @@ const fail = (m) => { console.error(m); errors++; };
 for (const { code } of langs) {
   if (!fs.existsSync(new URL(`../og/${code}.png`, root))) fail(`${code}: no link-preview image public/og/${code}.png (scripts/og-images.mjs)`);
   const index = JSON.parse(fs.readFileSync(new URL(`${code}/index.json`, root)));
+  const groups = (index.groups || []).map((g) => g.id);
+  if (!groups.length || new Set(groups).size !== groups.length) fail(`${code}: no groups or duplicate group ids`);
+  for (const g of index.groups || []) {
+    if (!/^[a-z0-9-]+$/.test(g.id) || !g.title) fail(`${code}: bad group ${g.id}`);
+    if (!index.topics.some((t) => t.group === g.id)) fail(`${code}: empty group ${g.id}`);
+  }
   for (const meta of index.topics) {
+    if (!groups.includes(meta.group)) fail(`${code}/${meta.id}: unknown group ${meta.group}`);
     if (meta.slug === "stats" || !/^[a-z0-9-]+$/.test(meta.slug || "")) fail(`${code}/${meta.id}: bad or missing slug`);
     const t = JSON.parse(fs.readFileSync(new URL(`${code}/${meta.id}.json`, root)));
     const subs = new Set(t.subs.map((s) => s.id));

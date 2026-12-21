@@ -2,6 +2,28 @@
  "lang": "eo",
  "name": "Эсперанто",
  "reference": "https://esperanto.f-y.name/",
+ "groups": [
+  {
+   "id": "okonchaniya",
+   "title": "Слова и окончания"
+  },
+  {
+   "id": "glagol",
+   "title": "Глагол"
+  },
+  {
+   "id": "predlozhenie",
+   "title": "Предложение"
+  },
+  {
+   "id": "slova",
+   "title": "Предлоги и словарный запас"
+  },
+  {
+   "id": "chisla",
+   "title": "Написание и числа"
+  }
+ ],
  "topics": [
   {
    "id": "vortformoj",
@@ -12,7 +34,8 @@
     "url": "https://esperanto.f-y.name/04.html"
    },
    "count": 26,
-   "slug": "vortformoj"
+   "slug": "vortformoj",
+   "group": "okonchaniya"
   },
   {
    "id": "artikolo",
@@ -23,7 +46,8 @@
     "url": "https://esperanto.f-y.name/05.html"
    },
    "count": 27,
-   "slug": "artikolo"
+   "slug": "artikolo",
+   "group": "okonchaniya"
   },
   {
    "id": "pronomoj",
@@ -34,7 +58,8 @@
     "url": "https://esperanto.f-y.name/06.html"
    },
    "count": 26,
-   "slug": "pronomoj"
+   "slug": "pronomoj",
+   "group": "okonchaniya"
   },
   {
    "id": "tabelvortoj",
@@ -45,7 +70,8 @@
     "url": "https://esperanto.f-y.name/07.html"
    },
    "count": 32,
-   "slug": "tabelvortoj"
+   "slug": "tabelvortoj",
+   "group": "okonchaniya"
   },
   {
    "id": "akuzativo",
@@ -56,18 +82,8 @@
     "url": "https://esperanto.f-y.name/08.html"
    },
    "count": 26,
-   "slug": "akuzativo"
-  },
-  {
-   "id": "prepozicioj",
-   "title": "Предлоги",
-   "blurb": "En, sur, ĉe, al, el, de, kun, per, pri, por, pro, dum, ĝis, ekde, je, laŭ, malgraŭ, anstataŭ; da для количества и устойчивые сочетания.",
-   "ref": {
-    "label": "Раздел 9",
-    "url": "https://esperanto.f-y.name/09.html"
-   },
-   "count": 35,
-   "slug": "prepozicioj"
+   "slug": "akuzativo",
+   "group": "okonchaniya"
   },
   {
    "id": "adverboj",
@@ -78,7 +94,8 @@
     "url": "https://esperanto.f-y.name/10.html"
    },
    "count": 27,
-   "slug": "adverboj"
+   "slug": "adverboj",
+   "group": "okonchaniya"
   },
   {
    "id": "verboj",
@@ -89,18 +106,8 @@
     "url": "https://esperanto.f-y.name/11.html"
    },
    "count": 27,
-   "slug": "verboj"
-  },
-  {
-   "id": "demandoj",
-   "title": "Вопросы, отрицание и порядок слов",
-   "blurb": "Ĉu для вопроса да / нет, вопросительные слова, одно отрицание (Mi vidis neniun), место ne, ответы jes, ne, ja; гибкий порядок слов благодаря -n.",
-   "ref": {
-    "label": "Раздел 12",
-    "url": "https://esperanto.f-y.name/12.html"
-   },
-   "count": 24,
-   "slug": "demandoj"
+   "slug": "verboj",
+   "group": "glagol"
   },
   {
    "id": "kondicionalo",
@@ -111,7 +118,8 @@
     "url": "https://esperanto.f-y.name/13.html"
    },
    "count": 25,
-   "slug": "kondicionalo"
+   "slug": "kondicionalo",
+   "group": "glagol"
   },
   {
    "id": "participoj",
@@ -122,29 +130,8 @@
     "url": "https://esperanto.f-y.name/14.html"
    },
    "count": 25,
-   "slug": "participoj"
-  },
-  {
-   "id": "rilataj",
-   "title": "Относительные предложения и косвенная речь",
-   "blurb": "Kiu, kiun, kiuj, kiujn, kies, kie, kio по роли в придаточном; tiu, kiu; ke и ĉu в косвенной речи без сдвига времён.",
-   "ref": {
-    "label": "Раздел 15",
-    "url": "https://esperanto.f-y.name/15.html"
-   },
-   "count": 26,
-   "slug": "rilataj"
-  },
-  {
-   "id": "konjunkcioj",
-   "title": "Союзы",
-   "blurb": "Kaj, sed, aŭ, ĉar, do, tial, pro, por ke, kvankam, malgraŭ, dum, antaŭ ol, post kiam, se, kiam, ke.",
-   "ref": {
-    "label": "Раздел 16",
-    "url": "https://esperanto.f-y.name/16.html"
-   },
-   "count": 26,
-   "slug": "konjunkcioj"
+   "slug": "participoj",
+   "group": "glagol"
   },
   {
    "id": "ig-igx",
@@ -155,7 +142,56 @@
     "url": "https://esperanto.f-y.name/20.html"
    },
    "count": 28,
-   "slug": "ig-igx"
+   "slug": "ig-igx",
+   "group": "glagol"
+  },
+  {
+   "id": "demandoj",
+   "title": "Вопросы, отрицание и порядок слов",
+   "blurb": "Ĉu для вопроса да / нет, вопросительные слова, одно отрицание (Mi vidis neniun), место ne, ответы jes, ne, ja; гибкий порядок слов благодаря -n.",
+   "ref": {
+    "label": "Раздел 12",
+    "url": "https://esperanto.f-y.name/12.html"
+   },
+   "count": 24,
+   "slug": "demandoj",
+   "group": "predlozhenie"
+  },
+  {
+   "id": "rilataj",
+   "title": "Относительные предложения и косвенная речь",
+   "blurb": "Kiu, kiun, kiuj, kiujn, kies, kie, kio по роли в придаточном; tiu, kiu; ke и ĉu в косвенной речи без сдвига времён.",
+   "ref": {
+    "label": "Раздел 15",
+    "url": "https://esperanto.f-y.name/15.html"
+   },
+   "count": 26,
+   "slug": "rilataj",
+   "group": "predlozhenie"
+  },
+  {
+   "id": "konjunkcioj",
+   "title": "Союзы",
+   "blurb": "Kaj, sed, aŭ, ĉar, do, tial, pro, por ke, kvankam, malgraŭ, dum, antaŭ ol, post kiam, se, kiam, ke.",
+   "ref": {
+    "label": "Раздел 16",
+    "url": "https://esperanto.f-y.name/16.html"
+   },
+   "count": 26,
+   "slug": "konjunkcioj",
+   "group": "predlozhenie"
+  },
+  {
+   "id": "prepozicioj",
+   "title": "Предлоги",
+   "blurb": "En, sur, ĉe, al, el, de, kun, per, pri, por, pro, dum, ĝis, ekde, je, laŭ, malgraŭ, anstataŭ; da для количества и устойчивые сочетания.",
+   "ref": {
+    "label": "Раздел 9",
+    "url": "https://esperanto.f-y.name/09.html"
+   },
+   "count": 35,
+   "slug": "prepozicioj",
+   "group": "slova"
   },
   {
    "id": "afiksoj",
@@ -166,7 +202,8 @@
     "url": "https://esperanto.f-y.name/19.html"
    },
    "count": 31,
-   "slug": "afiksoj"
+   "slug": "afiksoj",
+   "group": "slova"
   },
   {
    "id": "vortelekto",
@@ -177,18 +214,8 @@
     "url": "https://esperanto.f-y.name/21.html"
    },
    "count": 30,
-   "slug": "vortelekto"
-  },
-  {
-   "id": "nombroj",
-   "title": "Числа, даты и время",
-   "blurb": "Kvardek, kvarcent, kvar mil; da после количества; порядковые на -a (la tria, je la oka); дроби на -on-, кратность на -obl-, foje; даты la trian de Marto.",
-   "ref": {
-    "label": "Разделы 24–27",
-    "url": "https://esperanto.f-y.name/24.html"
-   },
-   "count": 31,
-   "slug": "nombroj"
+   "slug": "vortelekto",
+   "group": "slova"
   },
   {
    "id": "ortografio",
@@ -199,7 +226,20 @@
     "url": "https://esperanto.f-y.name/02.html"
    },
    "count": 31,
-   "slug": "ortografio"
+   "slug": "ortografio",
+   "group": "chisla"
+  },
+  {
+   "id": "nombroj",
+   "title": "Числа, даты и время",
+   "blurb": "Kvardek, kvarcent, kvar mil; da после количества; порядковые на -a (la tria, je la oka); дроби на -on-, кратность на -obl-, foje; даты la trian de Marto.",
+   "ref": {
+    "label": "Разделы 24–27",
+    "url": "https://esperanto.f-y.name/24.html"
+   },
+   "count": 31,
+   "slug": "nombroj",
+   "group": "chisla"
   }
  ]
 }

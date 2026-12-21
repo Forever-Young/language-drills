@@ -2,6 +2,28 @@
  "lang": "fr",
  "name": "Французский",
  "reference": "https://french.f-y.name/",
+ "groups": [
+  {
+   "id": "formy",
+   "title": "Формы глагола"
+  },
+  {
+   "id": "vybor",
+   "title": "Выбор глагола, времени и наклонения"
+  },
+  {
+   "id": "imena",
+   "title": "Существительные, артикли, местоимения"
+  },
+  {
+   "id": "slova",
+   "title": "Предлоги и слова"
+  },
+  {
+   "id": "chisla",
+   "title": "Написание и числа"
+  }
+ ],
  "topics": [
   {
    "id": "indicatif",
@@ -12,7 +34,8 @@
     "url": "https://french.f-y.name/01.html"
    },
    "count": 31,
-   "slug": "indicatif"
+   "slug": "indicatif",
+   "group": "formy"
   },
   {
    "id": "futur-conditionnel",
@@ -23,7 +46,8 @@
     "url": "https://french.f-y.name/02.html"
    },
    "count": 27,
-   "slug": "futur"
+   "slug": "futur",
+   "group": "formy"
   },
   {
    "id": "subjonctif-formes",
@@ -34,7 +58,8 @@
     "url": "https://french.f-y.name/03.html"
    },
    "count": 27,
-   "slug": "subjonctif"
+   "slug": "subjonctif",
+   "group": "formy"
   },
   {
    "id": "imperatif",
@@ -45,7 +70,8 @@
     "url": "https://french.f-y.name/04.html"
    },
    "count": 26,
-   "slug": "imperatif"
+   "slug": "imperatif",
+   "group": "formy"
   },
   {
    "id": "passe",
@@ -56,7 +82,8 @@
     "url": "https://french.f-y.name/06.html"
    },
    "count": 27,
-   "slug": "passe"
+   "slug": "passe",
+   "group": "vybor"
   },
   {
    "id": "avoir-etre",
@@ -67,7 +94,8 @@
     "url": "https://french.f-y.name/07.html"
    },
    "count": 27,
-   "slug": "avoir-etre"
+   "slug": "avoir-etre",
+   "group": "vybor"
   },
   {
    "id": "accord-participe",
@@ -78,7 +106,8 @@
     "url": "https://french.f-y.name/08.html"
    },
    "count": 27,
-   "slug": "accord"
+   "slug": "accord",
+   "group": "vybor"
   },
   {
    "id": "modaux",
@@ -89,7 +118,8 @@
     "url": "https://french.f-y.name/09.html"
    },
    "count": 28,
-   "slug": "modaux"
+   "slug": "modaux",
+   "group": "vybor"
   },
   {
    "id": "indicatif-subjonctif",
@@ -100,7 +130,8 @@
     "url": "https://french.f-y.name/10.html"
    },
    "count": 28,
-   "slug": "modes"
+   "slug": "modes",
+   "group": "vybor"
   },
   {
    "id": "si",
@@ -111,7 +142,8 @@
     "url": "https://french.f-y.name/12.html"
    },
    "count": 26,
-   "slug": "si"
+   "slug": "si",
+   "group": "vybor"
   },
   {
    "id": "genre-nombre",
@@ -122,7 +154,8 @@
     "url": "https://french.f-y.name/23.html"
    },
    "count": 28,
-   "slug": "genre"
+   "slug": "genre",
+   "group": "imena"
   },
   {
    "id": "articles",
@@ -133,7 +166,8 @@
     "url": "https://french.f-y.name/24.html"
    },
    "count": 32,
-   "slug": "articles"
+   "slug": "articles",
+   "group": "imena"
   },
   {
    "id": "pronoms",
@@ -144,7 +178,8 @@
     "url": "https://french.f-y.name/25.html"
    },
    "count": 29,
-   "slug": "pronoms"
+   "slug": "pronoms",
+   "group": "imena"
   },
   {
    "id": "y-en",
@@ -155,7 +190,8 @@
     "url": "https://french.f-y.name/26.html"
    },
    "count": 27,
-   "slug": "y-en"
+   "slug": "y-en",
+   "group": "imena"
   },
   {
    "id": "relatifs",
@@ -166,7 +202,8 @@
     "url": "https://french.f-y.name/28.html"
    },
    "count": 27,
-   "slug": "relatifs"
+   "slug": "relatifs",
+   "group": "imena"
   },
   {
    "id": "comparatifs",
@@ -177,7 +214,8 @@
     "url": "https://french.f-y.name/30.html"
    },
    "count": 26,
-   "slug": "comparatifs"
+   "slug": "comparatifs",
+   "group": "imena"
   },
   {
    "id": "prepositions",
@@ -188,7 +226,8 @@
     "url": "https://french.f-y.name/33.html"
    },
    "count": 34,
-   "slug": "prepositions"
+   "slug": "prepositions",
+   "group": "slova"
   },
   {
    "id": "faux-amis",
@@ -199,7 +238,8 @@
     "url": "https://french.f-y.name/40.html"
    },
    "count": 28,
-   "slug": "faux-amis"
+   "slug": "faux-amis",
+   "group": "slova"
   },
   {
    "id": "orthographe",
@@ -210,7 +250,8 @@
     "url": "https://french.f-y.name/43.html"
    },
    "count": 30,
-   "slug": "orthographe"
+   "slug": "orthographe",
+   "group": "chisla"
   },
   {
    "id": "nombres",
@@ -221,7 +262,8 @@
     "url": "https://french.f-y.name/45.html"
    },
    "count": 29,
-   "slug": "nombres"
+   "slug": "nombres",
+   "group": "chisla"
   }
  ]
 }

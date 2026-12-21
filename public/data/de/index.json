@@ -2,6 +2,28 @@
  "lang": "de",
  "name": "Немецкий",
  "reference": "https://german.f-y.name/",
+ "groups": [
+  {
+   "id": "glagol",
+   "title": "Глагол"
+  },
+  {
+   "id": "upravlenie",
+   "title": "Управление и похожие глаголы"
+  },
+  {
+   "id": "predlozhenie",
+   "title": "Предложение"
+  },
+  {
+   "id": "imena",
+   "title": "Существительные и падежи"
+  },
+  {
+   "id": "chisla",
+   "title": "Слова, написание и числа"
+  }
+ ],
  "topics": [
   {
    "id": "starke-verben",
@@ -12,40 +34,8 @@
     "url": "https://german.f-y.name/02.html"
    },
    "count": 29,
-   "slug": "starke-verben"
-  },
-  {
-   "id": "konjunktiv",
-   "title": "Konjunktiv II и условные предложения",
-   "blurb": "Würde + инфинитив, hätte, wäre, könnte; вежливые просьбы, желания (wenn ich doch…), нереальные условия в настоящем и прошлом.",
-   "ref": {
-    "label": "Разделы 3, 16",
-    "url": "https://german.f-y.name/03.html"
-   },
-   "count": 27,
-   "slug": "konjunktiv"
-  },
-  {
-   "id": "modalverben",
-   "title": "Модальные глаголы",
-   "blurb": "Können, müssen, dürfen, sollen, wollen, mögen: формы, nicht müssen и nicht dürfen, möchte, Präteritum (konnte, musste) и порядок слов.",
-   "ref": {
-    "label": "Раздел 5",
-    "url": "https://german.f-y.name/05.html"
-   },
-   "count": 27,
-   "slug": "modalverben"
-  },
-  {
-   "id": "trennbare-verben",
-   "title": "Отделяемые и неотделяемые приставки",
-   "blurb": "Ich stehe um sieben auf, ich bin aufgestanden, weil ich früh aufstehe; неотделяемые be-, ver-, er- без ge- (verstanden, bekommen).",
-   "ref": {
-    "label": "Раздел 6",
-    "url": "https://german.f-y.name/06.html"
-   },
-   "count": 29,
-   "slug": "trennbare"
+   "slug": "starke-verben",
+   "group": "glagol"
   },
   {
    "id": "perfekt",
@@ -56,7 +46,44 @@
     "url": "https://german.f-y.name/08.html"
    },
    "count": 28,
-   "slug": "perfekt"
+   "slug": "perfekt",
+   "group": "glagol"
+  },
+  {
+   "id": "konjunktiv",
+   "title": "Konjunktiv II и условные предложения",
+   "blurb": "Würde + инфинитив, hätte, wäre, könnte; вежливые просьбы, желания (wenn ich doch…), нереальные условия в настоящем и прошлом.",
+   "ref": {
+    "label": "Разделы 3, 16",
+    "url": "https://german.f-y.name/03.html"
+   },
+   "count": 27,
+   "slug": "konjunktiv",
+   "group": "glagol"
+  },
+  {
+   "id": "modalverben",
+   "title": "Модальные глаголы",
+   "blurb": "Können, müssen, dürfen, sollen, wollen, mögen: формы, nicht müssen и nicht dürfen, möchte, Präteritum (konnte, musste) и порядок слов.",
+   "ref": {
+    "label": "Раздел 5",
+    "url": "https://german.f-y.name/05.html"
+   },
+   "count": 27,
+   "slug": "modalverben",
+   "group": "glagol"
+  },
+  {
+   "id": "trennbare-verben",
+   "title": "Отделяемые и неотделяемые приставки",
+   "blurb": "Ich stehe um sieben auf, ich bin aufgestanden, weil ich früh aufstehe; неотделяемые be-, ver-, er- без ge- (verstanden, bekommen).",
+   "ref": {
+    "label": "Раздел 6",
+    "url": "https://german.f-y.name/06.html"
+   },
+   "count": 29,
+   "slug": "trennbare",
+   "group": "glagol"
   },
   {
    "id": "passiv",
@@ -67,7 +94,8 @@
     "url": "https://german.f-y.name/09.html"
    },
    "count": 25,
-   "slug": "passiv"
+   "slug": "passiv",
+   "group": "glagol"
   },
   {
    "id": "rektion",
@@ -78,7 +106,8 @@
     "url": "https://german.f-y.name/11.html"
    },
    "count": 29,
-   "slug": "rektion"
+   "slug": "rektion",
+   "group": "upravlenie"
   },
   {
    "id": "aehnliche-verben",
@@ -89,7 +118,8 @@
     "url": "https://german.f-y.name/12.html"
    },
    "count": 29,
-   "slug": "verben"
+   "slug": "verben",
+   "group": "upravlenie"
   },
   {
    "id": "wortstellung",
@@ -100,7 +130,8 @@
     "url": "https://german.f-y.name/14.html"
    },
    "count": 25,
-   "slug": "wortstellung"
+   "slug": "wortstellung",
+   "group": "predlozhenie"
   },
   {
    "id": "nebensaetze",
@@ -111,62 +142,8 @@
     "url": "https://german.f-y.name/15.html"
    },
    "count": 29,
-   "slug": "nebensaetze"
-  },
-  {
-   "id": "negation",
-   "title": "Nicht или kein",
-   "blurb": "Отрицание: kein перед существительным без артикля или с ein, nicht в остальных случаях; место nicht; nie, niemand, nichts; doch в ответе.",
-   "ref": {
-    "label": "Раздел 18",
-    "url": "https://german.f-y.name/18.html"
-   },
-   "count": 28,
-   "slug": "nicht-kein"
-  },
-  {
-   "id": "genus",
-   "title": "Род: der, die, das",
-   "blurb": "Род существительных по значению и окончанию: die Zeitung, das Mädchen, der Lehrer, die Freiheit, das Fenster; слова, где род не совпадает с русским.",
-   "ref": {
-    "label": "Раздел 21",
-    "url": "https://german.f-y.name/21.html"
-   },
-   "count": 30,
-   "slug": "genus"
-  },
-  {
-   "id": "plural",
-   "title": "Множественное число и n-склонение",
-   "blurb": "Пять типов множественного числа (Tische, Kinder, Frauen, Autos, Lehrer), умлаут (Väter, Hände), слабые существительные (den Studenten, dem Kollegen).",
-   "ref": {
-    "label": "Раздел 22",
-    "url": "https://german.f-y.name/22.html"
-   },
-   "count": 28,
-   "slug": "plural"
-  },
-  {
-   "id": "kasus",
-   "title": "Падежи и артикли",
-   "blurb": "Артикли в четырёх падежах: der / den / dem / des, ein / einen / einem; когда нужен определённый, неопределённый артикль или никакой (вариант «—»).",
-   "ref": {
-    "label": "Разделы 23–24",
-    "url": "https://german.f-y.name/23.html"
-   },
-   "count": 29,
-   "slug": "kasus"
-  },
-  {
-   "id": "adjektive",
-   "title": "Склонение прилагательных",
-   "blurb": "Окончания прилагательных после der, ein и без артикля: der neue Tisch, ein neuer Tisch, mit neuem Auto, guten Morgen.",
-   "ref": {
-    "label": "Раздел 25",
-    "url": "https://german.f-y.name/25.html"
-   },
-   "count": 28,
-   "slug": "adjektive"
+   "slug": "nebensaetze",
+   "group": "predlozhenie"
   },
   {
    "id": "relativsaetze",
@@ -177,7 +154,68 @@
     "url": "https://german.f-y.name/28.html"
    },
    "count": 26,
-   "slug": "relativ"
+   "slug": "relativ",
+   "group": "predlozhenie"
+  },
+  {
+   "id": "negation",
+   "title": "Nicht или kein",
+   "blurb": "Отрицание: kein перед существительным без артикля или с ein, nicht в остальных случаях; место nicht; nie, niemand, nichts; doch в ответе.",
+   "ref": {
+    "label": "Раздел 18",
+    "url": "https://german.f-y.name/18.html"
+   },
+   "count": 28,
+   "slug": "nicht-kein",
+   "group": "predlozhenie"
+  },
+  {
+   "id": "genus",
+   "title": "Род: der, die, das",
+   "blurb": "Род существительных по значению и окончанию: die Zeitung, das Mädchen, der Lehrer, die Freiheit, das Fenster; слова, где род не совпадает с русским.",
+   "ref": {
+    "label": "Раздел 21",
+    "url": "https://german.f-y.name/21.html"
+   },
+   "count": 30,
+   "slug": "genus",
+   "group": "imena"
+  },
+  {
+   "id": "plural",
+   "title": "Множественное число и n-склонение",
+   "blurb": "Пять типов множественного числа (Tische, Kinder, Frauen, Autos, Lehrer), умлаут (Väter, Hände), слабые существительные (den Studenten, dem Kollegen).",
+   "ref": {
+    "label": "Раздел 22",
+    "url": "https://german.f-y.name/22.html"
+   },
+   "count": 28,
+   "slug": "plural",
+   "group": "imena"
+  },
+  {
+   "id": "kasus",
+   "title": "Падежи и артикли",
+   "blurb": "Артикли в четырёх падежах: der / den / dem / des, ein / einen / einem; когда нужен определённый, неопределённый артикль или никакой (вариант «—»).",
+   "ref": {
+    "label": "Разделы 23–24",
+    "url": "https://german.f-y.name/23.html"
+   },
+   "count": 29,
+   "slug": "kasus",
+   "group": "imena"
+  },
+  {
+   "id": "adjektive",
+   "title": "Склонение прилагательных",
+   "blurb": "Окончания прилагательных после der, ein и без артикля: der neue Tisch, ein neuer Tisch, mit neuem Auto, guten Morgen.",
+   "ref": {
+    "label": "Раздел 25",
+    "url": "https://german.f-y.name/25.html"
+   },
+   "count": 28,
+   "slug": "adjektive",
+   "group": "imena"
   },
   {
    "id": "praepositionen",
@@ -188,7 +226,8 @@
     "url": "https://german.f-y.name/29.html"
    },
    "count": 29,
-   "slug": "praepositionen"
+   "slug": "praepositionen",
+   "group": "imena"
   },
   {
    "id": "falsche-freunde",
@@ -199,7 +238,8 @@
     "url": "https://german.f-y.name/36.html"
    },
    "count": 28,
-   "slug": "falsche-freunde"
+   "slug": "falsche-freunde",
+   "group": "chisla"
   },
   {
    "id": "rechtschreibung",
@@ -210,7 +250,8 @@
     "url": "https://german.f-y.name/39.html"
    },
    "count": 28,
-   "slug": "rechtschreibung"
+   "slug": "rechtschreibung",
+   "group": "chisla"
   },
   {
    "id": "zahlen",
@@ -221,7 +262,8 @@
     "url": "https://german.f-y.name/40.html"
    },
    "count": 30,
-   "slug": "zahlen"
+   "slug": "zahlen",
+   "group": "chisla"
   }
  ]
 }

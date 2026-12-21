@@ -485,14 +485,24 @@ function renderTopics() {
     <p><a data-link href="/">←&nbsp;Языки</a></p>
     <h1>${esc(State.langInfo.name)}</h1>
     <p class="lead">Правила — в <a href="${esc(t.reference)}" target="_blank" rel="noopener">справочнике</a>.</p>
-    <div class="cards">${t.topics.map((tp) => {
+    <nav class="groups" aria-label="Группы тем">${t.groups.map((g) => `<button type="button" class="link" data-group="${esc(g.id)}">${esc(g.title)}</button>`).join("")}</nav>
+    ${t.groups.map((g) => `<h2 id="group-${esc(g.id)}" tabindex="-1">${esc(g.title)}</h2>
+    <div class="cards">${t.topics.filter((tp) => tp.group === g.id).map((tp) => {
       const st = topicStats(tp.id, tp.count);
       return `
       <a class="card" data-link href="/${State.lang}/${tp.slug}"><b>${esc(tp.title)}</b>${esc(tp.blurb)}<br>
       <small>${tp.count} упражнений · ${esc(tp.ref.label)}</small>
       ${progressBar(st)}<small class="pline">${esc(progressLine(st))}</small></a>`;
-    }).join("")}</div>
+    }).join("")}</div>`).join("")}
     <p class="center"><a data-link href="/${State.lang}/stats">Статистика&nbsp;→</a></p>`;
+  // Buttons, not #links: a hash change would run the router and jump to the top.
+  for (const b of $("screen-topics").querySelectorAll("[data-group]")) {
+    b.onclick = () => {
+      const h = $(`group-${b.dataset.group}`);
+      h.scrollIntoView();
+      h.focus({ preventScroll: true });
+    };
+  }
   document.title = `${State.langInfo.name} · Тренажёр`;
   show("topics");
 }

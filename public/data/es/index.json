@@ -2,6 +2,32 @@
  "lang": "es",
  "name": "Испанский",
  "reference": "https://spanish.f-y.name/",
+ "groups": [
+  {
+   "id": "formas",
+   "title": "Формы глагола"
+  },
+  {
+   "id": "vybor",
+   "title": "Выбор времени и наклонения"
+  },
+  {
+   "id": "glagoly",
+   "title": "Похожие глаголы"
+  },
+  {
+   "id": "slova",
+   "title": "Слова и предлоги"
+  },
+  {
+   "id": "chisla",
+   "title": "Написание и числа"
+  },
+  {
+   "id": "rech",
+   "title": "Живая речь"
+  }
+ ],
  "topics": [
   {
    "id": "presente",
@@ -12,7 +38,8 @@
     "url": "https://spanish.f-y.name/01.html#presente-de-indicativo-настоящее-время"
    },
    "count": 33,
-   "slug": "presente"
+   "slug": "presente",
+   "group": "formas"
   },
   {
    "id": "futuro-condicional",
@@ -23,7 +50,8 @@
     "url": "https://spanish.f-y.name/02.html"
    },
    "count": 29,
-   "slug": "futuro"
+   "slug": "futuro",
+   "group": "formas"
   },
   {
    "id": "subjuntivo-formas",
@@ -34,7 +62,8 @@
     "url": "https://spanish.f-y.name/03.html"
    },
    "count": 29,
-   "slug": "subjuntivo"
+   "slug": "subjuntivo",
+   "group": "formas"
   },
   {
    "id": "imperativo",
@@ -45,7 +74,8 @@
     "url": "https://spanish.f-y.name/04.html"
    },
    "count": 29,
-   "slug": "imperativo"
+   "slug": "imperativo",
+   "group": "formas"
   },
   {
    "id": "pasado",
@@ -56,40 +86,8 @@
     "url": "https://spanish.f-y.name/06.html#выбор-форм"
    },
    "count": 38,
-   "slug": "pasado"
-  },
-  {
-   "id": "perifrasis",
-   "title": "Перифразы",
-   "blurb": "Acabar de, volver a, seguir + gerundio, dejar de, ponerse a, tener que, llevar + время: как сказать «только что», «снова», «перестать».",
-   "ref": {
-    "label": "Раздел 7",
-    "url": "https://spanish.f-y.name/07.html"
-   },
-   "count": 26,
-   "slug": "perifrasis"
-  },
-  {
-   "id": "gustar",
-   "title": "Глаголы типа gustar",
-   "blurb": "Me gusta / me gustan, le duele, nos encanta, te falta: кому нравится и что нравится.",
-   "ref": {
-    "label": "Раздел 9",
-    "url": "https://spanish.f-y.name/09.html"
-   },
-   "count": 29,
-   "slug": "gustar"
-  },
-  {
-   "id": "hacerse",
-   "title": "«Стать»: hacerse, ponerse, volverse, quedarse",
-   "blurb": "Как сказать «стать», «сделаться», «остаться»: по своей воле, на время, навсегда или в результате.",
-   "ref": {
-    "label": "Раздел 11",
-    "url": "https://spanish.f-y.name/11.html"
-   },
-   "count": 25,
-   "slug": "hacerse"
+   "slug": "pasado",
+   "group": "vybor"
   },
   {
    "id": "indicativo-subjuntivo",
@@ -100,18 +98,8 @@
     "url": "https://spanish.f-y.name/13.html"
    },
    "count": 31,
-   "slug": "indicativo-subjuntivo"
-  },
-  {
-   "id": "ser-estar-hay",
-   "title": "Ser, estar или hay",
-   "blurb": "Кто или что это, где и в каком состоянии, есть ли вообще.",
-   "ref": {
-    "label": "Раздел 14",
-    "url": "https://spanish.f-y.name/14.html#ser-estar-практика"
-   },
-   "count": 40,
-   "slug": "ser-estar"
+   "slug": "indicativo-subjuntivo",
+   "group": "vybor"
   },
   {
    "id": "condicionales",
@@ -122,7 +110,56 @@
     "url": "https://spanish.f-y.name/16.html"
    },
    "count": 24,
-   "slug": "condicionales"
+   "slug": "condicionales",
+   "group": "vybor"
+  },
+  {
+   "id": "perifrasis",
+   "title": "Перифразы",
+   "blurb": "Acabar de, volver a, seguir + gerundio, dejar de, ponerse a, tener que, llevar + время: как сказать «только что», «снова», «перестать».",
+   "ref": {
+    "label": "Раздел 7",
+    "url": "https://spanish.f-y.name/07.html"
+   },
+   "count": 26,
+   "slug": "perifrasis",
+   "group": "vybor"
+  },
+  {
+   "id": "ser-estar-hay",
+   "title": "Ser, estar или hay",
+   "blurb": "Кто или что это, где и в каком состоянии, есть ли вообще.",
+   "ref": {
+    "label": "Раздел 14",
+    "url": "https://spanish.f-y.name/14.html#ser-estar-практика"
+   },
+   "count": 40,
+   "slug": "ser-estar",
+   "group": "glagoly"
+  },
+  {
+   "id": "gustar",
+   "title": "Глаголы типа gustar",
+   "blurb": "Me gusta / me gustan, le duele, nos encanta, te falta: кому нравится и что нравится.",
+   "ref": {
+    "label": "Раздел 9",
+    "url": "https://spanish.f-y.name/09.html"
+   },
+   "count": 29,
+   "slug": "gustar",
+   "group": "glagoly"
+  },
+  {
+   "id": "hacerse",
+   "title": "«Стать»: hacerse, ponerse, volverse, quedarse",
+   "blurb": "Как сказать «стать», «сделаться», «остаться»: по своей воле, на время, навсегда или в результате.",
+   "ref": {
+    "label": "Раздел 11",
+    "url": "https://spanish.f-y.name/11.html"
+   },
+   "count": 25,
+   "slug": "hacerse",
+   "group": "glagoly"
   },
   {
    "id": "verbos-parecidos",
@@ -133,7 +170,8 @@
     "url": "https://spanish.f-y.name/18.html"
    },
    "count": 32,
-   "slug": "verbos-parecidos"
+   "slug": "verbos-parecidos",
+   "group": "glagoly"
   },
   {
    "id": "articulos",
@@ -144,7 +182,8 @@
     "url": "https://spanish.f-y.name/20.html"
    },
    "count": 30,
-   "slug": "articulos"
+   "slug": "articulos",
+   "group": "slova"
   },
   {
    "id": "pronombres",
@@ -155,7 +194,8 @@
     "url": "https://spanish.f-y.name/21.html"
    },
    "count": 26,
-   "slug": "pronombres"
+   "slug": "pronombres",
+   "group": "slova"
   },
   {
    "id": "por-para",
@@ -166,7 +206,8 @@
     "url": "https://spanish.f-y.name/29.html"
    },
    "count": 29,
-   "slug": "por-para"
+   "slug": "por-para",
+   "group": "slova"
   },
   {
    "id": "verbo-preposicion",
@@ -177,7 +218,8 @@
     "url": "https://spanish.f-y.name/30.html"
    },
    "count": 30,
-   "slug": "preposiciones"
+   "slug": "preposiciones",
+   "group": "slova"
   },
   {
    "id": "pero-sino",
@@ -188,7 +230,8 @@
     "url": "https://spanish.f-y.name/28.html#pero-sino-sino-que"
    },
    "slug": "pero-sino",
-   "count": 12
+   "count": 12,
+   "group": "slova"
   },
   {
    "id": "hace-desde",
@@ -199,7 +242,8 @@
     "url": "https://spanish.f-y.name/32.html#hace-desde-hace-desde-a-partir-de-durante-время-и-точка-отсчёта"
    },
    "slug": "hace-desde",
-   "count": 13
+   "count": 13,
+   "group": "slova"
   },
   {
    "id": "falsos-amigos",
@@ -210,7 +254,8 @@
     "url": "https://spanish.f-y.name/36.html"
    },
    "count": 26,
-   "slug": "falsos-amigos"
+   "slug": "falsos-amigos",
+   "group": "slova"
   },
   {
    "id": "acentos",
@@ -221,7 +266,8 @@
     "url": "https://spanish.f-y.name/40.html#гласные-и-ударение"
    },
    "count": 48,
-   "slug": "acentos"
+   "slug": "acentos",
+   "group": "chisla"
   },
   {
    "id": "numeros",
@@ -232,7 +278,8 @@
     "url": "https://spanish.f-y.name/42.html"
    },
    "count": 35,
-   "slug": "numeros"
+   "slug": "numeros",
+   "group": "chisla"
   },
   {
    "id": "disculpas",
@@ -243,7 +290,8 @@
     "url": "https://spanish.f-y.name/49.html#извинения-и-сожаление"
    },
    "slug": "disculpas",
-   "count": 25
+   "count": 25,
+   "group": "rech"
   }
  ]
 }

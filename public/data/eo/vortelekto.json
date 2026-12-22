@@ -129,7 +129,7 @@
    "opts": [
     "venkis",
     "ŝparis",
-    "gajnis"
+    "savis"
    ],
    "a": [
     "venkis"
@@ -149,8 +149,8 @@
    "a": [
     "gajnis"
    ],
-   "ru": "Я заработал сто евро.",
-   "why": "Заработать — gajni."
+   "ru": "Я выиграл сто евро.",
+   "why": "Выиграть или заработать деньги — gajni."
   },
   {
    "id": "choose-010",
@@ -263,7 +263,7 @@
    "q": "Mi aĉetis panon en la ___.",
    "opts": [
     "butiko",
-    "magazeno",
+    "revuo",
     "ĵurnalo"
    ],
    "a": [
@@ -293,7 +293,7 @@
    "q": "Mi abonas modan ___.",
    "opts": [
     "revuon",
-    "magazenon",
+    "vendejon",
     "ĵurnalon"
    ],
    "a": [
@@ -315,7 +315,7 @@
     "kameron"
    ],
    "ru": "Я забыл фотоаппарат.",
-   "why": "Kamero — фотоаппарат."
+   "why": "Kamero — фотоаппарат; ĉelo — тюремная камера."
   },
   {
    "id": "choose-021",

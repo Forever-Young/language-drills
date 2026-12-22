@@ -316,10 +316,11 @@
    "sub": "form",
    "q": "Dinner ___ (serve) at 7 pm.",
    "a": [
-    "is served"
+    "is served",
+    "will be served"
    ],
    "ru": "Ужин подают в семь вечера.",
-   "why": "Present Passive."
+   "why": "Регулярно — Present Passive; об одном вечере — will be served."
   },
   {
    "id": "form-004",

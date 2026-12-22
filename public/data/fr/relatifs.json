@@ -356,7 +356,8 @@
    "sub": "translate",
    "q": "Человек, которого я жду, опаздывает.",
    "a": [
-    "La personne que j'attends est en retard."
+    "La personne que j'attends est en retard.",
+    "L'homme que j'attends est en retard."
    ],
    "why": "Прямое дополнение — que."
   },

@@ -372,7 +372,8 @@
    "a": [
     "Siamo arrivati ieri.",
     "Siamo arrivate ieri.",
-    "Ieri siamo arrivati."
+    "Ieri siamo arrivati.",
+    "Ieri siamo arrivate."
    ],
    "why": "Arrivare — essere, согласование."
   },
@@ -393,7 +394,8 @@
    "q": "Она очень устала.",
    "a": [
     "Si è stancata molto.",
-    "È molto stanca."
+    "È molto stanca.",
+    "È stanchissima."
    ],
    "why": "Stancarsi — essere."
   }

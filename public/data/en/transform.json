@@ -125,7 +125,8 @@
    "q": "She has a car.",
    "a": [
     "She doesn't have a car.",
-    "She does not have a car."
+    "She does not have a car.",
+    "She hasn't got a car."
    ],
    "ru": "У неё есть машина.",
    "task": "Сделайте фразу отрицательной.",

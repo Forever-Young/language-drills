@@ -114,14 +114,14 @@
   {
    "id": "choose-007",
    "sub": "choose",
-   "q": "___ attenzione!",
+   "q": "Ragazzi, ___ attenzione!",
    "opts": [
-    "Faccia",
-    "Fate",
-    "Fa'"
+    "faccia",
+    "fate",
+    "fa'"
    ],
    "a": [
-    "Fate"
+    "fate"
    ],
    "ru": "Ребята, будьте внимательны!",
    "why": "Для voi императив совпадает с presente: fate."
@@ -129,14 +129,14 @@
   {
    "id": "choose-008",
    "sub": "choose",
-   "q": "___ pure, è aperto.",
+   "q": "Signora, ___ pure, è aperto.",
    "opts": [
-    "Entri",
-    "Entrate",
-    "Entra"
+    "entri",
+    "entrate",
+    "entra"
    ],
    "a": [
-    "Entri"
+    "entri"
    ],
    "ru": "Входите, открыто.",
    "why": "Вежливое обращение к одному человеку на Lei — entri."

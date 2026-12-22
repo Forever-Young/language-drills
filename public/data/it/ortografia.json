@@ -204,7 +204,7 @@
   {
    "id": "choose-014",
    "sub": "choose",
-   "q": "___ di' la verità!",
+   "q": "___ piace questa canzone.",
    "opts": [
     "Mì",
     "Mi"
@@ -212,7 +212,7 @@
    "a": [
     "Mi"
    ],
-   "ru": "Скажи мне правду!",
+   "ru": "Мне нравится эта песня.",
    "why": "Mi — без ударения."
   },
   {
@@ -310,7 +310,7 @@
   {
    "id": "form-003",
    "sub": "form",
-   "q": "Non lo so ___ (perche).",
+   "q": "Non so ___ (perche).",
    "a": [
     "perché"
    ],

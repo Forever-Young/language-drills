@@ -228,7 +228,7 @@
    "a": [
     "en forgeant"
    ],
-   "ru": "Дело мастера боится.",
+   "ru": "Навык приходит с практикой. (Буквально: куя, становятся кузнецом.)",
    "why": "Gérondif показывает способ: en forgeant."
   },
   {
@@ -311,7 +311,8 @@
    "sub": "form",
    "q": "___ (asseoir, vous)-vous, je vous en prie.",
    "a": [
-    "Asseyez"
+    "Asseyez",
+    "Assoyez"
    ],
    "ru": "Садитесь, пожалуйста.",
    "why": "S'asseoir: asseyez-vous."

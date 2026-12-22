@@ -317,10 +317,11 @@
    "sub": "form",
    "q": "\"I lost my keys.\" → He said he ___ his keys.",
    "a": [
-    "had lost"
+    "had lost",
+    "lost"
    ],
    "ru": "Он сказал, что потерял ключи.",
-   "why": "Past Simple → Past Perfect."
+   "why": "Past Simple → Past Perfect; в разговоре сдвиг часто не делают."
   },
   {
    "id": "form-004",

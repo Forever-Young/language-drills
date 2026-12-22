@@ -41,7 +41,7 @@
    "sub": "choose",
    "q": "Je vais ___ pharmacie.",
    "opts": [
-    "en",
+    "sur la",
     "chez la",
     "à la"
    ],
@@ -102,14 +102,14 @@
    "q": "Je vais au travail ___ vélo.",
    "opts": [
     "à",
-    "en",
+    "sur",
     "par"
    ],
    "a": [
     "à"
    ],
    "ru": "Я езжу на работу на велосипеде.",
-   "why": "Сидя верхом — à: à vélo, à pied, à cheval."
+   "why": "Сидя верхом — à: à vélo, à cheval; так же à pied. В разговоре слышно и en vélo."
   },
   {
    "id": "choose-007",

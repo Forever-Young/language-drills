@@ -352,10 +352,11 @@
    "sub": "form",
    "q": "She ___ (finish) her work before the boss came.",
    "a": [
-    "had finished"
+    "had finished",
+    "finished"
    ],
    "ru": "Она закончила работу до прихода начальника.",
-   "why": "Раньше — Past Perfect."
+   "why": "Раньше — Past Perfect; при before возможен и Past Simple."
   },
   {
    "id": "form-003",
@@ -383,10 +384,11 @@
    "sub": "form",
    "q": "He ___ (lose) his keys, so he couldn't get in.",
    "a": [
-    "had lost"
+    "had lost",
+    "lost"
    ],
    "ru": "Он потерял ключи и не мог войти.",
-   "why": "Раньше — Past Perfect."
+   "why": "Раньше — Past Perfect; порядок ясен и так, поэтому Past Simple тоже возможен."
   },
   {
    "id": "form-006",
@@ -403,10 +405,11 @@
    "sub": "form",
    "q": "They ___ (be) friends for years before they got married.",
    "a": [
-    "had been"
+    "had been",
+    "were"
    ],
    "ru": "Они много лет дружили, прежде чем поженились.",
-   "why": "Past Perfect."
+   "why": "Past Perfect; при before возможен и Past Simple."
   },
   {
    "id": "translate-001",
@@ -438,7 +441,8 @@
     "When we arrived, everybody had already left.",
     "When we got there, everyone had already left.",
     "When we got there, everybody had already left.",
-    "When we came, everyone had already left."
+    "When we came, everyone had already left.",
+    "When we came, everybody had already left."
    ],
    "why": "Past Perfect."
   }

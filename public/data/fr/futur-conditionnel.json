@@ -328,7 +328,8 @@
    "a": [
     "Je voudrais un thé.",
     "Je voudrais du thé.",
-    "J'aimerais un thé."
+    "J'aimerais un thé.",
+    "J'aimerais du thé."
    ],
    "why": "Вежливая просьба — je voudrais."
   },
@@ -340,7 +341,11 @@
     "Nous irons en France cet été.",
     "On ira en France cet été.",
     "Cet été, nous irons en France.",
-    "Cet été, on ira en France."
+    "Cet été, on ira en France.",
+    "L'été prochain, nous irons en France.",
+    "L'été prochain, on ira en France.",
+    "Nous irons en France en été.",
+    "On ira en France en été."
    ],
    "why": "Aller → ir-."
   },
@@ -350,7 +355,10 @@
    "q": "Не могли бы вы повторить?",
    "a": [
     "Pourriez-vous répéter ?",
-    "Vous pourriez répéter ?"
+    "Vous pourriez répéter ?",
+    "Est-ce que vous pourriez répéter ?",
+    "Pourriez-vous répéter, s'il vous plaît ?",
+    "Vous pourriez répéter, s'il vous plaît ?"
    ],
    "why": "Conditionnel от pouvoir."
   }

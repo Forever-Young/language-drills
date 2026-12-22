@@ -150,7 +150,8 @@
    "sub": "transform",
    "q": "J'ai perdu mes clés.",
    "a": [
-    "Luc a dit qu'il avait perdu ses clés."
+    "Luc a dit qu'il avait perdu ses clés.",
+    "Luc a dit qu'il avait perdu ses clefs."
    ],
    "ru": "Я потерял ключи.",
    "task": "Начните: Luc a dit que…",

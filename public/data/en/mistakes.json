@@ -43,7 +43,9 @@
    "q": "When I will come home, I'll call you.",
    "a": [
     "When I come home, I'll call you.",
-    "When I come home, I will call you."
+    "When I come home, I will call you.",
+    "When I get home, I'll call you.",
+    "When I get home, I will call you."
    ],
    "ru": "Когда приду домой, позвоню тебе.",
    "why": "После when нет will."
@@ -138,7 +140,8 @@
    "sub": "error",
    "q": "I need some informations about trains.",
    "a": [
-    "I need some information about trains."
+    "I need some information about trains.",
+    "I need information about trains."
    ],
    "ru": "Мне нужна информация о поездах.",
    "why": "Information — без множественного числа."
@@ -149,7 +152,8 @@
    "q": "I like very much coffee.",
    "a": [
     "I like coffee very much.",
-    "I really like coffee."
+    "I really like coffee.",
+    "I like coffee a lot."
    ],
    "ru": "Я очень люблю кофе.",
    "why": "Дополнение — сразу после глагола."
@@ -204,7 +208,8 @@
    "sub": "error",
    "q": "You must to see this film.",
    "a": [
-    "You must see this film."
+    "You must see this film.",
+    "You have to see this film."
    ],
    "ru": "Ты должен посмотреть этот фильм.",
    "why": "После must нет to."

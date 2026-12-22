@@ -206,7 +206,8 @@
    "sub": "form",
    "q": "Se ___ (fare) bel tempo domani, andiamo al mare.",
    "a": [
-    "fa"
+    "fa",
+    "farà"
    ],
    "ru": "Если завтра будет хорошая погода, поедем на море.",
    "why": "Реальное условие — presente (или farà)."

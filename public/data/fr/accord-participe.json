@@ -249,17 +249,17 @@
   {
    "id": "choose-016",
    "sub": "choose",
-   "q": "Il a ___ beaucoup de neige.",
+   "q": "Les chaleurs qu'il a ___ en juillet…",
    "opts": [
-    "neigés",
-    "neigée",
-    "neigé"
+    "faites",
+    "fait",
+    "faits"
    ],
    "a": [
-    "neigé"
+    "fait"
    ],
-   "ru": "Выпало много снега.",
-   "why": "Безличный глагол — причастие неизменно."
+   "ru": "Жара, которая стояла в июле…",
+   "why": "Il fait — безличный оборот: причастие неизменно, хотя que стоит впереди."
   },
   {
    "id": "choose-017",

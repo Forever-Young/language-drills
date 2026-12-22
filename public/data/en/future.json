@@ -353,10 +353,12 @@
    "q": "Don't call at 7, we ___ (have) dinner.",
    "a": [
     "'ll be having",
-    "will be having"
+    "will be having",
+    "'re having",
+    "are having"
    ],
    "ru": "Не звони в семь — мы будем ужинать.",
-   "why": "Процесс в момент — Future Continuous."
+   "why": "Процесс в момент — Future Continuous; о договорённости можно и Present Continuous."
   },
   {
    "id": "translate-001",

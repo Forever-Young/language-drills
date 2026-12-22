@@ -273,7 +273,8 @@
    "sub": "form",
    "q": "___ (dovere, tu) dirmelo prima!",
    "a": [
-    "Avresti dovuto"
+    "Avresti dovuto",
+    "Dovevi"
    ],
    "ru": "Тебе надо было сказать мне раньше!",
    "why": "Упрёк — condizionale composto: avresti dovuto."
@@ -328,7 +329,8 @@
    "a": [
     "Vorrei venire con voi.",
     "Vorrei venire con Lei.",
-    "Vorrei andare con voi."
+    "Vorrei andare con voi.",
+    "Mi piacerebbe venire con voi."
    ],
    "why": "Вежливое желание — vorrei."
   },

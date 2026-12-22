@@ -486,7 +486,8 @@ function seeded(text) {
 // "—" as an answer means "nothing goes here" (e.g. no article): drop the gap.
 const sentenceWith = (item, answer) => answer === "—"
   ? item.q.replace(/\s*___(\s*\([^)]*\))?/, "").replace(/^\s+/, "").replace(/^\p{Ll}/u, (c) => c.toUpperCase())
-  : item.q.replace(/___(\s*\([^)]*\))?/, answer);
+  // An elided form joins the next word (l'aide); Italian "po'" is a word of its own.
+  : item.q.replace(/['’]$/.test(answer) && !/\bpo['’]$/i.test(answer) ? /___(\s*\([^)]*\))?\s*/ : /___(\s*\([^)]*\))?/, answer);
 // What a task asks for. A sub-topic may name its kind; without one it is a gap
 // to fill, except "translate".
 //   gap        fill ___ (typed, or chosen when there are options)

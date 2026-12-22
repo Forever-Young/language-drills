@@ -194,6 +194,49 @@
    "why": "Период жизни как фон — Imperfecto."
   },
   {
+   "id": "indef-imperf-013",
+   "sub": "indef-imperf",
+   "q": "___ veinte años cuando me mudé a Valencia.",
+   "opts": [
+    "Tuve",
+    "Tenía"
+   ],
+   "a": [
+    "Tenía"
+   ],
+   "ru": "Мне было двадцать лет, когда я переехал в Валенсию.",
+   "why": "Возраст как фон — Imperfecto."
+  },
+  {
+   "id": "indef-imperf-014",
+   "sub": "indef-imperf",
+   "q": "La semana pasada mi hija ___ quince años y lo celebramos en el campo.",
+   "opts": [
+    "cumplía",
+    "cumplió"
+   ],
+   "a": [
+    "cumplió"
+   ],
+   "ru": "На прошлой неделе дочери исполнилось пятнадцать, и мы отметили это за городом.",
+   "why": "Исполнилось — событие, Indefinido: cumplir años."
+  },
+  {
+   "id": "indef-imperf-015",
+   "sub": "indef-imperf",
+   "q": "___ la una y media y nadie quería irse.",
+   "opts": [
+    "Era",
+    "Eran",
+    "Fue"
+   ],
+   "a": [
+    "Era"
+   ],
+   "ru": "Было полвторого, и никто не хотел уходить.",
+   "why": "Время на часах — Imperfecto; с la una — единственное число."
+  },
+  {
    "id": "perf-indef-001",
    "sub": "perf-indef",
    "q": "Esta mañana ___ un café con Lucía.",
@@ -434,6 +477,26 @@
    ],
    "ru": "Вы хорошо спали этой ночью?",
    "why": "Dormir в 3-м лице Indefinido меняет o на u: durmió, durmieron."
+  },
+  {
+   "id": "form-014",
+   "sub": "form",
+   "q": "Cuando ___ (tener, yo) seis años, aprendí a nadar.",
+   "a": [
+    "tenía"
+   ],
+   "ru": "Когда мне было шесть лет, я научился плавать.",
+   "why": "Возраст — Imperfecto, событие (aprendí) — Indefinido."
+  },
+  {
+   "id": "form-015",
+   "sub": "form",
+   "q": "___ (ser) las cuatro de la mañana cuando nació mi sobrino.",
+   "a": [
+    "Eran"
+   ],
+   "ru": "Было четыре часа утра, когда родился мой племянник.",
+   "why": "Время на часах — Imperfecto, с las cuatro — множественное число."
   },
   {
    "id": "translate-001",

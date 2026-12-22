@@ -235,7 +235,7 @@
   {
    "id": "choose-016",
    "sub": "choose",
-   "q": "No he podido ___ en toda la noche.",
+   "q": "Necesito ___ ocho horas al día.",
    "opts": [
     "dormir",
     "dormirme",
@@ -244,7 +244,7 @@
    "a": [
     "dormir"
    ],
-   "ru": "Я всю ночь не мог уснуть.",
+   "ru": "Мне нужно спать восемь часов в день.",
    "why": "Dormir — спать; dormirse — засыпать."
   },
   {
@@ -371,7 +371,9 @@
    "q": "Принеси мне книгу.",
    "a": [
     "Tráeme el libro.",
-    "Tráeme el libro, por favor."
+    "Tráeme el libro, por favor.",
+    "Tráeme un libro.",
+    "Tráeme un libro, por favor."
    ],
    "why": "Ко мне — traer."
   },

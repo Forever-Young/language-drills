@@ -186,7 +186,7 @@
   {
    "id": "form-017",
    "sub": "form",
-   "q": "Me pidió que le ___ (ayudar, yo).",
+   "q": "Me pidió que lo ___ (ayudar, yo).",
    "a": [
     "ayudara",
     "ayudase"
@@ -235,8 +235,8 @@
     "pasara",
     "pasase"
    ],
-   "ru": "Он ведёт себя так, будто ничего не случилось.",
-   "why": "После como si — всегда Imperfecto de Subjuntivo."
+   "ru": "Он ведёт себя так, будто ничего не происходит.",
+   "why": "После como si — Imperfecto de Subjuntivo, а о том, что уже случилось, — Pluscuamperfecto: como si no hubiera pasado nada."
   },
   {
    "id": "choose-001",

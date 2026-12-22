@@ -234,10 +234,10 @@
   {
    "id": "choose-015",
    "sub": "choose",
-   "q": "Poco a poco ___ entender a los andaluces.",
+   "q": "Poco a poco ___ entendiendo a los andaluces.",
    "opts": [
     "voy",
-    "vengo",
+    "suelo",
     "acabo"
    ],
    "a": [
@@ -291,6 +291,7 @@
    "sub": "form",
    "q": "No ___ (volver a, yo) hacerlo, te lo prometo.",
    "a": [
+    "volveré a",
     "vuelvo a"
    ],
    "ru": "Я больше так не буду, обещаю.",

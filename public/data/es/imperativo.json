@@ -293,7 +293,7 @@
    "a": [
     "Ciérrala"
    ],
-   "ru": "Дверь открыта. Закрой её, пожалуйста.",
+   "ru": "Пабло, дверь открыта. Закрой её, пожалуйста.",
    "why": "Cerrar → cierra, + la слитно: ciérrala."
   },
   {
@@ -413,7 +413,9 @@
    "q": "Садитесь (вы, один человек).",
    "a": [
     "Siéntese.",
-    "Siéntese, por favor."
+    "Siéntese, por favor.",
+    "Tome asiento.",
+    "Tome asiento, por favor."
    ],
    "why": "Usted: siéntese."
   },

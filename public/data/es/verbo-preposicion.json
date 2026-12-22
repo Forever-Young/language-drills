@@ -215,7 +215,7 @@
   {
    "id": "choose-014",
    "sub": "choose",
-   "q": "Me he olvidado ___ las llaves.",
+   "q": "Me he olvidado ___ tu cumpleaños.",
    "opts": [
     "de",
     "en",
@@ -224,8 +224,8 @@
    "a": [
     "de"
    ],
-   "ru": "Я забыл ключи.",
-   "why": "Olvidarse de. (Olvidar — без предлога: he olvidado las llaves.)"
+   "ru": "Я забыл о твоём дне рождения.",
+   "why": "Olvidarse de. (Olvidar — без предлога: he olvidado tu cumpleaños.)"
   },
   {
    "id": "choose-015",
@@ -279,13 +279,13 @@
    "opts": [
     "de",
     "sobre",
-    "por"
+    "con"
    ],
    "a": [
     "de"
    ],
    "ru": "Я пожаловался на шум.",
-   "why": "Quejarse de."
+   "why": "Quejarse de. (Возможно и quejarse por — из-за чего.)"
   },
   {
    "id": "choose-019",

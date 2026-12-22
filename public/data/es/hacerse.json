@@ -24,7 +24,7 @@
   {
    "id": "choose-001",
    "sub": "choose",
-   "q": "Cuando vio la nota, ___ muy contento.",
+   "q": "Cuando vio la nota, ___ muy nervioso.",
    "opts": [
     "se hizo",
     "se puso",
@@ -34,7 +34,7 @@
    "a": [
     "se puso"
    ],
-   "ru": "Когда он увидел оценку, он очень обрадовался.",
+   "ru": "Когда он увидел оценку, он очень разнервничался.",
    "why": "Ponerse — быстрая, временная перемена настроения или состояния."
   },
   {
@@ -56,7 +56,7 @@
   {
    "id": "choose-003",
    "sub": "choose",
-   "q": "Con la edad ___ muy desconfiado.",
+   "q": "Desde aquel robo ___ muy desconfiado.",
    "opts": [
     "se hizo",
     "se puso",
@@ -66,7 +66,7 @@
    "a": [
     "se volvió"
    ],
-   "ru": "С возрастом он стал очень недоверчивым.",
+   "ru": "После той кражи он стал очень недоверчивым.",
    "why": "Volverse — глубокая перемена характера, часто неожиданная."
   },
   {
@@ -235,10 +235,11 @@
     "se quedó"
    ],
    "a": [
-    "se puso"
+    "se puso",
+    "se quedó"
    ],
    "ru": "Когда я ему сказал, он сделался очень серьёзным.",
-   "why": "Мгновенная смена выражения — ponerse serio."
+   "why": "Мгновенная смена выражения — ponerse serio. Можно и se quedó serio: реакция на услышанное, которая осталась."
   },
   {
    "id": "choose-015",
@@ -337,7 +338,10 @@
    "a": [
     "Se puso rojo.",
     "Se ruborizó.",
-    "Se sonrojó."
+    "Se sonrojó.",
+    "Se puso colorado.",
+    "Se ha puesto rojo.",
+    "Se ha puesto colorado."
    ],
    "why": "Ponerse rojo."
   },
@@ -348,7 +352,9 @@
    "a": [
     "Me quedé dormido.",
     "Me dormí.",
-    "Me quedé dormida."
+    "Me quedé dormida.",
+    "Me he quedado dormido.",
+    "Me he quedado dormida."
    ],
    "why": "Quedarse dormido или dormirse."
   },
@@ -360,7 +366,9 @@
     "Se hizo médica.",
     "Se hizo médico.",
     "Llegó a ser médica.",
-    "Llegó a ser médico."
+    "Llegó a ser médico.",
+    "Se ha hecho médica.",
+    "Se ha hecho médico."
    ],
    "why": "Профессия — hacerse; результат долгого пути — llegar a ser."
   },
@@ -369,7 +377,9 @@
    "sub": "translate",
    "q": "Он сошёл с ума.",
    "a": [
-    "Se volvió loco."
+    "Se volvió loco.",
+    "Se ha vuelto loco.",
+    "Enloqueció."
    ],
    "why": "Volverse loco."
   }

@@ -275,7 +275,7 @@
   {
    "id": "choose-018",
    "sub": "choose",
-   "q": "La ___ de mi casa está en la calle Mayor.",
+   "q": "La ___ de mi casa es calle Mayor, 5.",
    "opts": [
     "dirección",
     "calle",
@@ -284,7 +284,7 @@
    "a": [
     "dirección"
    ],
-   "ru": "Мой адрес — улица Майор.",
+   "ru": "Мой адрес — улица Майор, дом 5.",
    "why": "Адрес — dirección. То же слово значит и «направление», и «руководство»."
   },
   {

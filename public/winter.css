@@ -1,0 +1,28 @@
+/* Seasonal look, 1 December to 8 January: winter.js sets the class and falls back to nothing */
+.winter { --snow: #cfe1f0; --flake: #a9c8e2; --drift: #e4eff8; }
+@media (prefers-color-scheme: dark) { .winter:not([data-theme="light"]) { --snow: #b9cbdc; --flake: #c8d9e8; --drift: #242d36; } }
+.winter[data-theme="dark"] { --snow: #b9cbdc; --flake: #c8d9e8; --drift: #242d36; }
+
+#snow { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; opacity: .75; }
+.winter body:has(#screen-quiz:not([hidden])) #snow { opacity: .3; }
+
+/* A Santa hat on the first letter of the page title, or of the site name when an exercise is open */
+.winter #screen-home h1::before, .winter #screen-topics h1::before, .winter .brand::before {
+  content: ""; display: inline-block; width: 1.25em; height: 1.05em; margin: -1em -1.25em 0 0; position: relative; left: -.6em; top: -.74em;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 42'%3E%3Cpath d='M9 31C10 14 20 4 33 5c7 .6 11 6 12 14-4-4-8-5-11-3 4 5 6 9 7 14z' fill='%23d3302f'/%3E%3Cpath d='M34 16c4 5 6 9 7 14H31c1-6 1-10 3-14z' fill='%23a82223'/%3E%3Crect x='5' y='28' width='40' height='10' rx='5' fill='%23fff' stroke='%23b7c9d8'/%3E%3Ccircle cx='44.5' cy='20.5' r='4.6' fill='%23fff' stroke='%23b7c9d8'/%3E%3C/svg%3E");
+  transform: rotate(-14deg); }
+.winter .brand { font-size: 1.05em; }
+.winter body:has(#screen-home:not([hidden]), #screen-topics:not([hidden])) .brand::before { display: none; }
+
+/* Snow lying on the cards and in front of the footer */
+.winter .card { position: relative; }
+.winter .card::before { content: ""; position: absolute; left: .5rem; right: .5rem; top: -5px; height: 13px; background: var(--snow); border-radius: 6px 6px 0 0; pointer-events: none;
+  -webkit-mask: left top / 96px 13px repeat-x url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 13'%3E%3Cpath d='M0 3C14 0 30 1 46 2s34-1 50 1v4c-5 0-6 5-11 5s-6-4-12-4-8 3-14 3-7-4-13-4-7 6-13 6-7-6-13-6-6 2-10 2-6-3-10-3z'/%3E%3C/svg%3E");
+  mask: left top / 96px 13px repeat-x url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 13'%3E%3Cpath d='M0 3C14 0 30 1 46 2s34-1 50 1v4c-5 0-6 5-11 5s-6-4-12-4-8 3-14 3-7-4-13-4-7 6-13 6-7-6-13-6-6 2-10 2-6-3-10-3z'/%3E%3C/svg%3E"); }
+.winter footer { max-width: none; border-top: 0; background: var(--drift); position: relative; margin-top: 2rem; padding-bottom: .8rem; }
+.winter footer::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; margin-bottom: -1px; height: 26px; background: var(--drift);
+  -webkit-mask: center / 100% 100% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 26' preserveAspectRatio='none'%3E%3Cpath d='M0 26V14C120 2 230 2 340 11s190 13 300 2 240-14 360 5v8z'/%3E%3C/svg%3E");
+  mask: center / 100% 100% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 26' preserveAspectRatio='none'%3E%3Cpath d='M0 26V14C120 2 230 2 340 11s190 13 300 2 240-14 360 5v8z'/%3E%3C/svg%3E"); }
+
+.winter-toggle { font: inherit; line-height: 1; color: var(--muted); background: transparent; border: 1px solid var(--line); border-radius: .5rem; padding: .3rem .45rem; cursor: pointer; }
+.winter-toggle[aria-pressed="true"] { color: var(--accent); }

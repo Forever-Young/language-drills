@@ -48,6 +48,7 @@ label.check { display: block; margin: .25rem 0; cursor: pointer; }
 .mistakes { padding-left: 1.2rem; }
 .mistakes li { margin: .6rem 0; }
 .muted { color: var(--muted); }
+i.letter { font-weight: 700; }
 .score { font-size: 2rem; text-align: center; margin: 1rem 0 .2rem; }
 /* Controls in the right corner of the window, laid out as on the reference sites */
 .topbar { display: flex; justify-content: flex-end; padding: .6rem .6rem 0; }

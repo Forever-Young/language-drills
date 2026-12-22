@@ -4,6 +4,47 @@
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+// ---------- foreign words inside Russian text ----------
+// Words of the language are set in italics, single letters and consonant groups also in bold
+// ("Escribir — с b"). Names of tenses, moods and cases stay upright, as in the reference books.
+const TERM_NAMES = new Set(`subjuntivo indicativo condicional indefinido perfecto pluscuamperfecto pretérito
+  congiuntivo condizionale trapassato gerundio gerundios participio imperativo imperfecto imperfetto
+  imparfait subjonctif conditionnel indicatif gérondif impératif infinitif participe plus-que-parfait
+  konjunktiv dativ akkusativ genitiv nominativ präteritum präsens partizip perfekt plusquamperfekt futur infinitiv passiv zustandspassiv vorgangspassiv`.split(/\s+/));
+// These are ordinary words too, so they count as names only when nothing else stands next to them.
+const TERM_PARTS = new Set(`presente futuro passato prossimo remoto indicativo infinito simple compuesto composto semplice anteriore
+  présent passé composé futur proche antérieur simple récent imperfect present past perfect continuous future passive conditional active
+  de du del der i ii`.split(/\s+/));
+const LATIN = /[¿¡]?[-~]?\p{Script=Latin}[\p{Script=Latin}\p{M}\d]*(?:['’\-]+[\p{Script=Latin}\p{M}\d]+)*['’\-]?(?: \p{Script=Latin}[\p{Script=Latin}\p{M}\d]*(?:['’\-]+[\p{Script=Latin}\p{M}\d]+)*['’\-]?)*[?!…]*/gu;
+
+function mark(text) {
+  const src = String(text);
+  const letters = (w) => w.replace(/[^\p{L}]/gu, "");
+  const isName = (w) => TERM_NAMES.has(w.toLowerCase());
+  const isCode = (w) => /^(?:[A-Z]{2,}|[VX]|[A-Z]\d)$/.test(w);
+  const style = (t) => {
+    const l = letters(t);
+    if (!l) return esc(t);
+    const letter = !/[ …]/.test(t) && (l.length === 1 || (l.length <= 3 && !/[aeiouyàáâäèéêëìíîïòóôöùúûüœæ]/i.test(l)));
+    return letter ? `<i class="letter">${esc(t)}</i>` : `<i>${esc(t)}</i>`;
+  };
+  let out = "", last = 0;
+  for (const m of src.matchAll(LATIN)) {
+    out += esc(src.slice(last, m.index));
+    last = m.index + m[0].length;
+    const words = m[0].split(" "), bare = words.map((w) => w.replace(/[?!…]+$/, "").toLowerCase());
+    if (isCode(m[0]) || (bare.every((w) => isName(w) || TERM_PARTS.has(w)) && bare.some((w) => !/^(?:de|du|del|der|i|ii)$/.test(w)))) { out += esc(m[0]); continue; }
+    const parts = [];
+    for (const w of words) {
+      const plain = isName(w) || isCode(w);
+      if (parts.length && parts[parts.length - 1].plain === plain) parts[parts.length - 1].text += ` ${w}`;
+      else parts.push({ plain, text: w });
+    }
+    out += parts.map((p) => (p.plain ? esc(p.text) : style(p.text))).join(" ");
+  }
+  return out + esc(src.slice(last));
+}
 const MODE_KEY = "drills:mode"; // "guest" | "account"; unset until the person chooses
 const ACCENTS = {
   es: ["á", "é", "í", "ó", "ú", "ñ", "ü", "¿", "¡"],
@@ -536,7 +577,7 @@ function renderTopics() {
     <div class="cards">${t.topics.filter((tp) => tp.group === g.id).map((tp) => {
       const st = topicStats(tp.id, tp.count);
       return `
-      <a class="card" data-link href="/${State.lang}/${tp.slug}"><b>${esc(tp.title)}</b>${esc(tp.blurb)}<br>
+      <a class="card" data-link href="/${State.lang}/${tp.slug}"><b>${esc(tp.title)}</b>${mark(tp.blurb)}<br>
       <small>${tp.count} упражнений · ${esc(tp.ref.label)}</small>
       ${progressBar(st)}<small class="pline">${esc(progressLine(st))}</small></a>`;
     }).join("")}</div>`).join("")}
@@ -650,7 +691,7 @@ function renderSetup(topic) {
   $("screen-setup").innerHTML = `
     <p><a data-link href="/${State.lang}/">←&nbsp;Все темы</a></p>
     <h1>${esc(topic.title)}</h1>
-    <p class="muted">${esc(topic.blurb)} Правило: <a href="${esc(topic.ref.url)}" target="_blank" rel="noopener">${esc(topic.ref.label)} справочника</a>.</p>
+    <p class="muted">${mark(topic.blurb)} Правило: <a href="${esc(topic.ref.url)}" target="_blank" rel="noopener">${esc(topic.ref.label)} справочника</a>.</p>
     <div class="topic-progress">${progressBar(st)}<small class="pline">${esc(progressLine(st))}</small></div>
     <form id="setup-form">
       <fieldset><legend>Какие упражнения</legend><div class="seg">
@@ -716,10 +757,10 @@ function renderQuestion() {
     ? `<button type="button" class="ghost" id="q-play">🔊 Прослушать ещё раз</button>`
     : esc(kind === "build" ? item.ru : item.q).replace("___", '<span class="gap">&nbsp;</span>');
   // The translation would give a dictation away; it comes with the answer.
-  $("q-ru").textContent = {
+  $("q-ru").innerHTML = mark({
     translate: "Переведите.", dictation: "Запишите, что услышали.", hear: "Что вы услышали?",
     error: `Исправьте ошибку. ${item.ru || ""}`, transform: `${item.task || ""} ${item.ru || ""}`.trim(), build: "Соберите фразу из слов.",
-  }[kind] || item.ru || "";
+  }[kind] || item.ru || "");
   $("q-feedback").hidden = true;
   $("q-next").hidden = true;
   $("q-speak").hidden = true;
@@ -807,8 +848,8 @@ function answer(value, button) {
     const rest = kind === "gap" ? item.a.slice(1).join(", ") : item.a.slice(1, 4).join(" · ");
     html += `<p class="muted">${kind === "gap" ? "Также подходит" : "Другие варианты"}: ${esc(rest)}</p>`;
   }
-  if (isAudio(item) && item.ru) html += `<p class="muted">${esc(item.ru)}</p>`;
-  html += `<p>${esc(item.why)} <a href="${esc(item.topic.ref.url)}" target="_blank" rel="noopener">Правило&nbsp;→</a></p>
+  if (isAudio(item) && item.ru) html += `<p class="muted">${mark(item.ru)}</p>`;
+  html += `<p>${mark(item.why)} <a href="${esc(item.topic.ref.url)}" target="_blank" rel="noopener">Правило&nbsp;→</a></p>
     <p class="report"><button type="button" class="link" id="q-report">Сообщить об ошибке</button></p>`;
   const fb = $("q-feedback");
   fb.innerHTML = html;
@@ -875,7 +916,7 @@ function renderResult() {
   Store.flush();
   const list = S.mistakes.map(({ item, given }) => {
     const main = ["translate", "error", "transform", "reply"].includes(kindOf(item)) ? `${item.q} → ${item.a[0]}` : fullAnswer(item);
-    return `<li><b>${esc(main)}</b><br><span class="muted">Ваш ответ: ${esc(given)}</span><br>${esc(item.why)}</li>`;
+    return `<li><b>${esc(main)}</b><br><span class="muted">Ваш ответ: ${esc(given)}</span><br>${mark(item.why)}</li>`;
   }).join("");
   $("screen-result").innerHTML = `
     <p class="score">${S.right} / ${S.count}</p>

@@ -53,7 +53,7 @@
     "label": "Раздел 8",
     "url": "https://german.f-y.name/08.html"
    },
-   "count": 28,
+   "count": 30,
    "slug": "perfekt",
    "group": "glagol"
   },
@@ -149,7 +149,7 @@
     "label": "Раздел 15",
     "url": "https://german.f-y.name/15.html"
    },
-   "count": 29,
+   "count": 31,
    "slug": "nebensaetze",
    "group": "predlozhenie"
   },
@@ -269,7 +269,7 @@
     "label": "Разделы 40–42",
     "url": "https://german.f-y.name/40.html"
    },
-   "count": 30,
+   "count": 34,
    "slug": "zahlen",
    "group": "chisla"
   },
@@ -389,7 +389,7 @@
     "label": "Раздел 48",
     "url": "https://german.f-y.name/48.html#вести-разговор"
    },
-   "count": 10,
+   "count": 12,
    "slug": "gespraech",
    "group": "rech"
   },
@@ -488,6 +488,18 @@
    "count": 18,
    "slug": "paare",
    "group": "practica"
+  },
+  {
+   "id": "infinitiv",
+   "title": "Инфинитив, приказы и Partizip I",
+   "blurb": "Beim Essen, zum Lesen, indem, er soll warten: чем заменить придаточное и деепричастие.",
+   "ref": {
+    "label": "Раздел 4",
+    "url": "https://german.f-y.name/04.html#инфинитив-с-предлогом"
+   },
+   "count": 14,
+   "slug": "infinitiv",
+   "group": "glagol"
   }
  ],
  "speed": {

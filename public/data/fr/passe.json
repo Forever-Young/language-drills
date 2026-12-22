@@ -292,6 +292,36 @@
    "why": "Soudain — внезапное событие, passé composé."
   },
   {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Quand j'___ dix ans, on habitait à Lille.",
+   "opts": [
+    "avais",
+    "ai eu",
+    "étais"
+   ],
+   "a": [
+    "avais"
+   ],
+   "ru": "Когда мне было десять лет, мы жили в Лилле.",
+   "why": "Возраст — фон: imparfait, глагол avoir."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Ma fille ___ dix ans hier.",
+   "opts": [
+    "a eu",
+    "avait",
+    "était"
+   ],
+   "a": [
+    "a eu"
+   ],
+   "ru": "Вчера моей дочери исполнилось десять лет.",
+   "why": "«Исполнилось» — событие: passé composé."
+  },
+  {
    "id": "form-001",
    "sub": "form",
    "q": "Hier soir, nous ___ (voir) un bon film.",
@@ -350,6 +380,16 @@
    ],
    "ru": "Ему было двадцать, когда он уехал.",
    "why": "Возраст в прошлом — imparfait."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "Il ___ (être) cinq heures et il faisait déjà nuit.",
+   "a": [
+    "était"
+   ],
+   "ru": "Было пять часов, и уже стемнело.",
+   "why": "Время на часах — фон: imparfait."
   },
   {
    "id": "translate-001",

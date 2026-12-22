@@ -337,6 +337,36 @@
    "why": "После существительного demi согласуется: une heure et demie."
   },
   {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Ils habitent loin ___.",
+   "opts": [
+    "tous les deux",
+    "les deux",
+    "deux"
+   ],
+   "a": [
+    "tous les deux"
+   ],
+   "ru": "Они оба живут далеко.",
+   "why": "При местоимении — tous les deux."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Ils ont reçu deux billets ___.",
+   "opts": [
+    "chacun",
+    "chaque",
+    "tous"
+   ],
+   "a": [
+    "chacun"
+   ],
+   "ru": "Они получили по два билета.",
+   "why": "«По столько» — chacun в конце."
+  },
+  {
    "id": "form-001",
    "sub": "form",
    "q": "17 — ___",

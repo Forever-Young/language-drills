@@ -123,6 +123,36 @@
    "why": "Il lunedì — каждый понедельник."
   },
   {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "___ fratelli vivono all'estero.",
+   "opts": [
+    "Entrambi i",
+    "Entrambi",
+    "Gli entrambi"
+   ],
+   "a": [
+    "Entrambi i"
+   ],
+   "ru": "Оба брата живут за границей.",
+   "why": "После entrambi нужен артикль."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Hanno ricevuto due biglietti ___.",
+   "opts": [
+    "ciascuno",
+    "entrambi",
+    "ogni"
+   ],
+   "a": [
+    "ciascuno"
+   ],
+   "ru": "Они получили по два билета.",
+   "why": "«По столько» — ciascuno в конце."
+  },
+  {
    "id": "form-001",
    "sub": "form",
    "q": "21 — ___",

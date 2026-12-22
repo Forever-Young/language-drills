@@ -1,0 +1,215 @@
+{
+ "id": "infinitif",
+ "title": "Инфинитив и gérondif",
+ "blurb": "Après avoir dîné, faute de, à force de: инфинитив вместо придаточного и где gérondif не подходит.",
+ "ref": {
+  "label": "Раздел 4",
+  "url": "https://french.f-y.name/04.html#инфинитив-вместо-придаточного"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  },
+  {
+   "id": "form",
+   "label": "Вписать форму"
+  },
+  {
+   "id": "error",
+   "label": "Исправить фразу",
+   "kind": "error"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Après ___, nous sommes sortis.",
+   "opts": [
+    "avoir dîné",
+    "dîner",
+    "dînant"
+   ],
+   "a": [
+    "avoir dîné"
+   ],
+   "ru": "Поужинав, мы вышли.",
+   "why": "После après — avoir или être + причастие."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Il a eu une amende pour ___ trop vite.",
+   "opts": [
+    "avoir roulé",
+    "roulant",
+    "roulé"
+   ],
+   "a": [
+    "avoir roulé"
+   ],
+   "ru": "Он получил штраф за то, что ехал слишком быстро.",
+   "why": "Причина раньше результата: pour + avoir + причастие."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "À ___ de répéter, j'ai retenu.",
+   "opts": [
+    "force",
+    "cause",
+    "faute"
+   ],
+   "a": [
+    "force"
+   ],
+   "ru": "Я столько повторял, что запомнил.",
+   "why": "À force de + инфинитив — многократно и с результатом."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ d'avoir réservé, nous n'avons pas eu de table.",
+   "opts": [
+    "Faute",
+    "Force",
+    "Peur"
+   ],
+   "a": [
+    "Faute"
+   ],
+   "ru": "Мы не заказали столик заранее и остались без места.",
+   "why": "Faute de — «из-за того, что не»."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Il est parti ___ dire au revoir.",
+   "opts": [
+    "sans",
+    "pas",
+    "de"
+   ],
+   "a": [
+    "sans"
+   ],
+   "ru": "Он ушёл не попрощавшись.",
+   "why": "«Не сделав» — sans + инфинитив."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Mon grand-père est ___ sur le canapé.",
+   "opts": [
+    "assis",
+    "en s'asseyant",
+    "s'asseoir"
+   ],
+   "a": [
+    "assis"
+   ],
+   "ru": "Дедушка сидит на диване.",
+   "why": "Поза — причастие."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Je cherche une fille ___ russe.",
+   "opts": [
+    "qui parle",
+    "en parlant",
+    "parler"
+   ],
+   "a": [
+    "qui parle"
+   ],
+   "ru": "Я ищу девушку, которая говорит по-русски.",
+   "why": "«Какую?» — qui + глагол, а не gérondif."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "À l'entendre, tout va bien.",
+   "opts": [
+    "Послушать его, так всё хорошо.",
+    "Он слышит, что всё хорошо.",
+    "Чтобы всё было хорошо, слушай."
+   ],
+   "a": [
+    "Послушать его, так всё хорошо."
+   ],
+   "why": "À + инфинитив здесь — «если послушать»."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Il n'a rien dit, de peur de la vexer.",
+   "opts": [
+    "Он промолчал, боясь её обидеть.",
+    "Он сказал, что боится обиды.",
+    "Она испугалась и промолчала."
+   ],
+   "a": [
+    "Он промолчал, боясь её обидеть."
+   ],
+   "why": "De peur de + инфинитив — «боясь»."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Lave-toi les mains avant de ___ (manger).",
+   "a": [
+    "manger"
+   ],
+   "ru": "Помой руки перед едой.",
+   "why": "После avant de — инфинитив."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Une fois la lettre ___ (signer), on ne revient pas en arrière.",
+   "a": [
+    "signée"
+   ],
+   "ru": "Когда письмо подписано, назад дороги нет.",
+   "why": "Причастие согласуется: la lettre signée."
+  },
+  {
+   "id": "error-001",
+   "sub": "error",
+   "q": "En fumant est mauvais pour la santé.",
+   "a": [
+    "Fumer est mauvais pour la santé."
+   ],
+   "ru": "Курить вредно для здоровья.",
+   "why": "Подлежащее — инфинитив."
+  },
+  {
+   "id": "error-002",
+   "sub": "error",
+   "q": "Après en mangeant, on a dormi.",
+   "a": [
+    "Après avoir mangé, on a dormi.",
+    "Après avoir mangé on a dormi."
+   ],
+   "ru": "Поев, мы поспали.",
+   "why": "После après — avoir + причастие."
+  },
+  {
+   "id": "error-003",
+   "sub": "error",
+   "q": "Il m'a aidé sans demandant d'argent.",
+   "a": [
+    "Il m'a aidé sans demander d'argent."
+   ],
+   "ru": "Он помог мне, не попросив денег.",
+   "why": "После sans — инфинитив."
+  }
+ ]
+}

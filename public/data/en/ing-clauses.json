@@ -1,0 +1,220 @@
+{
+ "id": "ing-clauses",
+ "title": "V-ing вместо придаточного и приказы",
+ "blurb": "On arriving, by cooking, for speeding; no running, let him wait: коротко без when, because и императива.",
+ "ref": {
+  "label": "Раздел 14",
+  "url": "https://english.f-y.name/14.html#v-ing-вместо-придаточного"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  },
+  {
+   "id": "form",
+   "label": "Вписать форму"
+  },
+  {
+   "id": "error",
+   "label": "Исправить фразу",
+   "kind": "error"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "He was fined ___ speeding.",
+   "opts": [
+    "for",
+    "by",
+    "on"
+   ],
+   "a": [
+    "for"
+   ],
+   "ru": "Его оштрафовали за превышение скорости.",
+   "why": "«За что» — for + V-ing."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "You can save money ___ cooking at home.",
+   "opts": [
+    "by",
+    "for",
+    "with"
+   ],
+   "a": [
+    "by"
+   ],
+   "ru": "Можно экономить, готовя дома.",
+   "why": "Способ — by + V-ing."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "She left ___ saying goodbye.",
+   "opts": [
+    "without",
+    "not",
+    "no"
+   ],
+   "a": [
+    "without"
+   ],
+   "ru": "Она ушла не попрощавшись.",
+   "why": "«Не сделав» — without + V-ing."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ I known, I wouldn't have come.",
+   "opts": [
+    "Had",
+    "If",
+    "Have"
+   ],
+   "a": [
+    "Had"
+   ],
+   "ru": "Знал бы я, не пришёл бы.",
+   "why": "Условие без if: had стоит первым."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Once ___, the contract can't be changed.",
+   "opts": [
+    "signed",
+    "signing",
+    "sign"
+   ],
+   "a": [
+    "signed"
+   ],
+   "ru": "Когда договор подписан, изменить его нельзя.",
+   "why": "Договор подписывают: V3."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ him wait.",
+   "opts": [
+    "Let",
+    "Make to",
+    "Allow"
+   ],
+   "a": [
+    "Let"
+   ],
+   "ru": "Пусть подождёт.",
+   "why": "«Пусть» — let + кто + V."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "No ___ in the corridor!",
+   "opts": [
+    "running",
+    "run",
+    "to run"
+   ],
+   "a": [
+    "running"
+   ],
+   "ru": "В коридоре не бегать!",
+   "why": "Запрет — no + V-ing."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "Don't you dare touch it!",
+   "opts": [
+    "Только попробуй тронуть!",
+    "Ты не решаешься это тронуть?",
+    "Не бойся, потрогай!"
+   ],
+   "a": [
+    "Только попробуй тронуть!"
+   ],
+   "why": "Don't you dare + V — угроза."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "You are to wait here.",
+   "opts": [
+    "Вам следует ждать здесь.",
+    "Вы ждёте здесь уже давно.",
+    "Вы были здесь."
+   ],
+   "a": [
+    "Вам следует ждать здесь."
+   ],
+   "why": "Be to + V — официальное распоряжение."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Wash your hands before ___ (eat).",
+   "a": [
+    "eating"
+   ],
+   "ru": "Помой руки перед едой.",
+   "why": "После before — V-ing."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Tell her ___ (come) in.",
+   "a": [
+    "to come"
+   ],
+   "ru": "Пусть она войдёт.",
+   "why": "Tell + кто + to V."
+  },
+  {
+   "id": "error-001",
+   "sub": "error",
+   "q": "After to eat, we went for a walk.",
+   "a": [
+    "After eating, we went for a walk.",
+    "After eating we went for a walk.",
+    "After we ate, we went for a walk.",
+    "After having eaten, we went for a walk."
+   ],
+   "ru": "После еды мы пошли гулять.",
+   "why": "После after — V-ing."
+  },
+  {
+   "id": "error-002",
+   "sub": "error",
+   "q": "He left without to say a word.",
+   "a": [
+    "He left without saying a word."
+   ],
+   "ru": "Он ушёл, не сказав ни слова.",
+   "why": "После without — V-ing."
+  },
+  {
+   "id": "error-003",
+   "sub": "error",
+   "q": "On arriving, the shop was closed.",
+   "a": [
+    "When I arrived, the shop was closed.",
+    "When we arrived, the shop was closed.",
+    "The shop was closed when I arrived.",
+    "The shop was closed when we arrived."
+   ],
+   "ru": "Когда я пришёл, магазин был закрыт.",
+   "why": "Приходил не магазин: нужно подлежащее."
+  }
+ ]
+}

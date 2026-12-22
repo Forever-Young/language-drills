@@ -178,6 +178,34 @@
     "I'll give you a call. Bye!"
    ],
    "why": "Call someone names — «обзывать»."
+  },
+  {
+   "id": "reply-005",
+   "sub": "reply",
+   "q": "Поезд отменили, сделать ничего нельзя. Покажите, что смирились.",
+   "opts": [
+    "It can't be helped.",
+    "How lovely!",
+    "No way!"
+   ],
+   "a": [
+    "It can't be helped."
+   ],
+   "why": "It can't be helped — «ничего не поделаешь»; no way — «ни за что»."
+  },
+  {
+   "id": "reply-006",
+   "sub": "reply",
+   "q": "Вас спросили о неприятном. Вежливо уйдите от темы.",
+   "opts": [
+    "I'd rather not talk about it.",
+    "It's none of your business.",
+    "Where were we?"
+   ],
+   "a": [
+    "I'd rather not talk about it."
+   ],
+   "why": "It's none of your business — «не твоё дело», это грубо."
   }
  ]
 }

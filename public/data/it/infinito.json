@@ -1,0 +1,219 @@
+{
+ "id": "infinito",
+ "title": "Инфинитив и gerundio",
+ "blurb": "Nel chiudere, a forza di ripetere, una volta firmato: инфинитив вместо придаточного и где gerundio не подходит.",
+ "ref": {
+  "label": "Раздел 4",
+  "url": "https://italian.f-y.name/04.html#придаточные-с-infinito-и-gerundio"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  },
+  {
+   "id": "form",
+   "label": "Вписать форму"
+  },
+  {
+   "id": "error",
+   "label": "Исправить фразу",
+   "kind": "error"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ saperlo, non venivo.",
+   "opts": [
+    "A",
+    "Per",
+    "Senza"
+   ],
+   "a": [
+    "A"
+   ],
+   "ru": "Знай я, не пришёл бы.",
+   "why": "A + инфинитив — «если»."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Mi hanno multato per ___ qui.",
+   "opts": [
+    "aver parcheggiato",
+    "parcheggiando",
+    "parcheggiato"
+   ],
+   "a": [
+    "aver parcheggiato"
+   ],
+   "ru": "Меня оштрафовали за то, что я здесь припарковался.",
+   "why": "Причина раньше результата: per + avere + причастие."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "A ___ di ripetere, l'ho imparato.",
+   "opts": [
+    "forza",
+    "causa",
+    "volta"
+   ],
+   "a": [
+    "forza"
+   ],
+   "ru": "Я столько повторял, что выучил.",
+   "why": "A forza di + инфинитив — многократно и с результатом."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Se n'è andato ___ salutare.",
+   "opts": [
+    "senza",
+    "non",
+    "da"
+   ],
+   "a": [
+    "senza"
+   ],
+   "ru": "Он ушёл не попрощавшись.",
+   "why": "«Не сделав» — senza + инфинитив."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Mio nonno è ___ sul divano.",
+   "opts": [
+    "seduto",
+    "sedendo",
+    "sedere"
+   ],
+   "a": [
+    "seduto"
+   ],
+   "ru": "Дедушка сидит на диване.",
+   "why": "Поза — причастие."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Ho comprato una scatola ___ libri antichi.",
+   "opts": [
+    "che conteneva",
+    "contenendo",
+    "contenuta"
+   ],
+   "a": [
+    "che conteneva"
+   ],
+   "ru": "Я купил коробку, в которой были старые книги.",
+   "why": "«Какую?» — che + глагол, а не gerundio."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ la cena, siamo usciti.",
+   "opts": [
+    "Finita",
+    "Finito",
+    "Finire"
+   ],
+   "a": [
+    "Finita"
+   ],
+   "ru": "Поужинав, мы вышли.",
+   "why": "Причастие согласуется: la cena — finita."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "Basta chiamare un giorno prima.",
+   "opts": [
+    "Достаточно позвонить за день.",
+    "Хватит звонить накануне.",
+    "Надо было позвонить вчера."
+   ],
+   "a": [
+    "Достаточно позвонить за день."
+   ],
+   "why": "Basta + инфинитив здесь — «достаточно»."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Una volta firmato il contratto, non si torna indietro.",
+   "opts": [
+    "Когда договор подписан, назад дороги нет.",
+    "Договор подписали один раз и вернули.",
+    "Однажды договор не подписали."
+   ],
+   "a": [
+    "Когда договор подписан, назад дороги нет."
+   ],
+   "why": "Una volta + причастие — «когда уже»."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Prima di ___ (uscire), spegni la luce.",
+   "a": [
+    "uscire"
+   ],
+   "ru": "Прежде чем выйти, выключи свет.",
+   "why": "После предлога — инфинитив."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Una volta ___ (firmare) i contratti, non si torna indietro.",
+   "a": [
+    "firmati"
+   ],
+   "ru": "Когда договоры подписаны, назад дороги нет.",
+   "why": "Причастие согласуется: i contratti firmati."
+  },
+  {
+   "id": "error-001",
+   "sub": "error",
+   "q": "Fumando fa male.",
+   "a": [
+    "Fumare fa male.",
+    "Il fumare fa male.",
+    "Fumare fa male alla salute."
+   ],
+   "ru": "Курить вредно.",
+   "why": "Подлежащее — инфинитив."
+  },
+  {
+   "id": "error-002",
+   "sub": "error",
+   "q": "Dopo mangiando, abbiamo dormito un po'.",
+   "a": [
+    "Dopo aver mangiato, abbiamo dormito un po'.",
+    "Dopo aver mangiato abbiamo dormito un po'.",
+    "Dopo mangiato, abbiamo dormito un po'."
+   ],
+   "ru": "Поев, мы немного поспали.",
+   "why": "После dopo — avere + причастие."
+  },
+  {
+   "id": "error-003",
+   "sub": "error",
+   "q": "Il gatto è dormendo sul letto.",
+   "a": [
+    "Il gatto sta dormendo sul letto.",
+    "Il gatto dorme sul letto."
+   ],
+   "ru": "Кот спит на кровати.",
+   "why": "Процесс — stare + gerundio."
+  }
+ ]
+}

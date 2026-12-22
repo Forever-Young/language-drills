@@ -202,6 +202,51 @@
    "why": "Gerundio — способ: leggendo."
   },
   {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Che ___ il prossimo.",
+   "opts": [
+    "entri",
+    "entra",
+    "entrare"
+   ],
+   "a": [
+    "entri"
+   ],
+   "ru": "Пусть войдёт следующий.",
+   "why": "«Пусть» — che + congiuntivo."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Bambini, ___ tavola!",
+   "opts": [
+    "a",
+    "in",
+    "per"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Дети, за стол!",
+   "why": "Позвать к делу — a + место."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Vietato ___.",
+   "opts": [
+    "fumare",
+    "fumando",
+    "fuma"
+   ],
+   "a": [
+    "fumare"
+   ],
+   "ru": "Курить запрещено.",
+   "why": "После vietato — инфинитив."
+  },
+  {
    "id": "form-001",
    "sub": "form",
    "q": "___ (andare, tu) via!",

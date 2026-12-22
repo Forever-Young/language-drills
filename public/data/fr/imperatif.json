@@ -232,6 +232,51 @@
    "why": "Gérondif показывает способ: en forgeant."
   },
   {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Qu'il ___ !",
+   "opts": [
+    "attende",
+    "attend",
+    "attendre"
+   ],
+   "a": [
+    "attende"
+   ],
+   "ru": "Пусть подождёт!",
+   "why": "«Пусть» — que + subjonctif."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Les enfants, ___ table !",
+   "opts": [
+    "à",
+    "en",
+    "sur"
+   ],
+   "a": [
+    "à"
+   ],
+   "ru": "Дети, за стол!",
+   "why": "Позвать к делу — à + место."
+  },
+  {
+   "id": "choose-017",
+   "sub": "choose",
+   "q": "Défense d'___.",
+   "opts": [
+    "entrer",
+    "entrez",
+    "entrant"
+   ],
+   "a": [
+    "entrer"
+   ],
+   "ru": "Вход запрещён.",
+   "why": "После défense de — инфинитив."
+  },
+  {
    "id": "form-001",
    "sub": "form",
    "q": "___ (prendre, vous) la première rue à droite.",

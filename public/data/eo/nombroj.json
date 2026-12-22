@@ -382,6 +382,51 @@
    "why": "Окончание через дефис: 1990-aj."
   },
   {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "___ fratoj loĝas eksterlande.",
+   "opts": [
+    "Ambaŭ",
+    "La ambaŭ",
+    "Ambaŭaj"
+   ],
+   "a": [
+    "Ambaŭ"
+   ],
+   "ru": "Оба брата живут за границей.",
+   "why": "Ambaŭ не изменяется и не требует артикля."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "Ni vivas en la dudek-unua ___.",
+   "opts": [
+    "jarcento",
+    "jardeko",
+    "jaro"
+   ],
+   "a": [
+    "jarcento"
+   ],
+   "ru": "Мы живём в двадцать первом веке.",
+   "why": "Jarcento — «век», jardeko — «десятилетие»."
+  },
+  {
+   "id": "choose-027",
+   "sub": "choose",
+   "q": "Karolo V legiĝas «Karolo ___».",
+   "opts": [
+    "la Kvina",
+    "Kvin",
+    "la Kvin"
+   ],
+   "a": [
+    "la Kvina"
+   ],
+   "ru": "Карл Пятый.",
+   "why": "Имена королей читают порядковым с la."
+  },
+  {
    "id": "form-001",
    "sub": "form",
    "q": "20 — ___",

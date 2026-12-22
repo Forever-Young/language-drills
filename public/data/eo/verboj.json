@@ -294,6 +294,51 @@
    "why": "Прошедшее — -is."
   },
   {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Kiam mi ___ dek jarojn, ni loĝis en Vieno.",
+   "opts": [
+    "havis",
+    "estis",
+    "fariĝis"
+   ],
+   "a": [
+    "havis"
+   ],
+   "ru": "Когда мне было десять лет, мы жили в Вене.",
+   "why": "Возраст — havi … jarojn."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Hieraŭ ŝi ___ dekjara.",
+   "opts": [
+    "fariĝis",
+    "havis",
+    "faris"
+   ],
+   "a": [
+    "fariĝis"
+   ],
+   "ru": "Вчера ей исполнилось десять лет.",
+   "why": "Перемена — fariĝi."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Mi ___ kun ŝi en Prago.",
+   "opts": [
+    "konatiĝis",
+    "konis",
+    "sciis"
+   ],
+   "a": [
+    "konatiĝis"
+   ],
+   "ru": "Я познакомился с ней в Праге.",
+   "why": "Koni — «быть знакомым», konatiĝi — «познакомиться»."
+  },
+  {
    "id": "form-001",
    "sub": "form",
    "q": "Mi ___ (manĝi, прошедшее) picon.",

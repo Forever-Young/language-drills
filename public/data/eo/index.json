@@ -113,7 +113,7 @@
     "label": "Раздел 11",
     "url": "https://esperanto.f-y.name/11.html"
    },
-   "count": 27,
+   "count": 30,
    "slug": "verboj",
    "group": "glagol"
   },
@@ -245,7 +245,7 @@
     "label": "Разделы 24–27",
     "url": "https://esperanto.f-y.name/24.html"
    },
-   "count": 31,
+   "count": 34,
    "slug": "nombroj",
    "group": "chisla"
   },
@@ -317,7 +317,7 @@
     "label": "Раздел 34",
     "url": "https://esperanto.f-y.name/34.html#вести-разговор"
    },
-   "count": 11,
+   "count": 13,
    "slug": "konversacio",
    "group": "rech"
   },
@@ -392,6 +392,18 @@
    "count": 10,
    "slug": "vortordo",
    "group": "practica"
+  },
+  {
+   "id": "infinitivo",
+   "title": "Инфинитив, -inte и приказы",
+   "blurb": "Sen adiaŭi, antaŭ ol manĝi, vespermanĝinte, li eniru: коротко без придаточного.",
+   "ref": {
+    "label": "Раздел 11",
+    "url": "https://esperanto.f-y.name/11.html#инфинитив-вместо-придаточного"
+   },
+   "count": 13,
+   "slug": "infinitivo",
+   "group": "glagol"
   }
  ],
  "speed": {

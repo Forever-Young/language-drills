@@ -77,7 +77,7 @@
     "label": "Раздел 4",
     "url": "https://french.f-y.name/04.html"
    },
-   "count": 26,
+   "count": 29,
    "slug": "imperatif",
    "group": "formy"
   },
@@ -89,7 +89,7 @@
     "label": "Раздел 6",
     "url": "https://french.f-y.name/06.html"
    },
-   "count": 27,
+   "count": 30,
    "slug": "passe",
    "group": "vybor"
   },
@@ -269,7 +269,7 @@
     "label": "Разделы 45–46",
     "url": "https://french.f-y.name/45.html"
    },
-   "count": 29,
+   "count": 31,
    "slug": "nombres",
    "group": "chisla"
   },
@@ -413,7 +413,7 @@
     "label": "Раздел 57",
     "url": "https://french.f-y.name/57.html#вести-разговор"
    },
-   "count": 10,
+   "count": 12,
    "slug": "conversation",
    "group": "rech"
   },
@@ -512,6 +512,18 @@
    "count": 19,
    "slug": "paires",
    "group": "practica"
+  },
+  {
+   "id": "infinitif",
+   "title": "Инфинитив и gérondif",
+   "blurb": "Après avoir dîné, faute de, à force de: инфинитив вместо придаточного и где gérondif не подходит.",
+   "ref": {
+    "label": "Раздел 4",
+    "url": "https://french.f-y.name/04.html#инфинитив-вместо-придаточного"
+   },
+   "count": 14,
+   "slug": "infinitif",
+   "group": "formy"
   }
  ],
  "speed": {

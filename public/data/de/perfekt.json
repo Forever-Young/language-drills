@@ -292,6 +292,36 @@
    "why": "Aufstehen — смена положения, sein."
   },
   {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Letzte Woche ___ ich zehn geworden.",
+   "opts": [
+    "bin",
+    "habe",
+    "war"
+   ],
+   "a": [
+    "bin"
+   ],
+   "ru": "На прошлой неделе мне исполнилось десять лет.",
+   "why": "Werden — перемена: Perfekt с sein."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Gestern habe ich ihn endlich ___.",
+   "opts": [
+    "kennengelernt",
+    "gekannt",
+    "gewusst"
+   ],
+   "a": [
+    "kennengelernt"
+   ],
+   "ru": "Вчера я наконец с ним познакомился.",
+   "why": "Kennen — «быть знакомым», kennenlernen — «познакомиться»."
+  },
+  {
    "id": "form-001",
    "sub": "form",
    "q": "Wir ___ (fliegen) nach Rom geflogen.",

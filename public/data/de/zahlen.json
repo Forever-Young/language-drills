@@ -322,6 +322,66 @@
    "why": "Существительное — die Hälfte."
   },
   {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "Das war im 19. ___.",
+   "opts": [
+    "Jahrhundert",
+    "Jahrhunderts",
+    "Jahrhunderte"
+   ],
+   "a": [
+    "Jahrhundert"
+   ],
+   "ru": "Это было в девятнадцатом веке.",
+   "why": "Im + единственное число, Dativ без окончания."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "Ludwig XIV. liest man «Ludwig ___».",
+   "opts": [
+    "der Vierzehnte",
+    "vierzehn",
+    "der Vierzehn"
+   ],
+   "a": [
+    "der Vierzehnte"
+   ],
+   "ru": "Людовик Четырнадцатый.",
+   "why": "Имена королей читают порядковым с артиклем."
+  },
+  {
+   "id": "choose-023",
+   "sub": "choose",
+   "q": "Tee oder Kaffee? Ich mag ___.",
+   "opts": [
+    "beides",
+    "beide",
+    "die beiden"
+   ],
+   "a": [
+    "beides"
+   ],
+   "ru": "Чай или кофе? Мне нравится и то и другое.",
+   "why": "«И то и другое» — beides."
+  },
+  {
+   "id": "choose-024",
+   "sub": "choose",
+   "q": "Sie bekamen ___ zwei Karten.",
+   "opts": [
+    "je",
+    "pro",
+    "jede"
+   ],
+   "a": [
+    "je"
+   ],
+   "ru": "Они получили по два билета.",
+   "why": "«По столько» — je перед числом."
+  },
+  {
    "id": "form-001",
    "sub": "form",
    "q": "17 — ___",

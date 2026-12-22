@@ -163,6 +163,34 @@
     "Vielen Dank, auf Wiederhören!"
    ],
    "why": "По телефону официально — auf Wiederhören."
+  },
+  {
+   "id": "reply-005",
+   "sub": "reply",
+   "q": "Поезд отменили, сделать ничего нельзя. Покажите, что смирились.",
+   "opts": [
+    "Da kann man nichts machen.",
+    "Wie schön!",
+    "Auf keinen Fall!"
+   ],
+   "a": [
+    "Da kann man nichts machen."
+   ],
+   "why": "Da kann man nichts machen — «ничего не поделаешь»; auf keinen Fall — «ни в коем случае»."
+  },
+  {
+   "id": "reply-006",
+   "sub": "reply",
+   "q": "Вас спросили о неприятном. Вежливо уйдите от темы.",
+   "opts": [
+    "Darüber möchte ich nicht sprechen.",
+    "Das geht dich nichts an.",
+    "Wo waren wir stehen geblieben?"
+   ],
+   "a": [
+    "Darüber möchte ich nicht sprechen."
+   ],
+   "why": "Das geht dich nichts an — «тебя это не касается», это резко."
   }
  ]
 }

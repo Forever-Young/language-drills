@@ -1,0 +1,216 @@
+{
+ "id": "infinitiv",
+ "title": "Инфинитив, приказы и Partizip I",
+ "blurb": "Beim Essen, zum Lesen, indem, er soll warten: чем заменить придаточное и деепричастие.",
+ "ref": {
+  "label": "Раздел 4",
+  "url": "https://german.f-y.name/04.html#инфинитив-с-предлогом"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  },
+  {
+   "id": "form",
+   "label": "Вписать форму"
+  },
+  {
+   "id": "error",
+   "label": "Исправить фразу",
+   "kind": "error"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ Essen spricht man nicht.",
+   "opts": [
+    "Beim",
+    "Zum",
+    "Durch"
+   ],
+   "a": [
+    "Beim"
+   ],
+   "ru": "За едой не разговаривают.",
+   "why": "Beim + инфинитив — «во время»."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___ Lesen brauche ich eine Brille.",
+   "opts": [
+    "Zum",
+    "Beim dem",
+    "Um"
+   ],
+   "a": [
+    "Zum"
+   ],
+   "ru": "Для чтения мне нужны очки.",
+   "why": "Zum + инфинитив — «для чего»."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Man lernt, ___ man übt.",
+   "opts": [
+    "indem",
+    "damit",
+    "obwohl"
+   ],
+   "a": [
+    "indem"
+   ],
+   "ru": "Учатся, практикуясь.",
+   "why": "Indem — «каким способом»."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ Lachen konnte ich nicht sprechen.",
+   "opts": [
+    "Vor",
+    "Aus",
+    "Beim"
+   ],
+   "a": [
+    "Vor"
+   ],
+   "ru": "От смеха я не мог говорить.",
+   "why": "Чувство мешает: vor без артикля."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Er ging weg, ___ sich zu verabschieden.",
+   "opts": [
+    "ohne",
+    "nicht",
+    "um"
+   ],
+   "a": [
+    "ohne"
+   ],
+   "ru": "Он ушёл не попрощавшись.",
+   "why": "«Не сделав» — ohne … zu."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ ich das gewusst, wäre ich nicht gekommen.",
+   "opts": [
+    "Hätte",
+    "Wäre",
+    "Wenn"
+   ],
+   "a": [
+    "Hätte"
+   ],
+   "ru": "Знал бы я, не пришёл бы.",
+   "why": "Условие без wenn: глагол на первом месте; wissen — с haben."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Er ___ reinkommen.",
+   "opts": [
+    "soll",
+    "lass",
+    "werde"
+   ],
+   "a": [
+    "soll"
+   ],
+   "ru": "Пусть войдёт.",
+   "why": "«Пусть» о третьем лице — sollen."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "Dass du mir ja pünktlich bist!",
+   "opts": [
+    "Смотри не опаздывай!",
+    "Жаль, что ты опоздал!",
+    "Хорошо, что ты вовремя!"
+   ],
+   "a": [
+    "Смотри не опаздывай!"
+   ],
+   "why": "Dass … ja — строгий наказ."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Ab ins Bett!",
+   "opts": [
+    "Марш в кровать!",
+    "Вставай!",
+    "Слезь с кровати!"
+   ],
+   "a": [
+    "Марш в кровать!"
+   ],
+   "why": "Приказ без глагола: только направление."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Nach dem ___ (essen) gehen wir spazieren.",
+   "a": [
+    "Essen"
+   ],
+   "ru": "После еды мы идём гулять.",
+   "why": "Инфинитив-существительное пишут с большой буквы."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Es reicht, einen Tag vorher ___ (anrufen).",
+   "a": [
+    "anzurufen"
+   ],
+   "ru": "Достаточно позвонить за день.",
+   "why": "Zu стоит между приставкой и основой."
+  },
+  {
+   "id": "error-001",
+   "sub": "error",
+   "q": "Rauchend ist ungesund.",
+   "a": [
+    "Rauchen ist ungesund.",
+    "Das Rauchen ist ungesund."
+   ],
+   "ru": "Курить вредно.",
+   "why": "Подлежащее — инфинитив."
+  },
+  {
+   "id": "error-002",
+   "sub": "error",
+   "q": "Er ist sitzend auf dem Sofa.",
+   "a": [
+    "Er sitzt auf dem Sofa."
+   ],
+   "ru": "Он сидит на диване.",
+   "why": "Поза — обычный глагол."
+  },
+  {
+   "id": "error-003",
+   "sub": "error",
+   "q": "Kommend nach Hause, sah ich ihn.",
+   "a": [
+    "Als ich nach Hause kam, sah ich ihn.",
+    "Als ich nach Hause kam, habe ich ihn gesehen."
+   ],
+   "ru": "Придя домой, я его увидел.",
+   "why": "Русское деепричастие — придаточное с als."
+  }
+ ]
+}

@@ -138,6 +138,51 @@
    "why": "Знаменатель во множественном числе: thirds."
   },
   {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "The year 1850 is in the ___ century.",
+   "opts": [
+    "nineteenth",
+    "eighteenth",
+    "eighteen"
+   ],
+   "a": [
+    "nineteenth"
+   ],
+   "ru": "1850 год — это девятнадцатый век.",
+   "why": "Номер века на единицу больше первых цифр года."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "___ brothers live abroad.",
+   "opts": [
+    "Both",
+    "The both",
+    "Both of"
+   ],
+   "a": [
+    "Both"
+   ],
+   "ru": "Оба брата живут за границей.",
+   "why": "Перед существительным — both без артикля."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "They got two tickets ___.",
+   "opts": [
+    "each",
+    "every",
+    "both"
+   ],
+   "a": [
+    "each"
+   ],
+   "ru": "Они получили по два билета.",
+   "why": "«По столько» — each в конце."
+  },
+  {
    "id": "form-001",
    "sub": "form",
    "q": "40 — ___",

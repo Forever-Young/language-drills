@@ -163,6 +163,34 @@
     "Allez, on s'appelle !"
    ],
    "why": "On s'appelle — «созвонимся»."
+  },
+  {
+   "id": "reply-005",
+   "sub": "reply",
+   "q": "Поезд отменили, сделать ничего нельзя. Покажите, что смирились.",
+   "opts": [
+    "On n'y peut rien.",
+    "Quelle chance !",
+    "Pas question !"
+   ],
+   "a": [
+    "On n'y peut rien."
+   ],
+   "why": "On n'y peut rien — «ничего не поделаешь»; pas question — «и речи быть не может»."
+  },
+  {
+   "id": "reply-006",
+   "sub": "reply",
+   "q": "Вас спросили о неприятном. Вежливо уйдите от темы.",
+   "opts": [
+    "Je préfère ne pas en parler.",
+    "Ça ne te regarde pas.",
+    "On en était où ?"
+   ],
+   "a": [
+    "Je préfère ne pas en parler."
+   ],
+   "why": "Ça ne te regarde pas — «тебя это не касается», это резко."
   }
  ]
 }

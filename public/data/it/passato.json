@@ -292,6 +292,36 @@
    "why": "Цепочка событий — passato prossimo."
   },
   {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "Quando ___ dieci anni, vivevo a Pisa.",
+   "opts": [
+    "avevo",
+    "ho avuto",
+    "avrò"
+   ],
+   "a": [
+    "avevo"
+   ],
+   "ru": "Когда мне было десять лет, я жил в Пизе.",
+   "why": "Возраст — фон: imperfetto."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Ieri mia figlia ___ dieci anni.",
+   "opts": [
+    "ha compiuto",
+    "aveva",
+    "compiva"
+   ],
+   "a": [
+    "ha compiuto"
+   ],
+   "ru": "Вчера моей дочери исполнилось десять лет.",
+   "why": "«Исполнилось» — событие: compiere в passato prossimo."
+  },
+  {
    "id": "form-001",
    "sub": "form",
    "q": "Che ore ___ (essere) quando sei tornato?",
@@ -350,6 +380,16 @@
    ],
    "ru": "В прошлом году я сменил работу.",
    "why": "Однократное событие — passato prossimo."
+  },
+  {
+   "id": "form-007",
+   "sub": "form",
+   "q": "___ (essere) le cinque e faceva già buio.",
+   "a": [
+    "Erano"
+   ],
+   "ru": "Было пять часов, и уже темнело.",
+   "why": "Время на часах — фон; пять часов — множественное число."
   },
   {
    "id": "translate-001",

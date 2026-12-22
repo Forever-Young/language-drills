@@ -178,6 +178,34 @@
     "Nu, mi devas iri. Ĝis!"
    ],
    "why": "Ĝis — «пока»."
+  },
+  {
+   "id": "reply-005",
+   "sub": "reply",
+   "q": "Поезд отменили, сделать ничего нельзя. Покажите, что смирились.",
+   "opts": [
+    "Nenion eblas fari.",
+    "Kia ĝojo!",
+    "Tute ne!"
+   ],
+   "a": [
+    "Nenion eblas fari."
+   ],
+   "why": "Nenion eblas fari — «ничего не поделаешь»; tute ne — «вовсе нет»."
+  },
+  {
+   "id": "reply-006",
+   "sub": "reply",
+   "q": "Вас спросили о неприятном. Вежливо уйдите от темы.",
+   "opts": [
+    "Mi preferas ne paroli pri tio.",
+    "Tio ne koncernas vin.",
+    "Pri kio ni parolis?"
+   ],
+   "a": [
+    "Mi preferas ne paroli pri tio."
+   ],
+   "why": "Tio ne koncernas vin — «вас это не касается», это резко."
   }
  ]
 }

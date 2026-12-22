@@ -293,6 +293,51 @@
    "why": "Одновременно — Past Simple."
   },
   {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "When I ___ ten, we moved to Leeds.",
+   "opts": [
+    "was",
+    "had",
+    "turned to"
+   ],
+   "a": [
+    "was"
+   ],
+   "ru": "Когда мне было десять, мы переехали в Лидс.",
+   "why": "Возраст — глагол be."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "My daughter ___ ten yesterday.",
+   "opts": [
+    "turned",
+    "had",
+    "became to"
+   ],
+   "a": [
+    "turned"
+   ],
+   "ru": "Вчера моей дочери исполнилось десять.",
+   "why": "«Исполнилось» — turn + число."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "I ___ out the truth yesterday.",
+   "opts": [
+    "found",
+    "knew",
+    "learnt to"
+   ],
+   "a": [
+    "found"
+   ],
+   "ru": "Вчера я узнал правду.",
+   "why": "«Узнал» — find out, «знал» — know."
+  },
+  {
    "id": "form-001",
    "sub": "form",
    "q": "I ___ (walk) home when it started to rain.",

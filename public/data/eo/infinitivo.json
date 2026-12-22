@@ -1,0 +1,203 @@
+{
+ "id": "infinitivo",
+ "title": "Инфинитив, -inte и приказы",
+ "blurb": "Sen adiaŭi, antaŭ ol manĝi, vespermanĝinte, li eniru: коротко без придаточного.",
+ "ref": {
+  "label": "Раздел 11",
+  "url": "https://esperanto.f-y.name/11.html#инфинитив-вместо-придаточного"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  },
+  {
+   "id": "form",
+   "label": "Вписать форму"
+  },
+  {
+   "id": "error",
+   "label": "Исправить фразу",
+   "kind": "error"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Li foriris ___ adiaŭi.",
+   "opts": [
+    "sen",
+    "ne",
+    "de"
+   ],
+   "a": [
+    "sen"
+   ],
+   "ru": "Он ушёл не попрощавшись.",
+   "why": "«Не сделав» — sen + инфинитив."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Lavu la manojn ___ manĝi.",
+   "opts": [
+    "antaŭ ol",
+    "antaŭ",
+    "post"
+   ],
+   "a": [
+    "antaŭ ol"
+   ],
+   "ru": "Помой руки перед едой.",
+   "why": "Перед инфинитивом — antaŭ ol."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "___ labori li dormas.",
+   "opts": [
+    "Anstataŭ",
+    "Post",
+    "Dum"
+   ],
+   "a": [
+    "Anstataŭ"
+   ],
+   "ru": "Вместо того чтобы работать, он спит.",
+   "why": "Anstataŭ + инфинитив."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___, ni ekpromenis.",
+   "opts": [
+    "Vespermanĝinte",
+    "Vespermanĝonte",
+    "Vespermanĝinta"
+   ],
+   "a": [
+    "Vespermanĝinte"
+   ],
+   "ru": "Поужинав, мы пошли гулять.",
+   "why": "Действие раньше главного: -inte."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Li ___!",
+   "opts": [
+    "eniru",
+    "eniri",
+    "enirus"
+   ],
+   "a": [
+    "eniru"
+   ],
+   "ru": "Пусть войдёт!",
+   "why": "«Пусть» — форма на -u."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Kiam mi kuiris, la telefono ___.",
+   "opts": [
+    "eksonoris",
+    "sonoradis",
+    "sonoronta"
+   ],
+   "a": [
+    "eksonoris"
+   ],
+   "ru": "Когда я готовил, зазвонил телефон.",
+   "why": "Начало действия — ek-."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "Ni iru!",
+   "opts": [
+    "Пошли!",
+    "Мы пошли.",
+    "Мы пойдём завтра."
+   ],
+   "a": [
+    "Пошли!"
+   ],
+   "why": "Ni + -u — «давайте»."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Mi eksciis tion hieraŭ.",
+   "opts": [
+    "Я узнал это вчера.",
+    "Я знал это до вчерашнего дня.",
+    "Я забыл это вчера."
+   ],
+   "a": [
+    "Я узнал это вчера."
+   ],
+   "why": "Ek- — начало: scii «знать», ekscii «узнать»."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Mi vokis por ___ (danki).",
+   "a": [
+    "danki"
+   ],
+   "ru": "Я позвонил, чтобы поблагодарить.",
+   "why": "После por — инфинитив."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "___ (eliri), malŝaltu la lumon.",
+   "a": [
+    "Elirante"
+   ],
+   "ru": "Уходя, выключи свет.",
+   "why": "Одновременно с главным действием: -ante."
+  },
+  {
+   "id": "error-001",
+   "sub": "error",
+   "q": "Fumante estas malbone.",
+   "a": [
+    "Fumi estas malbone.",
+    "Fumado estas malbona."
+   ],
+   "ru": "Курить плохо.",
+   "why": "Подлежащее — инфинитив."
+  },
+  {
+   "id": "error-002",
+   "sub": "error",
+   "q": "Li estas sidante sur la sofo.",
+   "a": [
+    "Li sidas sur la sofo.",
+    "Li estas sidanta sur la sofo."
+   ],
+   "ru": "Он сидит на диване.",
+   "why": "Поза — обычный глагол."
+  },
+  {
+   "id": "error-003",
+   "sub": "error",
+   "q": "Elirante, komencis pluvi.",
+   "a": [
+    "Kiam mi eliris, komencis pluvi.",
+    "Kiam ni eliris, komencis pluvi.",
+    "Kiam mi eliris, ekpluvis."
+   ],
+   "ru": "Когда я вышел, начался дождь.",
+   "why": "Форма на -e относится к подлежащему."
+  }
+ ]
+}

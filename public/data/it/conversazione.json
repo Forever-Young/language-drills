@@ -163,6 +163,34 @@
     "Allora ci sentiamo!"
    ],
    "why": "Ci sentiamo — «созвонимся»."
+  },
+  {
+   "id": "reply-005",
+   "sub": "reply",
+   "q": "Поезд отменили, сделать ничего нельзя. Покажите, что смирились.",
+   "opts": [
+    "Pazienza!",
+    "Che bello!",
+    "Neanche per sogno!"
+   ],
+   "a": [
+    "Pazienza!"
+   ],
+   "why": "Pazienza! — «ну что ж»; neanche per sogno — «ни за что»."
+  },
+  {
+   "id": "reply-006",
+   "sub": "reply",
+   "q": "Вас спросили о неприятном. Вежливо уйдите от темы.",
+   "opts": [
+    "Preferisco non parlarne.",
+    "Non sono affari tuoi.",
+    "Dicevamo?"
+   ],
+   "a": [
+    "Preferisco non parlarne."
+   ],
+   "why": "Non sono affari tuoi — «не твоё дело», это грубо."
   }
  ]
 }

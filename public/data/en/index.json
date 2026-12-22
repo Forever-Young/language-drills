@@ -81,7 +81,7 @@
     "label": "Раздел 5",
     "url": "https://english.f-y.name/05.html"
    },
-   "count": 28,
+   "count": 31,
    "slug": "past",
    "group": "vremena"
   },
@@ -357,7 +357,7 @@
     "label": "Раздел 51",
     "url": "https://english.f-y.name/51.html"
    },
-   "count": 14,
+   "count": 17,
    "slug": "numbers",
    "group": "pisat"
   },
@@ -417,7 +417,7 @@
     "label": "Раздел 61",
     "url": "https://english.f-y.name/61.html#вести-разговор"
    },
-   "count": 11,
+   "count": 13,
    "slug": "conversation",
    "group": "rech"
   },
@@ -516,6 +516,18 @@
    "count": 19,
    "slug": "pairs",
    "group": "practica"
+  },
+  {
+   "id": "ing-clauses",
+   "title": "V-ing вместо придаточного и приказы",
+   "blurb": "On arriving, by cooking, for speeding; no running, let him wait: коротко без when, because и императива.",
+   "ref": {
+    "label": "Раздел 14",
+    "url": "https://english.f-y.name/14.html#v-ing-вместо-придаточного"
+   },
+   "count": 14,
+   "slug": "ing-clauses",
+   "group": "formy"
   }
  ],
  "speed": {

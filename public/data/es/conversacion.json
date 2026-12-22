@@ -192,6 +192,34 @@
     "Bueno, hablamos mañana."
    ],
    "why": "Hablamos — «созвонимся». Oye, una cosa — начало разговора, ¿y eso? — «а почему?»."
+  },
+  {
+   "id": "reply-006",
+   "sub": "reply",
+   "q": "Вас просят выйти на работу в воскресенье, отказаться нельзя. Покажите, что смирились.",
+   "opts": [
+    "¡Qué remedio!",
+    "¡Qué ilusión!",
+    "¡Ni hablar!"
+   ],
+   "a": [
+    "¡Qué remedio!"
+   ],
+   "why": "¡Qué remedio! — «куда деваться», qué ilusión — «как здорово», ni hablar — «и речи быть не может»."
+  },
+  {
+   "id": "reply-007",
+   "sub": "reply",
+   "q": "Вас спросили о неприятном. Вежливо уйдите от темы.",
+   "opts": [
+    "Prefiero no hablar de eso.",
+    "No es asunto tuyo.",
+    "A lo que iba…"
+   ],
+   "a": [
+    "Prefiero no hablar de eso."
+   ],
+   "why": "No es asunto tuyo — «не твоё дело», это грубо; a lo que iba — «так вот»."
   }
  ]
 }

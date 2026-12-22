@@ -72,12 +72,12 @@
   {
    "id": "imperativo",
    "title": "Imperativo с местоимениями",
-   "blurb": "Утвердительный и отрицательный повелительный: ven / no vengas, dímelo / no me lo digas, siéntate.",
+   "blurb": "Утвердительный и отрицательный повелительный: ven / no vengas, dímelo / no me lo digas, siéntate; ¡que te calles!, ¡a comer!.",
    "ref": {
     "label": "Раздел 4",
     "url": "https://spanish.f-y.name/04.html"
    },
-   "count": 29,
+   "count": 34,
    "slug": "imperativo",
    "group": "formas"
   },
@@ -264,12 +264,12 @@
   {
    "id": "acentos",
    "title": "Ударения и написание",
-   "blurb": "Где ставить тильду (tú/tu, sé/se, qué/que, más/mas), ударение по правилам, слова с h и b/v.",
+   "blurb": "Где ставить тильду (tú/tu, sé/se, qué/que, más/mas), ударение по правилам, слова с h и b/v, y → e, o → u.",
    "ref": {
     "label": "Разделы 40–41",
     "url": "https://spanish.f-y.name/40.html#гласные-и-ударение"
    },
-   "count": 48,
+   "count": 52,
    "slug": "acentos",
    "group": "chisla"
   },
@@ -281,7 +281,7 @@
     "label": "Разделы 42–45",
     "url": "https://spanish.f-y.name/42.html"
    },
-   "count": 35,
+   "count": 38,
    "slug": "numeros",
    "group": "chisla"
   },
@@ -485,7 +485,7 @@
     "label": "Раздел 52",
     "url": "https://spanish.f-y.name/52.html#вести-разговор"
    },
-   "count": 12,
+   "count": 14,
    "slug": "conversacion",
    "group": "rech"
   },
@@ -500,6 +500,18 @@
    "count": 17,
    "slug": "dialogos",
    "group": "rech"
+  },
+  {
+   "id": "infinitivo",
+   "title": "Инфинитив и герундий",
+   "blurb": "Al llegar, de haberlo sabido, con llamar basta: инфинитив вместо придаточного и где герундий не подходит.",
+   "ref": {
+    "label": "Раздел 4",
+    "url": "https://spanish.f-y.name/04.html#инфинитив-вместо-придаточного"
+   },
+   "count": 17,
+   "slug": "infinitivo",
+   "group": "formas"
   }
  ],
  "speed": {

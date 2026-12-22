@@ -1,7 +1,7 @@
 {
  "id": "imperativo",
  "title": "Imperativo с местоимениями",
- "blurb": "Утвердительный и отрицательный повелительный: ven / no vengas, dímelo / no me lo digas, siéntate.",
+ "blurb": "Утвердительный и отрицательный повелительный: ven / no vengas, dímelo / no me lo digas, siéntate; ¡que te calles!, ¡a comer!.",
  "ref": {
   "label": "Раздел 4",
   "url": "https://spanish.f-y.name/04.html"
@@ -140,6 +140,26 @@
    ],
    "ru": "Не кричите.",
    "why": "Отрицание vosotros — Subjuntivo: no gritéis."
+  },
+  {
+   "id": "form-013",
+   "sub": "form",
+   "q": "¡Que ___ (descansar, tú)!",
+   "a": [
+    "descanses"
+   ],
+   "ru": "Хорошего отдыха!",
+   "why": "Пожелание — que + Subjuntivo."
+  },
+  {
+   "id": "form-014",
+   "sub": "form",
+   "q": "¡Date prisa, que ___ (cerrar, ellos)!",
+   "a": [
+    "cierran"
+   ],
+   "ru": "Поторопись, а то закроют!",
+   "why": "Здесь que вводит довод, а не приказ, — Indicativo."
   },
   {
    "id": "choose-001",
@@ -320,6 +340,51 @@
    ],
    "ru": "Успокойся! (Сиди спокойно!)",
    "why": "Estar в Imperativo tú — estate (с местоимением te)."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "¡Cállate! ¡___!",
+   "opts": [
+    "Que te calles",
+    "Que te callas",
+    "Te calles"
+   ],
+   "a": [
+    "Que te calles"
+   ],
+   "ru": "Замолчи! Да замолчи ты!",
+   "why": "Повторённый приказ — que + Subjuntivo."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Que ___ el siguiente.",
+   "opts": [
+    "pase",
+    "pasa",
+    "pasar"
+   ],
+   "a": [
+    "pase"
+   ],
+   "ru": "Пусть войдёт следующий.",
+   "why": "«Пусть» — que + Subjuntivo."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "¡Niños, ___ comer!",
+   "opts": [
+    "a",
+    "para",
+    "de"
+   ],
+   "a": [
+    "a"
+   ],
+   "ru": "Дети, за стол!",
+   "why": "Позвать к делу — a + инфинитив."
   },
   {
    "id": "translate-001",

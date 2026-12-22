@@ -399,6 +399,51 @@
    "why": "Un millón de euros. Mil — без de: mil euros."
   },
   {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "El siglo XXI se lee «siglo ___».",
+   "opts": [
+    "veintiuno",
+    "vigesimoprimero",
+    "veintiún"
+   ],
+   "a": [
+    "veintiuno"
+   ],
+   "ru": "Двадцать первый век.",
+   "why": "После десяти века читают количественным числительным."
+  },
+  {
+   "id": "choose-027",
+   "sub": "choose",
+   "q": "Felipe VI se lee «Felipe ___».",
+   "opts": [
+    "sexto",
+    "seis",
+    "el seis"
+   ],
+   "a": [
+    "sexto"
+   ],
+   "ru": "Филипп Шестой.",
+   "why": "До десяти имена королей читают порядковым числительным."
+  },
+  {
+   "id": "choose-028",
+   "sub": "choose",
+   "q": "___ hermanos viven fuera.",
+   "opts": [
+    "Ambos",
+    "Los ambos",
+    "Ambos los"
+   ],
+   "a": [
+    "Ambos"
+   ],
+   "ru": "Оба брата живут не здесь.",
+   "why": "Ambos стоит без артикля."
+  },
+  {
    "id": "form-001",
    "sub": "form",
    "q": "15 → ___",

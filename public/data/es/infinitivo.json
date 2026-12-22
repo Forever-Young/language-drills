@@ -1,0 +1,256 @@
+{
+ "id": "infinitivo",
+ "title": "Инфинитив и герундий",
+ "blurb": "Al llegar, de haberlo sabido, con llamar basta: инфинитив вместо придаточного и где герундий не подходит.",
+ "ref": {
+  "label": "Раздел 4",
+  "url": "https://spanish.f-y.name/04.html#инфинитив-вместо-придаточного"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  },
+  {
+   "id": "form",
+   "label": "Вписать форму"
+  },
+  {
+   "id": "error",
+   "label": "Исправить фразу",
+   "kind": "error"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ salir, apaga la luz.",
+   "opts": [
+    "Al",
+    "Del",
+    "Cuando"
+   ],
+   "a": [
+    "Al"
+   ],
+   "ru": "Когда будешь уходить, выключи свет.",
+   "why": "Al + инфинитив — «когда». После cuando нужна личная форма: cuando salgas."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___ haberlo sabido, no habría venido.",
+   "opts": [
+    "De",
+    "Al",
+    "Sin"
+   ],
+   "a": [
+    "De"
+   ],
+   "ru": "Знал бы я, не пришёл бы.",
+   "why": "De + инфинитив — «если»."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Me perdí el principio ___ llegar tarde.",
+   "opts": [
+    "por",
+    "para",
+    "de"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "Я пропустил начало, потому что опоздал.",
+   "why": "Причина — por, para — цель."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "___ llamar un día antes, basta.",
+   "opts": [
+    "Con",
+    "Por",
+    "Al"
+   ],
+   "a": [
+    "Con"
+   ],
+   "ru": "Достаточно позвонить за день.",
+   "why": "Con + инфинитив + basta — «достаточно»."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Se fue ___ despedirse.",
+   "opts": [
+    "sin",
+    "no",
+    "de"
+   ],
+   "a": [
+    "sin"
+   ],
+   "ru": "Он ушёл не попрощавшись.",
+   "why": "«Не сделав» — sin + инфинитив."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "___ más verla, la reconocí.",
+   "opts": [
+    "Nada",
+    "Algo",
+    "Todo"
+   ],
+   "a": [
+    "Nada"
+   ],
+   "ru": "Я узнал её, как только увидел.",
+   "why": "Nada más + инфинитив — «как только»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Mi abuelo está ___ en el sofá.",
+   "opts": [
+    "sentado",
+    "sentando",
+    "sentar"
+   ],
+   "a": [
+    "sentado"
+   ],
+   "ru": "Дедушка сидит на диване.",
+   "why": "Поза — причастие."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Compré una caja ___ libros antiguos.",
+   "opts": [
+    "que contenía",
+    "conteniendo",
+    "conteniente"
+   ],
+   "a": [
+    "que contenía"
+   ],
+   "ru": "Я купил коробку, в которой были старые книги.",
+   "why": "«Какую?» — que + глагол, а не герундий."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___ la cena, salimos a pasear.",
+   "opts": [
+    "Terminada",
+    "Terminado",
+    "Terminando de"
+   ],
+   "a": [
+    "Terminada"
+   ],
+   "ru": "Поужинав, мы пошли гулять.",
+   "why": "Причастие согласуется: la cena — terminada."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "De seguir así, no llegaremos.",
+   "opts": [
+    "Если так пойдёт дальше, мы не успеем.",
+    "Мы идём дальше и не успеваем.",
+    "Мы следуем за вами."
+   ],
+   "a": [
+    "Если так пойдёт дальше, мы не успеем."
+   ],
+   "why": "De + инфинитив — условие."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Al entrar la profesora, todos se callaron.",
+   "opts": [
+    "Когда вошла учительница, все замолчали.",
+    "Войдя, все замолчали при учительнице.",
+    "Учительница вошла и замолчала."
+   ],
+   "a": [
+    "Когда вошла учительница, все замолчали."
+   ],
+   "why": "Вошла учительница: другого человека называют после инфинитива."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Lávate las manos antes de ___ (comer).",
+   "a": [
+    "comer"
+   ],
+   "ru": "Помой руки перед едой.",
+   "why": "После предлога — инфинитив."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Al ___ (ver) el precio, se fue.",
+   "a": [
+    "ver"
+   ],
+   "ru": "Увидев цену, он ушёл.",
+   "why": "Al + инфинитив."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Una vez ___ (firmar) los contratos, no hay vuelta atrás.",
+   "a": [
+    "firmados"
+   ],
+   "ru": "Когда договоры подписаны, назад дороги нет.",
+   "why": "Причастие согласуется: los contratos firmados."
+  },
+  {
+   "id": "error-001",
+   "sub": "error",
+   "q": "Fumando es malo para la salud.",
+   "a": [
+    "Fumar es malo para la salud.",
+    "El fumar es malo para la salud."
+   ],
+   "ru": "Курить вредно для здоровья.",
+   "why": "Подлежащее — инфинитив."
+  },
+  {
+   "id": "error-002",
+   "sub": "error",
+   "q": "Después de comiendo, dormimos un rato.",
+   "a": [
+    "Después de comer, dormimos un rato.",
+    "Después de comer dormimos un rato."
+   ],
+   "ru": "После еды мы немного поспали.",
+   "why": "После предлога — инфинитив."
+  },
+  {
+   "id": "error-003",
+   "sub": "error",
+   "q": "El gato está tumbando en la cama.",
+   "a": [
+    "El gato está tumbado en la cama."
+   ],
+   "ru": "Кот лежит на кровати.",
+   "why": "Поза — причастие: tumbado."
+  }
+ ]
+}

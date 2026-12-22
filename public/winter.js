@@ -41,10 +41,10 @@
   const run = () => { cancelAnimationFrame(raf); if (root.classList.contains("winter") && !still.matches) { last = performance.now(); raf = requestAnimationFrame(step); } else draw(); };
 
   const button = document.createElement("button");
-  button.type = "button"; button.className = "winter-toggle"; button.textContent = "❄\uFE0E"; button.setAttribute("aria-label", "Зимнее оформление"); button.title = "Зимнее оформление";
-  const set = (on) => { root.classList.toggle("winter", on); canvas.hidden = !on; button.setAttribute("aria-pressed", String(on)); run(); };
+  button.type = "button"; button.className = "icon-btn"; button.textContent = "❄\uFE0E"; button.setAttribute("aria-label", "Зимнее оформление"); button.title = "Зимнее оформление";
+  const set = (on) => { root.classList.toggle("winter", on); canvas.hidden = !on; button.classList.toggle("on", on); button.setAttribute("aria-pressed", String(on)); run(); };
   button.onclick = () => { const on = !root.classList.contains("winter"); try { on ? localStorage.removeItem("winter") : localStorage.setItem("winter", "off"); } catch {} set(on); };
-  document.body.prepend(canvas); document.querySelector(".topbar .right").append(button);
+  document.body.prepend(canvas); document.querySelector(".theme-toggle").before(button);
   let off = false; try { off = localStorage.getItem("winter") === "off"; } catch {}
   addEventListener("resize", resize); still.addEventListener("change", run); set(!off); resize();
 })();

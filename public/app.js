@@ -215,16 +215,13 @@ const Account = {
   },
 };
 
+// The account button in the corner: outlined for browser mode, filled when signed in.
 function renderModeBox() {
-  const box = $("mode-box");
-  if (Account.effectiveMode() === "account") {
-    const who = Account.user.name || Account.user.email || "аккаунт";
-    box.innerHTML = `☁️ ${esc(who)} · <button class="link" id="mb-menu">Аккаунт</button>`;
-    $("mb-menu").onclick = accountMenu;
-  } else {
-    box.innerHTML = `💾 В этом браузере · <button class="link" id="mb-choose">Изменить</button>`;
-    $("mb-choose").onclick = chooseMode;
-  }
+  const btn = $("account-btn"), signedIn = Account.effectiveMode() === "account";
+  const label = signedIn ? `Аккаунт: ${Account.user.name || Account.user.email || "вход выполнен"}` : "Аккаунт. Прогресс хранится в этом браузере";
+  btn.classList.toggle("on", signedIn);
+  btn.title = label; btn.setAttribute("aria-label", label);
+  btn.onclick = signedIn ? accountMenu : chooseMode;
 }
 
 function dialog(title, bodyHtml, buttons) {
@@ -254,7 +251,8 @@ async function chooseMode() {
   const canSign = Account.canSignIn;
   const choice = await dialog(
     "Где хранить прогресс?",
-    `<p><b>В этом браузере</b> — без входа и без сервера. Прогресс виден только на этом устройстве и пропадёт, если очистить данные браузера.</p>
+    `${Account.mode ? "<p>Сейчас прогресс хранится в этом браузере.</p>" : ""}
+     <p><b>В этом браузере</b> — без входа и без сервера. Прогресс виден только на этом устройстве и пропадёт, если очистить данные браузера.</p>
      <p><b>В аккаунте</b> — нужен вход. Прогресс хранится на сервере и доступен на любом устройстве. Прогресс из браузера можно будет перенести.</p>
      ${canSign ? "" : `<p class="muted">Вход пока не настроен, доступен только режим браузера.</p>`}`,
     [

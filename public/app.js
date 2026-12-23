@@ -595,6 +595,61 @@ function renderTopics() {
   show("topics");
 }
 
+// ---------- practice calendar ----------
+// Dates step by calendar day, not by 24 hours: days are 23 or 25 hours long when
+// the clocks change.
+
+const CAL_WEEKS = 5;
+const MONTHS = ["янв", "фев", "мар", "апр", "мая", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"];
+const addDays = (date, n) => new Date(date.getFullYear(), date.getMonth(), date.getDate() + n);
+const mondayOf = (date) => addDays(date, -((date.getDay() + 6) % 7));
+const daysAgo = (now, n) => today(addDays(new Date(now), -n).getTime());
+
+function practiceSummary(days, now) {
+  let active30 = 0, answers30 = 0;
+  for (let i = 0; i < 30; i++) { const d = days[daysAgo(now, i)]; if (d) { active30++; answers30 += d.n; } }
+  const first = days[today(now)] ? 0 : 1;
+  let streak = 0;
+  while (days[daysAgo(now, first + streak)]) streak++;
+  const all = Object.values(days);
+  return { active30, answers30, streak, activeAll: all.length, answersAll: all.reduce((n, d) => n + d.n, 0) };
+}
+
+// Page 0 ends with the current week; the last page holds the first day of practice.
+function lastPracticePage(days, now) {
+  const first = Object.keys(days).sort()[0];
+  if (!first) return 0;
+  const [y, m, d] = first.split("-").map(Number);
+  const weeks = Math.round((mondayOf(new Date(now)) - mondayOf(new Date(y, m - 1, d))) / (7 * DAY));
+  return Math.max(0, Math.floor(weeks / CAL_WEEKS));
+}
+
+// One row per week (Mon–Sun), one cell per day.
+function practiceCalendar(days, now, page) {
+  const level = (d) => (!d ? 0 : d.n < 10 ? 1 : d.n < 30 ? 2 : 3);
+  const short = (date) => `${date.getDate()} ${MONTHS[date.getMonth()]}`;
+  const full = (date) => `${short(date)} ${date.getFullYear()}`;
+  const from = addDays(mondayOf(new Date(now)), -7 * (CAL_WEEKS * (page + 1) - 1));
+  const to = page ? addDays(from, 7 * CAL_WEEKS - 1) : new Date(now);
+  const rows = [];
+  for (let w = 0; w < CAL_WEEKS; w++) {
+    const start = addDays(from, w * 7);
+    const cells = [];
+    for (let i = 0; i < 7; i++) {
+      const date = addDays(start, i);
+      if (date.getTime() > now) { cells.push(`<span class="day future"></span>`); continue; }
+      const key = today(date.getTime());
+      const d = days[key];
+      const label = `${full(date)}: ${d ? `${d.n} ответов, верно ${d.ok}` : "нет занятий"}`;
+      cells.push(`<span class="day l${level(d)}${key === today(now) ? " today" : ""}" title="${label}" aria-label="${label}">${date.getDate()}</span>`);
+    }
+    rows.push(`<span class="wk">${short(start)}</span>${cells.join("")}`);
+  }
+  const dow = ["пн", "вт", "ср", "чт", "пт", "сб", "вс"].map((d) => `<span class="dow">${d}</span>`).join("");
+  const sameYear = from.getFullYear() === to.getFullYear();
+  return { period: `${sameYear ? short(from) : full(from)} — ${full(to)}`, cells: `<span></span>${dow}${rows.join("")}` };
+}
+
 async function renderStats() {
   const t = State.topics;
   const now = Date.now();
@@ -622,47 +677,24 @@ async function renderStats() {
   const subRows = [...bySub.entries()].sort((a, b) => b[1].wrong / b[1].answers - a[1].wrong / a[1].answers)
     .map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v.answers}</td><td>${v.wrong}</td><td>${pct(v.answers - v.wrong, v.answers)}</td></tr>`).join("");
 
-  // Last 5 weeks of practice: one row per week (Mon–Sun), one cell per day.
-  const days = Store.days;
-  const MONTHS = ["янв", "фев", "мар", "апр", "мая", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"];
-  const level = (d) => (!d ? 0 : d.n < 10 ? 1 : d.n < 30 ? 2 : 3);
-  const nowDate = new Date(now);
-  const monday = new Date(nowDate.getFullYear(), nowDate.getMonth(), nowDate.getDate() - ((nowDate.getDay() + 6) % 7) - 28);
-  const weeks = [];
-  for (let w = 0; w < 5; w++) {
-    const start = new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + w * 7);
-    const cells = [];
-    for (let i = 0; i < 7; i++) {
-      const date = new Date(start.getFullYear(), start.getMonth(), start.getDate() + i);
-      const key = today(date.getTime());
-      const d = days[key];
-      const future = date.getTime() > now;
-      const label = `${date.getDate()} ${MONTHS[date.getMonth()]}: ${d ? `${d.n} ответов, верно ${d.ok}` : "нет занятий"}`;
-      cells.push(future
-        ? `<span class="day future"></span>`
-        : `<span class="day l${level(d)}${key === today(now) ? " today" : ""}" title="${label}" aria-label="${label}">${date.getDate()}</span>`);
-    }
-    weeks.push(`<span class="wk">${start.getDate()} ${MONTHS[start.getMonth()]}</span>${cells.join("")}`);
-  }
-  let active30 = 0, answers30 = 0;
-  for (let i = 0; i < 30; i++) { const d = days[today(now - i * DAY)]; if (d) { active30++; answers30 += d.n; } }
-  let streak = 0;
-  for (let i = days[today(now)] ? 0 : 1; days[today(now - i * DAY)]; i++) streak++;
-  const calendar = `
-    <div class="cal">
-      <span></span>${["пн", "вт", "ср", "чт", "пт", "сб", "вс"].map((d) => `<span class="dow">${d}</span>`).join("")}
-      ${weeks.join("")}
-    </div>
-    <p class="legend muted small">Клетка — день, число — дата, рамка — сегодня. Цвет — сколько ответов:
-      <span class="day l0"></span> нет <span class="day l1"></span> 1–9 <span class="day l2"></span> 10–29 <span class="day l3"></span> 30 и больше</p>`;
+  const { active30, answers30, streak, activeAll, answersAll } = practiceSummary(Store.days, now);
+  const lastPage = lastPracticePage(Store.days, now);
 
   $("screen-setup").innerHTML = `
     <p><a data-link href="/${State.lang}/">←&nbsp;Все темы</a></p>
     <h1>Статистика</h1>
     <p class="lead">${esc(State.langInfo.name)} · ${Account.effectiveMode() === "account" ? "прогресс аккаунта" : "прогресс этого браузера"}</p>
-    <h2>Занятия за 5 недель</h2>
-    ${calendar}
-    <p class="muted">За 30 дней: дней с занятиями ${active30}, ответов ${answers30}. Дней подряд: ${streak}.</p>
+    <h2>Занятия</h2>
+    <div class="cal-nav">
+      ${lastPage ? `<button type="button" class="icon-btn" id="cal-older" aria-label="Раньше" title="Раньше">←</button>` : ""}
+      <span id="cal-period" aria-live="polite"></span>
+      ${lastPage ? `<button type="button" class="icon-btn" id="cal-newer" aria-label="Позже" title="Позже">→</button>` : ""}
+    </div>
+    <div class="cal" id="cal"></div>
+    <p class="legend muted small">Клетка — день, число — дата, рамка — сегодня. Цвет — сколько ответов:
+      <span class="day l0"></span> нет <span class="day l1"></span> 1–9 <span class="day l2"></span> 10–29 <span class="day l3"></span> 30 и больше</p>
+    <p class="muted">За 30 дней: дней с занятиями ${active30}, ответов ${answers30}. Дней подряд: ${streak}.<br>
+    За всё время: дней с занятиями ${activeAll}, ответов ${answersAll}.</p>
     <h2>Темы</h2>
     <div class="table-wrap"><table class="stats">
       <thead><tr><th>Тема</th><th>Освоено</th><th>Трудные</th><th>Повтор</th><th>Новые</th><th>Верно</th></tr></thead>
@@ -673,6 +705,19 @@ async function renderStats() {
       <tbody>${subRows}</tbody></table></div>` : `<p class="muted">Пока нет ответов.</p>`}
     <p class="muted small">Освоено — 3 верных ответа подряд. Трудные — были ошибки, и ещё нет двух верных ответов подряд.
     Повтор — подошёл срок повторить: после каждого верного ответа подряд упражнение возвращается позже (через 1, 3, 7, 21, 60 дней), после ошибки — сразу.</p>`;
+  const days = Store.days;
+  let page = 0;
+  const drawCalendar = () => {
+    const { period, cells } = practiceCalendar(days, now, page);
+    $("cal").innerHTML = cells;
+    $("cal-period").textContent = period;
+    if (lastPage) { $("cal-older").disabled = page >= lastPage; $("cal-newer").disabled = page <= 0; }
+  };
+  if (lastPage) {
+    $("cal-older").onclick = () => { page++; drawCalendar(); };
+    $("cal-newer").onclick = () => { page--; drawCalendar(); };
+  }
+  drawCalendar();
   document.title = `Статистика · ${State.langInfo.name} · Тренажёр`;
   show("setup");
 }

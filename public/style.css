@@ -103,6 +103,9 @@ footer a { color: var(--muted); }
 .center { text-align: center; }
 .small { font-size: .85rem; }
 .seg input:disabled + span { opacity: .45; cursor: default; }
+.cal-nav { display: flex; align-items: center; gap: .6rem; margin-bottom: .6rem; }
+.cal-nav .icon-btn { font-size: 1.1rem; padding: .45rem .8rem; }
+.cal-nav .icon-btn:disabled { opacity: .4; cursor: default; }
 .cal { display: grid; grid-template-columns: auto repeat(7, 2rem); gap: 4px; align-items: center; justify-content: start; }
 .cal .dow { font-size: .75rem; color: var(--muted); text-align: center; }
 .cal .wk { font-size: .75rem; color: var(--muted); padding-right: .4rem; white-space: nowrap; }

@@ -12,6 +12,7 @@ const SESSION_DAYS = 90;
 const LANG_RE = /^[a-z]{2,3}$/;
 const ITEM_RE = /^[\w-]{1,80}\/[\w-]{1,80}$/;
 const MAX_ITEMS = 5000;
+const MAX_DAYS = 5000; // more than 13 years of daily practice
 const LINK_MINUTES = 15;
 const NEXT_COOKIE = "drills_next";
 const NEXT_RE = /^\/(?:[a-z]{2,3}(?:\/[a-z0-9-]{0,80})?)?$/;
@@ -207,7 +208,7 @@ function cleanDays(days) {
   if (days === undefined) return {};
   if (!days || typeof days !== "object" || Array.isArray(days)) return null;
   const entries = Object.entries(days);
-  if (entries.length > 800) return null;
+  if (entries.length > MAX_DAYS) return null;
   const int = (v) => (Number.isFinite(v) && v >= 0 ? Math.min(Math.floor(v), 1e6) : 0);
   const out = {};
   for (const [day, d] of entries) {

@@ -593,6 +593,7 @@ function renderTopics() {
   }
   document.title = `${State.langInfo.name} · Тренажёр`;
   show("topics");
+  markDailyDone();
 }
 
 // ---------- practice calendar ----------
@@ -1004,17 +1005,43 @@ const COUNTS = `<fieldset><legend>Сколько вопросов</legend><div c
   ${[10, 20, 40].map((n, i) => `<label><input type="radio" name="n" value="${n}" ${i === 0 ? "checked" : ""}><span>${n}</span></label>`).join("")}
 </div></fieldset>`;
 
+const DAILY_COUNT = 10;
+
+function dailyItems(topics, date) {
+  const random = seeded(`${State.lang} ${date}`);
+  return shuffle(topics, random)
+    .map((t) => t.items.filter((i) => !isAudio(i)))
+    .filter((list) => list.length).slice(0, DAILY_COUNT)
+    .map((list) => list[Math.floor(random() * list.length)]);
+}
+
+// Done when every question was answered on that date. This comes from the stored
+// progress, so an account knows it on every device.
+const dailyDone = (items, date) => items.every((i) => { const s = Store.stats(i.key); return s && today(s.last) === date; });
+
+// The card on the language page. Topics are loaded only when there were enough answers today.
+async function markDailyDone() {
+  const date = today(), small = document.querySelector("#screen-topics .starts a[href$='/today'] small");
+  const day = Store.days[date];
+  if (!small || !day || day.n < DAILY_COUNT) return;
+  const topics = await loadAll().catch(() => null);
+  if (topics && small.isConnected && dailyDone(dailyItems(topics, date), date)) small.textContent = "✓ Сегодня пройдено, завтра будут новые вопросы";
+}
+
 async function renderToday() {
   const topics = await loadAll();
   const date = today();
-  const random = seeded(`${State.lang} ${date}`);
-  const items = shuffle(topics, random)
-    .map((t) => t.items.filter((i) => !isAudio(i)))
-    .filter((list) => list.length).slice(0, 10)
-    .map((list) => list[Math.floor(random() * list.length)]);
+  const items = dailyItems(topics, date);
   const title = `Задание дня, ${date.split("-").reverse().slice(0, 2).join(".")}`;
-  renderIntro(title, "Десять вопросов из разных тем. Сегодня они одинаковые у всех, завтра будут другие. Страницу можно добавить в закладки.", "",
-    () => start({ title, again: renderToday, once: true }, items));
+  const begin = () => start({ title, again: renderToday, once: true }, items);
+  if (!dailyDone(items, date)) {
+    renderIntro(title, "Десять вопросов из разных тем. Сегодня они одинаковые у всех, завтра будут другие. Страницу можно добавить в закладки.", "", begin);
+    return;
+  }
+  renderIntro(title, "✓ Сегодня вы уже прошли это задание. Пройти ещё раз? Вопросы будут те же, новые появятся завтра.", "", begin);
+  // Another practice is the main button here, so a habitual tap does not start a repeat.
+  $("setup-form").innerHTML = `<div class="row"><a class="btn" data-link href="/${State.lang}/training">Общая тренировка&nbsp;→</a>
+    <button class="ghost" type="submit">Пройти ещё раз</button></div>`;
 }
 
 async function renderTraining() {

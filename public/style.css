@@ -59,7 +59,7 @@ i.letter { font-weight: 700; }
 .icon-btn.on svg { fill: currentColor; }
 button.link { font: inherit; background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; cursor: pointer; }
 a.card { display: block; text-decoration: none; }
-a.ghost { text-decoration: none; display: inline-block; }
+a.ghost, a.btn { text-decoration: none; display: inline-block; }
 .groups { display: flex; flex-wrap: wrap; gap: .3rem 1rem; justify-content: center; margin: 1rem 0; }
 #screen-topics h2 { scroll-margin-top: .5rem; }
 #screen-topics h2:focus { outline: none; }

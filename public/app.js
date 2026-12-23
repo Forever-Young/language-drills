@@ -435,8 +435,8 @@ function check(item, answer) {
   const a = norm(answer);
   if (!a) return null;
   // Options can differ only in a capital letter, so they are compared as they are.
-  if (item.opts) return { ok: item.a.includes(answer), exact: true };
-  for (const right of item.a) if (norm(right) === a) return { ok: true, exact: true };
+  if (item.opts) return { ok: item.a.includes(answer), exact: true, right: answer };
+  for (const right of item.a) if (norm(right) === a) return { ok: true, exact: true, right };
   // An option is clicked, not typed: hablo and habló are different answers there.
   if (!item.strict) for (const right of item.a) if (stripAccents(norm(right)) === stripAccents(a)) return { ok: true, exact: false, right };
   return { ok: false };
@@ -501,7 +501,7 @@ const sentenceWith = (item, answer) => answer === "—"
 const subOf = (item) => item.topic.subs.find((s) => s.id === item.sub);
 const kindOf = (item) => subOf(item).kind || (item.sub === "translate" ? "translate" : "gap");
 const isAudio = (item) => ["dictation", "hear"].includes(kindOf(item));
-const fullAnswer = (item) => (kindOf(item) === "gap" ? sentenceWith(item, item.a[0]) : item.a[0]);
+const fullAnswer = (item, right = item.a[0]) => (kindOf(item) === "gap" ? sentenceWith(item, right) : right);
 
 // ---------- screens and routing ----------
 
@@ -792,7 +792,7 @@ function start(from, items) {
 function renderQuestion() {
   const S = State.session;
   const item = S.items[S.i];
-  S.answered = false;
+  S.answered = false; S.shown = null;
   $("q-count").textContent = `${S.i + 1} / ${S.items.length}`;
   $("q-score").textContent = `Верно: ${S.right}`;
   $("q-progress").style.width = `${(S.i / S.items.length) * 100}%`;
@@ -885,13 +885,17 @@ function answer(value, button) {
     $("q-input").disabled = true;
     $("q-form").querySelector("button[type=submit]").disabled = true;
   }
-  const main = fullAnswer(item);
+  // Of several right answers, show the one the person gave; the rest go below.
+  const right = res.ok ? res.right : item.a[0];
+  const main = fullAnswer(item, right);
+  S.shown = right;
   let html;
   if (res.ok && res.exact) html = `<p><b>Верно.</b> ${esc(main)}</p>`;
   else if (res.ok) html = `<p><b>Верно, но проверьте ударение:</b> ${esc(res.right)}</p>`;
   else html = `<p><b>Правильно:</b> ${esc(main)}</p>`;
   if (item.a.length > 1) {
-    const rest = kind === "gap" ? item.a.slice(1).join(", ") : item.a.slice(1, 4).join(" · ");
+    const others = item.a.filter((a) => a !== right);
+    const rest = kind === "gap" ? others.join(", ") : others.slice(0, 3).join(" · ");
     html += `<p class="muted">${kind === "gap" ? "Также подходит" : "Другие варианты"}: ${esc(rest)}</p>`;
   }
   if (isAudio(item) && item.ru) html += `<p class="muted">${mark(item.ru)}</p>`;
@@ -938,7 +942,9 @@ function speak() {
   const S = State.session;
   const item = S.items[S.i];
   // "What does it mean" has a Russian answer: read the Spanish question instead.
-  const u = new SpeechSynthesisUtterance(/[а-яё]/i.test(fullAnswer(item)) ? item.q : fullAnswer(item));
+  // An audio task keeps reading its own phrase; elsewhere it is the answer on the screen.
+  const phrase = fullAnswer(item, (!isAudio(item) && S.shown) || item.a[0]);
+  const u = new SpeechSynthesisUtterance(/[а-яё]/i.test(phrase) ? item.q : phrase);
   const tag = SPEECH[State.lang] || State.lang;
   u.lang = tag;
   const voices = speechSynthesis.getVoices();

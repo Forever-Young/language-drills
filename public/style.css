@@ -31,6 +31,7 @@ label.check { display: block; margin: .25rem 0; cursor: pointer; }
 .progress { height: 4px; background: var(--soft); border-radius: 2px; margin: .4rem 0 1rem; }
 .progress div { height: 100%; width: 0; background: var(--accent); border-radius: 2px; transition: width .2s; }
 .sub-label { color: var(--muted); font-size: .85rem; margin: 0; }
+.q-do { font-weight: 600; font-size: .95rem; margin: .6rem 0 0; }
 .question { font-size: 1.35rem; margin: .3rem 0; }
 .question .gap { display: inline-block; min-width: 3.5em; border-bottom: 2px solid var(--accent); text-align: center; }
 .hint { color: var(--muted); margin: 0 0 1rem; }

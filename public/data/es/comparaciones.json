@@ -315,12 +315,13 @@
   {
    "id": "form-005",
    "sub": "form",
-   "q": "El servicio fue ___ (superlativo culto de malo).",
+   "q": "El servicio fue ___ (malo).",
    "a": [
-    "pésimo"
+    "pésimo",
+    "malísimo"
    ],
-   "ru": "Обслуживание было ужасным.",
-   "why": "Книжная крайняя форма от malo — pésimo."
+   "ru": "Обслуживание было ужасным (одно слово: «очень плохой»).",
+   "why": "Книжная крайняя форма от malo — pésimo. Обычная форма malísimo тоже верна."
   }
  ]
 }

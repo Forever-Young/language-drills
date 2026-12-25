@@ -439,6 +439,20 @@ function check(item, answer) {
   for (const right of item.a) if (norm(right) === a) return { ok: true, exact: true, right };
   // An option is clicked, not typed: hablo and habló are different answers there.
   if (!item.strict) for (const right of item.a) if (stripAccents(norm(right)) === stripAccents(a)) return { ok: true, exact: false, right };
+  const kind = kindOf(item);
+  // The whole sentence instead of the gap alone is right too.
+  if (kind === "gap") {
+    for (const right of item.a) {
+      const whole = norm(sentenceWith(item, right));
+      if (whole === a) return { ok: true, exact: true, right };
+      if (!item.strict && stripAccents(whole) === stripAccents(a)) return { ok: true, exact: false, right };
+    }
+  }
+  // Only a part of the sentence was typed: ask for the rest, do not count it.
+  if (kind === "transform" || kind === "error") {
+    const words = (s) => ` ${stripAccents(norm(s)).replace(/'/g, "' ")} `;
+    if (item.a.some((right) => words(right).includes(words(answer)))) return { ok: false, partial: true };
+  }
   return { ok: false };
 }
 
@@ -501,6 +515,19 @@ const sentenceWith = (item, answer) => answer === "—"
 const subOf = (item) => item.topic.subs.find((s) => s.id === item.sub);
 const kindOf = (item) => subOf(item).kind || (item.sub === "translate" ? "translate" : "gap");
 const isAudio = (item) => ["dictation", "hear"].includes(kindOf(item));
+// What to do and how much to type: only the gap, or the whole sentence.
+function instruction(item) {
+  const kind = kindOf(item);
+  if (kind === "gap") {
+    if (item.opts) return "Выберите, что вставить в пропуск.";
+    return /___\s*\(/.test(item.q) ? "Впишите только пропущенное. В скобках — подсказка." : "Впишите только пропущенное.";
+  }
+  if (kind === "reply") return /[а-яё]/i.test(item.a[0]) ? "Выберите, что это значит." : "Выберите подходящую реплику.";
+  return {
+    translate: "Переведите всю фразу.", dictation: "Запишите всю фразу, которую услышали.", hear: "Выберите, что услышали.",
+    error: "Исправьте ошибку, остальную фразу оставьте.", transform: `${item.task} Напишите всю фразу целиком.`, build: "Соберите фразу из слов.",
+  }[kind];
+}
 const fullAnswer = (item, right = item.a[0]) => (kindOf(item) === "gap" ? sentenceWith(item, right) : right);
 
 // ---------- screens and routing ----------
@@ -804,10 +831,8 @@ function renderQuestion() {
     ? `<button type="button" class="ghost" id="q-play">🔊 Прослушать ещё раз</button>`
     : esc(kind === "build" ? item.ru : item.q).replace("___", '<span class="gap">&nbsp;</span>');
   // The translation would give a dictation away; it comes with the answer.
-  $("q-ru").innerHTML = mark({
-    translate: "Переведите.", dictation: "Запишите, что услышали.", hear: "Что вы услышали?",
-    error: `Исправьте ошибку. ${item.ru || ""}`, transform: `${item.task || ""} ${item.ru || ""}`.trim(), build: "Соберите фразу из слов.",
-  }[kind] || item.ru || "");
+  $("q-do").innerHTML = mark(instruction(item));
+  $("q-ru").innerHTML = isAudio(item) || kind === "build" ? "" : mark(item.ru || "");
   $("q-feedback").hidden = true;
   $("q-next").hidden = true;
   $("q-speak").hidden = true;
@@ -823,7 +848,7 @@ function renderQuestion() {
     renderBuild(item, opts);
   } else if (item.opts) {
     $("q-form").hidden = true;
-    for (const o of kind === "gap" ? item.opts : shuffle(item.opts)) {
+    for (const o of shuffle(item.opts)) {
       const b = document.createElement("button");
       b.type = "button"; b.textContent = o;
       b.onclick = () => answer(o, b);
@@ -832,6 +857,7 @@ function renderQuestion() {
   } else {
     $("q-form").hidden = false;
     $("q-input").value = kind === "error" ? item.q : "";
+    $("q-input").placeholder = kind === "gap" ? "Только пропущенное" : "Вся фраза";
     $("q-input").disabled = false;
     $("q-form").querySelector("button[type=submit]").disabled = false;
     $("q-input").focus();
@@ -869,6 +895,14 @@ function answer(value, button) {
   const item = S.items[S.i];
   const res = check(item, value);
   if (!res) return;
+  if (res.partial) {
+    const fb = $("q-feedback");
+    fb.className = "feedback";
+    fb.innerHTML = "<p>Это только часть. Напишите фразу целиком: ответ пока не засчитан.</p>";
+    fb.hidden = false;
+    $("q-input").focus();
+    return;
+  }
   S.answered = true; S.count++;
   Store.record(item.key, res.ok);
   if (res.ok) S.right++; else S.mistakes.push({ item, given: value });

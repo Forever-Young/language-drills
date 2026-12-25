@@ -373,6 +373,36 @@
     "Hace dos años que aprendo español."
    ],
    "why": "Llevar + время + gerundio или hace … que."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "El grifo gotea: ___ que arreglarlo.",
+   "opts": [
+    "debería",
+    "habrían",
+    "habría"
+   ],
+   "a": [
+    "habría"
+   ],
+   "ru": "Кран капает: надо бы его починить.",
+   "why": "«Надо бы» безлично — habría que."
+  },
+  {
+   "id": "choose-019",
+   "sub": "choose",
+   "q": "___ hablar con el casero, te lo aconsejo.",
+   "opts": [
+    "Deberías",
+    "Tendrías",
+    "Deberías que"
+   ],
+   "a": [
+    "Deberías"
+   ],
+   "ru": "Тебе бы стоило поговорить с хозяином, советую.",
+   "why": "Deberías + инфинитив, но tendrías que + инфинитив."
   }
  ]
 }

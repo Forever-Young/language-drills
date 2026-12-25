@@ -1,0 +1,290 @@
+{
+ "id": "todavia-ya",
+ "title": "Todavía или ya",
+ "blurb": "Todavía, ya, todavía no, ya no: «ещё», «уже», «ещё не», «больше не».",
+ "ref": {
+  "label": "Раздел 32",
+  "url": "https://spanish.f-y.name/32.html#todavía-ya-ещё-и-уже"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "meaning",
+   "label": "Что это значит",
+   "kind": "reply"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "___ vivo aquí, no me he mudado.",
+   "opts": [
+    "Ya no",
+    "Todavía no",
+    "Todavía"
+   ],
+   "a": [
+    "Todavía"
+   ],
+   "ru": "Я всё ещё живу здесь, я не переехал.",
+   "why": "Прежнее положение сохраняется — todavía."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___ vivo aquí: me mudé en marzo.",
+   "opts": [
+    "Todavía no",
+    "Ya no",
+    "Todavía"
+   ],
+   "a": [
+    "Ya no"
+   ],
+   "ru": "Я здесь больше не живу: я переехал в марте.",
+   "why": "«Больше не» — ya no."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "¿Has comido? — No, ___.",
+   "opts": [
+    "ya",
+    "ya no",
+    "todavía no"
+   ],
+   "a": [
+    "todavía no"
+   ],
+   "ru": "Ты поел? — Нет, ещё нет.",
+   "why": "«Ещё нет» — todavía no."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "¿Un cigarrillo? — No, gracias, ___ fumo: lo dejé hace un año.",
+   "opts": [
+    "todavía no",
+    "ya no",
+    "todavía"
+   ],
+   "a": [
+    "ya no"
+   ],
+   "ru": "Сигарету? — Нет, спасибо, я больше не курю: бросил год назад.",
+   "why": "Раньше курил, теперь нет — ya no."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "El tren ___ ha llegado; hay que esperar.",
+   "opts": [
+    "ya",
+    "ya no",
+    "todavía no"
+   ],
+   "a": [
+    "todavía no"
+   ],
+   "ru": "Поезд ещё не пришёл; надо ждать.",
+   "why": "Событие ожидается — todavía no."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Corre, el tren ___ está en el andén.",
+   "opts": [
+    "todavía no",
+    "ya",
+    "ya no"
+   ],
+   "a": [
+    "ya"
+   ],
+   "ru": "Беги, поезд уже на платформе.",
+   "why": "Положение изменилось — ya."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "No hagas ruido, el niño ___ duerme.",
+   "opts": [
+    "ya no",
+    "todavía",
+    "todavía no"
+   ],
+   "a": [
+    "todavía"
+   ],
+   "ru": "Не шуми, ребёнок ещё спит.",
+   "why": "«Всё ещё» — todavía."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "¡Hazlo ___! No puedo esperar más.",
+   "opts": [
+    "aún",
+    "ya",
+    "todavía"
+   ],
+   "a": [
+    "ya"
+   ],
+   "ru": "Сделай это сейчас же! Я больше не могу ждать.",
+   "why": "С приказом ya — «сейчас же»."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "¿Bajas? — ¡___ voy!",
+   "opts": [
+    "Todavía",
+    "Aún",
+    "Ya"
+   ],
+   "a": [
+    "Ya"
+   ],
+   "ru": "Спустишься? — Иду!",
+   "why": "Ya voy — «иду, сейчас»."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ahora no tengo tiempo; ___ te lo contaré.",
+   "opts": [
+    "ya",
+    "todavía",
+    "ya no"
+   ],
+   "a": [
+    "ya"
+   ],
+   "ru": "Сейчас нет времени; потом расскажу.",
+   "why": "С будущим ya — «потом, ещё успеется»."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "¿Iremos a la playa? — ___ veremos.",
+   "opts": [
+    "Aún",
+    "Todavía",
+    "Ya"
+   ],
+   "a": [
+    "Ya"
+   ],
+   "ru": "Поедем на пляж? — Там видно будет.",
+   "why": "Ya veremos — «посмотрим, там видно будет»."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ no he leído ese libro, pero lo empiezo hoy.",
+   "opts": [
+    "Todavía",
+    "Nunca",
+    "Ya"
+   ],
+   "a": [
+    "Todavía"
+   ],
+   "ru": "Я ещё не читал эту книгу, но сегодня начну.",
+   "why": "«Ещё не» — todavía no."
+  },
+  {
+   "id": "meaning-001",
+   "sub": "meaning",
+   "q": "Todavía no trabajo.",
+   "opts": [
+    "Я уже работаю.",
+    "Я ещё не начал работать.",
+    "Я больше не работаю."
+   ],
+   "a": [
+    "Я ещё не начал работать."
+   ],
+   "ru": "Я ещё не работаю.",
+   "why": "Todavía no — «ещё не»."
+  },
+  {
+   "id": "meaning-002",
+   "sub": "meaning",
+   "q": "Ya no trabajo.",
+   "opts": [
+    "Я всё ещё работаю.",
+    "Я ещё не начал работать.",
+    "Я больше не работаю."
+   ],
+   "a": [
+    "Я больше не работаю."
+   ],
+   "ru": "Я больше не работаю.",
+   "why": "Ya no — «больше не»."
+  },
+  {
+   "id": "meaning-003",
+   "sub": "meaning",
+   "q": "Ya te llamaré.",
+   "opts": [
+    "Я потом тебе позвоню.",
+    "Я больше не буду тебе звонить.",
+    "Я тебе уже позвонил."
+   ],
+   "a": [
+    "Я потом тебе позвоню."
+   ],
+   "ru": "Я потом тебе позвоню.",
+   "why": "Ya + будущее — «потом, в своё время»."
+  },
+  {
+   "id": "meaning-004",
+   "sub": "meaning",
+   "q": "¿Todavía estás aquí?",
+   "opts": [
+    "Ты ещё не ушёл?",
+    "Ты больше не здесь?",
+    "Ты уже пришёл?"
+   ],
+   "a": [
+    "Ты ещё не ушёл?"
+   ],
+   "ru": "Ты всё ещё здесь?",
+   "why": "Todavía — положение сохраняется, и это удивляет."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я ещё не готов.",
+   "a": [
+    "Todavía no estoy listo.",
+    "Todavía no estoy lista.",
+    "Aún no estoy listo.",
+    "Aún no estoy lista.",
+    "No estoy listo todavía.",
+    "No estoy lista todavía."
+   ],
+   "why": "«Ещё не» — todavía no или aún no."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Она здесь больше не живёт.",
+   "a": [
+    "Ya no vive aquí.",
+    "Ella ya no vive aquí."
+   ],
+   "why": "«Больше не» — ya no."
+  }
+ ]
+}

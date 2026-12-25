@@ -1,0 +1,328 @@
+{
+ "id": "habia-hubo",
+ "title": "Había или hubo, tener frío",
+ "blurb": "Hay в разных временах и состояния с tener: había gente, hubo un accidente, tengo prisa.",
+ "ref": {
+  "label": "Раздел 14",
+  "url": "https://spanish.f-y.name/14.html#безличное-haber"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Cuando entré, ___ tres personas en la sala.",
+   "opts": [
+    "había",
+    "hubieron",
+    "habían"
+   ],
+   "a": [
+    "había"
+   ],
+   "ru": "Когда я вошёл, в зале было три человека.",
+   "why": "Безличное haber всегда в единственном числе: había."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Anoche ___ un accidente en la autopista.",
+   "opts": [
+    "hubieron",
+    "hubo",
+    "había"
+   ],
+   "a": [
+    "hubo"
+   ],
+   "ru": "Вчера вечером на трассе произошла авария.",
+   "why": "Событие случилось — hubo."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "El año pasado ___ muchos cambios en la empresa.",
+   "opts": [
+    "habían",
+    "hubieron",
+    "hubo"
+   ],
+   "a": [
+    "hubo"
+   ],
+   "ru": "В прошлом году в компании было много изменений.",
+   "why": "Даже с множественным числом — hubo."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Mañana no ___ clases.",
+   "opts": [
+    "serán",
+    "habrán",
+    "habrá"
+   ],
+   "a": [
+    "habrá"
+   ],
+   "ru": "Завтра занятий не будет.",
+   "why": "Futuro от hay — habrá, только единственное число."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Hoy ___ dos retrasos.",
+   "opts": [
+    "han sido",
+    "han habido",
+    "ha habido"
+   ],
+   "a": [
+    "ha habido"
+   ],
+   "ru": "Сегодня было две задержки.",
+   "why": "Perfecto от hay — ha habido."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Va a ___ problemas.",
+   "opts": [
+    "estar",
+    "haber",
+    "ser"
+   ],
+   "a": [
+    "haber"
+   ],
+   "ru": "Будут проблемы.",
+   "why": "Ir a + haber: va a haber."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Espero que ___ sitio.",
+   "opts": [
+    "hay",
+    "haya",
+    "hayan"
+   ],
+   "a": [
+    "haya"
+   ],
+   "ru": "Надеюсь, место есть.",
+   "why": "После espero que — Subjuntivo: haya."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Si ___ tiempo, iríamos al museo.",
+   "opts": [
+    "hubiera",
+    "habría",
+    "hay"
+   ],
+   "a": [
+    "hubiera"
+   ],
+   "ru": "Если бы было время, мы бы пошли в музей.",
+   "why": "Нереальное условие: si + Imperfecto de Subjuntivo."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "El ascensor no funcionaba y ___ que subir a pie.",
+   "opts": [
+    "hubo",
+    "habían",
+    "hubieron"
+   ],
+   "a": [
+    "hubo"
+   ],
+   "ru": "Лифт не работал, и пришлось подниматься пешком.",
+   "why": "Hay que в прошедшем: hubo que — «пришлось»."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "En la puerta ___ un coche rojo; no sé de quién era.",
+   "opts": [
+    "había",
+    "habían",
+    "hubieron"
+   ],
+   "a": [
+    "había"
+   ],
+   "ru": "У входа стояла красная машина; не знаю чья.",
+   "why": "Обстановка — había."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ mucho frío; cierra la ventana, por favor.",
+   "opts": [
+    "Tengo",
+    "Soy",
+    "Estoy"
+   ],
+   "a": [
+    "Tengo"
+   ],
+   "ru": "Мне очень холодно; закрой окно, пожалуйста.",
+   "why": "«Мне холодно» — tener frío."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "En enero ___ mucho frío en Burgos.",
+   "opts": [
+    "tiene",
+    "está",
+    "hace"
+   ],
+   "a": [
+    "hace"
+   ],
+   "ru": "В январе в Бургосе очень холодно.",
+   "why": "О погоде — hace frío."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Cuidado, la sopa ___ muy caliente.",
+   "opts": [
+    "está",
+    "hace",
+    "tiene"
+   ],
+   "a": [
+    "está"
+   ],
+   "ru": "Осторожно, суп очень горячий.",
+   "why": "О предмете — estar + прилагательное."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Tengo ___ hambre.",
+   "opts": [
+    "muy",
+    "mucha",
+    "muchos"
+   ],
+   "a": [
+    "mucha"
+   ],
+   "ru": "Я очень голоден.",
+   "why": "После tener — существительное, поэтому mucha, а не muy."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Perdona, ___ prisa.",
+   "opts": [
+    "soy",
+    "estoy",
+    "tengo"
+   ],
+   "a": [
+    "tengo"
+   ],
+   "ru": "Извини, я спешу.",
+   "why": "«Спешить» — tener prisa."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "Tienes ___: me he equivocado.",
+   "opts": [
+    "razón",
+    "verdad",
+    "correcto"
+   ],
+   "a": [
+    "razón"
+   ],
+   "ru": "Ты прав: я ошибся.",
+   "why": "«Быть правым» — tener razón."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "En la fiesta ___ (haber) mucha gente y todos bailaban.",
+   "a": [
+    "había"
+   ],
+   "ru": "На празднике было много народу, и все танцевали.",
+   "why": "Фон рассказа — Imperfecto: había."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "El martes, de repente, ___ (haber) un apagón.",
+   "a": [
+    "hubo"
+   ],
+   "ru": "Во вторник вдруг отключилось электричество.",
+   "why": "Событие — Indefinido: hubo."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Los niños ___ (tener) sed; dales agua.",
+   "a": [
+    "tienen"
+   ],
+   "ru": "Дети хотят пить; дай им воды.",
+   "why": "Tener sed — «хотеть пить»."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Мне жарко.",
+   "a": [
+    "Tengo calor.",
+    "Yo tengo calor."
+   ],
+   "why": "«Мне жарко» — tener calor."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Ты прав.",
+   "a": [
+    "Tienes razón.",
+    "Tú tienes razón."
+   ],
+   "why": "«Быть правым» — tener razón."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "Там было три человека.",
+   "a": [
+    "Había tres personas.",
+    "Había tres personas allí.",
+    "Allí había tres personas.",
+    "Ahí había tres personas.",
+    "Había tres personas ahí."
+   ],
+   "why": "Había не меняется по числу."
+  }
+ ]
+}

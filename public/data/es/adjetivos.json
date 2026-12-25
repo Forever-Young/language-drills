@@ -1,0 +1,321 @@
+{
+ "id": "adjetivos",
+ "title": "Прилагательные: место и согласование",
+ "blurb": "Un viejo amigo или un amigo viejo, gran и grande, blusa y falda blancas: где стоит прилагательное и какая у него форма.",
+ "ref": {
+  "label": "Раздел 26",
+  "url": "https://spanish.f-y.name/26.html#до-или-после-существительного"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "Nos conocemos desde la escuela: es ___.",
+   "opts": [
+    "un amigo mayor",
+    "un viejo amigo",
+    "un amigo viejo"
+   ],
+   "a": [
+    "un viejo amigo"
+   ],
+   "ru": "Мы знакомы со школы: он мой давний друг.",
+   "why": "Viejo перед существительным — «давний», после — «пожилой»."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Perdió la casa y el trabajo. ¡___!",
+   "opts": [
+    "Pobre de hombre",
+    "Pobre hombre",
+    "Hombre pobre"
+   ],
+   "a": [
+    "Pobre hombre"
+   ],
+   "ru": "Он потерял дом и работу. Бедняга!",
+   "why": "Pobre перед существительным — «несчастный», после — «без денег»."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Nació en una familia sin dinero: era ___, pero muy alegre.",
+   "opts": [
+    "un pobre niño",
+    "un niño de pobre",
+    "un niño pobre"
+   ],
+   "a": [
+    "un niño pobre"
+   ],
+   "ru": "Он родился в семье без денег: был бедным, но очень весёлым ребёнком.",
+   "why": "Pobre после существительного — «без денег»."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "Einstein fue ___.",
+   "opts": [
+    "un grande científico",
+    "un gran científico",
+    "un científico grande"
+   ],
+   "a": [
+    "un gran científico"
+   ],
+   "ru": "Эйнштейн был великим учёным.",
+   "why": "Перед существительным grande сокращается до gran и значит «великий»."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Somos seis y dos perros: necesitamos ___.",
+   "opts": [
+    "un gran coche",
+    "un coche grande",
+    "un grande coche"
+   ],
+   "a": [
+    "un coche grande"
+   ],
+   "ru": "Нас шестеро и две собаки: нам нужна большая машина.",
+   "why": "Grande после существительного говорит о размере."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Viví allí de niño. Ayer volví a ver ___.",
+   "opts": [
+    "mi barrio antiguo",
+    "mi barrio de antiguo",
+    "mi antiguo barrio"
+   ],
+   "a": [
+    "mi antiguo barrio"
+   ],
+   "ru": "Я жил там в детстве. Вчера я снова увидел свой прежний район.",
+   "why": "Antiguo перед существительным — «прежний», после — «старинный»."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "No hay otra: es ___.",
+   "opts": [
+    "la única solución",
+    "la solución sola",
+    "la solución única"
+   ],
+   "a": [
+    "la única solución"
+   ],
+   "ru": "Другого нет: это единственное решение.",
+   "why": "Único перед существительным — «единственный», после — «уникальный»."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Hoy hace ___ día.",
+   "opts": [
+    "bueno",
+    "buena",
+    "buen"
+   ],
+   "a": [
+    "buen"
+   ],
+   "ru": "Сегодня хорошая погода.",
+   "why": "Перед существительным мужского рода в единственном числе bueno → buen."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Es ___ idea.",
+   "opts": [
+    "un buen",
+    "una buen",
+    "una buena"
+   ],
+   "a": [
+    "una buena"
+   ],
+   "ru": "Это хорошая идея.",
+   "why": "Сокращается только мужской род: buen día, но buena idea."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Has llamado en un ___ momento.",
+   "opts": [
+    "malo",
+    "mala",
+    "mal"
+   ],
+   "a": [
+    "mal"
+   ],
+   "ru": "Ты позвонил в неподходящий момент.",
+   "why": "Перед существительным мужского рода malo → mal."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Busco una blusa y una falda ___.",
+   "opts": [
+    "blancos",
+    "blanco",
+    "blancas"
+   ],
+   "a": [
+    "blancas"
+   ],
+   "ru": "Ищу белые блузку и юбку.",
+   "why": "Оба слова женского рода — женский род, множественное число."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Me regaló una bufanda y un abrigo ___.",
+   "opts": [
+    "rojos",
+    "rojas",
+    "roja"
+   ],
+   "a": [
+    "rojos"
+   ],
+   "ru": "Он подарил мне красные шарф и пальто.",
+   "why": "Род разный — мужской род, множественное число."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Mi vecina es muy ___.",
+   "opts": [
+    "trabajador",
+    "trabajadores",
+    "trabajadora"
+   ],
+   "a": [
+    "trabajadora"
+   ],
+   "ru": "Моя соседка очень трудолюбивая.",
+   "why": "Большинство прилагательных на -or получает в женском роде -a."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "El plan es ___.",
+   "opts": [
+    "realisto",
+    "realistas",
+    "realista"
+   ],
+   "a": [
+    "realista"
+   ],
+   "ru": "План реалистичный.",
+   "why": "У прилагательных на -ista одна форма для обоих родов."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Es una actriz ___.",
+   "opts": [
+    "española",
+    "españolo",
+    "español"
+   ],
+   "a": [
+    "española"
+   ],
+   "ru": "Это испанская актриса.",
+   "why": "Национальность на согласную получает в женском роде -a: español → española."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Son unos niños muy ___ (feliz).",
+   "a": [
+    "felices"
+   ],
+   "ru": "Это очень счастливые дети.",
+   "why": "Во множественном числе z → c: feliz → felices."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Tu hermana es ___ (encantador).",
+   "a": [
+    "encantadora"
+   ],
+   "ru": "Твоя сестра очаровательна.",
+   "why": "Encantador → encantadora."
+  },
+  {
+   "id": "form-003",
+   "sub": "form",
+   "q": "Las preguntas eran muy ___ (fácil).",
+   "a": [
+    "fáciles"
+   ],
+   "ru": "Вопросы были очень лёгкими.",
+   "why": "Fácil не меняется по роду, но меняется по числу: fáciles."
+  },
+  {
+   "id": "form-004",
+   "sub": "form",
+   "q": "La cocina y el baño son ___ (pequeño).",
+   "a": [
+    "pequeños"
+   ],
+   "ru": "Кухня и ванная маленькие.",
+   "why": "Род разный — мужской род, множественное число."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "Marie es ___ (francés).",
+   "a": [
+    "francesa"
+   ],
+   "ru": "Мари — француженка.",
+   "why": "Francés → francesa: знак ударения исчезает."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Это хорошая идея.",
+   "a": [
+    "Es una buena idea.",
+    "Es buena idea.",
+    "Esta es una buena idea."
+   ],
+   "why": "Buena обычно стоит перед существительным и согласуется с idea."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Он великий писатель.",
+   "a": [
+    "Es un gran escritor.",
+    "Él es un gran escritor."
+   ],
+   "why": "Gran перед существительным — «великий»."
+  }
+ ]
+}

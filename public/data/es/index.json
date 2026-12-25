@@ -41,7 +41,7 @@
     "label": "Раздел 1",
     "url": "https://spanish.f-y.name/01.html#presente-de-indicativo-настоящее-время"
    },
-   "count": 33,
+   "count": 38,
    "slug": "presente",
    "group": "formas"
   },
@@ -65,7 +65,7 @@
     "label": "Раздел 3",
     "url": "https://spanish.f-y.name/03.html"
    },
-   "count": 29,
+   "count": 32,
    "slug": "subjuntivo",
    "group": "formas"
   },
@@ -77,7 +77,7 @@
     "label": "Раздел 4",
     "url": "https://spanish.f-y.name/04.html"
    },
-   "count": 34,
+   "count": 40,
    "slug": "imperativo",
    "group": "formas"
   },
@@ -89,7 +89,7 @@
     "label": "Раздел 6",
     "url": "https://spanish.f-y.name/06.html#выбор-форм"
    },
-   "count": 43,
+   "count": 49,
    "slug": "pasado",
    "group": "vybor"
   },
@@ -101,7 +101,7 @@
     "label": "Раздел 13",
     "url": "https://spanish.f-y.name/13.html"
    },
-   "count": 31,
+   "count": 34,
    "slug": "indicativo-subjuntivo",
    "group": "vybor"
   },
@@ -125,7 +125,7 @@
     "label": "Раздел 7",
     "url": "https://spanish.f-y.name/07.html"
    },
-   "count": 26,
+   "count": 28,
    "slug": "perifrasis",
    "group": "vybor"
   },
@@ -149,7 +149,7 @@
     "label": "Раздел 9",
     "url": "https://spanish.f-y.name/09.html"
    },
-   "count": 29,
+   "count": 32,
    "slug": "gustar",
    "group": "glagoly"
   },
@@ -197,7 +197,7 @@
     "label": "Раздел 21",
     "url": "https://spanish.f-y.name/21.html"
    },
-   "count": 26,
+   "count": 28,
    "slug": "pronombres",
    "group": "slova"
   },
@@ -209,7 +209,7 @@
     "label": "Раздел 29",
     "url": "https://spanish.f-y.name/29.html"
    },
-   "count": 29,
+   "count": 30,
    "slug": "por-para",
    "group": "slova"
   },
@@ -221,7 +221,7 @@
     "label": "Раздел 30",
     "url": "https://spanish.f-y.name/30.html"
    },
-   "count": 30,
+   "count": 33,
    "slug": "preposiciones",
    "group": "slova"
   },
@@ -281,7 +281,7 @@
     "label": "Разделы 42–45",
     "url": "https://spanish.f-y.name/42.html"
    },
-   "count": 38,
+   "count": 40,
    "slug": "numeros",
    "group": "chisla"
   },
@@ -359,13 +359,13 @@
   },
   {
    "id": "genero",
-   "title": "Род существительных",
-   "blurb": "El mapa, la mano, el agua, el capital и la capital: слова, где окончание обманывает.",
+   "title": "Род и число существительных",
+   "blurb": "El mapa, la mano, el agua, el capital и la capital: слова, где окончание обманывает, и множественное число.",
    "ref": {
     "label": "Раздел 20",
     "url": "https://spanish.f-y.name/20.html"
    },
-   "count": 26,
+   "count": 35,
    "slug": "genero",
    "group": "slova"
   },
@@ -401,7 +401,7 @@
     "label": "Раздел 12",
     "url": "https://spanish.f-y.name/12.html"
    },
-   "count": 15,
+   "count": 20,
    "slug": "se",
    "group": "vybor"
   },
@@ -413,7 +413,7 @@
     "label": "Раздел 26",
     "url": "https://spanish.f-y.name/26.html"
    },
-   "count": 17,
+   "count": 23,
    "slug": "comparaciones",
    "group": "slova"
   },
@@ -512,6 +512,78 @@
    "count": 17,
    "slug": "infinitivo",
    "group": "formas"
+  },
+  {
+   "id": "adjetivos",
+   "title": "Прилагательные: место и согласование",
+   "blurb": "Un viejo amigo или un amigo viejo, gran и grande, blusa y falda blancas: где стоит прилагательное и какая у него форма.",
+   "ref": {
+    "label": "Раздел 26",
+    "url": "https://spanish.f-y.name/26.html#до-или-после-существительного"
+   },
+   "count": 22,
+   "slug": "adjetivos",
+   "group": "slova"
+  },
+  {
+   "id": "negacion",
+   "title": "Отрицание: nada, nadie, ni siquiera",
+   "blurb": "No hay nadie, ni siquiera me saludó, ni tiempo ni ganas: где нужно второе отрицание.",
+   "ref": {
+    "label": "Раздел 27",
+    "url": "https://spanish.f-y.name/27.html#отрицание-no-nada-nadie-nunca-и-парные-слова"
+   },
+   "count": 22,
+   "slug": "negacion",
+   "group": "slova"
+  },
+  {
+   "id": "habia-hubo",
+   "title": "Había или hubo, tener frío",
+   "blurb": "Hay в разных временах и состояния с tener: había gente, hubo un accidente, tengo prisa.",
+   "ref": {
+    "label": "Раздел 14",
+    "url": "https://spanish.f-y.name/14.html#безличное-haber"
+   },
+   "count": 22,
+   "slug": "habia-hubo",
+   "group": "vybor"
+  },
+  {
+   "id": "mio-este-ahi",
+   "title": "Mío, este, ahí, conmigo",
+   "blurb": "Чьё, какое и где: mi и mío, este и ese, aquí и ahí, формы после предлогов.",
+   "ref": {
+    "label": "Раздел 22",
+    "url": "https://spanish.f-y.name/22.html"
+   },
+   "count": 24,
+   "slug": "mio-este-ahi",
+   "group": "slova"
+  },
+  {
+   "id": "relativos",
+   "title": "Que, quien, lo que, cuyo",
+   "blurb": "«Который», «то, что», «чей»: какое слово выбрать и куда поставить предлог.",
+   "ref": {
+    "label": "Раздел 23",
+    "url": "https://spanish.f-y.name/23.html"
+   },
+   "count": 21,
+   "slug": "relativos",
+   "group": "slova"
+  },
+  {
+   "id": "todavia-ya",
+   "title": "Todavía или ya",
+   "blurb": "Todavía, ya, todavía no, ya no: «ещё», «уже», «ещё не», «больше не».",
+   "ref": {
+    "label": "Раздел 32",
+    "url": "https://spanish.f-y.name/32.html#todavía-ya-ещё-и-уже"
+   },
+   "count": 18,
+   "slug": "todavia-ya",
+   "group": "slova"
   }
  ],
  "speed": {

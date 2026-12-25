@@ -395,6 +395,41 @@
     "Me es igual."
    ],
    "why": "Устойчивое выражение: me da igual."
+  },
+  {
+   "id": "choose-018",
+   "sub": "choose",
+   "q": "¿Qué te ___ los muebles?",
+   "opts": [
+    "parecen",
+    "pareces",
+    "parece"
+   ],
+   "a": [
+    "parecen"
+   ],
+   "ru": "Как тебе мебель?",
+   "why": "Parecer согласуется с muebles."
+  },
+  {
+   "id": "form-008",
+   "sub": "form",
+   "q": "Ayer nos ___ (impresionar) mucho la catedral.",
+   "a": [
+    "impresionó"
+   ],
+   "ru": "Вчера собор произвёл на нас большое впечатление.",
+   "why": "Глагол согласуется с catedral."
+  },
+  {
+   "id": "form-009",
+   "sub": "form",
+   "q": "A mi perro le ___ (asustar) los petardos.",
+   "a": [
+    "asustan"
+   ],
+   "ru": "Мою собаку пугают петарды.",
+   "why": "Глагол согласуется с petardos."
   }
  ]
 }

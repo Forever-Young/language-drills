@@ -1,7 +1,7 @@
 {
  "id": "genero",
- "title": "Род существительных",
- "blurb": "El mapa, la mano, el agua, el capital и la capital: слова, где окончание обманывает.",
+ "title": "Род и число существительных",
+ "blurb": "El mapa, la mano, el agua, el capital и la capital: слова, где окончание обманывает, и множественное число.",
  "ref": {
   "label": "Раздел 20",
   "url": "https://spanish.f-y.name/20.html"
@@ -14,6 +14,10 @@
   {
    "id": "form",
    "label": "Вписать прилагательное"
+  },
+  {
+   "id": "plural",
+   "label": "Множественное число"
   }
  ],
  "items": [
@@ -352,6 +356,111 @@
    ],
    "ru": "Орёл быстрый.",
    "why": "Águila — женского рода, el стоит из-за ударного a-."
+  },
+  {
+   "id": "choose-020",
+   "sub": "choose",
+   "q": "Tienes que cambiar ___ actitud.",
+   "opts": [
+    "los",
+    "el",
+    "la"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "Тебе надо изменить отношение.",
+   "why": "Слова на -tud женского рода."
+  },
+  {
+   "id": "choose-021",
+   "sub": "choose",
+   "q": "El coche está en ___ garaje.",
+   "opts": [
+    "la",
+    "el",
+    "las"
+   ],
+   "a": [
+    "el"
+   ],
+   "ru": "Машина в гараже.",
+   "why": "Слова на -aje мужского рода."
+  },
+  {
+   "id": "choose-022",
+   "sub": "choose",
+   "q": "El soldado recibió ___ orden de avanzar.",
+   "opts": [
+    "los",
+    "el",
+    "la"
+   ],
+   "a": [
+    "la"
+   ],
+   "ru": "Солдат получил приказ наступать.",
+   "why": "La orden — «приказ», el orden — «порядок»."
+  },
+  {
+   "id": "plural-001",
+   "sub": "plural",
+   "q": "el lápiz → los ___",
+   "a": [
+    "lápices"
+   ],
+   "ru": "карандаши",
+   "why": "Z → c перед -es."
+  },
+  {
+   "id": "plural-002",
+   "sub": "plural",
+   "q": "la canción → las ___",
+   "a": [
+    "canciones"
+   ],
+   "ru": "песни",
+   "why": "Ударение на том же слоге, знак больше не нужен."
+  },
+  {
+   "id": "plural-003",
+   "sub": "plural",
+   "q": "el joven → los ___",
+   "a": [
+    "jóvenes"
+   ],
+   "ru": "молодые люди",
+   "why": "Ударение на том же слоге, поэтому появляется знак."
+  },
+  {
+   "id": "plural-004",
+   "sub": "plural",
+   "q": "el examen → los ___",
+   "a": [
+    "exámenes"
+   ],
+   "ru": "экзамены",
+   "why": "Ударение на том же слоге, поэтому появляется знак."
+  },
+  {
+   "id": "plural-005",
+   "sub": "plural",
+   "q": "la crisis → las ___",
+   "a": [
+    "crisis"
+   ],
+   "ru": "кризисы",
+   "why": "Слово на -s после безударной гласной не меняется."
+  },
+  {
+   "id": "plural-006",
+   "sub": "plural",
+   "q": "el hotel → los ___",
+   "a": [
+    "hoteles"
+   ],
+   "ru": "отели",
+   "why": "После согласной — -es."
   }
  ]
 }

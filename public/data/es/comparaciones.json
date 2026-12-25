@@ -236,6 +236,91 @@
     "Habla español igual de bien que tú."
    ],
    "why": "С наречием — tan bien como."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Lucía es la que ___ trabaja.",
+   "opts": [
+    "muy",
+    "mucho",
+    "más"
+   ],
+   "a": [
+    "más"
+   ],
+   "ru": "Лусия работает больше всех.",
+   "why": "«Больше всех» с глаголом — la que más + глагол."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Llegamos más tarde ___ previsto.",
+   "opts": [
+    "que lo",
+    "del",
+    "de lo"
+   ],
+   "a": [
+    "de lo"
+   ],
+   "ru": "Мы приехали позже, чем планировали.",
+   "why": "Перед причастием — más… de lo previsto."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Es ___ los barrios más tranquilos de Sevilla.",
+   "opts": [
+    "uno de",
+    "un de",
+    "el de"
+   ],
+   "a": [
+    "uno de"
+   ],
+   "ru": "Это один из самых спокойных районов Севильи.",
+   "why": "«Один из самых» — uno de los… más…"
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Mis tres hermanos nacieron antes que yo: soy la ___.",
+   "opts": [
+    "mínima",
+    "menor",
+    "peor"
+   ],
+   "a": [
+    "menor"
+   ],
+   "ru": "Трое моих братьев родились раньше меня: я младшая.",
+   "why": "О возрасте — mayor и menor."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "Fue la ___ cena del año: todo estaba riquísimo.",
+   "opts": [
+    "mejor",
+    "más buena",
+    "más mejor"
+   ],
+   "a": [
+    "mejor"
+   ],
+   "ru": "Это был лучший ужин за год: всё было очень вкусно.",
+   "why": "Превосходная степень от bueno — el / la mejor."
+  },
+  {
+   "id": "form-005",
+   "sub": "form",
+   "q": "El servicio fue ___ (superlativo culto de malo).",
+   "a": [
+    "pésimo"
+   ],
+   "ru": "Обслуживание было ужасным.",
+   "why": "Книжная крайняя форма от malo — pésimo."
   }
  ]
 }

@@ -409,6 +409,21 @@
     "Paseábamos por el centro."
    ],
    "why": "Движение по — por."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "Hay una botella ___ persona.",
+   "opts": [
+    "en",
+    "por",
+    "para"
+   ],
+   "a": [
+    "por"
+   ],
+   "ru": "По одной бутылке на человека.",
+   "why": "Распределение «по… на каждого» — por."
   }
  ]
 }

@@ -567,6 +567,66 @@
     "¿Has estado en México?"
    ],
    "why": "Опыт до сих пор — Perfecto."
+  },
+  {
+   "id": "form-016",
+   "sub": "form",
+   "q": "El sábado Lucía ___ (dormir) diez horas.",
+   "a": [
+    "durmió"
+   ],
+   "ru": "В субботу Лусия проспала десять часов.",
+   "why": "У dormir в él и ellos o→u: durmió, durmieron."
+  },
+  {
+   "id": "form-017",
+   "sub": "form",
+   "q": "Anoche ellos ___ (pedir) pescado.",
+   "a": [
+    "pidieron"
+   ],
+   "ru": "Вчера вечером они заказали рыбу.",
+   "why": "У pedir в él и ellos e→i: pidió, pidieron."
+  },
+  {
+   "id": "form-018",
+   "sub": "form",
+   "q": "Ayer yo ___ (pagar) la cena.",
+   "a": [
+    "pagué"
+   ],
+   "ru": "Вчера я заплатил за ужин.",
+   "why": "Перед e пишется gu: pagué, но pagaste."
+  },
+  {
+   "id": "form-019",
+   "sub": "form",
+   "q": "Ayer yo ___ (buscar) las llaves por toda la casa.",
+   "a": [
+    "busqué"
+   ],
+   "ru": "Вчера я искал ключи по всему дому.",
+   "why": "Перед e пишется qu: busqué, но buscaste."
+  },
+  {
+   "id": "form-020",
+   "sub": "form",
+   "q": "Anoche nosotros ___ (dormir) muy mal.",
+   "a": [
+    "dormimos"
+   ],
+   "ru": "Прошлой ночью мы спали очень плохо.",
+   "why": "Гласная меняется только в él и ellos: dormimos, но durmieron."
+  },
+  {
+   "id": "form-021",
+   "sub": "form",
+   "q": "Ayer Sara ___ (obtener) la beca.",
+   "a": [
+    "obtuvo"
+   ],
+   "ru": "Вчера Сара получила стипендию.",
+   "why": "Obtener идёт по образцу tener: tuvo → obtuvo."
   }
  ]
 }

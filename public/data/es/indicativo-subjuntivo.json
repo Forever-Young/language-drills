@@ -428,6 +428,51 @@
     "Me alegro de que estés acá."
    ],
    "why": "Me alegro de que + Subjuntivo."
+  },
+  {
+   "id": "choose-025",
+   "sub": "choose",
+   "q": "Mientras ___ sol, comeremos fuera.",
+   "opts": [
+    "hace",
+    "hará",
+    "haga"
+   ],
+   "a": [
+    "haga"
+   ],
+   "ru": "Пока солнечно, будем есть на улице.",
+   "why": "Mientras о сроке в будущем — Subjuntivo."
+  },
+  {
+   "id": "choose-026",
+   "sub": "choose",
+   "q": "Mientras tú ___, yo miro el mapa.",
+   "opts": [
+    "condujeras",
+    "conduzcas",
+    "conduces"
+   ],
+   "a": [
+    "conduces"
+   ],
+   "ru": "Пока ты ведёшь машину, я смотрю карту.",
+   "why": "Два действия идут одновременно — Indicativo."
+  },
+  {
+   "id": "choose-027",
+   "sub": "choose",
+   "q": "Iremos a pie, a menos que ___.",
+   "opts": [
+    "lloverá",
+    "llueve",
+    "llueva"
+   ],
+   "a": [
+    "llueva"
+   ],
+   "ru": "Пойдём пешком, если только не будет дождя.",
+   "why": "После a menos que — всегда Subjuntivo."
   }
  ]
 }

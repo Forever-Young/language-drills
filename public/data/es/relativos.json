@@ -1,0 +1,312 @@
+{
+ "id": "relativos",
+ "title": "Que, quien, lo que, cuyo",
+ "blurb": "«Который», «то, что», «чей»: какое слово выбрать и куда поставить предлог.",
+ "ref": {
+  "label": "Раздел 23",
+  "url": "https://spanish.f-y.name/23.html"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "form",
+   "label": "Поставить форму"
+  },
+  {
+   "id": "error",
+   "label": "Исправить фразу",
+   "kind": "error"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "La chica ___ vive aquí es médica.",
+   "opts": [
+    "quien",
+    "cual",
+    "que"
+   ],
+   "a": [
+    "que"
+   ],
+   "ru": "Девушка, которая здесь живёт, — врач.",
+   "why": "Без запятой и без предлога — que, даже о людях."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "Los amigos con ___ viajo son de Cádiz.",
+   "opts": [
+    "quien",
+    "quienes",
+    "cuales"
+   ],
+   "a": [
+    "quienes"
+   ],
+   "ru": "Друзья, с которыми я путешествую, из Кадиса.",
+   "why": "После предлога о людях — quien / quienes; amigos — множественное число."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "Este es el bar del ___ te hablé.",
+   "opts": [
+    "donde",
+    "quien",
+    "que"
+   ],
+   "a": [
+    "que"
+   ],
+   "ru": "Это бар, о котором я тебе говорил.",
+   "why": "Hablar de → el bar del que te hablé."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "No entiendo ___ dices.",
+   "opts": [
+    "que",
+    "lo que",
+    "el que"
+   ],
+   "a": [
+    "lo que"
+   ],
+   "ru": "Я не понимаю того, что ты говоришь.",
+   "why": "«То, что» — lo que."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Llegó tarde, ___ me molestó mucho.",
+   "opts": [
+    "lo que",
+    "la que",
+    "el que"
+   ],
+   "a": [
+    "lo que"
+   ],
+   "ru": "Он опоздал, что меня очень расстроило.",
+   "why": "Относится ко всей ситуации — lo que."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "Tengo una vecina ___ hijo estudia aquí.",
+   "opts": [
+    "cuya",
+    "que",
+    "cuyo"
+   ],
+   "a": [
+    "cuyo"
+   ],
+   "ru": "У меня есть соседка, чей сын здесь учится.",
+   "why": "Cuyo согласуется с hijo, а не с vecina."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "Es un escritor ___ novelas me encantan.",
+   "opts": [
+    "cuyas",
+    "cuyos",
+    "cuyo"
+   ],
+   "a": [
+    "cuyas"
+   ],
+   "ru": "Это писатель, чьи романы я обожаю.",
+   "why": "Cuyas согласуется с novelas."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "Los amigos en ___ casa dormimos viven en Vigo.",
+   "opts": [
+    "cuya",
+    "cuyos",
+    "la que"
+   ],
+   "a": [
+    "cuya"
+   ],
+   "ru": "Друзья, в чьём доме мы ночевали, живут в Виго.",
+   "why": "Предлог стоит перед cuyo; согласование с casa."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "Es una profesora sin ___ ayuda no habría aprobado.",
+   "opts": [
+    "la que",
+    "quien",
+    "cuya"
+   ],
+   "a": [
+    "cuya"
+   ],
+   "ru": "Это преподавательница, без чьей помощи я бы не сдал экзамен.",
+   "why": "Sin cuya ayuda — «без чьей помощи»."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "La empresa en ___ trabajo es pequeña.",
+   "opts": [
+    "la que",
+    "quien",
+    "lo que"
+   ],
+   "a": [
+    "la que"
+   ],
+   "ru": "Компания, в которой я работаю, маленькая.",
+   "why": "Trabajar en → la empresa en la que trabajo."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "Ese es el pueblo ___ nací.",
+   "opts": [
+    "donde",
+    "cuando",
+    "que"
+   ],
+   "a": [
+    "donde"
+   ],
+   "ru": "Это деревня, где я родился.",
+   "why": "О месте — donde или en el que."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "___ llamó era tu primo.",
+   "opts": [
+    "Que",
+    "El que",
+    "Lo que"
+   ],
+   "a": [
+    "El que"
+   ],
+   "ru": "Тот, кто звонил, — твой двоюродный брат.",
+   "why": "«Тот, кто» — el que или quien."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "La razón por ___ me fui es otra.",
+   "opts": [
+    "la que",
+    "quien",
+    "lo que"
+   ],
+   "a": [
+    "la que"
+   ],
+   "ru": "Причина, по которой я ушёл, другая.",
+   "why": "Razón — женский род: por la que."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "¿Te acuerdas del día en ___ nos conocimos?",
+   "opts": [
+    "cuando",
+    "lo que",
+    "que"
+   ],
+   "a": [
+    "que"
+   ],
+   "ru": "Помнишь день, когда мы познакомились?",
+   "why": "El día en que — «день, когда»."
+  },
+  {
+   "id": "form-001",
+   "sub": "form",
+   "q": "Viven en una casa ___ (cuyo) ventanas dan al mar.",
+   "a": [
+    "cuyas"
+   ],
+   "ru": "Они живут в доме, окна которого выходят на море.",
+   "why": "Согласование с ventanas."
+  },
+  {
+   "id": "form-002",
+   "sub": "form",
+   "q": "Es una ciudad ___ (cuyo) centro es peatonal.",
+   "a": [
+    "cuyo"
+   ],
+   "ru": "Это город, центр которого пешеходный.",
+   "why": "Согласование с centro, а не с ciudad."
+  },
+  {
+   "id": "error-001",
+   "sub": "error",
+   "q": "La chica quien vive aquí es rusa.",
+   "a": [
+    "La chica que vive aquí es rusa."
+   ],
+   "ru": "Девушка, которая здесь живёт, — русская.",
+   "why": "Без запятой и предлога quien не ставят."
+  },
+  {
+   "id": "error-002",
+   "sub": "error",
+   "q": "El bar que te hablé está cerrado.",
+   "a": [
+    "El bar del que te hablé está cerrado.",
+    "El bar del cual te hablé está cerrado."
+   ],
+   "ru": "Бар, о котором я тебе говорил, закрыт.",
+   "why": "Предлог от hablar de остаётся: del que."
+  },
+  {
+   "id": "error-003",
+   "sub": "error",
+   "q": "Una vecina que su hijo es médico me ayudó.",
+   "a": [
+    "Una vecina cuyo hijo es médico me ayudó."
+   ],
+   "ru": "Мне помогла соседка, сын которой врач.",
+   "why": "На письме вместо que su — cuyo."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Делай что хочешь.",
+   "a": [
+    "Haz lo que quieras.",
+    "Haz lo que tú quieras."
+   ],
+   "why": "«То, что» — lo que; выбор открыт, поэтому Subjuntivo."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Это книга, которую я купил вчера.",
+   "a": [
+    "Este es el libro que compré ayer.",
+    "Es el libro que compré ayer.",
+    "Ese es el libro que compré ayer."
+   ],
+   "why": "«Который» без предлога — que."
+  }
+ ]
+}

@@ -240,6 +240,81 @@
    ],
    "ru": "Он съел весь торт.",
    "why": "Comerse подчёркивает, что съедено всё."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___ comer en la sala.",
+   "opts": [
+    "No se permiten",
+    "Se no permite",
+    "No se permite"
+   ],
+   "a": [
+    "No se permite"
+   ],
+   "ru": "В зале есть не разрешается.",
+   "why": "С инфинитивом — всегда единственное число."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "No se ___ perros.",
+   "opts": [
+    "admitimos",
+    "admite",
+    "admiten"
+   ],
+   "a": [
+    "admiten"
+   ],
+   "ru": "С собаками нельзя.",
+   "why": "Глагол согласуется с perros: se admiten."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "___ prohibida la entrada.",
+   "opts": [
+    "Está",
+    "Es",
+    "Están"
+   ],
+   "a": [
+    "Está"
+   ],
+   "ru": "Вход запрещён.",
+   "why": "Запрет — estar prohibido, согласование с entrada."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "Los vuelos ___ cancelados por la niebla.",
+   "opts": [
+    "se han",
+    "han sido",
+    "ha sido"
+   ],
+   "a": [
+    "han sido"
+   ],
+   "ru": "Рейсы отменены из-за тумана.",
+   "why": "Пассив: ser в нужном времени + причастие; vuelos — множественное число."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "Los ladrones fueron ___ por la policía.",
+   "opts": [
+    "detenido",
+    "detenidos",
+    "detenidas"
+   ],
+   "a": [
+    "detenidos"
+   ],
+   "ru": "Воры были задержаны полицией.",
+   "why": "Причастие в пассиве согласуется с подлежащим."
   }
  ]
 }

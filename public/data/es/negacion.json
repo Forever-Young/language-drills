@@ -1,0 +1,334 @@
+{
+ "id": "negacion",
+ "title": "Отрицание: nada, nadie, ni siquiera",
+ "blurb": "No hay nadie, ni siquiera me saludó, ni tiempo ni ganas: где нужно второе отрицание.",
+ "ref": {
+  "label": "Раздел 27",
+  "url": "https://spanish.f-y.name/27.html#отрицание-no-nada-nadie-nunca-и-парные-слова"
+ },
+ "subs": [
+  {
+   "id": "choose",
+   "label": "Выбрать вариант"
+  },
+  {
+   "id": "error",
+   "label": "Исправить фразу",
+   "kind": "error"
+  },
+  {
+   "id": "translate",
+   "label": "Перевести с русского"
+  }
+ ],
+ "items": [
+  {
+   "id": "choose-001",
+   "sub": "choose",
+   "q": "No quiero ___, gracias.",
+   "opts": [
+    "algo",
+    "alguien",
+    "nada"
+   ],
+   "a": [
+    "nada"
+   ],
+   "ru": "Я ничего не хочу, спасибо.",
+   "why": "После no + глагол нужно отрицательное слово: nada."
+  },
+  {
+   "id": "choose-002",
+   "sub": "choose",
+   "q": "___ me ha llamado hoy.",
+   "opts": [
+    "Nadie",
+    "No nadie",
+    "No alguien"
+   ],
+   "a": [
+    "Nadie"
+   ],
+   "ru": "Мне сегодня никто не звонил.",
+   "why": "Если nadie стоит перед глаголом, no не нужно."
+  },
+  {
+   "id": "choose-003",
+   "sub": "choose",
+   "q": "No tengo ___ problema con eso.",
+   "opts": [
+    "ninguno",
+    "ningún",
+    "algún"
+   ],
+   "a": [
+    "ningún"
+   ],
+   "ru": "У меня с этим нет никаких проблем.",
+   "why": "Перед существительным мужского рода ninguno → ningún."
+  },
+  {
+   "id": "choose-004",
+   "sub": "choose",
+   "q": "¿Hay cartas para mí? — No, no hay ___.",
+   "opts": [
+    "ningún",
+    "alguna",
+    "ninguna"
+   ],
+   "a": [
+    "ninguna"
+   ],
+   "ru": "Для меня есть письма? — Нет, ни одного.",
+   "why": "Ninguna заменяет carta — женский род. Ningún бывает только перед существительным."
+  },
+  {
+   "id": "choose-005",
+   "sub": "choose",
+   "q": "Nunca ___ en Cuba.",
+   "opts": [
+    "no estuve",
+    "he estado",
+    "no he estado"
+   ],
+   "a": [
+    "he estado"
+   ],
+   "ru": "Я никогда не был на Кубе.",
+   "why": "Nunca перед глаголом — без no."
+  },
+  {
+   "id": "choose-006",
+   "sub": "choose",
+   "q": "No me saludó ___ siquiera.",
+   "opts": [
+    "no",
+    "ni",
+    "nada"
+   ],
+   "a": [
+    "ni"
+   ],
+   "ru": "Он со мной даже не поздоровался.",
+   "why": "«Даже не» — ni siquiera; после глагола перед глаголом остаётся no."
+  },
+  {
+   "id": "choose-007",
+   "sub": "choose",
+   "q": "___ siquiera me dio las gracias.",
+   "opts": [
+    "No",
+    "Ni",
+    "Nada"
+   ],
+   "a": [
+    "Ni"
+   ],
+   "ru": "Он меня даже не поблагодарил.",
+   "why": "Ni siquiera перед глаголом — без no."
+  },
+  {
+   "id": "choose-008",
+   "sub": "choose",
+   "q": "No tengo ni tiempo ___ ganas.",
+   "opts": [
+    "y",
+    "ni",
+    "o"
+   ],
+   "a": [
+    "ni"
+   ],
+   "ru": "У меня нет ни времени, ни желания.",
+   "why": "Ni… ni… — «ни… ни…»."
+  },
+  {
+   "id": "choose-009",
+   "sub": "choose",
+   "q": "___ Marta ni Hugo contestaron.",
+   "opts": [
+    "Ni",
+    "O",
+    "No"
+   ],
+   "a": [
+    "Ni"
+   ],
+   "ru": "Ни Марта, ни Уго не ответили.",
+   "why": "Ni… ni… перед глаголом — без no."
+  },
+  {
+   "id": "choose-010",
+   "sub": "choose",
+   "q": "Ana no conduce y yo ___.",
+   "opts": [
+    "tampoco",
+    "no también",
+    "también"
+   ],
+   "a": [
+    "tampoco"
+   ],
+   "ru": "Ана не водит, и я тоже.",
+   "why": "«Тоже» после отрицания — tampoco."
+  },
+  {
+   "id": "choose-011",
+   "sub": "choose",
+   "q": "No conozco a ___ aquí.",
+   "opts": [
+    "nadie",
+    "alguien",
+    "nada"
+   ],
+   "a": [
+    "nadie"
+   ],
+   "ru": "Я здесь никого не знаю.",
+   "why": "О людях — nadie; личное a сохраняется."
+  },
+  {
+   "id": "choose-012",
+   "sub": "choose",
+   "q": "¡Ni que ___ millonario!",
+   "opts": [
+    "fuera",
+    "sea",
+    "soy"
+   ],
+   "a": [
+    "fuera"
+   ],
+   "ru": "Можно подумать, я миллионер!",
+   "why": "Ni que + Imperfecto de Subjuntivo — «можно подумать, что…»."
+  },
+  {
+   "id": "choose-013",
+   "sub": "choose",
+   "q": "¡Ni se te ___!",
+   "opts": [
+    "ocurre",
+    "ocurrirá",
+    "ocurra"
+   ],
+   "a": [
+    "ocurra"
+   ],
+   "ru": "Даже не думай!",
+   "why": "Это запрет, поэтому Subjuntivo: ni se te ocurra."
+  },
+  {
+   "id": "choose-014",
+   "sub": "choose",
+   "q": "¿Quieres ___ de beber?",
+   "opts": [
+    "nada",
+    "algo",
+    "nadie"
+   ],
+   "a": [
+    "algo"
+   ],
+   "ru": "Хочешь чего-нибудь выпить?",
+   "why": "В обычном вопросе — algo, а не nada."
+  },
+  {
+   "id": "choose-015",
+   "sub": "choose",
+   "q": "Esta película no me gusta ___: es aburridísima.",
+   "opts": [
+    "ningún",
+    "nadie",
+    "nada"
+   ],
+   "a": [
+    "nada"
+   ],
+   "ru": "Этот фильм мне совсем не нравится: он скучнейший.",
+   "why": "No… nada — «совсем не»."
+  },
+  {
+   "id": "choose-016",
+   "sub": "choose",
+   "q": "No queda ___ un billete.",
+   "opts": [
+    "ni",
+    "no",
+    "nada"
+   ],
+   "a": [
+    "ni"
+   ],
+   "ru": "Не осталось ни одного билета.",
+   "why": "Ni un сильнее, чем ningún."
+  },
+  {
+   "id": "error-001",
+   "sub": "error",
+   "q": "Nunca no como carne.",
+   "a": [
+    "Nunca como carne.",
+    "No como carne nunca.",
+    "No como nunca carne.",
+    "Yo nunca como carne."
+   ],
+   "ru": "Я никогда не ем мясо.",
+   "why": "Nunca перед глаголом — без no."
+  },
+  {
+   "id": "error-002",
+   "sub": "error",
+   "q": "No tengo alguna duda.",
+   "a": [
+    "No tengo ninguna duda.",
+    "No tengo duda alguna."
+   ],
+   "ru": "У меня нет никаких сомнений.",
+   "why": "После no — ninguna. Книжный вариант: duda alguna."
+  },
+  {
+   "id": "error-003",
+   "sub": "error",
+   "q": "No veo nadie en la calle.",
+   "a": [
+    "No veo a nadie en la calle.",
+    "En la calle no veo a nadie."
+   ],
+   "ru": "Я никого не вижу на улице.",
+   "why": "Nadie — человек, поэтому нужно личное a."
+  },
+  {
+   "id": "translate-001",
+   "sub": "translate",
+   "q": "Я ничего не знаю.",
+   "a": [
+    "No sé nada.",
+    "Yo no sé nada."
+   ],
+   "why": "No + глагол + nada."
+  },
+  {
+   "id": "translate-002",
+   "sub": "translate",
+   "q": "Никто не пришёл.",
+   "a": [
+    "No vino nadie.",
+    "Nadie vino.",
+    "No ha venido nadie.",
+    "Nadie ha venido."
+   ],
+   "why": "Nadie после глагола — с no, перед глаголом — без no."
+  },
+  {
+   "id": "translate-003",
+   "sub": "translate",
+   "q": "У меня нет ни времени, ни денег.",
+   "a": [
+    "No tengo ni tiempo ni dinero.",
+    "No tengo tiempo ni dinero.",
+    "Yo no tengo ni tiempo ni dinero."
+   ],
+   "why": "No… ni… ni…; первое ni можно опустить."
+  }
+ ]
+}

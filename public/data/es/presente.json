@@ -393,6 +393,56 @@
     "Salgo a las 7."
    ],
    "why": "Salir: salgo. Время — a las + число."
+  },
+  {
+   "id": "form-021",
+   "sub": "form",
+   "q": "Esta sopa ___ (oler) muy bien.",
+   "a": [
+    "huele"
+   ],
+   "ru": "Этот суп очень вкусно пахнет.",
+   "why": "Oler: o→ue, а в начале слова пишется h: huelo, hueles, huele, но olemos."
+  },
+  {
+   "id": "form-022",
+   "sub": "form",
+   "q": "Carla siempre se ___ (reír) de mis chistes.",
+   "a": [
+    "ríe"
+   ],
+   "ru": "Карла всегда смеётся над моими шутками.",
+   "why": "Reír: río, ríes, ríe, reímos, reís, ríen."
+  },
+  {
+   "id": "form-023",
+   "sub": "form",
+   "q": "Nosotros ___ (jugar) al tenis los domingos.",
+   "a": [
+    "jugamos"
+   ],
+   "ru": "Мы играем в теннис по воскресеньям.",
+   "why": "У jugar u→ue, но не в nosotros: juego, jugamos."
+  },
+  {
+   "id": "form-024",
+   "sub": "form",
+   "q": "Yo no ___ (caber) en este asiento.",
+   "a": [
+    "quepo"
+   ],
+   "ru": "Я не помещаюсь на этом сиденье.",
+   "why": "Caber: quepo, но cabes, cabe."
+  },
+  {
+   "id": "form-025",
+   "sub": "form",
+   "q": "Nosotros ___ (dormir) con la ventana abierta.",
+   "a": [
+    "dormimos"
+   ],
+   "ru": "Мы спим с открытым окном.",
+   "why": "В nosotros корень не меняется: duermo, но dormimos."
   }
  ]
 }

@@ -350,6 +350,36 @@
     "¡Ojalá me llamase!"
    ],
    "why": "Ojalá + Subjuntivo: llame (ещё может позвонить) или llamara (надежды мало)."
+  },
+  {
+   "id": "form-022",
+   "sub": "form",
+   "q": "Es hora de que ___ (empezar, nosotros).",
+   "a": [
+    "empecemos"
+   ],
+   "ru": "Нам пора начинать.",
+   "why": "Z → c перед e; в nosotros корень без чередования: empiece, но empecemos."
+  },
+  {
+   "id": "form-023",
+   "sub": "form",
+   "q": "Quiero que te ___ (esforzar, tú) un poco más.",
+   "a": [
+    "esfuerces"
+   ],
+   "ru": "Я хочу, чтобы ты постарался ещё немного.",
+   "why": "Два изменения сразу: o→ue и z → c."
+  },
+  {
+   "id": "form-024",
+   "sub": "form",
+   "q": "Es mejor que ___ (dormir, nosotros) un poco.",
+   "a": [
+    "durmamos"
+   ],
+   "ru": "Нам лучше немного поспать.",
+   "why": "У глаголов на -ir в nosotros o→u: durmamos."
   }
  ]
 }

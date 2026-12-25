@@ -437,6 +437,66 @@
     "No te preocupes."
    ],
    "why": "Preocuparse: no te preocupes."
+  },
+  {
+   "id": "form-015",
+   "sub": "form",
+   "q": "___ (sentarse, vosotros), por favor.",
+   "a": [
+    "Sentaos"
+   ],
+   "ru": "Садитесь, пожалуйста.",
+   "why": "Перед os исчезает -d: sentad + os → sentaos."
+  },
+  {
+   "id": "form-016",
+   "sub": "form",
+   "q": "___ (quedarse, nosotros) un rato más.",
+   "a": [
+    "Quedémonos"
+   ],
+   "ru": "Давай останемся ещё ненадолго.",
+   "why": "Перед nos исчезает -s: quedemos + nos → quedémonos."
+  },
+  {
+   "id": "form-017",
+   "sub": "form",
+   "q": "No ___ (irse, tú) todavía.",
+   "a": [
+    "te vayas"
+   ],
+   "ru": "Не уходи пока.",
+   "why": "В отрицании местоимение стоит перед глаголом: no te vayas."
+  },
+  {
+   "id": "form-018",
+   "sub": "form",
+   "q": "___ (empezar, usted) cuando quiera.",
+   "a": [
+    "Empiece"
+   ],
+   "ru": "Начинайте, когда хотите.",
+   "why": "Чередование e→ie и z → c: empiece."
+  },
+  {
+   "id": "form-019",
+   "sub": "form",
+   "q": "___ (introducir, usted) su contraseña.",
+   "a": [
+    "Introduzca"
+   ],
+   "ru": "Введите пароль.",
+   "why": "От формы yo introduzco: introduzca."
+  },
+  {
+   "id": "form-020",
+   "sub": "form",
+   "q": "Nunca ___ (abrir, tú) la puerta a desconocidos.",
+   "a": [
+    "abras"
+   ],
+   "ru": "Никогда не открывай дверь незнакомым.",
+   "why": "Запрет с nunca — та же форма, что с no: no abras."
   }
  ]
 }

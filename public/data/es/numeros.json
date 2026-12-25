@@ -541,6 +541,36 @@
     "Son cuarto para las ocho."
    ],
    "why": "Las ocho menos cuarto."
+  },
+  {
+   "id": "choose-029",
+   "sub": "choose",
+   "q": "Son las seis ___ punto.",
+   "opts": [
+    "a",
+    "en",
+    "de"
+   ],
+   "a": [
+    "en"
+   ],
+   "ru": "Ровно шесть часов.",
+   "why": "«Ровно» — en punto."
+  },
+  {
+   "id": "choose-030",
+   "sub": "choose",
+   "q": "¿___ hora empieza la película?",
+   "opts": [
+    "De qué",
+    "Qué",
+    "A qué"
+   ],
+   "a": [
+    "A qué"
+   ],
+   "ru": "Во сколько начинается фильм?",
+   "why": "О времени события — a qué hora."
   }
  ]
 }

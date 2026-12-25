@@ -8,6 +8,12 @@
  },
  "subs": [
   {
+   "id": "role",
+   "label": "CD или CI",
+   "kind": "reply",
+   "ask": "Какое это дополнение: прямое (CD) или косвенное (CI)?"
+  },
+  {
    "id": "choose",
    "label": "Выбрать вариант"
   },
@@ -17,6 +23,174 @@
   }
  ],
  "items": [
+  {
+   "id": "role-001",
+   "sub": "role",
+   "q": "Llamo a Marta. → a Marta",
+   "opts": [
+    "CD — прямое",
+    "CI — косвенное"
+   ],
+   "a": [
+    "CD — прямое"
+   ],
+   "ru": "Я звоню Марте.",
+   "why": "По-русски «кому», но llamar a alguien — прямое дополнение: la llamo."
+  },
+  {
+   "id": "role-002",
+   "sub": "role",
+   "q": "Escribo a Marta. → a Marta",
+   "opts": [
+    "CD — прямое",
+    "CI — косвенное"
+   ],
+   "a": [
+    "CI — косвенное"
+   ],
+   "ru": "Я пишу Марте.",
+   "why": "Marta — адресат: le escribo."
+  },
+  {
+   "id": "role-003",
+   "sub": "role",
+   "q": "Ayudo a mis padres. → a mis padres",
+   "opts": [
+    "CD — прямое",
+    "CI — косвенное"
+   ],
+   "a": [
+    "CD — прямое"
+   ],
+   "ru": "Я помогаю родителям.",
+   "why": "По-русски «кому», но ayudar a alguien — прямое дополнение: los ayudo."
+  },
+  {
+   "id": "role-004",
+   "sub": "role",
+   "q": "Doy el libro a Ana. → el libro",
+   "opts": [
+    "CD — прямое",
+    "CI — косвенное"
+   ],
+   "a": [
+    "CD — прямое"
+   ],
+   "ru": "Я даю книгу Ане.",
+   "why": "El libro — то, что дают: lo doy."
+  },
+  {
+   "id": "role-005",
+   "sub": "role",
+   "q": "Doy el libro a Ana. → a Ana",
+   "opts": [
+    "CD — прямое",
+    "CI — косвенное"
+   ],
+   "a": [
+    "CI — косвенное"
+   ],
+   "ru": "Я даю книгу Ане.",
+   "why": "Ana — получатель: le doy el libro."
+  },
+  {
+   "id": "role-006",
+   "sub": "role",
+   "q": "Espero a mi hermana. → a mi hermana",
+   "opts": [
+    "CD — прямое",
+    "CI — косвенное"
+   ],
+   "a": [
+    "CD — прямое"
+   ],
+   "ru": "Я жду сестру.",
+   "why": "Здесь a — личное, перед человеком: la espero."
+  },
+  {
+   "id": "role-007",
+   "sub": "role",
+   "q": "Le pregunté la hora a un señor. → a un señor",
+   "opts": [
+    "CD — прямое",
+    "CI — косвенное"
+   ],
+   "a": [
+    "CI — косвенное"
+   ],
+   "ru": "Я спросил у одного мужчины, который час.",
+   "why": "Preguntar algo a alguien: человек — косвенное дополнение, le."
+  },
+  {
+   "id": "role-008",
+   "sub": "role",
+   "q": "Le pedí ayuda a mi vecino. → a mi vecino",
+   "opts": [
+    "CD — прямое",
+    "CI — косвенное"
+   ],
+   "a": [
+    "CI — косвенное"
+   ],
+   "ru": "Я попросил соседа о помощи.",
+   "why": "Pedir algo a alguien: просят помощь (CD) у соседа (CI)."
+  },
+  {
+   "id": "role-009",
+   "sub": "role",
+   "q": "Veo a Juan todos los días. → a Juan",
+   "opts": [
+    "CD — прямое",
+    "CI — косвенное"
+   ],
+   "a": [
+    "CD — прямое"
+   ],
+   "ru": "Я вижу Хуана каждый день.",
+   "why": "Личное a не делает дополнение косвенным: lo veo."
+  },
+  {
+   "id": "role-010",
+   "sub": "role",
+   "q": "Les compré unos cuentos a los niños. → unos cuentos",
+   "opts": [
+    "CD — прямое",
+    "CI — косвенное"
+   ],
+   "a": [
+    "CD — прямое"
+   ],
+   "ru": "Я купил детям книжки со сказками.",
+   "why": "Unos cuentos — то, что купили: los compré."
+  },
+  {
+   "id": "role-011",
+   "sub": "role",
+   "q": "A Lucía le gusta el mar. → a Lucía",
+   "opts": [
+    "CD — прямое",
+    "CI — косвенное"
+   ],
+   "a": [
+    "CI — косвенное"
+   ],
+   "ru": "Лусии нравится море.",
+   "why": "При gustar человек — косвенное дополнение: le gusta."
+  },
+  {
+   "id": "role-012",
+   "sub": "role",
+   "q": "Escucho a la profesora. → a la profesora",
+   "opts": [
+    "CD — прямое",
+    "CI — косвенное"
+   ],
+   "a": [
+    "CD — прямое"
+   ],
+   "ru": "Я слушаю учительницу.",
+   "why": "Escuchar a alguien — прямое дополнение: la escucho."
+  },
   {
    "id": "choose-001",
    "sub": "choose",

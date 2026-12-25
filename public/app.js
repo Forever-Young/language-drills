@@ -517,6 +517,7 @@ const kindOf = (item) => subOf(item).kind || (item.sub === "translate" ? "transl
 const isAudio = (item) => ["dictation", "hear"].includes(kindOf(item));
 // What to do and how much to type: only the gap, or the whole sentence.
 function instruction(item) {
+  if (subOf(item).ask) return subOf(item).ask;
   const kind = kindOf(item);
   if (kind === "gap") {
     if (item.opts) return "Выберите, что вставить в пропуск.";

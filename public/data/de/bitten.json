@@ -31,7 +31,8 @@
     "Könnten"
    ],
    "ru": "Не могли бы вы повторить?",
-   "why": "Konjunktiv II с умлаутом; konnten — «могли» в прошлом."
+   "why": "Konjunktiv II с умлаутом; konnten — «могли» в прошлом.",
+   "ref": "46.html#попросить:~:text=вежливо,вы%20повторить"
   },
   {
    "id": "choose-002",
@@ -46,7 +47,8 @@
     "wenn"
    ],
    "ru": "Вы не против, если я открою окно?",
-   "why": "Stört es Sie, wenn…"
+   "why": "Stört es Sie, wenn…",
+   "ref": "46.html#разрешение:~:text=Stört%20es%20Sie%2C%20wenn%20ich%20das,я%20открою%20окно"
   },
   {
    "id": "choose-003",
@@ -61,7 +63,8 @@
     "würde"
    ],
    "ru": "На твоём месте я бы не подписывал.",
-   "why": "Совет: würde + инфинитив."
+   "why": "Совет: würde + инфинитив.",
+   "ref": "46.html#посоветовать:~:text=an%20deiner%20Stelle%20würde%20ich,не%20подписывал"
   },
   {
    "id": "choose-004",
@@ -76,7 +79,8 @@
     "solltest"
    ],
    "ru": "Тебе бы отдохнуть.",
-   "why": "Solltest — мягкий совет."
+   "why": "Solltest — мягкий совет.",
+   "ref": "46.html#посоветовать:~:text=du%20solltest%20…,немного%20отдохнуть"
   },
   {
    "id": "choose-005",
@@ -91,7 +95,8 @@
     "zu reservieren"
    ],
    "ru": "Советую забронировать столик.",
-   "why": "Raten + zu + инфинитив."
+   "why": "Raten + zu + инфинитив.",
+   "ref": "46.html#посоветовать:~:text=ich%20rate%20dir%2C%20…%20zu%20…,забронировать%20столик"
   },
   {
    "id": "choose-006",
@@ -106,7 +111,8 @@
     "Soll"
    ],
    "ru": "Тебе помочь?",
-   "why": "Soll ich…? — предложить помощь."
+   "why": "Soll ich…? — предложить помощь.",
+   "ref": "46.html#обещания:~:text=Soll%20ich%20…?%20—%20обычный%20способ,«мне%20сделать%20это"
   },
   {
    "id": "choose-007",
@@ -121,7 +127,8 @@
     "anzurufen"
    ],
    "ru": "Обещаю тебе позвонить.",
-   "why": "Zu встаёт между приставкой и корнем."
+   "why": "Zu встаёт между приставкой и корнем.",
+   "ref": "46.html#обещания:~:text=Ich%20verspreche%2C%20dich%20anzurufen.%20—%20Обещаю%20тебе%20позвонить"
   },
   {
    "id": "choose-008",
@@ -136,7 +143,8 @@
     "hättest"
    ],
    "ru": "Мог бы и предупредить!",
-   "why": "Hättest … können — упрёк."
+   "why": "Hättest … können — упрёк.",
+   "ref": "46.html#упрёки:~:text=Du%20hättest%20Bescheid%20sagen%20können!%20—%20Мог%20бы%20и%20предупредить"
   },
   {
    "id": "reply-001",
@@ -150,7 +158,8 @@
    "a": [
     "Entschuldigung, könnten Sie ein Foto von uns machen?"
    ],
-   "why": "Незнакомому — Sie и Konjunktiv II. В третьем варианте фотографируете вы."
+   "why": "Незнакомому — Sie и Konjunktiv II. В третьем варианте фотографируете вы.",
+   "ref": "46.html#попросить:~:text=вежливо,вы%20повторить"
   },
   {
    "id": "reply-002",
@@ -164,7 +173,8 @@
    "a": [
     "Das kann jedem passieren."
    ],
-   "why": "«С каждым может случиться». Selbst schuld — «сам виноват»."
+   "why": "«С каждым может случиться». Selbst schuld — «сам виноват».",
+   "ref": "46.html#утешить:~:text=Das%20kann%20jedem%20passieren.%20—%20С%20каждым%20может%20случиться"
   },
   {
    "id": "reply-003",
@@ -178,7 +188,8 @@
    "a": [
     "Klar, du kannst dich auf mich verlassen!"
    ],
-   "why": "«Можешь на меня положиться»."
+   "why": "«Можешь на меня положиться».",
+   "ref": "46.html#обещания:~:text=Du%20kannst%20dich%20auf%20mich%20verlassen.,меня%20положиться"
   },
   {
    "id": "reply-004",
@@ -192,7 +203,8 @@
    "a": [
     "Ich kümmere mich darum."
    ],
-   "why": "Sich kümmern um — «заняться»; das kümmert mich nicht — «мне всё равно»."
+   "why": "Sich kümmern um — «заняться»; das kümmert mich nicht — «мне всё равно».",
+   "ref": "46.html#обещания:~:text=Ich%20kümmere%20mich%20darum.%20—%20Я%20этим%20займусь"
   }
  ]
 }

@@ -31,7 +31,8 @@
     "auf"
    ],
    "ru": "Жду отпуска на следующей неделе.",
-   "why": "О будущем — sich freuen auf."
+   "why": "О будущем — sich freuen auf.",
+   "ref": "47.html#радость:~:text=Sich%20freuen%20auf%20—%20радоваться,что%20уже%20есть"
   },
   {
    "id": "choose-002",
@@ -46,7 +47,8 @@
     "über"
    ],
    "ru": "Я очень обрадовался твоему подарку.",
-   "why": "О том, что уже есть, — über."
+   "why": "О том, что уже есть, — über.",
+   "ref": "47.html#радость:~:text=Sich%20freuen%20auf%20—%20радоваться,что%20уже%20есть"
   },
   {
    "id": "choose-003",
@@ -61,7 +63,8 @@
     "Mir"
    ],
    "ru": "Мне скучно.",
-   "why": "Ich bin langweilig значит «я зануда»."
+   "why": "Ich bin langweilig значит «я зануда».",
+   "ref": "47.html#надоело:~:text=Mir%20ist%20langweilig%20—%20«мне%20скучно»;,langweilig%20—%20«я%20зануда"
   },
   {
    "id": "choose-004",
@@ -76,7 +79,8 @@
     "vor"
    ],
    "ru": "Я боюсь собак.",
-   "why": "Angst vor + Dativ."
+   "why": "Angst vor + Dativ.",
+   "ref": "47.html#страх:~:text=Ich%20habe%20Angst%20vor%20Hunden.%20—%20Я%20боюсь%20собак"
   },
   {
    "id": "choose-005",
@@ -91,7 +95,8 @@
     "auf"
    ],
    "ru": "Я на тебя сержусь.",
-   "why": "Sauer auf + Akkusativ."
+   "why": "Sauer auf + Akkusativ.",
+   "ref": "47.html#злость:~:text=Ich%20bin%20sauer%20auf%20dich.%20[разг.]%20—%20Я%20на%20тебя%20сержусь"
   },
   {
    "id": "choose-006",
@@ -106,7 +111,8 @@
     "Nase"
    ],
    "ru": "Я сыт по горло!",
-   "why": "Die Nase voll haben — дословно «полный нос»."
+   "why": "Die Nase voll haben — дословно «полный нос».",
+   "ref": "47.html#надоело:~:text=Ich%20habe%20die%20Nase%20voll.%20[разг.]%20—%20Я%20сыт%20по%20горло"
   },
   {
    "id": "choose-007",
@@ -121,7 +127,8 @@
     "fehlst"
    ],
    "ru": "Мне тебя не хватает. Когда вернёшься?",
-   "why": "Fehlen: подлежащее — тот, кого нет."
+   "why": "Fehlen: подлежащее — тот, кого нет.",
+   "ref": "47.html#грусть:~:text=Du%20fehlst%20mir.%20—%20Мне%20тебя%20не%20хватает"
   },
   {
    "id": "choose-008",
@@ -136,7 +143,8 @@
     "auf"
    ],
    "ru": "Я тобой горжусь.",
-   "why": "Stolz auf + Akkusativ."
+   "why": "Stolz auf + Akkusativ.",
+   "ref": "47.html#облегчение:~:text=Ich%20bin%20stolz%20auf%20dich.%20—%20Я%20тобой%20горжусь"
   },
   {
    "id": "reply-001",
@@ -150,7 +158,8 @@
    "a": [
     "Super, das freut mich für dich!"
    ],
-   "why": "Schade — «жаль», wie peinlich — «как неловко»."
+   "why": "Schade — «жаль», wie peinlich — «как неловко».",
+   "ref": "47.html#радость"
   },
   {
    "id": "reply-002",
@@ -164,7 +173,8 @@
    "a": [
     "Gott sei Dank!"
    ],
-   "why": "Jetzt reicht's — «ну всё, хватит»."
+   "why": "Jetzt reicht's — «ну всё, хватит».",
+   "ref": "45.html#удивление:~:text=Gott%20sei%20Dank!,Слава%20богу"
   },
   {
    "id": "reply-003",
@@ -178,7 +188,8 @@
    "a": [
     "Was hast du?"
    ],
-   "why": "Was hast du? — «что с тобой?»."
+   "why": "Was hast du? — «что с тобой?».",
+   "ref": "47.html#о-настроении:~:text=Was%20hast%20du?%20—%20Что%20с%20тобой"
   }
  ]
 }

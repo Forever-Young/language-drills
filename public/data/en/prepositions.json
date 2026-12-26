@@ -34,7 +34,8 @@
     "in"
    ],
    "ru": "Она на кухне.",
-   "why": "Внутри помещения — in."
+   "why": "Внутри помещения — in.",
+   "ref": "35.html#in-on-at-место:~:text=Пример%20и%20перевод-,in,the%20sky%2C%20in%20bed"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "on"
    ],
    "ru": "Картина на стене.",
-   "why": "На поверхности — on."
+   "why": "На поверхности — on.",
+   "ref": "35.html#in-on-at-место:~:text=the%20sky%2C%20in%20bed-,on,the%20internet"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "at"
    ],
    "ru": "Встретимся на остановке.",
-   "why": "Точка — at."
+   "why": "Точка — at.",
+   "ref": "35.html#in-on-at-место:~:text=the%20internet-,at,Baker%20Street"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "in"
    ],
    "ru": "Он живёт в Лондоне.",
-   "why": "Город — in."
+   "why": "Город — in.",
+   "ref": "35.html#in-on-at-место:~:text=Пример%20и%20перевод-,in,the%20sky%2C%20in%20bed"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "at"
    ],
    "ru": "Я сейчас на работе.",
-   "why": "At work, at home, at school."
+   "why": "At work, at home, at school.",
+   "ref": "35.html#in-on-at-место:~:text=the%20internet-,at,Baker%20Street"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "on"
    ],
    "ru": "Мы в поезде.",
-   "why": "Транспорт для многих людей — on."
+   "why": "Транспорт для многих людей — on.",
+   "ref": "35.html#транспорт:~:text=get%20on%20/%20off,машина%2C%20такси"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "in"
    ],
    "ru": "Садись в машину.",
-   "why": "Car, taxi — in."
+   "why": "Car, taxi — in.",
+   "ref": "35.html#in-on-at-место:~:text=Пример%20и%20перевод-,in,the%20sky%2C%20in%20bed"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "into"
    ],
    "ru": "Она вошла в комнату.",
-   "why": "Движение внутрь — into."
+   "why": "Движение внутрь — into.",
+   "ref": "35.html#направление:~:text=еду%20в%20Лондон.-,into,вошла%20в%20комнату"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "to"
    ],
    "ru": "Завтра я еду в Париж.",
-   "why": "Направление — to."
+   "why": "Направление — to.",
+   "ref": "35.html#направление:~:text=Пример%20и%20перевод-,to,еду%20в%20Лондон"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "—"
    ],
    "ru": "Я иду домой.",
-   "why": "Home без to."
+   "why": "Home без to.",
+   "ref": "35.html#направление:~:text=home%20(наречие),home.%20(без%20to"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "on"
    ],
    "ru": "Это зависит от погоды.",
-   "why": "Depend on."
+   "why": "Depend on.",
+   "ref": "36.html#глагол-предлог:~:text=depend%20on,зависит%20от%20погоды"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "in"
    ],
    "ru": "Я интересуюсь искусством.",
-   "why": "Interested in."
+   "why": "Interested in.",
+   "ref": "35.html#типичные-ошибки:~:text=I’m%20interested%20to%20music.%20→%20interested%20in%20music"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "at"
    ],
    "ru": "Она хорошо знает математику.",
-   "why": "Good at."
+   "why": "Good at.",
+   "ref": "36.html#типичные-ошибки:~:text=I’m%20good%20in%20maths.%20→%20good%20at%20maths"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "of"
    ],
    "ru": "Я боюсь пауков.",
-   "why": "Afraid of."
+   "why": "Afraid of.",
+   "ref": "36.html#типичные-ошибки:~:text=I’m%20afraid%20from%20dogs.%20→%20afraid%20of%20dogs"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "to"
    ],
    "ru": "Он женат на испанке.",
-   "why": "Married to."
+   "why": "Married to.",
+   "ref": "35.html#типичные-ошибки:~:text=He%20is%20married%20with%20Ann.%20→%20married%20to%20Ann"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "of"
    ],
    "ru": "Я тобой горжусь.",
-   "why": "Proud of."
+   "why": "Proud of.",
+   "ref": "36.html#прилагательное-предлог:~:text=proud%20of,proud%20of%20you"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "to"
    ],
    "ru": "Послушай меня!",
-   "why": "Listen to."
+   "why": "Listen to.",
+   "ref": "36.html#глагол-предлог:~:text=listen%20to,Послушай%20меня"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "at"
    ],
    "ru": "Мы прибыли в аэропорт в шесть.",
-   "why": "Arrive at (место) / in (город)."
+   "why": "Arrive at (место) / in (город).",
+   "ref": "36.html#глагол-предлог:~:text=arrive%20at%20/%20in,arrive%20in%20London"
   },
   {
    "id": "choose-019",
@@ -304,7 +322,8 @@
     "in"
    ],
    "ru": "Мы прибыли в Лондон в шесть.",
-   "why": "Arrive in + город."
+   "why": "Arrive in + город.",
+   "ref": "36.html#глагол-предлог:~:text=arrive%20at%20/%20in,arrive%20in%20London"
   },
   {
    "id": "choose-020",
@@ -319,7 +338,8 @@
     "with"
    ],
    "ru": "Что с тобой?",
-   "why": "The matter with."
+   "why": "The matter with.",
+   "ref": "40.html#daily-vocabulary-mind-matter-care:~:text=Matter:%20What’s%20the%20matter?,неважно%20что%20/%20кто"
   },
   {
    "id": "choose-021",
@@ -334,7 +354,8 @@
     "for"
    ],
    "ru": "Спасибо за помощь.",
-   "why": "Thanks for."
+   "why": "Thanks for.",
+   "ref": "36.html#типичные-ошибки:~:text=Thank%20you%20for%20your%20help%20to%20me.%20→%20Thank%20you%20for%20your%20help"
   },
   {
    "id": "choose-022",
@@ -349,7 +370,8 @@
     "of"
    ],
    "ru": "Я устал ждать.",
-   "why": "Tired of."
+   "why": "Tired of.",
+   "ref": "36.html#типичные-ошибки:~:text=I’m%20tired%20from%20waiting.%20→%20I’m,working%20(физически"
   },
   {
    "id": "choose-023",
@@ -364,7 +386,8 @@
     "on"
    ],
    "ru": "Поздравляю с новой работой!",
-   "why": "Congratulations on."
+   "why": "Congratulations on.",
+   "ref": "36.html#глагол-предлог:~:text=congratulate%20…%20on,him%20on%20the%20win"
   },
   {
    "id": "choose-024",
@@ -379,7 +402,8 @@
     "from"
    ],
    "ru": "Это отличается от того, что я ожидал.",
-   "why": "Different from (брит. и to)."
+   "why": "Different from (брит. и to).",
+   "ref": "35.html#uk-и-us-различия-в-предлогах:~:text=different%20to%20/%20from,отличается%20от"
   },
   {
    "id": "choose-025",
@@ -394,7 +418,8 @@
     "to"
    ],
    "ru": "Жду не дождусь отпуска.",
-   "why": "Look forward to."
+   "why": "Look forward to.",
+   "ref": "60.html#радость:~:text=После%20look%20forward%20to%20стоит,встречи%20с%20тобой"
   },
   {
    "id": "choose-026",
@@ -409,7 +434,8 @@
     "with"
    ],
    "ru": "Он злился на меня.",
-   "why": "Angry with + человек (и angry at)."
+   "why": "Angry with + человек (и angry at).",
+   "ref": "36.html#прилагательное-предлог:~:text=angry%20with%20/%20at%20/%20about,him%20about%20it"
   },
   {
    "id": "form-001",
@@ -419,7 +445,8 @@
     "in"
    ],
    "ru": "Мой день рождения в мае.",
-   "why": "Месяцы — in."
+   "why": "Месяцы — in.",
+   "ref": "34.html#in-on-at-время:~:text=on%2C%20at%20(время)-,Предлог,Пример"
   },
   {
    "id": "form-002",
@@ -429,7 +456,8 @@
     "on"
    ],
    "ru": "Увидимся в понедельник.",
-   "why": "Дни — on."
+   "why": "Дни — on.",
+   "ref": "34.html#in-on-at-время:~:text=time%2C%20at%20the%20end-,on,time%20(вовремя"
   },
   {
    "id": "form-003",
@@ -439,7 +467,8 @@
     "at"
    ],
    "ru": "Фильм начинается в восемь вечера.",
-   "why": "Время — at."
+   "why": "Время — at.",
+   "ref": "34.html#in-on-at-время:~:text=Пример-,at,time%2C%20at%20the%20end"
   },
   {
    "id": "form-004",
@@ -449,7 +478,8 @@
     "about"
    ],
    "ru": "Я волнуюсь из-за экзамена.",
-   "why": "Worried about."
+   "why": "Worried about.",
+   "ref": "36.html#глагол-предлог:~:text=worry%20about,беспокойся%20об%20этом"
   },
   {
    "id": "form-005",
@@ -459,7 +489,8 @@
     "for"
    ],
    "ru": "Подожди меня!",
-   "why": "Wait for."
+   "why": "Wait for.",
+   "ref": "36.html#глагол-предлог:~:text=wait%20for,Подожди%20меня"
   },
   {
    "id": "translate-001",
@@ -469,7 +500,8 @@
     "I'm at work.",
     "I am at work."
    ],
-   "why": "At work."
+   "why": "At work.",
+   "ref": "36.html#предлог-в-конце:~:text=The%20people%20I%20work%20with"
   },
   {
    "id": "translate-002",
@@ -480,7 +512,8 @@
     "That depends on you.",
     "It's up to you."
    ],
-   "why": "Depend on."
+   "why": "Depend on.",
+   "ref": "36.html#глагол-предлог:~:text=depend%20on,зависит%20от%20погоды"
   }
  ]
 }

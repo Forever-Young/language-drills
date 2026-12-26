@@ -34,7 +34,8 @@
     "den"
    ],
    "ru": "Я вижу мужчину.",
-   "why": "Sehen + Akkusativ; der → den."
+   "why": "Sehen + Akkusativ; der → den.",
+   "ref": "23.html#соответствие-падежей:~:text=Мужчина%20читает.-,Akkusativ,вижу%20мужчину"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "dem"
    ],
    "ru": "Я помогаю мужчине.",
-   "why": "Helfen + Dativ: dem."
+   "why": "Helfen + Dativ: dem.",
+   "ref": "23.html#соответствие-падежей:~:text=вижу%20мужчину.-,Dativ,помогаю%20мужчине"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "des"
    ],
    "ru": "Это машина мужчины.",
-   "why": "Genitiv м. р.: des Mannes."
+   "why": "Genitiv м. р.: des Mannes.",
+   "ref": "23.html#соответствие-падежей:~:text=помогаю%20мужчине.-,Genitiv,машина%20мужчины"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "der"
    ],
    "ru": "Я даю женщине книгу.",
-   "why": "Dativ ж. р.: der."
+   "why": "Dativ ж. р.: der.",
+   "ref": "23.html#артикли-в-четырёх-падежах:~:text=Dativ:%20dem%20/%20der%20/%20dem%20/%20den.,(ж.)%2C%20%2Dn%20(мн"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "einen"
    ],
    "ru": "Я покупаю стол.",
-   "why": "Akkusativ м. р.: einen."
+   "why": "Akkusativ м. р.: einen.",
+   "ref": "23.html#артикли-в-четырёх-падежах:~:text=einen"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "einer"
    ],
    "ru": "Я живу в городе.",
-   "why": "In + Dativ (где?): einer Stadt."
+   "why": "In + Dativ (где?): einer Stadt.",
+   "ref": "23.html#артикли-в-четырёх-падежах:~:text=einer"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "die"
    ],
    "ru": "Я иду в город.",
-   "why": "In + Akkusativ (куда?): die Stadt."
+   "why": "In + Akkusativ (куда?): die Stadt.",
+   "ref": "23.html#типичные-ошибки:~:text=Ich%20gehe%20in%20der%20Stadt%20→%20…in%20die%20Stadt.%20(направление%20—%20Akk"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "seinen"
    ],
    "ru": "Он живёт у родителей.",
-   "why": "Bei + Dativ мн. ч.: seinen Eltern."
+   "why": "Bei + Dativ мн. ч.: seinen Eltern.",
+   "ref": "23.html#dativ:~:text=Предлоги%20с%20Dat.:%20aus%2C%20bei%2C,außer%2C%20entgegen"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "dem"
    ],
    "ru": "Я еду на автобусе.",
-   "why": "Mit + Dativ: dem Bus."
+   "why": "Mit + Dativ: dem Bus.",
+   "ref": "23.html#соответствие-падежей:~:text=Dativ%20в%20немецком%20выполняет,mit%20dem%20Mann"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "meinen"
    ],
    "ru": "Это для моего брата.",
-   "why": "Für + Akkusativ: meinen."
+   "why": "Für + Akkusativ: meinen.",
+   "ref": "23.html#akkusativ:~:text=Предлоги%20с%20Akk.:%20durch%2C%20für%2C%20gegen%2C%20ohne%2C%20um%2C%20bis%2C%20entlang"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "—"
    ],
    "ru": "Он учитель.",
-   "why": "Профессия после sein — без артикля."
+   "why": "Профессия после sein — без артикля.",
+   "ref": "24.html#когда-артикля-нет-nullartikel:~:text=Профессия%2C%20национальность%2C,Она%20христианка"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "ein"
    ],
    "ru": "Он хороший учитель.",
-   "why": "Профессия с прилагательным — ein."
+   "why": "Профессия с прилагательным — ein.",
+   "ref": "24.html#когда-нужен-неопределённый-артикль:~:text=профессия%20с%20прилагательным:,—%20без%20артикля"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "—"
    ],
    "ru": "Я люблю кофе.",
-   "why": "Вещество «вообще» — без артикля."
+   "why": "Вещество «вообще» — без артикля.",
+   "ref": "24.html#когда-артикля-нет-nullartikel:~:text=Неисчисляемые%20существительные,—%20Он%20голоден"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "Der"
    ],
    "ru": "Кофе здесь очень хороший.",
-   "why": "Конкретный кофе — der."
+   "why": "Конкретный кофе — der.",
+   "ref": "24.html#когда-нужен-определённый-артикль:~:text=предмет%20известен%20из%20контекста:,самую)%20книгу"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "der"
    ],
    "ru": "Я из Швейцарии.",
-   "why": "Die Schweiz — страна с артиклем; aus + Dativ: der Schweiz."
+   "why": "Die Schweiz — страна с артиклем; aus + Dativ: der Schweiz.",
+   "ref": "24.html#страны-и-города:~:text=страны%20с%20артиклем:%20die%20Schweiz%2C,Irak%2C%20der%20Libanon"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "—"
    ],
    "ru": "Я из Германии.",
-   "why": "Большинство стран — без артикля."
+   "why": "Большинство стран — без артикля.",
+   "ref": "24.html#когда-артикля-нет-nullartikel:~:text=Названия%20городов%20и%20большинства,Она%20из%20России"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "die"
    ],
    "ru": "Я еду в Турцию.",
-   "why": "Die Türkei; in + Akkusativ: in die Türkei."
+   "why": "Die Türkei; in + Akkusativ: in die Türkei.",
+   "ref": "24.html#страны-и-города:~:text=Куда?%20—%20nach%20+%20страна%20без%20артикля,Швейцарию%2C%20в%20Турцию"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "—"
    ],
    "ru": "Я голоден.",
-   "why": "Hunger haben — без артикля."
+   "why": "Hunger haben — без артикля.",
+   "ref": "24.html#когда-артикля-нет-nullartikel:~:text=Выражения%20со%20haben,haben%2C%20Recht%20haben"
   },
   {
    "id": "choose-019",
@@ -304,7 +322,8 @@
     "—"
    ],
    "ru": "Она играет на пианино.",
-   "why": "Инструмент после spielen — обычно без артикля."
+   "why": "Инструмент после spielen — обычно без артикля.",
+   "ref": "24.html#когда-артикля-нет-nullartikel:~:text=Названия%20еды%2C%20питья%2C%20спорта,футбол.%20Я%20ем%20хлеб"
   },
   {
    "id": "choose-020",
@@ -319,7 +338,8 @@
     "die"
    ],
    "ru": "Я мою руки.",
-   "why": "Части тела — с определённым артиклем, «себе» — mir."
+   "why": "Части тела — с определённым артиклем, «себе» — mir.",
+   "ref": "07.html#падеж-когда-mir-dir:~:text=части%20тела%20и%20одежда:%20Ich%20wasche,надевает%20пальто"
   },
   {
    "id": "choose-021",
@@ -334,7 +354,8 @@
     "des"
    ],
    "ru": "Из-за дождя мы остаёмся дома.",
-   "why": "Wegen — с Genitiv: des Regens (в разговоре и wegen dem Regen)."
+   "why": "Wegen — с Genitiv: des Regens (в разговоре и wegen dem Regen).",
+   "ref": "23.html#типичные-ошибки:~:text=Wegen%20dem%20Regen%20(допустимо,Regens%20(норма"
   },
   {
    "id": "choose-022",
@@ -349,7 +370,8 @@
     "den"
    ],
    "ru": "Я благодарю детей.",
-   "why": "Danken + Dativ мн. ч.: den Kindern."
+   "why": "Danken + Dativ мн. ч.: den Kindern.",
+   "ref": "23.html#dativ:~:text=Глаголы%20с%20Dativ:%20helfen%2C%20danken%2C,(см.%20раздел%2011"
   },
   {
    "id": "form-001",
@@ -359,7 +381,8 @@
     "meinem"
    ],
    "ru": "Я дарю отцу книгу.",
-   "why": "Кому — Dativ: meinem."
+   "why": "Кому — Dativ: meinem.",
+   "ref": "23.html#dativ:~:text=Косвенное%20дополнение%20(кому?):,ребёнку%20книгу"
   },
   {
    "id": "form-002",
@@ -369,7 +392,8 @@
     "unsere"
    ],
    "ru": "Мы навещаем бабушку.",
-   "why": "Akkusativ ж. р.: unsere."
+   "why": "Akkusativ ж. р.: unsere.",
+   "ref": "23.html#артикли-в-четырёх-падежах:~:text=ein-,Akk.,ein"
   },
   {
    "id": "form-003",
@@ -379,7 +403,8 @@
     "meiner"
    ],
    "ru": "Это дом моей тёти.",
-   "why": "Genitiv ж. р.: meiner."
+   "why": "Genitiv ж. р.: meiner.",
+   "ref": "23.html#genitiv:~:text=das%20Haus%20meines%20Vaters%20—%20дом,начало%20фильма"
   },
   {
    "id": "form-004",
@@ -389,7 +414,8 @@
     "den"
    ],
    "ru": "Я жду поезд.",
-   "why": "Auf + Akkusativ: den."
+   "why": "Auf + Akkusativ: den.",
+   "ref": "23.html#соответствие-падежей:~:text=Мужчина%20читает.-,Akkusativ,вижу%20мужчину"
   },
   {
    "id": "form-005",
@@ -399,7 +425,8 @@
     "dem"
    ],
    "ru": "Я иду из офиса.",
-   "why": "Aus + Dativ: dem."
+   "why": "Aus + Dativ: dem.",
+   "ref": "23.html#соответствие-падежей:~:text=вижу%20мужчину.-,Dativ,помогаю%20мужчине"
   },
   {
    "id": "translate-001",
@@ -409,7 +436,8 @@
     "Ich sehe einen Hund.",
     "Ich sehe den Hund."
    ],
-   "why": "Akkusativ м. р.: einen / den."
+   "why": "Akkusativ м. р.: einen / den.",
+   "ref": "23.html#соответствие-падежей:~:text=Мужчина%20читает.-,Akkusativ,вижу%20мужчину"
   },
   {
    "id": "translate-002",
@@ -418,7 +446,8 @@
    "a": [
     "Ich fahre mit dem Zug."
    ],
-   "why": "Mit + Dativ."
+   "why": "Mit + Dativ.",
+   "ref": "23.html#соответствие-падежей:~:text=Dativ%20в%20немецком%20выполняет,mit%20dem%20Mann"
   }
  ]
 }

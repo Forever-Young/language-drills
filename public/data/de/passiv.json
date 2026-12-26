@@ -34,7 +34,8 @@
     "wird"
    ],
    "ru": "Дом сейчас строится.",
-   "why": "Процесс — werden + Partizip II."
+   "why": "Процесс — werden + Partizip II.",
+   "ref": "09.html#vorgangspassiv-процессный-что-делается:~:text=wird%20/%20werden%20+%20P.%20II"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "wurde"
    ],
    "ru": "Дом построили в 1900 году.",
-   "why": "Прошлое — wurde + Partizip II."
+   "why": "Прошлое — wurde + Partizip II.",
+   "ref": "09.html#vorgangspassiv-процессный-что-делается:~:text=wurde%20/%20wurden%20+%20P.%20II"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "worden"
    ],
    "ru": "Дом был построен в 1900 году.",
-   "why": "В Perfekt Passiv — worden без ge-."
+   "why": "В Perfekt Passiv — worden без ge-.",
+   "ref": "09.html#vorgangspassiv-процессный-что-делается:~:text=Внимание:%20в%20Perfekt%20Passiv,а%20не%20geworden"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "ist"
    ],
    "ru": "Магазин уже закрыт.",
-   "why": "Состояние — sein + Partizip II."
+   "why": "Состояние — sein + Partizip II.",
+   "ref": "09.html#zustandspassiv-пассив-состояния-что-сделано:~:text=ist%20geschlossen%20—%20закрыто"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "wird"
    ],
    "ru": "Магазин закрывают в 20 часов.",
-   "why": "Действие — werden."
+   "why": "Действие — werden.",
+   "ref": "09.html#zustandspassiv-пассив-состояния-что-сделано:~:text=wird%20geschlossen"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "von"
    ],
    "ru": "Книгу написал известный автор.",
-   "why": "Исполнитель-человек — von + Dativ."
+   "why": "Исполнитель-человек — von + Dativ.",
+   "ref": "09.html#подлежащее-и-агент:~:text=Исполнитель%20называется%20предлогом,одним%20школьником"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "durch"
    ],
    "ru": "Город разрушило землетрясение.",
-   "why": "Причина или средство — durch + Akkusativ (von потребовало бы Dativ: von einem)."
+   "why": "Причина или средство — durch + Akkusativ (von потребовало бы Dativ: von einem).",
+   "ref": "09.html#подлежащее-и-агент:~:text=Причина%2C%20средство%20—%20durch%20+,разрушен%20пожаром"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "wird"
    ],
    "ru": "Здесь говорят по-немецки.",
-   "why": "Безличный пассив — wird."
+   "why": "Безличный пассив — wird.",
+   "ref": "09.html#безличный-passiv:~:text=Такого%20безличного%20пассива%20в,werde%20geholfen"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "wird"
    ],
    "ru": "В Германии пьют много пива.",
-   "why": "Подлежащее Bier — ед. ч.: wird."
+   "why": "Подлежащее Bier — ед. ч.: wird.",
+   "ref": "09.html#vorgangspassiv-процессный-что-делается:~:text=wird%20/%20werden%20+%20P.%20II"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "werden"
    ],
    "ru": "Письма отправят завтра.",
-   "why": "Подлежащее мн. ч.: werden."
+   "why": "Подлежащее мн. ч.: werden.",
+   "ref": "09.html#vorgangspassiv-процессный-что-делается:~:text=wird%20/%20werden%20+%20P.%20II"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "man"
    ],
    "ru": "Здесь говорят по-немецки.",
-   "why": "Вместо пассива часто man."
+   "why": "Вместо пассива часто man.",
+   "ref": "09.html#man-и-другие-заменители-passiv:~:text=man%20+%20активный%20глагол,говорят%20по%2Dнемецки"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "werden"
    ],
    "ru": "Проблему нужно решить.",
-   "why": "С модальным — Partizip II + werden в конце."
+   "why": "С модальным — Partizip II + werden в конце.",
+   "ref": "09.html#vorgangspassiv-процессный-что-делается:~:text=С%20модальным,быть%20построен"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "wurde"
    ],
    "ru": "У меня украли велосипед.",
-   "why": "Прошлое — wurde; mir — у кого."
+   "why": "Прошлое — wurde; mir — у кого.",
+   "ref": "09.html#три-способа-рассказать-об-одном-событии:~:text=Кто%2Dто%20сделал%2C%20неважно%20кто,Стекло%20разбили"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "ist"
    ],
    "ru": "Дверь открыта.",
-   "why": "Состояние — ist."
+   "why": "Состояние — ist.",
+   "ref": "09.html#типичные-ошибки:~:text=Das%20Fenster%20wurde%20geöffnet,для%20состояния"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "wird"
    ],
    "ru": "Пациента сейчас оперируют.",
-   "why": "Процесс — wird."
+   "why": "Процесс — wird.",
+   "ref": "09.html#когда-passiv-а-когда-aktiv:~:text=инструкции%20и%20процессы:%20Zuerst,Петер%20помыл%20овощи"
   },
   {
    "id": "form-001",
@@ -254,7 +269,8 @@
     "wurde"
    ],
    "ru": "Машину отремонтировали.",
-   "why": "Präteritum: wurde."
+   "why": "Präteritum: wurde.",
+   "ref": "09.html#vorgangspassiv-процессный-что-делается:~:text=wurde%20/%20wurden%20+%20P.%20II"
   },
   {
    "id": "form-002",
@@ -264,7 +280,8 @@
     "werden"
    ],
    "ru": "Окна моют каждый день.",
-   "why": "Мн. ч. — werden."
+   "why": "Мн. ч. — werden.",
+   "ref": "09.html#vorgangspassiv-процессный-что-делается:~:text=wird%20/%20werden%20+%20P.%20II"
   },
   {
    "id": "form-003",
@@ -274,7 +291,8 @@
     "bestellt"
    ],
    "ru": "Еда уже заказана.",
-   "why": "Zustandspassiv: ist bestellt."
+   "why": "Zustandspassiv: ist bestellt.",
+   "ref": "09.html#zustandspassiv-пассив-состояния-что-сделано:~:text=Das%20Essen%20…,gekocht%20—%20готово"
   },
   {
    "id": "form-004",
@@ -284,7 +302,8 @@
     "worden"
    ],
    "ru": "Письмо было написано вчера.",
-   "why": "Perfekt Passiv: ist … worden."
+   "why": "Perfekt Passiv: ist … worden.",
+   "ref": "09.html#vorgangspassiv-процессный-что-делается:~:text=Внимание:%20в%20Perfekt%20Passiv,а%20не%20geworden"
   },
   {
    "id": "form-005",
@@ -294,7 +313,8 @@
     "wurde"
    ],
    "ru": "Его избрали президентом.",
-   "why": "Wurde + Partizip II."
+   "why": "Wurde + Partizip II.",
+   "ref": "09.html#vorgangspassiv-процессный-что-делается:~:text=wurde%20/%20wurden%20+%20P.%20II"
   },
   {
    "id": "form-006",
@@ -304,7 +324,8 @@
     "gemacht"
    ],
    "ru": "Работу нужно сделать сегодня.",
-   "why": "Partizip II + werden."
+   "why": "Partizip II + werden.",
+   "ref": "09.html#vorgangspassiv-процессный-что-делается:~:text=С%20модальным,быть%20построен"
   },
   {
    "id": "form-007",
@@ -314,7 +335,8 @@
     "wird"
    ],
    "ru": "Здесь не курят.",
-   "why": "Безличный пассив."
+   "why": "Безличный пассив.",
+   "ref": "09.html#безличный-passiv:~:text=Такого%20безличного%20пассива%20в,werde%20geholfen"
   },
   {
    "id": "translate-001",
@@ -324,7 +346,8 @@
     "Das Haus wurde 1990 gebaut.",
     "Das Haus ist 1990 gebaut worden."
    ],
-   "why": "Wurde gebaut / ist gebaut worden."
+   "why": "Wurde gebaut / ist gebaut worden.",
+   "ref": "09.html#vorgangspassiv-процессный-что-делается:~:text=был%20построен.-,Perfekt,(был)%20построен"
   },
   {
    "id": "translate-002",
@@ -335,7 +358,8 @@
     "Das Geschäft ist geschlossen.",
     "Der Laden ist zu."
    ],
-   "why": "Состояние — sein."
+   "why": "Состояние — sein.",
+   "ref": "09.html#zustandspassiv-пассив-состояния-что-сделано:~:text=Das%20Fenster%20…,geschlossen%20—%20закрыто"
   },
   {
    "id": "translate-003",
@@ -346,7 +370,8 @@
     "Hier spricht man Englisch.",
     "Man spricht hier Englisch."
    ],
-   "why": "Пассив или man."
+   "why": "Пассив или man.",
+   "ref": "09.html#man-и-другие-заменители-passiv:~:text=man%20+%20активный%20глагол,говорят%20по%2Dнемецки"
   }
  ]
 }

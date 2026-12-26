@@ -21,7 +21,8 @@
     "Non me lo hai mai detto."
    ],
    "ru": "Ты мне никогда этого не говорил.",
-   "why": "Mai стоит между hai и причастием."
+   "why": "Mai стоит между hai и причастием.",
+   "ref": "16.html#положение-наречий:~:text=già%2C%20mai%2C%20sempre%2C%20ancora,его%20не%20видел"
   },
   {
    "id": "build-002",
@@ -30,7 +31,8 @@
     "Non dirlo a nessuno."
    ],
    "ru": "Никому этого не говори.",
-   "why": "Запрет на «ты» — инфинитив, местоимение слитно."
+   "why": "Запрет на «ты» — инфинитив, местоимение слитно.",
+   "ref": "60.html#ошибки-глагол:~:text=сроком:%20раздел%C2%A06.-,18,инфинитив:%20раздел%C2%A04"
   },
   {
    "id": "build-003",
@@ -39,7 +41,8 @@
     "Da quanto tempo aspetti l'autobus?"
    ],
    "ru": "Сколько времени ты уже ждёшь автобус?",
-   "why": "Da quanto tempo + Presente."
+   "why": "Da quanto tempo + Presente.",
+   "ref": "26.html#больше-вопросов:~:text=Da%20quanto%20tempo?,Как%20давно"
   },
   {
    "id": "build-004",
@@ -48,7 +51,8 @@
     "Vorrei prenotare un tavolo per due."
    ],
    "ru": "Я бы хотел забронировать столик на двоих.",
-   "why": "Vorrei + инфинитив."
+   "why": "Vorrei + инфинитив.",
+   "ref": "47.html#кафе-и-ресторан:~:text=Vorrei%20un%20tavolo%20per%20due.,столик%20на%20двоих"
   },
   {
    "id": "build-005",
@@ -58,7 +62,8 @@
     "In quella ditta non lavoro più."
    ],
    "ru": "Я больше не работаю в той фирме.",
-   "why": "Non… più — больше не."
+   "why": "Non… più — больше не.",
+   "ref": "28.html#ещё-пары:~:text=non%20più%20/%20ancora,Я%20ещё%20работаю"
   },
   {
    "id": "build-006",
@@ -67,7 +72,8 @@
     "Non ho ancora finito il libro."
    ],
    "ru": "Я ещё не дочитал книгу.",
-   "why": "Ancora — между ho и причастием."
+   "why": "Ancora — между ho и причастием.",
+   "ref": "16.html#положение-наречий:~:text=già%2C%20mai%2C%20sempre%2C%20ancora,его%20не%20видел"
   },
   {
    "id": "build-007",
@@ -76,7 +82,8 @@
     "Il libro che mi hai prestato è bellissimo."
    ],
    "ru": "Книга, которую ты мне одолжил, замечательная.",
-   "why": "Che вводит придаточное сразу после il libro."
+   "why": "Che вводит придаточное сразу после il libro.",
+   "ref": "25.html#выбор-che-или-cui:~:text=которая%20говорит.-,Прямое%20дополнение,которую%20я%20читаю"
   },
   {
    "id": "build-008",
@@ -87,7 +94,8 @@
     "Oggi non credo che venga."
    ],
    "ru": "Не думаю, что он сегодня придёт.",
-   "why": "Non credo che + congiuntivo."
+   "why": "Non credo che + congiuntivo.",
+   "ref": "09.html#чек-лист-выбора:~:text=Главная%20часть%20выражает%20мнение%2C%20желание%2C%20сомнение%2C,indicativo"
   },
   {
    "id": "build-009",
@@ -97,7 +105,8 @@
     "Non sarei venuto se lo avessi saputo."
    ],
    "ru": "Если бы я это знал, я бы не пришёл.",
-   "why": "Упущенное условие."
+   "why": "Упущенное условие.",
+   "ref": "46.html#неостандарт:~:text=Se%20avessi%20saputo%2C%20non%20sarei,не%20пришёл%20бы"
   },
   {
    "id": "build-010",
@@ -106,7 +115,8 @@
     "È il film più bello che abbia mai visto."
    ],
    "ru": "Это самый красивый фильм, который я видел.",
-   "why": "После превосходной степени — congiuntivo."
+   "why": "После превосходной степени — congiuntivo.",
+   "ref": "03.html#congiuntivo-после-превосходной-степени-и-слов-единственный-первый-последний:~:text=È%20il%20film%20più%20bello%20che%20io,тех%2C%20что%20я%20видел"
   },
   {
    "id": "build-011",
@@ -115,7 +125,8 @@
     "Più dormo e più sono stanco."
    ],
    "ru": "Чем больше сплю, тем больше устаю.",
-   "why": "Più… più…; между частями возможно e."
+   "why": "Più… più…; между частями возможно e.",
+   "ref": "27.html#чем-больше"
   },
   {
    "id": "build-012",
@@ -125,7 +136,8 @@
     "Da molto tempo non ci vediamo."
    ],
    "ru": "Мы давно не виделись.",
-   "why": "Da + Presente."
+   "why": "Da + Presente.",
+   "ref": "61.html#указатель-д-з:~:text=Давно,давно%20не%20виделись"
   },
   {
    "id": "build-013",
@@ -135,7 +147,8 @@
     "Voglio che tu me lo spieghi."
    ],
    "ru": "Хочу, чтобы это мне объяснил ты.",
-   "why": "Volere che + congiuntivo; me lo — перед глаголом."
+   "why": "Volere che + congiuntivo; me lo — перед глаголом.",
+   "ref": "60.html#ошибки-глагол:~:text=condizionale:%20раздел%C2%A011.-,12,congiuntivo:%20раздел%C2%A09"
   },
   {
    "id": "build-014",
@@ -144,7 +157,8 @@
     "Potrebbe dirmi dov'è la stazione?"
    ],
    "ru": "Не могли бы вы сказать, где вокзал?",
-   "why": "Potrebbe + инфинитив с местоимением."
+   "why": "Potrebbe + инфинитив с местоимением.",
+   "ref": "02.html#значения:~:text=Вежливая%20просьба"
   }
  ]
 }

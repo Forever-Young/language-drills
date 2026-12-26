@@ -34,7 +34,8 @@
     "travaille"
    ],
    "ru": "Я работаю в офисе.",
-   "why": "Глаголы на -er: je travaille, окончание -e."
+   "why": "Глаголы на -er: je travaille, окончание -e.",
+   "ref": "01.html#présent-образование:~:text=re%20(vendre)-,je,vends"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "prenons"
    ],
    "ru": "Мы едем на поезде.",
-   "why": "Prendre: je prends, nous prenons, ils prennent."
+   "why": "Prendre: je prends, nous prenons, ils prennent.",
+   "ref": "05.html#третья-группа-по-семействам:~:text=prends%20/%20prenons%20/%20prennent"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "finissent"
    ],
    "ru": "Они заканчивают в восемь.",
-   "why": "Вторая группа: ils finissent, с -iss-."
+   "why": "Вторая группа: ils finissent, с -iss-.",
+   "ref": "01.html#présent-образование:~:text=finissent"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "vas"
    ],
    "ru": "Ты идёшь сегодня в кино?",
-   "why": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont."
+   "why": "Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+   "ref": "01.html#présent-образование:~:text=vas"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "faites"
    ],
    "ru": "Что вы делаете?",
-   "why": "Faire: vous faites — неправильная форма."
+   "why": "Faire: vous faites — неправильная форма.",
+   "ref": "05.html#третья-группа-по-семействам:~:text=Только%20три%20глагола%20в%20форме,vous%20prédisez"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "sont"
    ],
    "ru": "Они устали.",
-   "why": "Être: ils sont."
+   "why": "Être: ils sont.",
+   "ref": "01.html#présent-образование:~:text=sont"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "a"
    ],
    "ru": "У неё трое детей.",
-   "why": "Avoir: il / elle a."
+   "why": "Avoir: il / elle a.",
+   "ref": "01.html#présent-образование:~:text=fais-,il%20/%20elle%20/%20on,fait"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "peux"
    ],
    "ru": "Я не могу прийти завтра.",
-   "why": "Pouvoir: je peux, tu peux, il peut."
+   "why": "Pouvoir: je peux, tu peux, il peut.",
+   "ref": "05.html#третья-группа-по-семействам:~:text=peux%2C%20veux%2C%20sais"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "avons regardé"
    ],
    "ru": "Вчера мы посмотрели фильм.",
-   "why": "Passé composé с avoir: avons regardé."
+   "why": "Passé composé с avoir: avons regardé.",
+   "ref": "01.html#passé-composé-образование:~:text=avoir%20или%20être%20в%20présent%20+%20participe%20passé"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "jouais"
    ],
    "ru": "В детстве я играл в футбол.",
-   "why": "Привычка в прошлом — imparfait."
+   "why": "Привычка в прошлом — imparfait.",
+   "ref": "01.html#imparfait:~:text=Quand%20j’étais%20petit%2C%20nous%20habitions,жили%20в%20Лионе"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "parlez"
    ],
    "ru": "Вы говорите по-французски?",
-   "why": "Vous — окончание -ez."
+   "why": "Vous — окончание -ez.",
+   "ref": "01.html#présent-образование:~:text=parlez"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "lisent"
    ],
    "ru": "Они много читают.",
-   "why": "Lire: je lis, nous lisons, ils lisent."
+   "why": "Lire: je lis, nous lisons, ils lisent.",
+   "ref": "05.html#третья-группа-по-семействам:~:text=ire,ri%2C%20suivi%2C%20vécu"
   },
   {
    "id": "form-001",
@@ -209,7 +221,8 @@
     "viens"
    ],
    "ru": "Я пойду с тобой.",
-   "why": "Venir: je viens, nous venons, ils viennent."
+   "why": "Venir: je viens, nous venons, ils viennent.",
+   "ref": "05.html#третья-группа-по-семействам:~:text=viens%20/%20venons%20/%20viennent"
   },
   {
    "id": "form-002",
@@ -219,7 +232,8 @@
     "mangeons"
    ],
    "ru": "Мы обедаем в полдень.",
-   "why": "Перед -ons у глаголов на -ger сохраняется e: mangeons."
+   "why": "Перед -ons у глаголов на -ger сохраняется e: mangeons.",
+   "ref": "05.html#чередования-у-глаголов-на--er:~:text=nous%20mangeons%2C%20il%20mangeait"
   },
   {
    "id": "form-003",
@@ -229,7 +243,8 @@
     "commençons"
    ],
    "ru": "Мы начинаем в девять.",
-   "why": "-cer → ç перед o: commençons."
+   "why": "-cer → ç перед o: commençons.",
+   "ref": "05.html#чередования-у-глаголов-на--er:~:text=nous%20commençons%2C%20je%20plaçais"
   },
   {
    "id": "form-004",
@@ -239,7 +254,8 @@
     "achète"
    ],
    "ru": "Он покупает хлеб.",
-   "why": "Acheter: e → è перед немым окончанием."
+   "why": "Acheter: e → è перед немым окончанием.",
+   "ref": "05.html#чередования-у-глаголов-на--er:~:text=e%2Der,achètes%2C%20il%20lève"
   },
   {
    "id": "form-005",
@@ -249,7 +265,8 @@
     "m'appelle"
    ],
    "ru": "Меня зовут Анна.",
-   "why": "Appeler удваивает l: je m'appelle."
+   "why": "Appeler удваивает l: je m'appelle.",
+   "ref": "05.html#чередования-у-глаголов-на--er:~:text=eler%20/%20%2Deter,appelons%2C%20vous%20jetez"
   },
   {
    "id": "form-006",
@@ -259,7 +276,8 @@
     "veux"
    ],
    "ru": "Хочешь кофе?",
-   "why": "Vouloir: je veux, tu veux, il veut."
+   "why": "Vouloir: je veux, tu veux, il veut.",
+   "ref": "05.html#формы-двойники-омофоны:~:text=Совет:%20у%20глаголов%203%2Dй%20группы,peut%2C%20il%20vend"
   },
   {
    "id": "form-007",
@@ -269,7 +287,8 @@
     "doivent"
    ],
    "ru": "Им нужно уезжать.",
-   "why": "Devoir: ils doivent."
+   "why": "Devoir: ils doivent.",
+   "ref": "05.html#третья-группа-по-семействам:~:text=recevoir%2C%20devoir%2C%20apercevoir,reçu%2C%20dû"
   },
   {
    "id": "form-008",
@@ -279,7 +298,8 @@
     "dit"
    ],
    "ru": "Она говорит правду.",
-   "why": "Dire: il dit, vous dites."
+   "why": "Dire: il dit, vous dites.",
+   "ref": "05.html#формы-двойники-омофоны:~:text=vous%20dites%20/%20vous%20faites,говорите%20правду"
   },
   {
    "id": "form-009",
@@ -289,7 +309,8 @@
     "fait"
    ],
    "ru": "Я сделал уроки.",
-   "why": "Faire → fait."
+   "why": "Faire → fait.",
+   "ref": "01.html#passé-composé-образование:~:text=Participe%20passé:%20%2Der%20→%20%2Dé%20(parlé)%2C,venu%2C%20né%2C%20mort"
   },
   {
    "id": "form-010",
@@ -299,7 +320,8 @@
     "pris"
    ],
    "ru": "Ты поехал на метро?",
-   "why": "Prendre → pris."
+   "why": "Prendre → pris.",
+   "ref": "05.html#третья-группа-по-семействам:~:text=pris"
   },
   {
    "id": "form-011",
@@ -309,7 +331,8 @@
     "vu"
    ],
    "ru": "Мы видели Поля вчера.",
-   "why": "Voir → vu."
+   "why": "Voir → vu.",
+   "ref": "05.html#третья-группа-по-семействам:~:text=vu"
   },
   {
    "id": "form-012",
@@ -319,7 +342,8 @@
     "ouvert"
    ],
    "ru": "Она открыла окно.",
-   "why": "Ouvrir → ouvert."
+   "why": "Ouvrir → ouvert.",
+   "ref": "05.html#третья-группа-по-семействам:~:text=ouvert%2C%20offert%20(но%20cueilli"
   },
   {
    "id": "form-013",
@@ -329,7 +353,8 @@
     "écrit"
    ],
    "ru": "Они написали письмо.",
-   "why": "Écrire → écrit."
+   "why": "Écrire → écrit.",
+   "ref": "05.html#третья-группа-по-семействам:~:text=ire,ri%2C%20suivi%2C%20vécu"
   },
   {
    "id": "form-014",
@@ -339,7 +364,8 @@
     "bu"
    ],
    "ru": "Я выпил кофе.",
-   "why": "Boire → bu."
+   "why": "Boire → bu.",
+   "ref": "01.html#passé-composé-образование:~:text=avoir%20или%20être%20в%20présent%20+%20participe%20passé"
   },
   {
    "id": "form-015",
@@ -349,7 +375,8 @@
     "habitions"
    ],
    "ru": "Раньше мы жили в Лионе.",
-   "why": "Imparfait: основа формы nous + -ions."
+   "why": "Imparfait: основа формы nous + -ions.",
+   "ref": "01.html#imparfait:~:text=Quand%20j’étais%20petit%2C%20nous%20habitions,жили%20в%20Лионе"
   },
   {
    "id": "form-016",
@@ -359,7 +386,8 @@
     "était"
    ],
    "ru": "Было поздно.",
-   "why": "Imparfait от être — основа ét-."
+   "why": "Imparfait от être — основа ét-.",
+   "ref": "01.html#imparfait:~:text=Сам%20по%20себе%20imparfait%20сообщает:,указания%20конца"
   },
   {
    "id": "translate-001",
@@ -369,7 +397,8 @@
     "Je ne sais pas.",
     "Je sais pas."
    ],
-   "why": "Savoir: je sais. В разговоре ne часто опускают."
+   "why": "Savoir: je sais. В разговоре ne часто опускают.",
+   "ref": "05.html#формы-двойники-омофоны:~:text=je%20sais%20/%20il%20sait,знаю.%20Он%20знает"
   },
   {
    "id": "translate-002",
@@ -383,7 +412,8 @@
     "Nous allons à la maison.",
     "On va à la maison."
    ],
-   "why": "Rentrer — возвращаться домой; on = nous в разговоре."
+   "why": "Rentrer — возвращаться домой; on = nous в разговоре.",
+   "ref": "21.html#идти-ехать-приходить:~:text=возвращаться%20(домой),возвращаюсь%20домой"
   },
   {
    "id": "translate-003",
@@ -394,7 +424,8 @@
     "Tu as dit quoi ?",
     "Qu'as-tu dit ?"
    ],
-   "why": "Dire → dit."
+   "why": "Dire → dit.",
+   "ref": "05.html#третья-группа-по-семействам:~:text=ire,ri%2C%20suivi%2C%20vécu"
   }
  ]
 }

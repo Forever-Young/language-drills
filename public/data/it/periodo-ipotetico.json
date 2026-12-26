@@ -34,7 +34,8 @@
     "piove"
    ],
    "ru": "Если пойдёт дождь, останусь дома.",
-   "why": "Реальное условие: se + presente, главное — presente или futuro."
+   "why": "Реальное условие: se + presente, главное — presente или futuro.",
+   "ref": "11.html#типы-условных-предложений-расширенная-таблица:~:text=/%20imperativo-,Se%20piove%2C%20resto%20a%20casa"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "avessi"
    ],
    "ru": "Если бы у меня было время, я бы пошёл с тобой.",
-   "why": "Возможное: se + congiuntivo imperfetto, главное — condizionale."
+   "why": "Возможное: se + congiuntivo imperfetto, главное — condizionale.",
+   "ref": "11.html#три-типа:~:text=Se%20avessi%20tempo%2C%20verrei"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "verrei"
    ],
    "ru": "Если бы у меня было время, я бы пошёл с тобой.",
-   "why": "После se + imperfetto congiuntivo — condizionale presente."
+   "why": "После se + imperfetto congiuntivo — condizionale presente.",
+   "ref": "11.html#три-типа:~:text=Se%20avessi%20tempo%2C%20verrei"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "sarei venuto"
    ],
    "ru": "Если бы я знал, пришёл бы раньше.",
-   "why": "Нереальное в прошлом: se + trapassato congiuntivo, главное — condizionale passato."
+   "why": "Нереальное в прошлом: se + trapassato congiuntivo, главное — condizionale passato.",
+   "ref": "11.html#три-типа:~:text=Невозможный%20(в%20прошлом),время%2C%20я%20бы%20пришёл"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "avessi"
    ],
    "ru": "Если бы я знал, пришёл бы раньше.",
-   "why": "Нереальное в прошлом: se avessi saputo."
+   "why": "Нереальное в прошлом: se avessi saputo.",
+   "ref": "11.html#периоды-без-se:~:text=Инверсия%2C%20прошлое,не%20пришёл%20бы"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "fossi"
    ],
    "ru": "Если бы я был богат, я бы не работал.",
-   "why": "Se + congiuntivo imperfetto: fossi. Condizionale после se не ставят."
+   "why": "Se + congiuntivo imperfetto: fossi. Condizionale после se не ставят.",
+   "ref": "11.html#типы-условных-предложений-расширенная-таблица:~:text=Se%20fossi%20ricco%2C%20viaggerei"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "sei"
    ],
    "ru": "Если устал — отдохни.",
-   "why": "Реальное условие с императивом: se + presente."
+   "why": "Реальное условие с императивом: se + presente.",
+   "ref": "11.html#типы-условных-предложений-расширенная-таблица:~:text=Реальный%20(I),остаюсь%20дома"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "fossimo partiti"
    ],
    "ru": "Если бы мы выехали раньше, успели бы на поезд.",
-   "why": "Прошлое нереальное: se + trapassato congiuntivo."
+   "why": "Прошлое нереальное: se + trapassato congiuntivo.",
+   "ref": "11.html#типы-условных-предложений-расширенная-таблица:~:text=Нереальный%20в%20прошлом%20(III),сдал%20бы%20экзамен"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "passerai"
    ],
    "ru": "Если будешь заниматься, сдашь экзамен.",
-   "why": "Реальное будущее: se + presente, главное — futuro."
+   "why": "Реальное будущее: se + presente, главное — futuro.",
+   "ref": "11.html#типы-условных-предложений-расширенная-таблица:~:text=Реальный%20(I),остаюсь%20дома"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "avrei"
    ],
    "ru": "Если бы я учился, сейчас у меня была бы работа получше.",
-   "why": "Смешанный тип: условие в прошлом, следствие сейчас — condizionale presente."
+   "why": "Смешанный тип: условие в прошлом, следствие сейчас — condizionale presente.",
+   "ref": "11.html#типы-условных-предложений-расширенная-таблица:~:text=сдал%20бы%20экзамен.-,Смешанный,был%20бы%20врачом"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "parlerei"
    ],
    "ru": "На твоём месте я бы с ним поговорил.",
-   "why": "Se fossi in te + condizionale."
+   "why": "Se fossi in te + condizionale.",
+   "ref": "49.html#посоветовать:~:text=se%20fossi%20in%20te%20+%20condizionale,не%20подписывал"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "saprò"
    ],
    "ru": "Если узнаю, скажу тебе.",
-   "why": "В реальном будущем итальянец ставит futuro и после se."
+   "why": "В реальном будущем итальянец ставит futuro и после se.",
+   "ref": "11.html#типы-условных-предложений-расширенная-таблица:~:text=Реальный%20(I),остаюсь%20дома"
   },
   {
    "id": "form-001",
@@ -210,7 +222,8 @@
     "farà"
    ],
    "ru": "Если завтра будет хорошая погода, поедем на море.",
-   "why": "Реальное условие — presente (или farà)."
+   "why": "Реальное условие — presente (или farà).",
+   "ref": "11.html#типы-условных-предложений-расширенная-таблица:~:text=Реальный%20(I),остаюсь%20дома"
   },
   {
    "id": "form-002",
@@ -220,7 +233,8 @@
     "potessi"
    ],
    "ru": "Если бы я мог, я бы тебе помог.",
-   "why": "Potere в imperfetto congiuntivo — potessi."
+   "why": "Potere в imperfetto congiuntivo — potessi.",
+   "ref": "11.html#три-типа:~:text=Возможный%20/%20нереальный%20в%20настоящем,время%2C%20я%20бы%20пришёл"
   },
   {
    "id": "form-003",
@@ -230,7 +244,8 @@
     "avessi chiamato"
    ],
    "ru": "Если бы ты мне позвонил, я бы пришёл.",
-   "why": "Прошлое нереальное — trapassato congiuntivo."
+   "why": "Прошлое нереальное — trapassato congiuntivo.",
+   "ref": "11.html#три-типа:~:text=Невозможный%20(в%20прошлом),время%2C%20я%20бы%20пришёл"
   },
   {
    "id": "form-004",
@@ -240,7 +255,8 @@
     "comprerei"
    ],
    "ru": "Если бы у меня были деньги, я бы купил дом.",
-   "why": "Condizionale presente: comprerei."
+   "why": "Condizionale presente: comprerei.",
+   "ref": "11.html#типы-условных-предложений-расширенная-таблица:~:text=Возможный%20(II),купил%20бы%20дом"
   },
   {
    "id": "form-005",
@@ -250,7 +266,8 @@
     "avremmo visto"
    ],
    "ru": "Если бы мы пришли раньше, мы бы его увидели.",
-   "why": "Condizionale passato: avremmo visto."
+   "why": "Condizionale passato: avremmo visto.",
+   "ref": "11.html#типы-условных-предложений-расширенная-таблица:~:text=Нереальный%20в%20прошлом%20(III),сдал%20бы%20экзамен"
   },
   {
    "id": "form-006",
@@ -260,7 +277,8 @@
     "sapeste"
    ],
    "ru": "Если бы вы знали правду, вы бы не были так спокойны.",
-   "why": "Imperfetto congiuntivo, «вы» — sapeste."
+   "why": "Imperfetto congiuntivo, «вы» — sapeste.",
+   "ref": "11.html#три-типа:~:text=Возможный%20/%20нереальный%20в%20настоящем,время%2C%20я%20бы%20пришёл"
   },
   {
    "id": "form-007",
@@ -270,7 +288,8 @@
     "vincessi"
    ],
    "ru": "Если бы я выиграл в лотерею, объехал бы весь мир.",
-   "why": "Vincere: vincessi."
+   "why": "Vincere: vincessi.",
+   "ref": "11.html#типы-условных-предложений-расширенная-таблица:~:text=Возможный%20(II),купил%20бы%20дом"
   },
   {
    "id": "form-008",
@@ -280,7 +299,8 @@
     "faresti"
    ],
    "ru": "Что бы ты делал, если бы потерял работу?",
-   "why": "Главное — condizionale: faresti."
+   "why": "Главное — condizionale: faresti.",
+   "ref": "11.html#три-типа:~:text=Возможный%20/%20нереальный%20в%20настоящем,время%2C%20я%20бы%20пришёл"
   },
   {
    "id": "form-009",
@@ -290,7 +310,8 @@
     "fossero"
    ],
    "ru": "Если бы они были здесь, они были бы рады.",
-   "why": "Essere: fossero."
+   "why": "Essere: fossero.",
+   "ref": "11.html#три-типа:~:text=Возможный%20/%20нереальный%20в%20настоящем,время%2C%20я%20бы%20пришёл"
   },
   {
    "id": "form-010",
@@ -301,7 +322,8 @@
     "fosse piovuto"
    ],
    "ru": "Если бы не дождь, мы бы вышли.",
-   "why": "Piovere допускает avere и essere: avesse piovuto / fosse piovuto."
+   "why": "Piovere допускает avere и essere: avesse piovuto / fosse piovuto.",
+   "ref": "11.html#типы-условных-предложений-расширенная-таблица:~:text=Нереальный%20в%20прошлом%20(III),сдал%20бы%20экзамен"
   },
   {
    "id": "translate-001",
@@ -313,7 +335,8 @@
     "Se lo avessi saputo, te lo avrei detto.",
     "Se sapessi, te lo direi."
    ],
-   "why": "Настоящее нереальное — se sapessi… direi; прошлое — se avessi saputo… avrei detto."
+   "why": "Настоящее нереальное — se sapessi… direi; прошлое — se avessi saputo… avrei detto.",
+   "ref": "11.html#три-типа:~:text=Возможный%20/%20нереальный%20в%20настоящем,время%2C%20я%20бы%20пришёл"
   },
   {
    "id": "translate-002",
@@ -325,7 +348,8 @@
     "Se pioverà, resteremo a casa.",
     "Se pioverà, rimarremo a casa."
    ],
-   "why": "Реальное условие: presente или futuro в обеих частях."
+   "why": "Реальное условие: presente или futuro в обеих частях.",
+   "ref": "11.html#типы-условных-предложений-расширенная-таблица:~:text=Реальный%20(I),остаюсь%20дома"
   },
   {
    "id": "translate-003",
@@ -337,7 +361,8 @@
     "Se fossi in te, ci andrei.",
     "Al tuo posto ci andrei."
    ],
-   "why": "Se fossi in te / al tuo posto + condizionale."
+   "why": "Se fossi in te / al tuo posto + condizionale.",
+   "ref": "49.html#посоветовать:~:text=se%20fossi%20in%20te%20+%20condizionale,не%20подписывал"
   }
  ]
 }

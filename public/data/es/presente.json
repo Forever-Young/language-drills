@@ -29,7 +29,8 @@
     "tengo"
    ],
    "ru": "У меня два брата.",
-   "why": "Tener: tengo, tienes, tiene, tenemos, tenéis, tienen — -go в форме «я» и e→ie под ударением."
+   "why": "Tener: tengo, tienes, tiene, tenemos, tenéis, tienen — -go в форме «я» и e→ie под ударением.",
+   "ref": "01.html#форма-yo-исключения:~:text=tengo"
   },
   {
    "id": "form-002",
@@ -39,7 +40,8 @@
     "puedes"
    ],
    "ru": "Ты можешь прийти завтра?",
-   "why": "Poder: o→ue под ударением — puedo, puedes, puede, pueden, но podemos, podéis."
+   "why": "Poder: o→ue под ударением — puedo, puedes, puede, pueden, но podemos, podéis.",
+   "ref": "01.html#корневые-чередования-во-всех-лицах-кроме-nosotrosvosotros:~:text=o%20→%20ue,olemos%2C%20oléis"
   },
   {
    "id": "form-003",
@@ -49,7 +51,8 @@
     "podemos"
    ],
    "ru": "Мы можем тебе помочь.",
-   "why": "В формах nosotros и vosotros ударение падает на окончание, поэтому гласная не меняется: podemos, podéis."
+   "why": "В формах nosotros и vosotros ударение падает на окончание, поэтому гласная не меняется: podemos, podéis.",
+   "ref": "01.html#корневые-чередования-во-всех-лицах-кроме-nosotrosvosotros:~:text=В%20nosotros%20/%20vosotros%20корень,pedimos%2C%20pedís"
   },
   {
    "id": "form-004",
@@ -59,7 +62,8 @@
     "sé"
    ],
    "ru": "Я не знаю ответа.",
-   "why": "Saber неправильный только в форме «я»: sé, sabes, sabe… С ударением, чтобы отличать от местоимения se."
+   "why": "Saber неправильный только в форме «я»: sé, sabes, sabe… С ударением, чтобы отличать от местоимения se.",
+   "ref": "01.html#форма-yo-исключения:~:text=saber-,sé"
   },
   {
    "id": "form-005",
@@ -69,7 +73,8 @@
     "hago"
    ],
    "ru": "Я каждый день готовлю ужин.",
-   "why": "Hacer: hago, haces, hace… — -go только в форме «я»."
+   "why": "Hacer: hago, haces, hace… — -go только в форме «я».",
+   "ref": "01.html#presente-de-indicativo-настоящее-время:~:text=hacer%20→%20hago;%20poner%20→%20pongo;,основы%20разные"
   },
   {
    "id": "form-006",
@@ -79,7 +84,8 @@
     "van"
    ],
    "ru": "По понедельникам они ходят в спортзал.",
-   "why": "Ir полностью неправильный: voy, vas, va, vamos, vais, van."
+   "why": "Ir полностью неправильный: voy, vas, va, vamos, vais, van.",
+   "ref": "01.html#абсолютно-неправильные:~:text=estoy%2C%20estás%2C%20está%2C%20estamos%2C%20estáis%2C%20están-,Ir,vamos%2C%20vais%2C%20van"
   },
   {
    "id": "form-007",
@@ -89,7 +95,8 @@
     "salgo"
    ],
    "ru": "Я выхожу из дома в восемь.",
-   "why": "Salir: salgo, sales, sale… — ещё один глагол на -go."
+   "why": "Salir: salgo, sales, sale… — ещё один глагол на -go.",
+   "ref": "01.html#форма-yo-исключения:~:text=salgo"
   },
   {
    "id": "form-008",
@@ -99,7 +106,8 @@
     "queréis"
    ],
    "ru": "Что вы хотите?",
-   "why": "Querer меняет e→ie под ударением (quiero, quieres), но в vosotros ударение на окончании: queréis."
+   "why": "Querer меняет e→ie под ударением (quiero, quieres), но в vosotros ударение на окончании: queréis.",
+   "ref": "01.html#корневые-чередования-во-всех-лицах-кроме-nosotrosvosotros:~:text=e%20→%20ie,tengo%2C%20vengo"
   },
   {
    "id": "form-009",
@@ -109,7 +117,8 @@
     "duerme"
    ],
    "ru": "Мой сын очень мало спит.",
-   "why": "Dormir: o→ue — duermo, duermes, duerme…"
+   "why": "Dormir: o→ue — duermo, duermes, duerme…",
+   "ref": "01.html#корневые-чередования-во-всех-лицах-кроме-nosotrosvosotros:~:text=o%20→%20ue,olemos%2C%20oléis"
   },
   {
    "id": "form-010",
@@ -119,7 +128,8 @@
     "conozco"
    ],
    "ru": "Я знаком с твоим двоюродным братом.",
-   "why": "Глаголы на -cer, -cir после гласной в форме «я» получают -zco: conozco, parezco, traduzco."
+   "why": "Глаголы на -cer, -cir после гласной в форме «я» получают -zco: conozco, parezco, traduzco.",
+   "ref": "01.html#presente-de-indicativo-настоящее-время:~:text=conocer%20→%20conozco;%20parecer,+%20%2Dcer%20/%20%2Dcir"
   },
   {
    "id": "form-011",
@@ -129,7 +139,8 @@
     "pide"
    ],
    "ru": "Она всегда заказывает кофе с молоком.",
-   "why": "Pedir: e→i — pido, pides, pide, pedimos…"
+   "why": "Pedir: e→i — pido, pides, pide, pedimos…",
+   "ref": "01.html#корневые-чередования-во-всех-лицах-кроме-nosotrosvosotros:~:text=jugamos%2C%20jugáis-,e%20→%20i,дополнительно%20yo:%20digo"
   },
   {
    "id": "form-012",
@@ -139,7 +150,8 @@
     "pongo"
    ],
    "ru": "Я накрываю на стол.",
-   "why": "Poner: pongo, pones, pone… — -go в форме «я»."
+   "why": "Poner: pongo, pones, pone… — -go в форме «я».",
+   "ref": "01.html#presente-de-indicativo-настоящее-время:~:text=hacer%20→%20hago;%20poner%20→%20pongo;,основы%20разные"
   },
   {
    "id": "form-013",
@@ -149,7 +161,8 @@
     "empieza"
    ],
    "ru": "Во сколько начинается урок?",
-   "why": "Empezar: e→ie под ударением — empiezo, empiezas, empieza…"
+   "why": "Empezar: e→ie под ударением — empiezo, empiezas, empieza…",
+   "ref": "01.html#корневые-чередования-во-всех-лицах-кроме-nosotrosvosotros:~:text=e%20→%20ie,tengo%2C%20vengo"
   },
   {
    "id": "form-014",
@@ -159,7 +172,8 @@
     "digo"
    ],
    "ru": "Я всегда говорю то, что думаю.",
-   "why": "Decir: digo, dices, dice, decimos, decís, dicen — -go и e→i."
+   "why": "Decir: digo, dices, dice, decimos, decís, dicen — -go и e→i.",
+   "ref": "01.html#форма-yo-исключения:~:text=digo"
   },
   {
    "id": "form-015",
@@ -169,7 +183,8 @@
     "venimos"
    ],
    "ru": "Мы приезжаем на поезде.",
-   "why": "Venir: vengo, vienes, viene, но venimos, venís — без смены гласной."
+   "why": "Venir: vengo, vienes, viene, но venimos, venís — без смены гласной.",
+   "ref": "01.html#форма-yo-исключения:~:text=venir,viene%2C%20но%20venimos"
   },
   {
    "id": "form-016",
@@ -179,7 +194,8 @@
     "traigo"
    ],
    "ru": "Я принесу десерт.",
-   "why": "Traer: traigo, traes, trae… — -igo в форме «я». Настоящее время часто обозначает ближайшее будущее."
+   "why": "Traer: traigo, traes, trae… — -igo в форме «я». Настоящее время часто обозначает ближайшее будущее.",
+   "ref": "01.html#presente-de-indicativo-настоящее-время:~:text=hacer%20→%20hago;%20poner%20→%20pongo;,основы%20разные"
   },
   {
    "id": "form-017",
@@ -189,7 +205,8 @@
     "juegas"
    ],
    "ru": "Ты играешь в футбол?",
-   "why": "Jugar — единственный глагол с u→ue: juego, juegas, juega…"
+   "why": "Jugar — единственный глагол с u→ue: juego, juegas, juega…",
+   "ref": "01.html#корневые-чередования-во-всех-лицах-кроме-nosotrosvosotros:~:text=u%20→%20ue,jugamos%2C%20jugáis"
   },
   {
    "id": "form-018",
@@ -199,7 +216,8 @@
     "veo"
    ],
    "ru": "Без очков я очень плохо вижу.",
-   "why": "Ver: veo, ves, ve, vemos, veis, ven."
+   "why": "Ver: veo, ves, ve, vemos, veis, ven.",
+   "ref": "01.html#форма-yo-исключения:~:text=veo"
   },
   {
    "id": "form-019",
@@ -209,7 +227,8 @@
     "siguen"
    ],
    "ru": "Они по-прежнему живут в Мадриде.",
-   "why": "Seguir: e→i и gu→g в форме «я» — sigo, sigues, sigue…"
+   "why": "Seguir: e→i и gu→g в форме «я» — sigo, sigues, sigue…",
+   "ref": "01.html#написание-ради-звука-не-всё-нужно-учить-как-отдельное-исключение:~:text=Изменения%20складываются,seguir%20—%20sigues"
   },
   {
    "id": "form-020",
@@ -219,7 +238,8 @@
     "doy"
    ],
    "ru": "Я даю уроки игры на фортепиано.",
-   "why": "Dar: doy, das, da, damos, dais, dan — как estoy и voy."
+   "why": "Dar: doy, das, da, damos, dais, dan — как estoy и voy.",
+   "ref": "01.html#форма-yo-исключения:~:text=doy"
   },
   {
    "id": "choose-001",
@@ -234,7 +254,8 @@
     "trabajo"
    ],
    "ru": "Я работаю в офисе.",
-   "why": "Правильный глагол на -ar: форма «я» оканчивается на -o."
+   "why": "Правильный глагол на -ar: форма «я» оканчивается на -o.",
+   "ref": "01.html#presente-de-indicativo-настоящее-время:~:text=yo"
   },
   {
    "id": "choose-002",
@@ -249,7 +270,8 @@
     "viven"
    ],
    "ru": "Мои родители живут в Севилье.",
-   "why": "«Мои родители» — они: форма на -en у глаголов на -ir."
+   "why": "«Мои родители» — они: форма на -en у глаголов на -ir.",
+   "ref": "01.html#presente-de-indicativo-настоящее-время:~:text=ellos%20/%20ellas%20/%20ustedes"
   },
   {
    "id": "choose-003",
@@ -264,7 +286,8 @@
     "Hablas"
    ],
    "ru": "Марта, ты говоришь по-английски?",
-   "why": "Обращение на «ты» к одному человеку — форма tú: hablas."
+   "why": "Обращение на «ты» к одному человеку — форма tú: hablas.",
+   "ref": "01.html#presente-de-indicativo-настоящее-время:~:text=tú"
   },
   {
    "id": "choose-004",
@@ -279,7 +302,8 @@
     "entiendo"
    ],
    "ru": "Извини, я ничего не понимаю.",
-   "why": "Entender: e→ie под ударением — entiendo. Формы «entendo» нет."
+   "why": "Entender: e→ie под ударением — entiendo. Формы «entendo» нет.",
+   "ref": "01.html#корневые-чередования-во-всех-лицах-кроме-nosotrosvosotros:~:text=e%20→%20ie,tengo%2C%20vengo"
   },
   {
    "id": "choose-005",
@@ -294,7 +318,8 @@
     "cuesta"
    ],
    "ru": "Сколько стоит эта книга?",
-   "why": "Costar: o→ue — cuesta. Одна книга — единственное число."
+   "why": "Costar: o→ue — cuesta. Одна книга — единственное число.",
+   "ref": "01.html#корневые-чередования-во-всех-лицах-кроме-nosotrosvosotros:~:text=o%20→%20ue,olemos%2C%20oléis"
   },
   {
    "id": "choose-006",
@@ -309,7 +334,8 @@
     "volvemos"
    ],
    "ru": "Мы рано возвращаемся домой.",
-   "why": "В nosotros гласная не меняется: volvemos. Volvamos — Subjuntivo или «давайте вернёмся»."
+   "why": "В nosotros гласная не меняется: volvemos. Volvamos — Subjuntivo или «давайте вернёмся».",
+   "ref": "01.html#корневые-чередования-во-всех-лицах-кроме-nosotrosvosotros:~:text=В%20nosotros%20/%20vosotros%20корень,pedimos%2C%20pedís"
   },
   {
    "id": "choose-007",
@@ -324,7 +350,8 @@
     "oigo"
    ],
    "ru": "Ночью я слушаю музыку.",
-   "why": "Oír: oigo, oyes, oye, oímos, oís, oyen."
+   "why": "Oír: oigo, oyes, oye, oímos, oís, oyen.",
+   "ref": "01.html#форма-yo-исключения:~:text=oigo"
   },
   {
    "id": "choose-008",
@@ -339,7 +366,8 @@
     "tiene"
    ],
    "ru": "Вы правы.",
-   "why": "Usted согласуется с глаголом в 3-м лице: usted tiene."
+   "why": "Usted согласуется с глаголом в 3-м лице: usted tiene.",
+   "ref": "01.html#форма-yo-исключения:~:text=tener,tiene%2C%20но%20tenemos"
   },
   {
    "id": "translate-001",
@@ -351,7 +379,8 @@
     "Yo no sé.",
     "Yo no lo sé."
    ],
-   "why": "Saber в форме «я» — sé. Часто добавляют lo: no lo sé."
+   "why": "Saber в форме «я» — sé. Часто добавляют lo: no lo sé.",
+   "ref": "01.html#presente-de-indicativo-настоящее-время:~:text=Отдельные,вижу;%20я%20поел"
   },
   {
    "id": "translate-002",
@@ -361,7 +390,8 @@
     "¿Qué haces?",
     "¿Qué estás haciendo?"
    ],
-   "why": "Hacer в форме tú — haces. Про действие прямо сейчас можно сказать и ¿qué estás haciendo?"
+   "why": "Hacer в форме tú — haces. Про действие прямо сейчас можно сказать и ¿qué estás haciendo?",
+   "ref": "01.html#форма-yo-исключения:~:text=hacer,hago"
   },
   {
    "id": "translate-003",
@@ -371,7 +401,8 @@
     "Vamos al cine.",
     "Nosotros vamos al cine."
    ],
-   "why": "Ir: vamos. A + el сливается в al."
+   "why": "Ir: vamos. A + el сливается в al.",
+   "ref": "01.html#абсолютно-неправильные:~:text=estoy%2C%20estás%2C%20está%2C%20estamos%2C%20estáis%2C%20están-,Ir,vamos%2C%20vais%2C%20van"
   },
   {
    "id": "translate-004",
@@ -381,7 +412,8 @@
     "¿Puedes ayudarme?",
     "¿Me puedes ayudar?"
    ],
-   "why": "Poder: puedes. Местоимение ставят после инфинитива (ayudarme) или перед глаголом (me puedes)."
+   "why": "Poder: puedes. Местоимение ставят после инфинитива (ayudarme) или перед глаголом (me puedes).",
+   "ref": "01.html#корневые-чередования-во-всех-лицах-кроме-nosotrosvosotros:~:text=o%20→%20ue,olemos%2C%20oléis"
   },
   {
    "id": "translate-005",
@@ -392,7 +424,8 @@
     "Yo salgo a las siete.",
     "Salgo a las 7."
    ],
-   "why": "Salir: salgo. Время — a las + число."
+   "why": "Salir: salgo. Время — a las + число.",
+   "ref": "01.html#форма-yo-исключения:~:text=salir,salgo"
   },
   {
    "id": "form-021",
@@ -402,7 +435,8 @@
     "huele"
    ],
    "ru": "Этот суп очень вкусно пахнет.",
-   "why": "Oler: o→ue, а в начале слова пишется h: huelo, hueles, huele, но olemos."
+   "why": "Oler: o→ue, а в начале слова пишется h: huelo, hueles, huele, но olemos.",
+   "ref": "01.html#корневые-чередования-во-всех-лицах-кроме-nosotrosvosotros:~:text=o%20→%20ue,olemos%2C%20oléis"
   },
   {
    "id": "form-022",
@@ -412,7 +446,8 @@
     "ríe"
    ],
    "ru": "Карла всегда смеётся над моими шутками.",
-   "why": "Reír: río, ríes, ríe, reímos, reís, ríen."
+   "why": "Reír: río, ríes, ríe, reímos, reís, ríen.",
+   "ref": "01.html#корневые-чередования-во-всех-лицах-кроме-nosotrosvosotros:~:text=Ударная%20í%20стоит%20рядом%20с%20другой,моими%20шутками"
   },
   {
    "id": "form-023",
@@ -422,7 +457,8 @@
     "jugamos"
    ],
    "ru": "Мы играем в теннис по воскресеньям.",
-   "why": "У jugar u→ue, но не в nosotros: juego, jugamos."
+   "why": "У jugar u→ue, но не в nosotros: juego, jugamos.",
+   "ref": "01.html#корневые-чередования-во-всех-лицах-кроме-nosotrosvosotros:~:text=u%20→%20ue,jugamos%2C%20jugáis"
   },
   {
    "id": "form-024",
@@ -432,7 +468,8 @@
     "quepo"
    ],
    "ru": "Я не помещаюсь на этом сиденье.",
-   "why": "Caber: quepo, но cabes, cabe."
+   "why": "Caber: quepo, но cabes, cabe.",
+   "ref": "01.html#чем-полезны-таблицы-rae-и-как-ими-пользоваться:~:text=Проверить%20точную%20форму:%20например%2C,разных%20временах"
   },
   {
    "id": "form-025",
@@ -442,7 +479,8 @@
     "dormimos"
    ],
    "ru": "Мы спим с открытым окном.",
-   "why": "В nosotros корень не меняется: duermo, но dormimos."
+   "why": "В nosotros корень не меняется: duermo, но dormimos.",
+   "ref": "01.html#чередование-только-в-él-и-ellos-pidió-durmió:~:text=dormimos"
   }
  ]
 }

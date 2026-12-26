@@ -34,7 +34,8 @@
     "Kinder"
    ],
    "ru": "У меня двое детей.",
-   "why": "Das Kind → die Kinder."
+   "why": "Das Kind → die Kinder.",
+   "ref": "22.html#пять-типов-множественного-числа:~:text=er%20(всегда%20с%20умлаутом%2C%20если,→%20die%20Länder"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "Bücher"
    ],
    "ru": "На столе лежат три книги.",
-   "why": "Das Buch → die Bücher, с умлаутом."
+   "why": "Das Buch → die Bücher, с умлаутом.",
+   "ref": "22.html#пять-типов-множественного-числа:~:text=er%20(всегда%20с%20умлаутом%2C%20если,→%20die%20Länder"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "Autos"
    ],
    "ru": "Машины дорогие.",
-   "why": "Заимствования на гласную — -s."
+   "why": "Заимствования на гласную — -s.",
+   "ref": "22.html#закономерности-облегчают-запоминание:~:text=Иностранные%20слова,Student%20→%20Studenten"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "Hände"
    ],
    "ru": "У меня холодные руки.",
-   "why": "Die Hand → die Hände."
+   "why": "Die Hand → die Hände.",
+   "ref": "22.html#закономерности-облегчают-запоминание:~:text=Женский%20род%20—%20односложные,Stadt%20→%20Städte"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "Frauen"
    ],
    "ru": "Женщины много работают.",
-   "why": "Die Frau → die Frauen."
+   "why": "Die Frau → die Frauen.",
+   "ref": "22.html#закономерности-облегчают-запоминание:~:text=Женский%20род,Freundinnen%20(+%20%2Dnen"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "Lehrer"
    ],
    "ru": "Учителя приятные.",
-   "why": "Der Lehrer → die Lehrer, без окончания."
+   "why": "Der Lehrer → die Lehrer, без окончания.",
+   "ref": "22.html#пять-типов-множественного-числа:~:text=без%20окончания%20(иногда%20с%20умлаутом),→%20die%20Mädchen"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "Brüder"
    ],
    "ru": "У меня два брата.",
-   "why": "Der Bruder → die Brüder, только умлаут."
+   "why": "Der Bruder → die Brüder, только умлаут.",
+   "ref": "22.html#пять-типов-множественного-числа:~:text=без%20окончания%20(иногда%20с%20умлаутом),→%20die%20Mädchen"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "Blumen"
    ],
    "ru": "Цветы цветут.",
-   "why": "Die Blume → die Blumen."
+   "why": "Die Blume → die Blumen.",
+   "ref": "22.html#пять-типов-множественного-числа:~:text=n%20/%20%2Den,die%20Zeitungen"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "Kindern"
    ],
    "ru": "Я играю с детьми.",
-   "why": "Dativ мн. ч. — -n: den Kindern."
+   "why": "Dativ мн. ч. — -n: den Kindern.",
+   "ref": "22.html#падежи-во-множественном-числе:~:text=Во%20множественном%20числе%20Dativ,Autos%20(на%20%2Ds"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "Berge"
    ],
    "ru": "Мы едем в горы.",
-   "why": "Der Berg → die Berge."
+   "why": "Der Berg → die Berge.",
+   "ref": "22.html#пять-типов-множественного-числа:~:text=e%20(иногда%20с%20умлаутом),Baum%20→%20die%20Bäume"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "Studenten"
    ],
    "ru": "Я не знаю этого студента.",
-   "why": "Слабое существительное: во всех падежах, кроме Nominativ, — -en."
+   "why": "Слабое существительное: во всех падежах, кроме Nominativ, — -en.",
+   "ref": "22.html#n-склонение-слабые-существительные:~:text=Небольшая%20группа%20мужских%20существительных,окончание%20%2D(e)n"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "Kollegen"
    ],
    "ru": "Я говорю с коллегой.",
-   "why": "Der Kollege — слабое: dem Kollegen."
+   "why": "Der Kollege — слабое: dem Kollegen.",
+   "ref": "22.html#n-склонение-слабые-существительные:~:text=на%20%2De%20(мужского%20рода%2C%20живые,Ire%2C%20der%20Zeuge"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "Nachbarn"
    ],
    "ru": "Это машина соседа.",
-   "why": "Der Nachbar — слабое: des Nachbarn."
+   "why": "Der Nachbar — слабое: des Nachbarn.",
+   "ref": "22.html#n-склонение-слабые-существительные:~:text=немногие%20слова%20без%20%2De:%20der,Graf%2C%20der%20Christ"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "Jungen"
    ],
    "ru": "Ты видел мальчика?",
-   "why": "Der Junge — слабое: den Jungen."
+   "why": "Der Junge — слабое: den Jungen.",
+   "ref": "22.html#n-склонение-слабые-существительные:~:text=den%20Jungen"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "Polizisten"
    ],
    "ru": "Я спросил полицейского.",
-   "why": "-ist — слабое: einen Polizisten."
+   "why": "-ist — слабое: einen Polizisten.",
+   "ref": "22.html#n-склонение-слабые-существительные:~:text=на%20%2Dant%2C%20%2Dent%2C%20%2Dist%2C%20%2Dgraf%2C,der%20Journalist"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "Geschäfte"
    ],
    "ru": "Магазины закрыты.",
-   "why": "Das Geschäft → die Geschäfte."
+   "why": "Das Geschäft → die Geschäfte.",
+   "ref": "22.html#закономерности-облегчают-запоминание:~:text=Средний%20род,Haus%20→%20Häuser"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "Informationen"
    ],
    "ru": "Сведения важны.",
-   "why": "-ion → -ionen."
+   "why": "-ion → -ionen.",
+   "ref": "22.html#закономерности-облегчают-запоминание:~:text=Слова%20на%20%2Dung%2C%20%2Dheit%2C%20%2Dkeit%2C,Gesellschaften%2C%20Nationen"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "Zimmer"
    ],
    "ru": "У нас три комнаты.",
-   "why": "Das Zimmer → die Zimmer."
+   "why": "Das Zimmer → die Zimmer.",
+   "ref": "22.html#пять-типов-множественного-числа:~:text=без%20окончания%20(иногда%20с%20умлаутом),→%20die%20Mädchen"
   },
   {
    "id": "form-001",
@@ -299,7 +317,8 @@
     "Äpfel"
    ],
    "ru": "яблоки",
-   "why": "Умлаут без окончания: Äpfel."
+   "why": "Умлаут без окончания: Äpfel.",
+   "ref": "22.html#пять-типов-множественного-числа:~:text=без%20окончания%20(иногда%20с%20умлаутом),→%20die%20Mädchen"
   },
   {
    "id": "form-002",
@@ -309,7 +328,8 @@
     "Städte"
    ],
    "ru": "города",
-   "why": "Умлаут + -e: Städte."
+   "why": "Умлаут + -e: Städte.",
+   "ref": "22.html#закономерности-облегчают-запоминание:~:text=Женский%20род%20—%20односложные,Stadt%20→%20Städte"
   },
   {
    "id": "form-003",
@@ -319,7 +339,8 @@
     "Häuser"
    ],
    "ru": "дома",
-   "why": "Умлаут + -er: Häuser."
+   "why": "Умлаут + -er: Häuser.",
+   "ref": "22.html#пять-типов-множественного-числа:~:text=er%20(всегда%20с%20умлаутом%2C%20если,→%20die%20Länder"
   },
   {
    "id": "form-004",
@@ -329,7 +350,8 @@
     "Zeitungen"
    ],
    "ru": "газеты",
-   "why": "-ung → -ungen."
+   "why": "-ung → -ungen.",
+   "ref": "22.html#закономерности-облегчают-запоминание:~:text=Слова%20на%20%2Dung%2C%20%2Dheit%2C%20%2Dkeit%2C,Gesellschaften%2C%20Nationen"
   },
   {
    "id": "form-005",
@@ -339,7 +361,8 @@
     "Tage"
    ],
    "ru": "дни",
-   "why": "-e: Tage."
+   "why": "-e: Tage.",
+   "ref": "22.html#закономерности-облегчают-запоминание:~:text=Мужской%20род,Söhne;%20Fuß%20→%20Füße"
   },
   {
    "id": "form-006",
@@ -349,7 +372,8 @@
     "Mütter"
    ],
    "ru": "матери",
-   "why": "Только умлаут: Mütter."
+   "why": "Только умлаут: Mütter.",
+   "ref": "22.html#пять-типов-множественного-числа:~:text=без%20окончания%20(иногда%20с%20умлаутом),→%20die%20Mädchen"
   },
   {
    "id": "form-007",
@@ -359,7 +383,8 @@
     "Handys"
    ],
    "ru": "мобильные телефоны",
-   "why": "-s."
+   "why": "-s.",
+   "ref": "22.html#пять-типов-множественного-числа:~:text=das%20Auto%20→%20die%20Autos;%20das%20Hotel,Chef%20→%20die%20Chefs"
   },
   {
    "id": "form-008",
@@ -369,7 +394,8 @@
     "Menschen"
    ],
    "ru": "люди",
-   "why": "Слабое: Menschen."
+   "why": "Слабое: Menschen.",
+   "ref": "22.html#n-склонение-слабые-существительные:~:text=немногие%20слова%20без%20%2De:%20der,Graf%2C%20der%20Christ"
   },
   {
    "id": "translate-001",
@@ -378,7 +404,8 @@
    "a": [
     "Ich habe zwei Schwestern."
    ],
-   "why": "Die Schwester → Schwestern."
+   "why": "Die Schwester → Schwestern.",
+   "ref": "22.html#пять-типов-множественного-числа:~:text=n%20/%20%2Den,die%20Zeitungen"
   },
   {
    "id": "translate-002",
@@ -387,7 +414,8 @@
    "a": [
     "Ich helfe dem Studenten."
    ],
-   "why": "Слабое: dem Studenten."
+   "why": "Слабое: dem Studenten.",
+   "ref": "22.html#n-склонение-слабые-существительные:~:text=Ich%20kenne%20den%20Studenten.%20—,сын%20господина"
   }
  ]
 }

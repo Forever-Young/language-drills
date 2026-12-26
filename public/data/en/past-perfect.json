@@ -34,7 +34,8 @@
     "saw"
    ],
    "ru": "Я видел его вчера.",
-   "why": "Yesterday — законченное время: Past Simple."
+   "why": "Yesterday — законченное время: Past Simple.",
+   "ref": "03.html#типичные-ошибки:~:text=I%20have%20seen%20him%20yesterday.%20→%20I%20saw%20him%20yesterday"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "'ve lost"
    ],
    "ru": "Я потерял ключи. Поможешь поискать?",
-   "why": "Результат сейчас (ключей нет) — Present Perfect (в американском возможно и lost)."
+   "why": "Результат сейчас (ключей нет) — Present Perfect (в американском возможно и lost).",
+   "ref": "03.html#главный-критерий:~:text=Результат%20важен%20сейчас,не%20могу%20войти"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "Have you ever been"
    ],
    "ru": "Ты когда-нибудь был в Японии?",
-   "why": "Опыт за всю жизнь — Present Perfect."
+   "why": "Опыт за всю жизнь — Present Perfect.",
+   "ref": "03.html#маркеры-present-perfect:~:text=ever%20/%20never,бывали%20в%20Японии"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "went"
    ],
    "ru": "Мы ездили в Испанию в 2019 году.",
-   "why": "Указан год — Past Simple."
+   "why": "Указан год — Past Simple.",
+   "ref": "03.html#главный-критерий:~:text=Время%20обычно%20названо%20или%20понятно,was%20young%2C%20ago"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "has lived"
    ],
    "ru": "Она живёт здесь с 2015 года.",
-   "why": "С since до сих пор — Present Perfect (не Present Simple)."
+   "why": "С since до сих пор — Present Perfect (не Present Simple).",
+   "ref": "03.html#маркеры-present-perfect:~:text=for%20/%20since,здесь%20пять%20лет"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "lived"
    ],
    "ru": "Я прожил здесь два года, потом переехал.",
-   "why": "Период закончился — Past Simple."
+   "why": "Период закончился — Past Simple.",
+   "ref": "34.html#for-и-since:~:text=Past%20Simple%20с%20for%20—%20закончившийся,(больше%20не%20живу"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "got"
    ],
    "ru": "Я только что получил письмо.",
-   "why": "Just + Present Perfect; got — причастие (в американском и gotten)."
+   "why": "Just + Present Perfect; got — причастие (в американском и gotten).",
+   "ref": "03.html#сша-и-великобритания:~:text=В%20[US]%20причастие%20от%20get%20—%20gotten,I’ve%20got%20to%20go"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "yet"
    ],
    "ru": "Ты уже закончил?",
-   "why": "В вопросе — yet."
+   "why": "В вопросе — yet.",
+   "ref": "03.html#маркеры-present-perfect:~:text=Она%20уже%20ушла.-,yet,—%20Я%20ещё%20не%20ел"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "already"
    ],
    "ru": "Я уже поел.",
-   "why": "В утверждении — already."
+   "why": "В утверждении — already.",
+   "ref": "03.html#маркеры-present-perfect:~:text=что%20закончил.-,already,Она%20уже%20ушла"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "did"
    ],
    "ru": "Когда ты приехал?",
-   "why": "Вопрос when — Past Simple."
+   "why": "Вопрос when — Past Simple.",
+   "ref": "03.html#главный-критерий:~:text=Вопрос%20со%20словом%20when%20о%20прошлом,have%20you%20arrived"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "has written"
    ],
    "ru": "На данный момент он написал три книги.",
-   "why": "So far — Present Perfect."
+   "why": "So far — Present Perfect.",
+   "ref": "03.html#маркеры-present-perfect:~:text=so%20far%2C%20up%20to%20now%2C%20until%20now,мы%20продали%2050"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "wrote"
    ],
    "ru": "Шекспир написал много пьес.",
-   "why": "Автор уже умер — Past Simple."
+   "why": "Автор уже умер — Past Simple.",
+   "ref": "03.html#главный-критерий:~:text=Past%20Simple%20—%20действие%20в%20прошлом%2C,завершённый%20эпизод"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "'ve seen"
    ],
    "ru": "Я видел этот фильм. Давай посмотрим что-нибудь другое.",
-   "why": "Опыт, важный сейчас — Present Perfect."
+   "why": "Опыт, важный сейчас — Present Perfect.",
+   "ref": "03.html#главный-критерий:~:text=Present%20Perfect%20—%20действие,не%20называется"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "'ve eaten"
    ],
    "ru": "Я впервые ем суши.",
-   "why": "It's the first time — Present Perfect."
+   "why": "It's the first time — Present Perfect.",
+   "ref": "03.html#первый-раз-самый-и-суперлатив:~:text=После%20It’s%20the%20first%20time…%2C,лечу%20впервые"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "has gone"
    ],
    "ru": "Она уехала в Париж и сейчас там.",
-   "why": "Gone — уехал и не вернулся; been — побывал."
+   "why": "Gone — уехал и не вернулся; been — побывал.",
+   "ref": "03.html#have-been-have-gone:~:text=She%20has%20gone%20to%20Paris.%20—%20Она,её%20здесь%20нет"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "has been"
    ],
    "ru": "Она дважды была в Париже.",
-   "why": "Опыт поездки — been."
+   "why": "Опыт поездки — been.",
+   "ref": "03.html#have-been-have-gone:~:text=She%20has%20been%20to%20Paris.%20—%20Она,(сейчас%20вернулась"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "called"
    ],
    "ru": "Я звонил ему два дня назад.",
-   "why": "Ago — Past Simple."
+   "why": "Ago — Past Simple.",
+   "ref": "03.html#главный-критерий:~:text=Нельзя%20ставить%20Present%20Perfect,five%20o’clock"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "have"
    ],
    "ru": "Как давно ты её знаешь?",
-   "why": "How long до сих пор — Present Perfect."
+   "why": "How long до сих пор — Present Perfect.",
+   "ref": "03.html#маркеры-present-perfect:~:text=how%20long%2C%20how%20many%20times,ты%20это%20видел"
   },
   {
    "id": "choose-019",
@@ -304,7 +322,8 @@
     "haven't slept"
    ],
    "ru": "На этой неделе я мало сплю.",
-   "why": "Неделя не кончилась — Present Perfect."
+   "why": "Неделя не кончилась — Present Perfect.",
+   "ref": "03.html#незаконченный-период:~:text=I’ve%20been%20to%20the%20gym%20three,не%20кончилась"
   },
   {
    "id": "choose-020",
@@ -319,7 +338,8 @@
     "didn't sleep"
    ],
    "ru": "На прошлой неделе я мало спал.",
-   "why": "Last week — Past Simple."
+   "why": "Last week — Past Simple.",
+   "ref": "03.html#незаконченный-период:~:text=I%20went%20to%20the%20gym%20three%20times,(неделя%20закончилась"
   },
   {
    "id": "form-001",
@@ -330,7 +350,8 @@
     "'ve never tried"
    ],
    "ru": "Я никогда не пробовал индийскую еду.",
-   "why": "Опыт — Present Perfect."
+   "why": "Опыт — Present Perfect.",
+   "ref": "03.html#маркеры-present-perfect:~:text=ever%20/%20never,бывали%20в%20Японии"
   },
   {
    "id": "form-002",
@@ -340,7 +361,8 @@
     "moved"
    ],
    "ru": "Они переехали сюда в 2010 году.",
-   "why": "Год — Past Simple."
+   "why": "Год — Past Simple.",
+   "ref": "03.html#главный-критерий:~:text=Past%20Simple%20—%20действие%20в%20прошлом%2C,завершённый%20эпизод"
   },
   {
    "id": "form-003",
@@ -350,7 +372,8 @@
     "Have you seen"
    ],
    "ru": "Ты не видел мой телефон? Не могу найти.",
-   "why": "Результат сейчас."
+   "why": "Результат сейчас.",
+   "ref": "03.html#типичные-ошибки:~:text=Did%20you%20finish?%20/%20Have%20you,результате%20сейчас"
   },
   {
    "id": "form-004",
@@ -360,7 +383,8 @@
     "broke"
    ],
    "ru": "Прошлой зимой он сломал ногу.",
-   "why": "Last winter — Past Simple."
+   "why": "Last winter — Past Simple.",
+   "ref": "03.html#главный-критерий:~:text=Новость,ногу!%20(новость"
   },
   {
    "id": "form-005",
@@ -371,7 +395,8 @@
     "'ve known"
    ],
    "ru": "Я знаю его десять лет.",
-   "why": "Знаю до сих пор — Present Perfect."
+   "why": "Знаю до сих пор — Present Perfect.",
+   "ref": "03.html#маркеры-present-perfect:~:text=for%20/%20since,здесь%20пять%20лет"
   },
   {
    "id": "form-006",
@@ -382,7 +407,8 @@
     "has not called"
    ],
    "ru": "Она ещё не звонила.",
-   "why": "Yet — Present Perfect."
+   "why": "Yet — Present Perfect.",
+   "ref": "03.html#маркеры-present-perfect:~:text=Она%20уже%20ушла.-,yet,—%20Я%20ещё%20не%20ел"
   },
   {
    "id": "form-007",
@@ -392,7 +418,8 @@
     "did you get"
    ],
    "ru": "Во сколько ты сегодня встал?",
-   "why": "Конкретное время в прошлом — Past Simple."
+   "why": "Конкретное время в прошлом — Past Simple.",
+   "ref": "03.html#главный-критерий:~:text=Вопрос%20со%20словом%20when%20о%20прошлом,have%20you%20arrived"
   },
   {
    "id": "translate-001",
@@ -408,7 +435,8 @@
     "I have already seen that film.",
     "I have already seen that movie."
    ],
-   "why": "Already — Present Perfect."
+   "why": "Already — Present Perfect.",
+   "ref": "03.html#маркеры-present-perfect:~:text=что%20закончил.-,already,Она%20уже%20ушла"
   },
   {
    "id": "translate-002",
@@ -420,7 +448,8 @@
     "I've been living in London for three years.",
     "I have been living in London for three years."
    ],
-   "why": "До сих пор — Present Perfect."
+   "why": "До сих пор — Present Perfect.",
+   "ref": "69.html#ошибки-глагол:~:text=don’t:%20раздел%C2%A01.-,5,Perfect:%20раздел%C2%A034"
   },
   {
    "id": "translate-003",
@@ -431,7 +460,8 @@
     "When did you get back?",
     "When did you return?"
    ],
-   "why": "When — Past Simple."
+   "why": "When — Past Simple.",
+   "ref": "03.html#типичные-ошибки:~:text=When%20have%20you%20come?%20→%20When%20did%20you%20come"
   }
  ]
 }

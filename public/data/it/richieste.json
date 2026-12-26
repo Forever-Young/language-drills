@@ -31,7 +31,8 @@
     "abbassare"
    ],
    "ru": "Вас не затруднит сделать музыку потише?",
-   "why": "Le dispiace + инфинитив, если действует собеседник."
+   "why": "Le dispiace + инфинитив, если действует собеседник.",
+   "ref": "49.html#попросить:~:text=вы%20повторить?-,вежливо,музыку%20потише"
   },
   {
    "id": "choose-002",
@@ -46,7 +47,8 @@
     "apro"
    ],
    "ru": "Вы не против, если я открою окно?",
-   "why": "Se + Indicativo, если действую я."
+   "why": "Se + Indicativo, если действую я.",
+   "ref": "49.html#разрешение:~:text=Le%20dispiace%20se%20apro%20la%20finestra?,я%20открою%20окно"
   },
   {
    "id": "choose-003",
@@ -61,7 +63,8 @@
     "in"
    ],
    "ru": "На твоём месте я бы не подписывал.",
-   "why": "Se fossi in te + condizionale."
+   "why": "Se fossi in te + condizionale.",
+   "ref": "49.html#посоветовать:~:text=se%20fossi%20in%20te%20+%20condizionale,не%20подписывал"
   },
   {
    "id": "choose-004",
@@ -76,7 +79,8 @@
     "di"
    ],
    "ru": "Советую забронировать.",
-   "why": "Consigliare di."
+   "why": "Consigliare di.",
+   "ref": "49.html#посоветовать:~:text=ti%20consiglio%20di%20+%20infinito,забронировать"
   },
   {
    "id": "choose-005",
@@ -91,7 +95,8 @@
     "Dovresti"
    ],
    "ru": "Тебе бы немного отдохнуть.",
-   "why": "Condizionale смягчает совет."
+   "why": "Condizionale смягчает совет.",
+   "ref": "49.html#посоветовать:~:text=dovresti%20+%20infinito,немного%20отдохнуть"
   },
   {
    "id": "choose-006",
@@ -106,7 +111,8 @@
     "che"
    ],
    "ru": "Обещаю, это больше не повторится.",
-   "why": "Разные подлежащие: promettere che."
+   "why": "Разные подлежащие: promettere che.",
+   "ref": "49.html#обещания:~:text=Ti%20prometto%20che%20non%20succederà,не%20повторится"
   },
   {
    "id": "choose-007",
@@ -121,7 +127,8 @@
     "Potevi"
    ],
    "ru": "Мог бы и предупредить!",
-   "why": "Imperfetto от potere — упрёк."
+   "why": "Imperfetto от potere — упрёк.",
+   "ref": "49.html#упрёки:~:text=Potevi%20avvisarmi!%20—%20Мог%20бы%20и%20предупредить"
   },
   {
    "id": "reply-001",
@@ -135,7 +142,8 @@
    "a": [
     "Scusi, potrebbe farci una foto?"
    ],
-   "why": "Незнакомому — Lei и condizionale. В третьем варианте фотографируете вы."
+   "why": "Незнакомому — Lei и condizionale. В третьем варианте фотографируете вы.",
+   "ref": "38.html#вежливая-просьба:~:text=Può%20/%20Potrebbe%20+%20inf.,открыть%20окно"
   },
   {
    "id": "reply-002",
@@ -149,7 +157,8 @@
    "a": [
     "Dai, capita a tutti."
    ],
-   "why": "«Со всеми бывает». Te l'avevo detto — «я же говорил», peggio per te — «тебе же хуже»."
+   "why": "«Со всеми бывает». Te l'avevo detto — «я же говорил», peggio per te — «тебе же хуже».",
+   "ref": "49.html#утешить:~:text=Capita%20a%20tutti.%20—%20Со%20всеми%20бывает"
   },
   {
    "id": "reply-003",
@@ -163,7 +172,8 @@
    "a": [
     "Certo, conta su di me!"
    ],
-   "why": "Conta su di me — «рассчитывай на меня»."
+   "why": "Conta su di me — «рассчитывай на меня».",
+   "ref": "49.html#обещания:~:text=Conta%20su%20di%20me.%20—%20Рассчитывай%20на%20меня"
   },
   {
    "id": "reply-004",
@@ -177,7 +187,8 @@
    "a": [
     "Ci penso io."
    ],
-   "why": "Ci penso io — «я этим займусь», non ci penso nemmeno — «и не подумаю»."
+   "why": "Ci penso io — «я этим займусь», non ci penso nemmeno — «и не подумаю».",
+   "ref": "49.html#обещания:~:text=Ci%20penso%20io.%20—%20Я%20этим%20займусь"
   }
  ]
 }

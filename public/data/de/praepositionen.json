@@ -34,7 +34,8 @@
     "dich"
    ],
    "ru": "Подарок для тебя.",
-   "why": "Für + Akkusativ."
+   "why": "Für + Akkusativ.",
+   "ref": "29.html#предлоги-с-akkusativ:~:text=идём%20через%20парк.-,für,за%20этот%20план"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "meinen"
    ],
    "ru": "Я иду без своего друга.",
-   "why": "Ohne + Akkusativ."
+   "why": "Ohne + Akkusativ.",
+   "ref": "29.html#предлоги-с-akkusativ:~:text=—%20около%20трёх.-,ohne,кофе%20без%20сахара"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "dem"
    ],
    "ru": "Я еду на велосипеде.",
-   "why": "Mit + Dativ."
+   "why": "Mit + Dativ.",
+   "ref": "29.html#типичные-ошибки:~:text=Das%20Buch%20liegt%20auf%20den%20Tisch,(положение%20—%20Dativ"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "meinen"
    ],
    "ru": "Я живу у родителей.",
-   "why": "Bei + Dativ мн. ч."
+   "why": "Bei + Dativ мн. ч.",
+   "ref": "29.html#предлоги-с-dativ:~:text=—%20из%20дерева.-,bei,Arbeit%20—%20на%20работе"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "zum"
    ],
    "ru": "Я иду к врачу.",
-   "why": "К человеку — zu + Dativ: zum."
+   "why": "К человеку — zu + Dativ: zum.",
+   "ref": "29.html#куда-in-nach-zu-an-auf-ловушка-русскоязычных:~:text=Человек%2C%20учреждение%2C%20место,к%20начальнику"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "nach"
    ],
    "ru": "Я еду в Берлин.",
-   "why": "Города и страны без артикля — nach."
+   "why": "Города и страны без артикля — nach.",
+   "ref": "29.html#куда-in-nach-zu-an-auf-ловушка-русскоязычных:~:text=город%20без%20артикля-,nach"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "nach"
    ],
    "ru": "Я иду домой.",
-   "why": "Устойчиво: nach Hause — домой, zu Hause — дома."
+   "why": "Устойчиво: nach Hause — домой, zu Hause — дома.",
+   "ref": "29.html#куда-in-nach-zu-an-auf-ловушка-русскоязычных:~:text=Домой-,nach%20Hause"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "zu"
    ],
    "ru": "Я дома.",
-   "why": "Zu Hause — дома."
+   "why": "Zu Hause — дома.",
+   "ref": "29.html#предлоги-с-dativ:~:text=понедельника%20по%20пятницу.-,zu,на%20Рождество"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "die"
    ],
    "ru": "Я вешаю картину на стену.",
-   "why": "Куда? — Akkusativ: an die Wand."
+   "why": "Куда? — Akkusativ: an die Wand.",
+   "ref": "29.html#предлоги-с-akkusativ-или-dativ-wechselpräpositionen:~:text=Wohin?%20(Akk.)-,an,картину%20на%20стену"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "der"
    ],
    "ru": "Картина висит на стене.",
-   "why": "Где? — Dativ: an der Wand."
+   "why": "Где? — Dativ: an der Wand.",
+   "ref": "29.html#предлоги-с-akkusativ-или-dativ-wechselpräpositionen:~:text=Wohin?%20(Akk.)-,an,картину%20на%20стену"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "den"
    ],
    "ru": "Я кладу книгу на стол.",
-   "why": "Куда? — Akkusativ."
+   "why": "Куда? — Akkusativ.",
+   "ref": "29.html#типичные-ошибки:~:text=Ich%20lege%20das%20Buch%20auf%20dem%20Tisch,(куда%20—%20Akkusativ"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "dem"
    ],
    "ru": "Книга лежит на столе.",
-   "why": "Где? — Dativ."
+   "why": "Где? — Dativ.",
+   "ref": "29.html#типичные-ошибки:~:text=Das%20Buch%20liegt%20auf%20den%20Tisch,(положение%20—%20Dativ"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "das"
    ],
    "ru": "Мы идём в кино.",
-   "why": "Куда? — Akkusativ (ins Kino)."
+   "why": "Куда? — Akkusativ (ins Kino).",
+   "ref": "29.html#предлоги-с-akkusativ-или-dativ-wechselpräpositionen:~:text=идёт%20за%20дом.-,in,—%20Иду%20в%20кино"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "im"
    ],
    "ru": "Мы в кино.",
-   "why": "Где? — Dativ: in dem → im."
+   "why": "Где? — Dativ: in dem → im.",
+   "ref": "29.html#предлоги-с-akkusativ-или-dativ-wechselpräpositionen:~:text=идёт%20за%20дом.-,in,—%20Иду%20в%20кино"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "aus"
    ],
    "ru": "Я из России.",
-   "why": "Откуда (страна) — aus."
+   "why": "Откуда (страна) — aus.",
+   "ref": "29.html#предлоги-с-dativ:~:text=Пример-,aus,Holz%20—%20из%20дерева"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "vom"
    ],
    "ru": "Я иду от врача.",
-   "why": "От человека — von: vom Arzt."
+   "why": "От человека — von: vom Arzt.",
+   "ref": "29.html#место:~:text=vom%20Bahnhof%20—%20от%20вокзала"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "Wegen"
    ],
    "ru": "Из-за дождя мы остаёмся здесь.",
-   "why": "Wegen + Genitiv."
+   "why": "Wegen + Genitiv.",
+   "ref": "29.html#предлоги-с-genitiv:~:text=С%20личными%20местоимениями%20Dativ,—%20из%2Dза%20тебя"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "Während"
    ],
    "ru": "Во время фильма я спал.",
-   "why": "Während + Genitiv."
+   "why": "Während + Genitiv.",
+   "ref": "29.html#предлоги-с-genitiv:~:text=несмотря%20на%20погоду.-,während,время%20работы"
   },
   {
    "id": "choose-019",
@@ -304,7 +322,8 @@
     "seit"
    ],
    "ru": "Я учу немецкий два года.",
-   "why": "Длится до сих пор — seit + Dativ."
+   "why": "Длится до сих пор — seit + Dativ.",
+   "ref": "29.html#время-когда:~:text=неделю%20назад.-,seit,(и%20до%20сих%20пор"
   },
   {
    "id": "choose-020",
@@ -319,7 +338,8 @@
     "vor"
    ],
    "ru": "Я был в Берлине два года назад.",
-   "why": "«Назад» — vor + Dativ."
+   "why": "«Назад» — vor + Dativ.",
+   "ref": "29.html#время-когда:~:text=Через%20три%20дня.-,vor,неделю%20назад"
   },
   {
    "id": "choose-021",
@@ -334,7 +354,8 @@
     "durch"
    ],
    "ru": "Мы идём через парк.",
-   "why": "Durch + Akkusativ — сквозь."
+   "why": "Durch + Akkusativ — сквозь.",
+   "ref": "29.html#предлоги-с-akkusativ:~:text=Пример-,durch,идём%20через%20парк"
   },
   {
    "id": "choose-022",
@@ -349,7 +370,8 @@
     "über"
    ],
    "ru": "Мы уезжаем на выходные.",
-   "why": "Über das Wochenende — на выходные (на всё время)."
+   "why": "Über das Wochenende — на выходные (на всё время).",
+   "ref": "29.html#предлоги-с-akkusativ-или-dativ-wechselpräpositionen:~:text=рядом%20со%20мной.-,über,лампу%20над%20столом"
   },
   {
    "id": "form-001",
@@ -359,7 +381,8 @@
     "ins"
    ],
    "ru": "Я иду спать.",
-   "why": "Куда? — ins Bett."
+   "why": "Куда? — ins Bett.",
+   "ref": "29.html#предлоги-с-akkusativ-или-dativ-wechselpräpositionen:~:text=идёт%20за%20дом.-,in,—%20Иду%20в%20кино"
   },
   {
    "id": "form-002",
@@ -370,7 +393,8 @@
     "bei"
    ],
    "ru": "Я жду у двери.",
-   "why": "An der Tür — у двери (где?)."
+   "why": "An der Tür — у двери (где?).",
+   "ref": "29.html#предлоги-с-akkusativ-или-dativ-wechselpräpositionen:~:text=Wohin?%20(Akk.)-,an,картину%20на%20стену"
   },
   {
    "id": "form-003",
@@ -380,7 +404,8 @@
     "unter"
    ],
    "ru": "Телефон лежит под диваном.",
-   "why": "Unter + Dativ (где?)."
+   "why": "Unter + Dativ (где?).",
+   "ref": "29.html#предлоги-с-akkusativ-или-dativ-wechselpräpositionen:~:text=лампу%20над%20столом.-,unter,лезет%20под%20стол"
   },
   {
    "id": "form-004",
@@ -390,7 +415,8 @@
     "in"
    ],
    "ru": "Поставь бутылку в холодильник.",
-   "why": "Куда? — in + Akkusativ."
+   "why": "Куда? — in + Akkusativ.",
+   "ref": "29.html#предлоги-с-akkusativ-или-dativ-wechselpräpositionen:~:text=Wohin?%20(куда?)%20—%20движение,Я%20иду%20в%20город"
   },
   {
    "id": "form-005",
@@ -400,7 +426,8 @@
     "mit"
    ],
    "ru": "Я еду с женой.",
-   "why": "Mit + Dativ."
+   "why": "Mit + Dativ.",
+   "ref": "29.html#предлоги-с-dativ:~:text=—%20на%20работе.-,mit,—%20на%20автобусе"
   },
   {
    "id": "translate-001",
@@ -409,7 +436,8 @@
    "a": [
     "Ich gehe nach Hause."
    ],
-   "why": "Nach Hause — домой."
+   "why": "Nach Hause — домой.",
+   "ref": "29.html#куда-in-nach-zu-an-auf-ловушка-русскоязычных:~:text=озеру%2C%20на%20границу-,Домой,—%20Я%20иду%20домой"
   },
   {
    "id": "translate-002",
@@ -419,7 +447,8 @@
     "Wir wohnen in Deutschland.",
     "Wir leben in Deutschland."
    ],
-   "why": "Где? — in."
+   "why": "Где? — in.",
+   "ref": "24.html#когда-артикля-нет-nullartikel:~:text=Названия%20городов%20и%20большинства,Она%20из%20России"
   }
  ]
 }

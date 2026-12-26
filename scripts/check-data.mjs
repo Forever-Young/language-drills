@@ -40,6 +40,7 @@ for (const { code } of langs) {
       if (!subs.has(it.sub)) fail(`${where}: unknown sub ${it.sub}`);
       if (!Array.isArray(it.a) || !it.a.length) fail(`${where}: no answers`);
       if (!it.why) fail(`${where}: no explanation`);
+      if (it.ref && !/^\d\d\.html(#[^\s:#]*(:~:text=[^\s#"]+)?)?$/.test(it.ref)) fail(`${where}: bad ref ${it.ref}`);
       const kind = kinds.get(it.sub);
       const audio = ["dictation", "hear", "build"].includes(kind);
       if (audio ? it.q : !it.q) fail(`${where}: ${audio ? "unused" : "no"} question`);

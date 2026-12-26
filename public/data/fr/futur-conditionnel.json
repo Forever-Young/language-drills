@@ -34,7 +34,8 @@
     "irai"
    ],
    "ru": "Завтра я поеду в Париж.",
-   "why": "Aller в futur — основа ir-: j'irai."
+   "why": "Aller в futur — основа ir-: j'irai.",
+   "ref": "02.html#futur-simple:~:text=j’irai"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "aurai"
    ],
    "ru": "В следующем году мне будет тридцать.",
-   "why": "Avoir — основа aur-: j'aurai."
+   "why": "Avoir — основа aur-: j'aurai.",
+   "ref": "02.html#futur-simple:~:text=j’aurai"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "serons"
    ],
    "ru": "Мы опоздаем.",
-   "why": "Être — основа ser-: nous serons."
+   "why": "Être — основа ser-: nous serons.",
+   "ref": "02.html#futur-simple:~:text=Пример-,être,je%20serai"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "voudrais"
    ],
    "ru": "Я хотел бы кофе, пожалуйста.",
-   "why": "Вежливая просьба — conditionnel: je voudrais."
+   "why": "Вежливая просьба — conditionnel: je voudrais.",
+   "ref": "02.html#conditionnel-и-хотел-бы:~:text=почти%20грубо)-,Я%20бы%20хотел%20кофе,(вежливо%2C%20нормально"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "Pourriez"
    ],
    "ru": "Не могли бы вы мне помочь?",
-   "why": "Вежливо — conditionnel: pourriez-vous."
+   "why": "Вежливо — conditionnel: pourriez-vous.",
+   "ref": "02.html#conditionnel-и-хотел-бы:~:text=Не%20могли%20бы%20вы…?,possibilité%20de"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "parlerais"
    ],
    "ru": "На твоём месте я бы с ним поговорил.",
-   "why": "Совет «на твоём месте» — conditionnel."
+   "why": "Совет «на твоём месте» — conditionnel.",
+   "ref": "02.html#conditionnel-présent:~:text=Значения:%201.%20Вежливая%20просьба%20и%20совет:%20Je%20voudrais%20un%20café"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "arriveras"
    ],
    "ru": "Когда приедешь, позвони мне.",
-   "why": "После quand о будущем французы ставят futur."
+   "why": "После quand о будущем французы ставят futur.",
+   "ref": "02.html#futur-simple:~:text=По%2Dфранцузски%20futur%20нужен%20в,t’appellerai"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "viendront"
    ],
    "ru": "Они придут завтра.",
-   "why": "Venir — основа viendr-."
+   "why": "Venir — основа viendr-.",
+   "ref": "02.html#futur-simple:~:text=venir%20/%20tenir,viendrai%20/%20tiendrai"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "fera"
    ],
    "ru": "Завтра будет хорошая погода.",
-   "why": "Faire — основа fer-."
+   "why": "Faire — основа fer-.",
+   "ref": "02.html#futur-simple:~:text=j’irai-,faire,je%20ferai"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "voudrais"
    ],
    "ru": "Ты бы хотел пойти с нами?",
-   "why": "Предложение-вопрос мягче с conditionnel."
+   "why": "Предложение-вопрос мягче с conditionnel.",
+   "ref": "02.html#conditionnel-présent:~:text=Значения:%201.%20Вежливая%20просьба%20и%20совет:%20Je%20voudrais%20un%20café"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "viendrait"
    ],
    "ru": "Он сказал, что придёт завтра.",
-   "why": "Будущее в прошедшем — conditionnel."
+   "why": "Будущее в прошедшем — conditionnel.",
+   "ref": "02.html#conditionnel-présent:~:text=Будущее%20в%20прошедшем»%20(раздел,сказал%2C%20что%20придёт"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "aurait eu"
    ],
    "ru": "По радио говорят, что произошла авария.",
-   "why": "Conditionnel передаёт непроверенные сведения."
+   "why": "Conditionnel передаёт непроверенные сведения.",
+   "ref": "02.html#conditionnel-présent:~:text=Пересказ%20слуха%2C%20не%20подтверждённая,подал%20в%20отставку"
   },
   {
    "id": "form-001",
@@ -209,7 +221,8 @@
     "pleuvra"
    ],
    "ru": "Завтра будет дождь.",
-   "why": "Pleuvoir → pleuvra."
+   "why": "Pleuvoir → pleuvra.",
+   "ref": "02.html#futur-proche-или-futur-simple:~:text=Ça%20va%20pleuvoir%20—%20вот%2Dвот%20будет,дождь%20(прогноз"
   },
   {
    "id": "form-002",
@@ -219,7 +232,8 @@
     "verrai"
    ],
    "ru": "Увидимся завтра.",
-   "why": "Voir — основа verr-."
+   "why": "Voir — основа verr-.",
+   "ref": "02.html#futur-simple:~:text=je%20verrai"
   },
   {
    "id": "form-003",
@@ -229,7 +243,8 @@
     "pourrons"
    ],
    "ru": "Мы сможем уехать в шесть.",
-   "why": "Pouvoir — основа pourr-."
+   "why": "Pouvoir — основа pourr-.",
+   "ref": "02.html#futur-simple:~:text=je%20ferai-,pouvoir,je%20pourrai"
   },
   {
    "id": "form-004",
@@ -239,7 +254,8 @@
     "devrez"
    ],
    "ru": "Вам придётся подождать.",
-   "why": "Devoir — основа devr-."
+   "why": "Devoir — основа devr-.",
+   "ref": "02.html#futur-simple:~:text=viendrai%20/%20tiendrai-,devoir,je%20devrai"
   },
   {
    "id": "form-005",
@@ -249,7 +265,8 @@
     "sauront"
    ],
    "ru": "Они узнают ответ завтра.",
-   "why": "Savoir — основа saur-."
+   "why": "Savoir — основа saur-.",
+   "ref": "02.html#futur-simple:~:text=je%20voudrai-,savoir,je%20saurai"
   },
   {
    "id": "form-006",
@@ -259,7 +276,8 @@
     "devrais"
    ],
    "ru": "Тебе стоило бы отдохнуть.",
-   "why": "Совет — conditionnel: tu devrais."
+   "why": "Совет — conditionnel: tu devrais.",
+   "ref": "02.html#conditionnel-présent:~:text=Tu%20devrais%20te%20reposer.%20—%20Я%20бы%20хотел%20кофе"
   },
   {
    "id": "form-007",
@@ -269,7 +287,8 @@
     "aimerais"
    ],
    "ru": "Я бы хотел побывать в Риме.",
-   "why": "Мечта — conditionnel: j'aimerais."
+   "why": "Мечта — conditionnel: j'aimerais.",
+   "ref": "41.html#просьба-и-вежливость:~:text=J’aimerais%20bien"
   },
   {
    "id": "form-008",
@@ -279,7 +298,8 @@
     "faudra"
    ],
    "ru": "Нужно будет уехать рано.",
-   "why": "Falloir → il faudra."
+   "why": "Falloir → il faudra.",
+   "ref": "02.html#futur-simple:~:text=il%20faudra"
   },
   {
    "id": "form-009",
@@ -289,7 +309,8 @@
     "enverrai"
    ],
    "ru": "Я пришлю тебе документ вечером.",
-   "why": "Envoyer — основа enverr-."
+   "why": "Envoyer — основа enverr-.",
+   "ref": "02.html#futur-simple:~:text=j’enverrai"
   },
   {
    "id": "form-010",
@@ -299,7 +320,8 @@
     "finirons"
    ],
    "ru": "Мы скоро закончим.",
-   "why": "Правильный глагол: инфинитив + -ons."
+   "why": "Правильный глагол: инфинитив + -ons.",
+   "ref": "02.html#futur-simple:~:text=Образование:%20инфинитив%20+%20окончания,(это%20формы%20avoir"
   },
   {
    "id": "form-011",
@@ -309,7 +331,8 @@
     "serait"
    ],
    "ru": "Было бы здорово!",
-   "why": "Être в conditionnel — serait."
+   "why": "Être в conditionnel — serait.",
+   "ref": "02.html#conditionnel-passé:~:text=avoir%20/%20être%20в%20conditionnel,serait%20venue"
   },
   {
    "id": "form-012",
@@ -319,7 +342,8 @@
     "achètera"
    ],
    "ru": "Завтра купим хлеб.",
-   "why": "Acheter: è во всех формах futur."
+   "why": "Acheter: è во всех формах futur.",
+   "ref": "02.html#futur-simple:~:text=Глаголы%20на%20%2Dre%20теряют%20%2De:%20prendre,/%20je%20payerai"
   },
   {
    "id": "translate-001",
@@ -331,7 +355,8 @@
     "J'aimerais un thé.",
     "J'aimerais du thé."
    ],
-   "why": "Вежливая просьба — je voudrais."
+   "why": "Вежливая просьба — je voudrais.",
+   "ref": "02.html#conditionnel-и-хотел-бы:~:text=почти%20грубо)-,Я%20бы%20хотел%20кофе,(вежливо%2C%20нормально"
   },
   {
    "id": "translate-002",
@@ -347,7 +372,8 @@
     "Nous irons en France en été.",
     "On ira en France en été."
    ],
-   "why": "Aller → ir-."
+   "why": "Aller → ir-.",
+   "ref": "02.html#futur-simple:~:text=aller,j’irai"
   },
   {
    "id": "translate-003",
@@ -360,7 +386,8 @@
     "Pourriez-vous répéter, s'il vous plaît ?",
     "Vous pourriez répéter, s'il vous plaît ?"
    ],
-   "why": "Conditionnel от pouvoir."
+   "why": "Conditionnel от pouvoir.",
+   "ref": "02.html#conditionnel-и-хотел-бы:~:text=Не%20могли%20бы%20вы…?,possibilité%20de"
   }
  ]
 }

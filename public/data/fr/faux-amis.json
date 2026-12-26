@@ -30,7 +30,8 @@
     "magasin"
    ],
    "ru": "Я покупаю хлеб в маленьком магазине.",
-   "why": "Магазин — magasin; magazine — журнал."
+   "why": "Магазин — magasin; magazine — журнал.",
+   "ref": "40.html#русский-французский:~:text=магазин%20(это%20un%20magasin"
   },
   {
    "id": "choose-002",
@@ -45,7 +46,8 @@
     "magazine"
    ],
    "ru": "Я читаю модный журнал.",
-   "why": "Magazine — журнал."
+   "why": "Magazine — журнал.",
+   "ref": "40.html#русский-французский:~:text=un%20magazine,(это%20un%20magasin"
   },
   {
    "id": "choose-003",
@@ -60,7 +62,8 @@
     "cabinet"
    ],
    "ru": "Врач принимает в своём кабинете.",
-   "why": "Cabinet — кабинет врача или юриста."
+   "why": "Cabinet — кабинет врача или юриста.",
+   "ref": "40.html#русский-французский:~:text=un%20cabinet,(это%20un%20bureau"
   },
   {
    "id": "choose-004",
@@ -75,7 +78,8 @@
     "caution"
    ],
    "ru": "Чтобы снять квартиру, нужно внести залог.",
-   "why": "Caution — залог."
+   "why": "Caution — залог.",
+   "ref": "40.html#русский-французский:~:text=une%20caution,(это%20la%20prudence"
   },
   {
    "id": "choose-005",
@@ -90,7 +94,8 @@
     "cave"
    ],
    "ru": "Вино в погребе.",
-   "why": "Cave — погреб; пещера — grotte."
+   "why": "Cave — погреб; пещера — grotte.",
+   "ref": "40.html#русский-французский:~:text=une%20cave,(это%20une%20grotte"
   },
   {
    "id": "choose-006",
@@ -105,7 +110,8 @@
     "Actuellement"
    ],
    "ru": "Сейчас я работаю в Лионе.",
-   "why": "Actuellement — «в настоящее время», а не «на самом деле»."
+   "why": "Actuellement — «в настоящее время», а не «на самом деле».",
+   "ref": "40.html#английский-французский:~:text=actuellement,fait%2C%20vraiment"
   },
   {
    "id": "choose-007",
@@ -120,7 +126,8 @@
     "En fait"
    ],
    "ru": "На самом деле фильм мне не понравился.",
-   "why": "«На самом деле» — en fait."
+   "why": "«На самом деле» — en fait.",
+   "ref": "40.html#английский-французский:~:text=en%20fait%2C%20vraiment"
   },
   {
    "id": "choose-008",
@@ -135,7 +142,8 @@
     "librairie"
    ],
    "ru": "Я покупаю книги в книжном магазине.",
-   "why": "Librairie — книжный магазин."
+   "why": "Librairie — книжный магазин.",
+   "ref": "40.html#английский-французский:~:text=une%20librairie,bibliothèque"
   },
   {
    "id": "choose-009",
@@ -150,7 +158,8 @@
     "bibliothèque"
    ],
    "ru": "Я беру книги в библиотеке.",
-   "why": "Библиотека — bibliothèque."
+   "why": "Библиотека — bibliothèque.",
+   "ref": "40.html#английский-французский:~:text=une%20bibliothèque"
   },
   {
    "id": "choose-010",
@@ -165,7 +174,8 @@
     "location"
    ],
    "ru": "Аренда машины стоит 50 евро в день.",
-   "why": "Location — аренда."
+   "why": "Location — аренда.",
+   "ref": "40.html#английский-французский:~:text=une%20location,endroit%2C%20un%20lieu"
   },
   {
    "id": "choose-011",
@@ -180,7 +190,8 @@
     "supporte"
    ],
    "ru": "Я не выношу шум.",
-   "why": "Supporter — терпеть, выносить; поддерживать — soutenir."
+   "why": "Supporter — терпеть, выносить; поддерживать — soutenir.",
+   "ref": "40.html#английский-французский:~:text=supporter,soutenir"
   },
   {
    "id": "choose-012",
@@ -195,7 +206,8 @@
     "attends"
    ],
    "ru": "Я жду тебя у кинотеатра.",
-   "why": "Attendre — ждать."
+   "why": "Attendre — ждать.",
+   "ref": "40.html#английский-французский:~:text=attendre,assister%20à%2C%20aller%20à"
   },
   {
    "id": "choose-013",
@@ -210,7 +222,8 @@
     "assisté"
    ],
    "ru": "Я был на конференции.",
-   "why": "Assister à — присутствовать."
+   "why": "Assister à — присутствовать.",
+   "ref": "40.html#английский-французский:~:text=assister%20à,aider"
   },
   {
    "id": "choose-014",
@@ -225,7 +238,8 @@
     "prétend"
    ],
    "ru": "Он утверждает, что болен, но я не верю.",
-   "why": "Prétendre — утверждать; притворяться — faire semblant."
+   "why": "Prétendre — утверждать; притворяться — faire semblant.",
+   "ref": "40.html#английский-французский:~:text=to%20pretend%20—%20притворяться"
   },
   {
    "id": "choose-015",
@@ -240,7 +254,8 @@
     "monnaie"
    ],
    "ru": "У тебя есть мелочь на парковку?",
-   "why": "Monnaie — мелочь; деньги вообще — l'argent."
+   "why": "Monnaie — мелочь; деньги вообще — l'argent.",
+   "ref": "40.html#английский-французский:~:text=la%20monnaie,l’argent"
   },
   {
    "id": "choose-016",
@@ -255,7 +270,8 @@
     "blessure"
    ],
    "ru": "У него рана на ноге.",
-   "why": "Blessure — рана."
+   "why": "Blessure — рана.",
+   "ref": "40.html#английский-французский:~:text=une%20blessure,une%20bénédiction"
   },
   {
    "id": "choose-017",
@@ -270,7 +286,8 @@
     "collège"
    ],
    "ru": "Мой сын ходит в среднюю школу.",
-   "why": "Collège — средняя школа (11–15 лет)."
+   "why": "Collège — средняя школа (11–15 лет).",
+   "ref": "40.html#английский-французский:~:text=un%20collège,université%2C%20une%20fac"
   },
   {
    "id": "choose-018",
@@ -285,7 +302,8 @@
     "large"
    ],
    "ru": "Эта улица очень широкая.",
-   "why": "Large — широкий."
+   "why": "Large — широкий.",
+   "ref": "40.html#английский-французский:~:text=large,grand%2C%20gros"
   },
   {
    "id": "choose-019",
@@ -300,7 +318,8 @@
     "sales"
    ],
    "ru": "У тебя грязные руки!",
-   "why": "Sale — грязный."
+   "why": "Sale — грязный.",
+   "ref": "40.html#английский-французский:~:text=sale,soldes%2C%20la%20vente"
   },
   {
    "id": "choose-020",
@@ -315,7 +334,8 @@
     "veste"
    ],
    "ru": "Он в пиджаке и галстуке.",
-   "why": "Veste — пиджак; жилет — gilet."
+   "why": "Veste — пиджак; жилет — gilet.",
+   "ref": "40.html#английский-французский:~:text=une%20veste,un%20gilet"
   },
   {
    "id": "choose-021",
@@ -330,7 +350,8 @@
     "bague"
    ],
    "ru": "У неё золотое кольцо.",
-   "why": "Bague — кольцо."
+   "why": "Bague — кольцо.",
+   "ref": "40.html#английский-французский:~:text=une%20bague,un%20sac"
   },
   {
    "id": "choose-022",
@@ -345,7 +366,8 @@
     "casquette"
    ],
    "ru": "Он надевает кепку от солнца.",
-   "why": "Casquette — кепка; каска — casque."
+   "why": "Casquette — кепка; каска — casque.",
+   "ref": "40.html#русский-французский:~:text=une%20casquette,(это%20un%20casque"
   },
   {
    "id": "choose-023",
@@ -360,7 +382,8 @@
     "déception"
    ],
    "ru": "Какое разочарование! Фильм был ужасный.",
-   "why": "Déception — разочарование."
+   "why": "Déception — разочарование.",
+   "ref": "40.html#английский-французский:~:text=une%20déception,une%20tromperie"
   },
   {
    "id": "choose-024",
@@ -375,7 +398,8 @@
     "embarrassé"
    ],
    "ru": "Он очень смутился, когда его поздравили.",
-   "why": "Embarrassé — смущённый."
+   "why": "Embarrassé — смущённый.",
+   "ref": "40.html#испанский-и-итальянский-французский:~:text=embarrassé(e),беременна"
   },
   {
    "id": "choose-025",
@@ -390,7 +414,8 @@
     "enceinte"
    ],
    "ru": "Моя сестра на третьем месяце беременности.",
-   "why": "Беременная — enceinte."
+   "why": "Беременная — enceinte.",
+   "ref": "40.html#испанский-и-итальянский-французский:~:text=embarrassé(e),беременна"
   },
   {
    "id": "choose-026",
@@ -405,7 +430,8 @@
     "beurre"
    ],
    "ru": "Я мажу бутерброд сливочным маслом.",
-   "why": "Beurre — сливочное масло."
+   "why": "Beurre — сливочное масло.",
+   "ref": "40.html#испанский-и-итальянский-французский:~:text=le%20beurre,осёл"
   },
   {
    "id": "translate-001",
@@ -416,7 +442,8 @@
     "Je dois me reposer.",
     "Il faut que je me repose."
    ],
-   "why": "Отдыхать — se reposer (rester — оставаться)."
+   "why": "Отдыхать — se reposer (rester — оставаться).",
+   "ref": "40.html#английский-французский:~:text=rendre%20compte-,rester,se%20reposer"
   },
   {
    "id": "translate-002",
@@ -427,7 +454,8 @@
     "J'ai compris mon erreur.",
     "J'ai réalisé mon erreur."
    ],
-   "why": "Осознать — se rendre compte (réaliser в этом смысле — разговорное)."
+   "why": "Осознать — se rendre compte (réaliser в этом смысле — разговорное).",
+   "ref": "40.html#английский-французский:~:text=réaliser,rendre%20compte"
   }
  ]
 }

@@ -34,7 +34,8 @@
     "einundzwanzig"
    ],
    "ru": "21",
-   "why": "Единицы перед десятками: ein-und-zwanzig."
+   "why": "Единицы перед десятками: ein-und-zwanzig.",
+   "ref": "40.html#типичные-ошибки:~:text=zwanzig%2Dein%20→%20einundzwanzig"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "hunderteins"
    ],
    "ru": "101",
-   "why": "В конце числа — eins: hunderteins."
+   "why": "В конце числа — eins: hunderteins.",
+   "ref": "40.html#ein-eine-einer-единица-как-артикль-и-местоимение:~:text=В%20составных%20числах%20eins%20сохраняется,сто%20один%20день"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "halb"
    ],
    "ru": "Половина третьего.",
-   "why": "Halb drei — половина до трёх: 2:30."
+   "why": "Halb drei — половина до трёх: 2:30.",
+   "ref": "42.html#который-час:~:text=Halb%20означает%20«половина%20(до)%20указанного%20часа"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "nach"
    ],
    "ru": "Четверть пятого.",
-   "why": "Viertel nach vier — 4:15."
+   "why": "Viertel nach vier — 4:15.",
+   "ref": "42.html#который-час:~:text=Viertel:%20Viertel%20nach%20acht,четверти%20девятого"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "vor"
    ],
    "ru": "Без четверти четыре.",
-   "why": "Viertel vor vier — 3:45."
+   "why": "Viertel vor vier — 3:45.",
+   "ref": "42.html#который-час:~:text=Viertel:%20Viertel%20nach%20acht,четверти%20девятого"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "dritten"
    ],
    "ru": "У меня день рождения третьего мая.",
-   "why": "Am + порядковое с -en: am dritten Mai."
+   "why": "Am + порядковое с -en: am dritten Mai.",
+   "ref": "41.html#порядковые:~:text=Склонение%20—%20как%20у%20прилагательного:,das%20vierte%20Kind"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "dritte"
    ],
    "ru": "Сегодня третье мая.",
-   "why": "Der + порядковое на -e: der dritte."
+   "why": "Der + порядковое на -e: der dritte.",
+   "ref": "41.html#порядковые:~:text=der%20dritte"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "neunzehnhundertneunundneunzig"
    ],
    "ru": "1999",
-   "why": "Годы до 2000 читают сотнями: neunzehnhundert…"
+   "why": "Годы до 2000 читают сотнями: neunzehnhundert…",
+   "ref": "40.html#годы:~:text=1000–1999:%20сотни:%201999%20—%20neunzehnhundertneunundneunzig,(«девятнадцать%2Dсто%2Dдевяносто%2Dдевять"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "zweitausendvierundzwanzig"
    ],
    "ru": "2024",
-   "why": "После 2000 — zweitausend…"
+   "why": "После 2000 — zweitausend…",
+   "ref": "40.html#годы:~:text=2000%20и%20позже:%20тысячи:%202026%20—%20zweitausendsechsundzwanzig"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "1990"
    ],
    "ru": "Он родился в 1990 году.",
-   "why": "Год без предлога (или im Jahr 1990)."
+   "why": "Год без предлога (или im Jahr 1990).",
+   "ref": "41.html#даты:~:text=Год,2026"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "erster"
    ],
    "ru": "Это мой первый визит в Берлин.",
-   "why": "«Первый» — erst-."
+   "why": "«Первый» — erst-.",
+   "ref": "41.html#порядковые:~:text=Слово-,1.,der%20elfte"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "dritten"
    ],
    "ru": "Он живёт на четвёртом этаже.",
-   "why": "Этажи считают от Erdgeschoss: dritter Stock — русский четвёртый."
+   "why": "Этажи считают от Erdgeschoss: dritter Stock — русский четвёртый.",
+   "ref": "42.html#адреса:~:text=Этаж:%20в%20Германии%20первый%20этаж,нумерации%20в%20России"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "Billion"
    ],
    "ru": "Триллион — это тысяча миллиардов.",
-   "why": "Die Billion — 10¹², миллиард — die Milliarde."
+   "why": "Die Billion — 10¹², миллиард — die Milliarde.",
+   "ref": "40.html#типичные-ошибки:~:text=Die%20Billion%20как%20«миллиард»%20→%20Milliarde"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "fünfzig"
    ],
    "ru": "Это стоит 3,50 евро.",
-   "why": "Цены: drei Euro fünfzig."
+   "why": "Цены: drei Euro fünfzig.",
+   "ref": "42.html#деньги:~:text=отделяет%20центы-,Чтение,fünfzig%20(разг"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "dreißig"
    ],
    "ru": "Мне тридцать лет.",
-   "why": "30 — dreißig, с ß."
+   "why": "30 — dreißig, с ß.",
+   "ref": "40.html#десятки:~:text=dreißig%20(%2Dßig%2C%20не%20%2Dzig"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "dritt"
    ],
    "ru": "Нас трое.",
-   "why": "Zu zweit, zu dritt — «вдвоём, втроём»."
+   "why": "Zu zweit, zu dritt — «вдвоём, втроём».",
+   "ref": "41.html#кратные-и-повторные-числительные:~:text=zu%20zweit%2C%20zu%20dritt,—%20Едем%20втроём"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "als"
    ],
    "ru": "Он пришёл к финишу вторым.",
-   "why": "Als + порядковое."
+   "why": "Als + порядковое.",
+   "ref": "41.html#порядковые:~:text=der%20elfte-,2.,der%20zwölfte"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "acht"
    ],
    "ru": "Фильм начинается в восемь.",
-   "why": "Um + количественное."
+   "why": "Um + количественное.",
+   "ref": "42.html#часы-и-минуты-в-вопросах-и-ответах:~:text=Um%20wie%20viel%20Uhr%20beginnt%20der,фильм?%20—%20Um%20acht"
   },
   {
    "id": "choose-019",
@@ -304,7 +322,8 @@
     "halber"
    ],
    "ru": "Пол-литра молока.",
-   "why": "Halb как прилагательное: ein halber Liter."
+   "why": "Halb как прилагательное: ein halber Liter.",
+   "ref": "41.html#дробные-числительные:~:text=½,halbe%20Stunde"
   },
   {
    "id": "choose-020",
@@ -319,7 +338,8 @@
     "Hälfte"
    ],
    "ru": "Половина людей уже здесь.",
-   "why": "Существительное — die Hälfte."
+   "why": "Существительное — die Hälfte.",
+   "ref": "41.html#дробные-числительные:~:text=½,halbe%20Stunde"
   },
   {
    "id": "choose-021",
@@ -334,7 +354,8 @@
     "Jahrhundert"
    ],
    "ru": "Это было в девятнадцатом веке.",
-   "why": "Im + единственное число, Dativ без окончания."
+   "why": "Im + единственное число, Dativ без окончания.",
+   "ref": "41.html#века-и-короли:~:text=im%2019.%20Jahrhundert,девятнадцатом%20веке"
   },
   {
    "id": "choose-022",
@@ -349,7 +370,8 @@
     "der Vierzehnte"
    ],
    "ru": "Людовик Четырнадцатый.",
-   "why": "Имена королей читают порядковым с артиклем."
+   "why": "Имена королей читают порядковым с артиклем.",
+   "ref": "41.html#века-и-короли:~:text=Ludwig%20der%20Vierzehnte"
   },
   {
    "id": "choose-023",
@@ -364,7 +386,8 @@
     "beides"
    ],
    "ru": "Чай или кофе? Мне нравится и то и другое.",
-   "why": "«И то и другое» — beides."
+   "why": "«И то и другое» — beides.",
+   "ref": "40.html#числительные-и-существительные:~:text=Beides%20—%20«и%20то%20и%20другое»:%20Ich,и%20то%20и%20другое"
   },
   {
    "id": "choose-024",
@@ -379,7 +402,8 @@
     "je"
    ],
    "ru": "Они получили по два билета.",
-   "why": "«По столько» — je перед числом."
+   "why": "«По столько» — je перед числом.",
+   "ref": "40.html#числительные-и-существительные:~:text=Je%20—%20«по»:%20Sie%20bekamen%20je%20zwei,по%20два%20билета"
   },
   {
    "id": "form-001",
@@ -389,7 +413,8 @@
     "siebzehn"
    ],
    "ru": "17",
-   "why": "Sieben теряет -en: siebzehn."
+   "why": "Sieben теряет -en: siebzehn.",
+   "ref": "40.html#числа-020:~:text=siebzehn%20(не%20*siebenzehn"
   },
   {
    "id": "form-002",
@@ -399,7 +424,8 @@
     "sechzehn"
    ],
    "ru": "16",
-   "why": "Sechs теряет -s: sechzehn."
+   "why": "Sechs теряет -s: sechzehn.",
+   "ref": "40.html#числа-020:~:text=sechzehn%20(не%20*sechszehn"
   },
   {
    "id": "form-003",
@@ -409,7 +435,8 @@
     "siebzig"
    ],
    "ru": "70",
-   "why": "Siebzig — без -en."
+   "why": "Siebzig — без -en.",
+   "ref": "40.html#десятки:~:text=siebzig%20(не%20*siebenzig"
   },
   {
    "id": "form-004",
@@ -419,7 +446,8 @@
     "fünfunddreißig"
    ],
    "ru": "35",
-   "why": "Единицы перед десятками."
+   "why": "Единицы перед десятками.",
+   "ref": "40.html#составные-числа-единицы-и-десятки:~:text=fünfunddreißig"
   },
   {
    "id": "form-005",
@@ -429,7 +457,8 @@
     "neunundneunzig"
    ],
    "ru": "99",
-   "why": "Neun-und-neunzig."
+   "why": "Neun-und-neunzig.",
+   "ref": "40.html#составные-числа-единицы-и-десятки:~:text=neunundneunzig"
   },
   {
    "id": "form-006",
@@ -439,7 +468,8 @@
     "erste"
    ],
    "ru": "первый",
-   "why": "Erste."
+   "why": "Erste.",
+   "ref": "41.html#порядковые:~:text=der%20erste"
   },
   {
    "id": "form-007",
@@ -449,7 +479,8 @@
     "dritte"
    ],
    "ru": "третий",
-   "why": "Dritte — неправильное."
+   "why": "Dritte — неправильное.",
+   "ref": "41.html#порядковые:~:text=der%20dritte"
   },
   {
    "id": "form-008",
@@ -460,7 +491,8 @@
     "siebente"
    ],
    "ru": "седьмой",
-   "why": "Siebte (siebente — устаревшее)."
+   "why": "Siebte (siebente — устаревшее).",
+   "ref": "41.html#порядковые:~:text=der%20siebte%20(реже%20siebente"
   },
   {
    "id": "translate-001",
@@ -469,7 +501,8 @@
    "a": [
     "Wie alt bist du?"
    ],
-   "why": "Возраст — wie alt."
+   "why": "Возраст — wie alt.",
+   "ref": "34.html#сколько-лет-как-зовут-где-работаешь:~:text=Сколько%20тебе%20лет?,Jahre%20hast%20du"
   },
   {
    "id": "translate-002",
@@ -478,7 +511,8 @@
    "a": [
     "Es ist halb acht."
    ],
-   "why": "Halb acht — 7:30."
+   "why": "Halb acht — 7:30.",
+   "ref": "42.html#типичные-ошибки:~:text=halb%20acht%20в%20значении%208:30%20→,halb%20acht%20=%207:30"
   }
  ]
 }

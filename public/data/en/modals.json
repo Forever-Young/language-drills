@@ -34,7 +34,8 @@
     "mustn't"
    ],
    "ru": "Здесь нельзя курить. Это запрещено.",
-   "why": "Запрет — mustn't."
+   "why": "Запрет — mustn't.",
+   "ref": "11.html#разрешение-и-запрет:~:text=уйти%20пораньше.-,Запрет,нельзя%20курить"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "don't have to"
    ],
    "ru": "Можешь не приходить, если не хочешь.",
-   "why": "Не обязательно — don't have to."
+   "why": "Не обязательно — don't have to.",
+   "ref": "11.html#типичные-ошибки:~:text=Не%20путайте%20You%20mustn’t%20tell,(необязательно"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "have to"
    ],
    "ru": "Завтра мне надо рано встать: у меня рейс.",
-   "why": "Обязанность по обстоятельствам — have to."
+   "why": "Обязанность по обстоятельствам — have to.",
+   "ref": "11.html#обязанность-must-have-to-have-got-to-should:~:text=пристёгиваться.-,have%20to,пришлось%20ждать"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "could"
    ],
    "ru": "Она умела плавать в пять лет.",
-   "why": "Умение в прошлом — could."
+   "why": "Умение в прошлом — could.",
+   "ref": "11.html#способность-can-could-be-able-to:~:text=способность%20(раньше)-,could"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "were able"
    ],
    "ru": "Через три часа нам удалось найти отель.",
-   "why": "Однократный успех в прошлом — was / were able to (managed to)."
+   "why": "Однократный успех в прошлом — was / were able to (managed to).",
+   "ref": "11.html#способность-can-could-be-able-to:~:text=Конкретное%20достижение%20в%20прошлом,кроме%20отрицаний"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "be able"
    ],
    "ru": "Завтра я смогу тебе помочь.",
-   "why": "После will — be able to."
+   "why": "После will — be able to.",
+   "ref": "11.html#способность-can-could-be-able-to:~:text=Perfect%2C%20инфинитив-,be%20able%20to"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "should"
    ],
    "ru": "Ты выглядишь усталым. Тебе стоит лечь спать.",
-   "why": "Совет — should."
+   "why": "Совет — should.",
+   "ref": "12.html#выбор-между-should-ought-to-had-better-must:~:text=проверить%20расписание.-,should%20/%20ought%20to,нужно%20отдохнуть"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "must"
    ],
    "ru": "Он, должно быть, дома: свет горит.",
-   "why": "Уверенное предположение — must."
+   "why": "Уверенное предположение — must.",
+   "ref": "12.html#предположение-о-настоящем:~:text=must%20+%20V"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "can't"
    ],
    "ru": "Не может быть, чтобы она была на работе: я только что видел её в парке.",
-   "why": "Уверенное отрицание — can't, не mustn't."
+   "why": "Уверенное отрицание — can't, не mustn't.",
+   "ref": "12.html#предположение-о-настоящем:~:text=can’t%20/%20couldn’t%20+%20V"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "might"
    ],
    "ru": "Возьми зонт. Может пойти дождь.",
-   "why": "Возможность — might / may / could."
+   "why": "Возможность — might / may / could.",
+   "ref": "12.html#предположение-о-настоящем:~:text=may%20/%20might%20/%20could%20+%20V"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "should"
    ],
    "ru": "Надо было мне сказать! Я бы помог.",
-   "why": "Упрёк о прошлом — should have."
+   "why": "Упрёк о прошлом — should have.",
+   "ref": "12.html#modal-have-v3-сводка:~:text=should%20have%20+%20V3,ты%20не%20позвонил"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "must"
    ],
    "ru": "Он, наверное, поехал на поезде: машина на месте.",
-   "why": "Предположение о прошлом — must have."
+   "why": "Предположение о прошлом — must have.",
+   "ref": "12.html#предположение-о-длящемся-и-прошлом:~:text=He%20might%20have%20missed%20the%20train.,опоздал%20на%20поезд"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "can't"
    ],
    "ru": "Она не могла нас видеть: было слишком темно.",
-   "why": "Невозможно в прошлом — can't / couldn't have."
+   "why": "Невозможно в прошлом — can't / couldn't have.",
+   "ref": "12.html#modal-have-v3-сводка:~:text=can’t%20/%20couldn’t%20have%20+%20V3,мог%20нас%20видеть"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "needn't"
    ],
    "ru": "Зря ты купил молоко: оно у нас есть.",
-   "why": "Сделал зря — needn't have."
+   "why": "Сделал зря — needn't have.",
+   "ref": "11.html#need-и-dare:~:text=Needn’t%20have%20+%20V3%20(раздел%2012):,(но%20ты%20принёс"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "Could"
    ],
    "ru": "Можно воспользоваться вашим телефоном?",
-   "why": "Вежливая просьба — could / can / may."
+   "why": "Вежливая просьба — could / can / may.",
+   "ref": "11.html#способность-can-could-be-able-to:~:text=Could%20I…?%20—%20вежливее%2C%20чем%20can"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "had to"
    ],
    "ru": "В моей школе мы должны были носить форму.",
-   "why": "Must в прошлом — had to."
+   "why": "Must в прошлом — had to.",
+   "ref": "11.html#обязанность-must-have-to-have-got-to-should:~:text=пристёгиваться.-,have%20to,пришлось%20ждать"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "should"
    ],
    "ru": "Хорошая была вечеринка. Зря ты не пришёл.",
-   "why": "Should have — жаль, что не сделал."
+   "why": "Should have — жаль, что не сделал.",
+   "ref": "12.html#modal-have-v3-сводка:~:text=should%20have%20+%20V3,ты%20не%20позвонил"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "couldn't"
    ],
    "ru": "Я не мог уснуть прошлой ночью.",
-   "why": "Прошлое — couldn't."
+   "why": "Прошлое — couldn't.",
+   "ref": "11.html#способность-can-could-be-able-to:~:text=couldn’t"
   },
   {
    "id": "choose-019",
@@ -304,7 +322,8 @@
     "'d"
    ],
    "ru": "Тебе лучше бы сходить к врачу.",
-   "why": "Had better — настойчивый совет."
+   "why": "Had better — настойчивый совет.",
+   "ref": "11.html#обязанность-must-have-to-have-got-to-should:~:text=had%20better,лучше%20уйти%20сейчас"
   },
   {
    "id": "form-001",
@@ -315,7 +334,8 @@
     "should not"
    ],
    "ru": "Тебе не стоит есть столько сахара.",
-   "why": "Should not."
+   "why": "Should not.",
+   "ref": "11.html#обязанность-must-have-to-have-got-to-should:~:text=should%20/%20ought%20to,обратиться%20к%20врачу"
   },
   {
    "id": "form-002",
@@ -325,7 +345,8 @@
     "had to"
    ],
    "ru": "В прошлую субботу мне пришлось работать.",
-   "why": "Have to в прошлом."
+   "why": "Have to в прошлом.",
+   "ref": "12.html#типичные-ошибки:~:text=Must%20have%20для%20вывода%2C%20а%20не,пришлось%20заплатить"
   },
   {
    "id": "form-003",
@@ -335,7 +356,8 @@
     "must be"
    ],
    "ru": "Он, должно быть, шутит!",
-   "why": "Must be."
+   "why": "Must be.",
+   "ref": "12.html#предположение-о-настоящем:~:text=95%25%2C%20логический%20вывод,должно%20быть%2C%20устал"
   },
   {
    "id": "form-004",
@@ -346,7 +368,8 @@
     "might've forgotten"
    ],
    "ru": "Они, возможно, забыли о встрече.",
-   "why": "Might have + причастие."
+   "why": "Might have + причастие.",
+   "ref": "12.html#предположение-о-длящемся-и-прошлом:~:text=He%20might%20have%20missed%20the%20train.,опоздал%20на%20поезд"
   },
   {
    "id": "form-005",
@@ -357,7 +380,8 @@
     "Could you"
    ],
    "ru": "Можешь мне с этим помочь?",
-   "why": "Просьба."
+   "why": "Просьба.",
+   "ref": "12.html#will-и-would-характер-и-привычка:~:text=Вежливая%20просьба:%20Would%20you%20help%20me?%20—%20Вы%20не%20поможете"
   },
   {
    "id": "form-006",
@@ -368,7 +392,8 @@
     "do not have to"
    ],
    "ru": "Сегодня мне не нужно на работу.",
-   "why": "Don't have to."
+   "why": "Don't have to.",
+   "ref": "11.html#обязанность-must-have-to-have-got-to-should:~:text=Mustn’t%20и%20don’t%20have%20to%20—%20разные%20вещи"
   },
   {
    "id": "translate-001",
@@ -379,7 +404,8 @@
     "You don't need to come.",
     "You needn't come."
    ],
-   "why": "Не обязательно — don't have to."
+   "why": "Не обязательно — don't have to.",
+   "ref": "11.html#обязанность-must-have-to-have-got-to-should:~:text=Также%20needn’t%20и%20don’t%20need,нужно%20приходить"
   },
   {
    "id": "translate-002",
@@ -392,7 +418,8 @@
     "You must not park here.",
     "Parking is not allowed here."
    ],
-   "why": "Запрет."
+   "why": "Запрет.",
+   "ref": "11.html#обязанность-must-have-to-have-got-to-should:~:text=You%20mustn’t%20park%20here.%20—%20Здесь%20нельзя%20парковаться%20(запрет"
   },
   {
    "id": "translate-003",
@@ -402,7 +429,8 @@
     "He must have forgotten.",
     "He must've forgotten."
    ],
-   "why": "Must have."
+   "why": "Must have.",
+   "ref": "12.html#предположение-о-длящемся-и-прошлом:~:text=Прошлое:%20modal%20+%20have%20+%20V3:,быть%2C%20забыла"
   }
  ]
 }

@@ -34,7 +34,8 @@
     "veintiún"
    ],
    "ru": "Мне двадцать один год.",
-   "why": "Перед существительным мужского рода uno сокращается: veintiún años."
+   "why": "Перед существительным мужского рода uno сокращается: veintiún años.",
+   "ref": "42.html#cien-ciento-uno-un-una-и-сотни:~:text=uno%20→%20un%20перед%20мужским%20существительным,одна%20страница"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "veintiuna"
    ],
    "ru": "В зале двадцать один человек.",
-   "why": "Перед существительным женского рода — veintiuna: veintiuna personas."
+   "why": "Перед существительным женского рода — veintiuna: veintiuna personas.",
+   "ref": "42.html#cien-ciento-uno-un-una-и-сотни:~:text=uno%20→%20un%20перед%20мужским%20существительным,одна%20страница"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "doscientos mil"
    ],
    "ru": "Эта квартира стоит двести тысяч евро.",
-   "why": "Сотни согласуются с существительным: euros — мужской род, doscientos."
+   "why": "Сотни согласуются с существительным: euros — мужской род, doscientos.",
+   "ref": "42.html#cien-ciento-uno-un-una-и-сотни:~:text=Сотни%20согласуются%20с%20предметом,меняются%20по%20роду"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "quinientas"
    ],
    "ru": "В деревне живут пятьсот человек.",
-   "why": "500 — quinientos (не cincocientos); с personas — женский род."
+   "why": "500 — quinientos (не cincocientos); с personas — женский род.",
+   "ref": "42.html#cien-ciento-uno-un-una-и-сотни:~:text=Сотни%20согласуются%20с%20предметом,меняются%20по%20роду"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "mil novecientos cuarenta"
    ],
    "ru": "Моя бабушка родилась в 1940 году.",
-   "why": "Год читают как обычное число: mil novecientos cuarenta. Перед mil не ставят un."
+   "why": "Год читают как обычное число: mil novecientos cuarenta. Перед mil не ставят un.",
+   "ref": "45.html#даты-и-годы:~:text=Год:%20до%202000%20—%20mil%20novecientos,двадцать%20шесть"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "tres"
    ],
    "ru": "Собрание третьего марта.",
-   "why": "Даты — количественными числами: el tres de marzo."
+   "why": "Даты — количественными числами: el tres de marzo.",
+   "ref": "45.html#даты-и-годы:~:text=Дата:%20el%20cinco%20de%20marzo%20—%205,marzo%20не%20говорят"
   },
   {
    "id": "choose-007",
@@ -125,7 +131,8 @@
     "primero"
    ],
    "ru": "Сегодня первое мая.",
-   "why": "Первое число: el uno или el primero (в Латинской Америке — чаще primero)."
+   "why": "Первое число: el uno или el primero (в Латинской Америке — чаще primero).",
+   "ref": "45.html#даты-и-годы:~:text=Первое%20число:%20el%20uno%20de%20mayo,Латинской%20Америке"
   },
   {
    "id": "choose-008",
@@ -140,7 +147,8 @@
     "tercer"
    ],
    "ru": "Я живу на третьем этаже.",
-   "why": "Primero и tercero перед существительным мужского рода теряют -o: el tercer piso."
+   "why": "Primero и tercero перед существительным мужского рода теряют -o: el tercer piso.",
+   "ref": "26.html#короткие-формы-и-согласование:~:text=Primero%20→%20primer;%20tercero%20→,третья%20попытка"
   },
   {
    "id": "choose-009",
@@ -155,7 +163,8 @@
     "primera"
    ],
    "ru": "Я здесь в первый раз.",
-   "why": "Vez — женский род: la primera vez."
+   "why": "Vez — женский род: la primera vez.",
+   "ref": "26.html#короткие-формы-и-согласование:~:text=Женский%20род:%20la%20primera%20vez%2C,раз%2C%20третий%20этаж"
   },
   {
    "id": "choose-010",
@@ -170,7 +179,8 @@
     "segundo"
    ],
    "ru": "Филипп II был королём Испании.",
-   "why": "Монархов до десятого читают порядковыми без артикля: Felipe segundo."
+   "why": "Монархов до десятого читают порядковыми без артикля: Felipe segundo.",
+   "ref": "43.html#века-и-короли:~:text=Пишут%20римскими%20цифрами.%20До,количественное"
   },
   {
    "id": "choose-011",
@@ -185,7 +195,8 @@
     "décimo"
    ],
    "ru": "Альфонс X правил в XIII веке.",
-   "why": "До десятого включительно — порядковые: Alfonso décimo."
+   "why": "До десятого включительно — порядковые: Alfonso décimo.",
+   "ref": "43.html#века-и-короли:~:text=Пишут%20римскими%20цифрами.%20До,количественное"
   },
   {
    "id": "choose-012",
@@ -200,7 +211,8 @@
     "veintiuno"
    ],
    "ru": "Мы живём в XXI веке.",
-   "why": "Века после десятого читают количественными: el siglo veintiuno."
+   "why": "Века после десятого читают количественными: el siglo veintiuno.",
+   "ref": "43.html#века-и-короли:~:text=siglo%20veintiuno"
   },
   {
    "id": "choose-013",
@@ -215,7 +227,8 @@
     "menos"
    ],
    "ru": "Без четверти три.",
-   "why": "Без пятнадцати — menos cuarto: las tres menos cuarto = 2:45."
+   "why": "Без пятнадцати — menos cuarto: las tres menos cuarto = 2:45.",
+   "ref": "45.html#часы-и-время-суток:~:text=Минуты:%20las%20dos%20y%20diez;%20las,2:30;%202:40;%202:45"
   },
   {
    "id": "choose-014",
@@ -230,7 +243,8 @@
     "y"
    ],
    "ru": "Половина шестого (5:30).",
-   "why": "Половина — y media: las cinco y media."
+   "why": "Половина — y media: las cinco y media.",
+   "ref": "45.html#часы-и-время-суток:~:text=Минуты:%20las%20dos%20y%20diez;%20las,2:30;%202:40;%202:45"
   },
   {
    "id": "choose-015",
@@ -245,7 +259,8 @@
     "Es"
    ],
    "ru": "Десять минут второго.",
-   "why": "С la una — es; с остальными часами — son."
+   "why": "С la una — es; с остальными часами — son.",
+   "ref": "45.html#часы-и-время-суток:~:text=Es%20la%20una;%20son%20las%20dos;%20a%20la,в%20час;%20в%20два"
   },
   {
    "id": "choose-016",
@@ -260,7 +275,8 @@
     "a"
    ],
    "ru": "Фильм начинается в девять.",
-   "why": "Во сколько — a las…"
+   "why": "Во сколько — a las…",
+   "ref": "45.html#часы-и-время-суток:~:text=О%20времени%20события:%20¿A%20qué%20hora,начинается%20фильм"
   },
   {
    "id": "choose-017",
@@ -275,7 +291,8 @@
     "a"
    ],
    "ru": "Мы открыты с девяти до двух.",
-   "why": "De … a … (или desde las … hasta las …)."
+   "why": "De … a … (или desde las … hasta las …).",
+   "ref": "62.html#шпаргалка-предлоги:~:text=desde%20/%20hasta,девяти%20до%20двух"
   },
   {
    "id": "choose-018",
@@ -290,7 +307,8 @@
     "de"
    ],
    "ru": "Он приехал в десять вечера.",
-   "why": "С точным временем — de la mañana / tarde / noche."
+   "why": "С точным временем — de la mañana / tarde / noche.",
+   "ref": "45.html#часы-и-время-суток:~:text=Ночь%20делится%20на%20две%20части:,de%20la%20mañana"
   },
   {
    "id": "choose-019",
@@ -305,7 +323,8 @@
     "ochenta"
    ],
    "ru": "Восемьдесят процентов студентов сдали.",
-   "why": "Проценты — количественное + por ciento, обычно с артиклем: el 80 %."
+   "why": "Проценты — количественное + por ciento, обычно с артиклем: el 80 %.",
+   "ref": "42.html#в-магазине-по-телефону-в-календаре:~:text=Процент,veinte%20por%20cientos"
   },
   {
    "id": "choose-020",
@@ -320,7 +339,8 @@
     "la mitad"
    ],
    "ru": "У меня осталась половина пиццы.",
-   "why": "Половина чего-то — la mitad (medio — только как определение: medio kilo)."
+   "why": "Половина чего-то — la mitad (medio — только как определение: medio kilo).",
+   "ref": "42.html#в-магазине-по-телефону-в-календаре:~:text=Дробь%20и%20порция,половиной%20литра"
   },
   {
    "id": "choose-021",
@@ -335,7 +355,8 @@
     "medio"
    ],
    "ru": "Купи полкило помидоров.",
-   "why": "Medio без артикля: medio kilo."
+   "why": "Medio без артикля: medio kilo.",
+   "ref": "42.html#в-магазине-по-телефону-в-календаре:~:text=Дробь%20и%20порция,половиной%20литра"
   },
   {
    "id": "choose-022",
@@ -350,7 +371,8 @@
     "tercio"
    ],
    "ru": "Треть голосов.",
-   "why": "Дроби: un medio, un tercio, un cuarto, un quinto…"
+   "why": "Дроби: un medio, un tercio, un cuarto, un quinto…",
+   "ref": "42.html#в-магазине-по-телефону-в-календаре:~:text=Дробь%20и%20порция,половиной%20литра"
   },
   {
    "id": "choose-023",
@@ -365,7 +387,8 @@
     "doble"
    ],
    "ru": "Он зарабатывает вдвое больше меня.",
-   "why": "Вдвое больше — el doble; втрое — el triple."
+   "why": "Вдвое больше — el doble; втрое — el triple.",
+   "ref": "44.html#кратные-числительные-doble-triple-и-дальше:~:text=doble;%20duplo%20(редко"
   },
   {
    "id": "choose-024",
@@ -380,7 +403,8 @@
     "millones"
    ],
    "ru": "Там были миллионы людей.",
-   "why": "Millón — существительное: millones de personas (с de)."
+   "why": "Millón — существительное: millones de personas (с de).",
+   "ref": "42.html#cien-ciento-uno-un-una-и-сотни:~:text=millón%20—%20существительное,не%20на%20millón"
   },
   {
    "id": "choose-025",
@@ -395,7 +419,8 @@
     "millón de"
    ],
    "ru": "Эта машина стоит миллион евро.",
-   "why": "Un millón de euros. Mil — без de: mil euros."
+   "why": "Un millón de euros. Mil — без de: mil euros.",
+   "ref": "42.html#cien-ciento-uno-un-una-и-сотни:~:text=millón%20—%20существительное,не%20на%20millón"
   },
   {
    "id": "choose-026",
@@ -410,7 +435,8 @@
     "veintiuno"
    ],
    "ru": "Двадцать первый век.",
-   "why": "После десяти века читают количественным числительным."
+   "why": "После десяти века читают количественным числительным.",
+   "ref": "43.html#века-и-короли:~:text=siglo%20veintiuno"
   },
   {
    "id": "choose-027",
@@ -425,7 +451,8 @@
     "sexto"
    ],
    "ru": "Филипп Шестой.",
-   "why": "До десяти имена королей читают порядковым числительным."
+   "why": "До десяти имена королей читают порядковым числительным.",
+   "ref": "43.html#века-и-короли:~:text=Felipe%20sexto"
   },
   {
    "id": "choose-028",
@@ -440,7 +467,8 @@
     "Ambos"
    ],
    "ru": "Оба брата живут не здесь.",
-   "why": "Ambos стоит без артикля."
+   "why": "Ambos стоит без артикля.",
+   "ref": "42.html#количество-без-точного-числа:~:text=Ambos%20/%20ambas%20—%20«оба»%2C%20«обе»:,живут%20не%20здесь"
   },
   {
    "id": "form-001",
@@ -449,7 +477,8 @@
    "a": [
     "quince"
    ],
-   "why": "От 11 до 15 — отдельные слова: once, doce, trece, catorce, quince."
+   "why": "От 11 до 15 — отдельные слова: once, doce, trece, catorce, quince.",
+   "ref": "42.html#основные-количественные-числительные-сколько:~:text=11–15,catorce%2C%20quince"
   },
   {
    "id": "form-002",
@@ -458,7 +487,8 @@
    "a": [
     "dieciséis"
    ],
-   "why": "С 16 до 29 — одно слово: dieciséis (с ударением), veintidós, veintitrés, veintiséis."
+   "why": "С 16 до 29 — одно слово: dieciséis (с ударением), veintidós, veintitrés, veintiséis.",
+   "ref": "42.html#основные-количественные-числительные-сколько:~:text=16–19,dieciocho%2C%20diecinueve"
   },
   {
    "id": "form-003",
@@ -467,7 +497,8 @@
    "a": [
     "veintidós"
    ],
-   "why": "Veintidós — слитно и с ударением."
+   "why": "Veintidós — слитно и с ударением.",
+   "ref": "42.html#основные-количественные-числительные-сколько:~:text=20–24,veinticuatro"
   },
   {
    "id": "form-004",
@@ -476,7 +507,8 @@
    "a": [
     "treinta y uno"
    ],
-   "why": "С 31 — раздельно: treinta y uno."
+   "why": "С 31 — раздельно: treinta y uno.",
+   "ref": "42.html#в-магазине-по-телефону-в-календаре:~:text=Возраст,tener%2C%20не%20ser"
   },
   {
    "id": "form-005",
@@ -485,7 +517,8 @@
    "a": [
     "setecientos"
    ],
-   "why": "700 — setecientos (не sietecientos). Также 900 — novecientos."
+   "why": "700 — setecientos (не sietecientos). Также 900 — novecientos.",
+   "ref": "42.html#основные-количественные-числительные-сколько:~:text=Сотни%20600–900,ochocientos%2C%20novecientos"
   },
   {
    "id": "form-006",
@@ -494,7 +527,8 @@
    "a": [
     "novecientos"
    ],
-   "why": "900 — novecientos (не nuevecientos)."
+   "why": "900 — novecientos (не nuevecientos).",
+   "ref": "42.html#основные-количественные-числительные-сколько:~:text=Сотни%20600–900,ochocientos%2C%20novecientos"
   },
   {
    "id": "form-007",
@@ -503,7 +537,8 @@
    "a": [
     "mil"
    ],
-   "why": "Тысяча — mil, без un."
+   "why": "Тысяча — mil, без un.",
+   "ref": "42.html#основные-количественные-числительные-сколько:~:text=Тысяча%20и%20миллион,dos%20millones"
   },
   {
    "id": "translate-001",
@@ -515,7 +550,8 @@
     "¿Tienes hora?",
     "¿Tiene hora?"
    ],
-   "why": "¿Qué hora es? (в Латинской Америке также ¿qué horas son?)."
+   "why": "¿Qué hora es? (в Латинской Америке также ¿qué horas son?).",
+   "ref": "45.html#часы-и-время-суток:~:text=Спросить:%20¿Qué%20hora%20es?%20—%20Который%20час"
   },
   {
    "id": "translate-002",
@@ -527,7 +563,8 @@
     "Cumplo años el cinco de junio.",
     "Cumplo años el 5 de junio."
    ],
-   "why": "Дата: el cinco de junio."
+   "why": "Дата: el cinco de junio.",
+   "ref": "45.html#даты-и-годы:~:text=Дата:%20el%20cinco%20de%20marzo%20—%205,marzo%20не%20говорят"
   },
   {
    "id": "translate-003",
@@ -540,7 +577,8 @@
     "Las siete y cuarenta y cinco.",
     "Son cuarto para las ocho."
    ],
-   "why": "Las ocho menos cuarto."
+   "why": "Las ocho menos cuarto.",
+   "ref": "45.html#часы-и-время-суток:~:text=Без%20десяти%20семь»:%20в%20Испании,cuarto%20para%20las%20siete"
   },
   {
    "id": "choose-029",
@@ -555,7 +593,8 @@
     "en"
    ],
    "ru": "Ровно шесть часов.",
-   "why": "«Ровно» — en punto."
+   "why": "«Ровно» — en punto.",
+   "ref": "45.html#часы-и-время-суток:~:text=Ровно:%20Son%20las%20seis%20en%20punto.,ровно%20в%20десять"
   },
   {
    "id": "choose-030",
@@ -570,7 +609,8 @@
     "A qué"
    ],
    "ru": "Во сколько начинается фильм?",
-   "why": "О времени события — a qué hora."
+   "why": "О времени события — a qué hora.",
+   "ref": "45.html#часы-и-время-суток:~:text=О%20времени%20события:%20¿A%20qué%20hora,начинается%20фильм"
   }
  ]
 }

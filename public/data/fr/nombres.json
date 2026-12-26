@@ -34,7 +34,8 @@
     "soixante-dix"
    ],
    "ru": "70",
-   "why": "Во Франции 70 — soixante-dix; septante говорят в Бельгии и Швейцарии."
+   "why": "Во Франции 70 — soixante-dix; septante говорят в Бельгии и Швейцарии.",
+   "ref": "45.html#основные-числительные:~:text=70,(Бельгия%2C%20Швейцария"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "quatre-vingts"
    ],
    "ru": "80",
-   "why": "Круглое quatre-vingts пишется с -s."
+   "why": "Круглое quatre-vingts пишется с -s.",
+   "ref": "45.html#правила-написания:~:text=Vingt%20и%20cent%20получают%20%2Ds%2C%20если,deux%20cents%20(200"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "quatre-vingt-un"
    ],
    "ru": "81",
-   "why": "Если за vingt что-то следует, -s нет; et в 81 не ставят."
+   "why": "Если за vingt что-то следует, -s нет; et в 81 не ставят.",
+   "ref": "45.html#основные-числительные:~:text=80,швейцарских%20кантонов"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "vingt et un"
    ],
    "ru": "21",
-   "why": "21, 31, 41… — с et (по реформе 1990 года — vingt-et-un)."
+   "why": "21, 31, 41… — с et (по реформе 1990 года — vingt-et-un).",
+   "ref": "45.html#правила-написания:~:text=Et%20только%20в%2021%2C%2031%2C%2041%2C%2051%2C,quatre%2Dvingt%2Dun%20(без%20et"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "quatre-vingt-dix"
    ],
    "ru": "90",
-   "why": "Во Франции — quatre-vingt-dix."
+   "why": "Во Франции — quatre-vingt-dix.",
+   "ref": "45.html#основные-числительные:~:text=90,(Бельгия%2C%20Швейцария"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "deux cents"
    ],
    "ru": "200",
-   "why": "Круглые сотни — с -s: deux cents."
+   "why": "Круглые сотни — с -s: deux cents.",
+   "ref": "45.html#правила-написания:~:text=Vingt%20и%20cent%20получают%20%2Ds%2C%20если,deux%20cents%20(200"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "deux cent cinquante"
    ],
    "ru": "250",
-   "why": "Если за cent следует число, -s нет."
+   "why": "Если за cent следует число, -s нет.",
+   "ref": "45.html#правила-написания:~:text=Проверка%20для%20vingt%20/%20cent:,cent%20cinquante"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "mille"
    ],
    "ru": "1000",
-   "why": "Mille не изменяется и без un."
+   "why": "Mille не изменяется и без un.",
+   "ref": "45.html#основные-числительные:~:text=mille"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "trente"
    ],
    "ru": "Мне тридцать лет.",
-   "why": "Возраст — avoir + число + ans."
+   "why": "Возраст — avoir + число + ans.",
+   "ref": "15.html#avoir-вместо-русского-быть:~:text=Мне%2020%20лет.,J’ai%20vingt%20ans"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "premier"
    ],
    "ru": "Это моя первая поездка во Францию.",
-   "why": "«Первый» — premier, не unième."
+   "why": "«Первый» — premier, не unième.",
+   "ref": "46.html#порядок-и-классификация:~:text=le%20premier%2C%20le%20dernier,первый%2C%20последний"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "troisième"
    ],
    "ru": "Он живёт на четвёртом этаже.",
-   "why": "Этажи считают с rez-de-chaussée: troisième étage — русский четвёртый."
+   "why": "Этажи считают с rez-de-chaussée: troisième étage — русский четвёртый.",
+   "ref": "46.html#этажи-ряды-номера:~:text=Le%20premier%20étage%20(второй%20по%2Dрусски;,(десятый%20округ"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "premier"
    ],
    "ru": "Сегодня первое мая.",
-   "why": "Первое число месяца — le premier."
+   "why": "Первое число месяца — le premier.",
+   "ref": "46.html#даты:~:text=Первое%20число,mai%20(порядковое"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "deux"
    ],
    "ru": "Сегодня второе мая.",
-   "why": "Остальные числа — количественные: le deux mai."
+   "why": "Остальные числа — количественные: le deux mai.",
+   "ref": "46.html#даты:~:text=Остальные%20числа,(количественное"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "quatorze"
    ],
    "ru": "Людовик XIV",
-   "why": "Монархов называют количественным: Louis XIV — Louis Quatorze."
+   "why": "Монархов называют количественным: Louis XIV — Louis Quatorze.",
+   "ref": "46.html#короли-папы-номера:~:text=Louis%20XIV%20—%20Louis%20quatorze;,Jean%2DPaul%20deux"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "vingt et unième"
    ],
    "ru": "Двадцать первый век.",
-   "why": "Века — порядковые: le XXIe siècle."
+   "why": "Века — порядковые: le XXIe siècle.",
+   "ref": "46.html#века:~:text=le%20XXIe%20siècle%20=%20le%20vingt%20et,seizième%20siècle"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "deux"
    ],
    "ru": "Половина третьего.",
-   "why": "Il est deux heures et demie."
+   "why": "Il est deux heures et demie.",
+   "ref": "48.html#который-час:~:text=3:30,heures%20trente"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "moins"
    ],
    "ru": "Без четверти три.",
-   "why": "Moins le quart."
+   "why": "Moins le quart.",
+   "ref": "48.html#который-час:~:text=quatre%20heures%20moins%20le%20quart"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "douzaine"
    ],
    "ru": "Я купил дюжину яиц.",
-   "why": "Douzaine — дюжина."
+   "why": "Douzaine — дюжина.",
+   "ref": "45.html#количество-и-неопределённые-числительные:~:text=une%20dizaine%2C%20une%20douzaine%2C,человек%20двадцать"
   },
   {
    "id": "choose-019",
@@ -304,7 +322,8 @@
     "vingtaine"
    ],
    "ru": "Там было человек двадцать.",
-   "why": "-aine — «около»: une vingtaine."
+   "why": "-aine — «около»: une vingtaine.",
+   "ref": "45.html#количество-и-неопределённые-числительные:~:text=une%20dizaine%2C%20une%20douzaine%2C,человек%20двадцать"
   },
   {
    "id": "choose-020",
@@ -319,7 +338,8 @@
     "moitié"
    ],
    "ru": "Половина торта.",
-   "why": "Половина от целого — la moitié."
+   "why": "Половина от целого — la moitié.",
+   "ref": "45.html#количество-и-неопределённые-числительные:~:text=la%20moitié%20de,половина%20учеников"
   },
   {
    "id": "choose-021",
@@ -334,7 +354,8 @@
     "demie"
    ],
    "ru": "Полтора часа.",
-   "why": "После существительного demi согласуется: une heure et demie."
+   "why": "После существительного demi согласуется: une heure et demie.",
+   "ref": "47.html#дроби:~:text=Demi%20согласуется%20только%20после,heures%20et%20demie"
   },
   {
    "id": "choose-022",
@@ -349,7 +370,8 @@
     "tous les deux"
    ],
    "ru": "Они оба живут далеко.",
-   "why": "При местоимении — tous les deux."
+   "why": "При местоимении — tous les deux.",
+   "ref": "45.html#количество-и-неопределённые-числительные:~:text=Ils%20habitent%20loin%20tous%20les%20deux.%20—%20Они%20оба%20живут%20далеко"
   },
   {
    "id": "choose-023",
@@ -364,7 +386,8 @@
     "chacun"
    ],
    "ru": "Они получили по два билета.",
-   "why": "«По столько» — chacun в конце."
+   "why": "«По столько» — chacun в конце.",
+   "ref": "45.html#количество-и-неопределённые-числительные:~:text=Ils%20ont%20reçu%20deux%20billets%20chacun.,по%20два%20билета"
   },
   {
    "id": "form-001",
@@ -374,7 +397,8 @@
     "dix-sept"
    ],
    "ru": "17",
-   "why": "17–19 — через дефис: dix-sept, dix-huit, dix-neuf."
+   "why": "17–19 — через дефис: dix-sept, dix-huit, dix-neuf.",
+   "ref": "45.html#основные-числительные:~:text=dix%2Dsept%2C%20dix%2Dhuit%2C%20dix%2Dneuf"
   },
   {
    "id": "form-002",
@@ -384,7 +408,8 @@
     "soixante-quinze"
    ],
    "ru": "75",
-   "why": "60 + 15."
+   "why": "60 + 15.",
+   "ref": "45.html#основные-числительные:~:text=70,(Бельгия%2C%20Швейцария"
   },
   {
    "id": "form-003",
@@ -394,7 +419,8 @@
     "quatre-vingt-dix-neuf"
    ],
    "ru": "99",
-   "why": "4 × 20 + 19."
+   "why": "4 × 20 + 19.",
+   "ref": "45.html#сравнение-с-другими-языками:~:text=Французские%2070%2C%2080%2C%2090%20(soixante%2Ddix%2C,кельтского%20счёта"
   },
   {
    "id": "form-004",
@@ -405,7 +431,8 @@
     "second"
    ],
    "ru": "второй",
-   "why": "Deuxième; second — когда второго больше нет."
+   "why": "Deuxième; second — когда второго больше нет.",
+   "ref": "46.html#second-или-deuxième:~:text=В%20современной%20речи%20deuxième%20шире%2C%20second%20—%20книжнее"
   },
   {
    "id": "form-005",
@@ -415,7 +442,8 @@
     "premier"
    ],
    "ru": "первый",
-   "why": "Premier — 1er, première — 1re."
+   "why": "Premier — 1er, première — 1re.",
+   "ref": "46.html#образование:~:text=1-,premier%20/%20première"
   },
   {
    "id": "form-006",
@@ -425,7 +453,8 @@
     "trois cents"
    ],
    "ru": "300",
-   "why": "Круглые сотни — с -s."
+   "why": "Круглые сотни — с -s.",
+   "ref": "45.html#правила-написания:~:text=Проверка%20для%20vingt%20/%20cent:,cent%20cinquante"
   },
   {
    "id": "translate-001",
@@ -434,7 +463,8 @@
    "a": [
     "J'ai vingt ans."
    ],
-   "why": "Avoir + ans."
+   "why": "Avoir + ans.",
+   "ref": "15.html#avoir-вместо-русского-быть:~:text=Мне%2020%20лет.,J’ai%20vingt%20ans"
   },
   {
    "id": "translate-002",
@@ -448,7 +478,8 @@
     "Aujourd'hui, nous sommes le premier janvier.",
     "Aujourd'hui, on est le premier janvier."
    ],
-   "why": "Первое число — le premier."
+   "why": "Первое число — le premier.",
+   "ref": "46.html#даты:~:text=Первое%20число,mai%20(порядковое"
   }
  ]
 }

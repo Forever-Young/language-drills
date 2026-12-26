@@ -26,7 +26,8 @@
     "heavy"
    ],
    "ru": "Всю ночь шёл сильный дождь.",
-   "why": "Heavy rain, heavy traffic."
+   "why": "Heavy rain, heavy traffic.",
+   "ref": "41.html#прилагательное-существительное:~:text=heavy%20rain%20/%20traffic%20/%20smoker,strong%20rain"
   },
   {
    "id": "choose-002",
@@ -41,7 +42,8 @@
     "strong"
    ],
    "ru": "Мне крепкий кофе.",
-   "why": "Strong coffee, strong wind."
+   "why": "Strong coffee, strong wind.",
+   "ref": "41.html#прилагательное-существительное:~:text=strong%20tea%20/%20coffee%20/%20wind,heavy%20wind"
   },
   {
    "id": "choose-003",
@@ -56,7 +58,8 @@
     "make"
    ],
    "ru": "Тебе надо принять решение.",
-   "why": "Make a decision; [UK] также take."
+   "why": "Make a decision; [UK] также take.",
+   "ref": "41.html#типичные-кальки-с-русского:~:text=do%20a%20decision,take%20a%20decision"
   },
   {
    "id": "choose-004",
@@ -71,7 +74,8 @@
     "take"
    ],
    "ru": "Можно сфотографировать?",
-   "why": "Take a photo."
+   "why": "Take a photo.",
+   "ref": "41.html#типичные-кальки-с-русского:~:text=Правильно-,make%20a%20photo,take%20a%20photo"
   },
   {
    "id": "choose-005",
@@ -86,7 +90,8 @@
     "do"
    ],
    "ru": "Мне надо провести исследование.",
-   "why": "Do research."
+   "why": "Do research.",
+   "ref": "18.html#do:~:text=делать%20(деятельность),good%20/%20damage"
   },
   {
    "id": "choose-006",
@@ -101,7 +106,8 @@
     "pays"
    ],
    "ru": "Она уделяет много внимания деталям.",
-   "why": "Pay attention to."
+   "why": "Pay attention to.",
+   "ref": "41.html#глагол-существительное:~:text=pay%20attention%20/%20a%20visit%20/%20a,give%20attention"
   },
   {
    "id": "choose-007",
@@ -116,7 +122,8 @@
     "heavy"
    ],
    "ru": "Он много курит.",
-   "why": "Heavy smoker, heavy drinker."
+   "why": "Heavy smoker, heavy drinker.",
+   "ref": "41.html#прилагательное-существительное:~:text=heavy%20rain%20/%20traffic%20/%20smoker,strong%20rain"
   },
   {
    "id": "choose-008",
@@ -131,7 +138,8 @@
     "highly"
    ],
    "ru": "Очень рекомендую это место.",
-   "why": "Highly recommend."
+   "why": "Highly recommend.",
+   "ref": "41.html#наречие-прилагательное:~:text=Highly%20recommended%2C%20deeply,crystal%20clear"
   },
   {
    "id": "choose-009",
@@ -146,7 +154,8 @@
     "take"
    ],
    "ru": "Давай сделаем перерыв.",
-   "why": "Take a break, have a break."
+   "why": "Take a break, have a break.",
+   "ref": "18.html#take:~:text=меня%20неделю.-,принимать,seat%20/%20a%20look"
   },
   {
    "id": "choose-010",
@@ -161,7 +170,8 @@
     "take"
    ],
    "ru": "Тебе стоит воспользоваться возможностью.",
-   "why": "Take the opportunity."
+   "why": "Take the opportunity.",
+   "ref": "18.html#take:~:text=меня%20неделю.-,принимать,seat%20/%20a%20look"
   },
   {
    "id": "choose-011",
@@ -176,7 +186,8 @@
     "busy"
    ],
    "ru": "Это оживлённая дорога, осторожно.",
-   "why": "Busy road, busy street."
+   "why": "Busy road, busy street.",
+   "ref": "41.html#прилагательное-существительное:~:text=heavy%20rain%20/%20traffic%20/%20smoker,strong%20rain"
   },
   {
    "id": "choose-012",
@@ -191,7 +202,8 @@
     "fell"
    ],
    "ru": "Он уснул на диване.",
-   "why": "Fall asleep."
+   "why": "Fall asleep.",
+   "ref": "18.html#стать-become-get-go-turn-grow-come-fall:~:text=развязаться.-,fall,влюбиться%20/%20замолчать"
   },
   {
    "id": "choose-013",
@@ -206,7 +218,8 @@
     "terribly"
    ],
    "ru": "Мне ужасно жаль.",
-   "why": "Terribly sorry; heavily и highly сюда не подходят."
+   "why": "Terribly sorry; heavily и highly сюда не подходят.",
+   "ref": "41.html#наречие-прилагательное:~:text=Highly%20recommended%2C%20deeply,crystal%20clear"
   }
  ]
 }

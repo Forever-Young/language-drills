@@ -30,7 +30,8 @@
     "depuis"
    ],
    "ru": "Живу здесь пять лет.",
-   "why": "Действие продолжается: depuis + présent."
+   "why": "Действие продолжается: depuis + présent.",
+   "ref": "36.html#depuis-il-y-a-ça-fait-que-pendant-pour-en-dans:~:text=Пример%20и%20перевод-,depuis,2020%20/%20два%20года"
   },
   {
    "id": "choose-002",
@@ -45,7 +46,8 @@
     "pendant"
    ],
    "ru": "Я прожил в Ницце два года, потом переехал.",
-   "why": "Законченный срок — pendant."
+   "why": "Законченный срок — pendant.",
+   "ref": "36.html#depuis-il-y-a-ça-fait-que-pendant-pour-en-dans:~:text=уже%20два%20года.-,pendant,там%20два%20года"
   },
   {
    "id": "choose-003",
@@ -60,7 +62,8 @@
     "il y a"
    ],
    "ru": "Я видел его два дня назад.",
-   "why": "«Назад» — il y a перед сроком."
+   "why": "«Назад» — il y a перед сроком.",
+   "ref": "36.html#depuis-il-y-a-ça-fait-que-pendant-pour-en-dans:~:text=2020%20/%20два%20года.-,il%20y%20a,два%20года%20назад"
   },
   {
    "id": "choose-004",
@@ -75,7 +78,8 @@
     "dans"
    ],
    "ru": "Вернусь через час.",
-   "why": "«Через» от сейчас — dans."
+   "why": "«Через» от сейчас — dans.",
+   "ref": "36.html#depuis-il-y-a-ça-fait-que-pendant-pour-en-dans:~:text=за%20два%20часа.-,dans,через%20два%20часа"
   },
   {
    "id": "choose-005",
@@ -90,7 +94,8 @@
     "en"
    ],
    "ru": "Я всё закончил за час.",
-   "why": "За какой срок — en."
+   "why": "За какой срок — en.",
+   "ref": "36.html#depuis-il-y-a-ça-fait-que-pendant-pour-en-dans:~:text=на%20две%20недели.-,en,Сделал%20за%20два%20часа"
   },
   {
    "id": "choose-006",
@@ -105,7 +110,8 @@
     "depuis"
    ],
    "ru": "Жду его с понедельника.",
-   "why": "Начальная точка — depuis."
+   "why": "Начальная точка — depuis.",
+   "ref": "36.html#depuis-il-y-a-ça-fait-que-pendant-pour-en-dans:~:text=Пример%20и%20перевод-,depuis,2020%20/%20два%20года"
   },
   {
    "id": "choose-007",
@@ -120,7 +126,8 @@
     "de"
    ],
    "ru": "Работаю с девяти до шести.",
-   "why": "De… à… — «с… до…»."
+   "why": "De… à… — «с… до…».",
+   "ref": "33.html#à-и-de-две-основные-дороги:~:text=приехать%20из%20Парижа-,Время,восьми%20до%20десяти"
   },
   {
    "id": "choose-008",
@@ -135,7 +142,8 @@
     "pour"
    ],
    "ru": "Уезжаю в Рим на неделю.",
-   "why": "Запланированный срок — pour."
+   "why": "Запланированный срок — pour.",
+   "ref": "36.html#depuis-il-y-a-ça-fait-que-pendant-pour-en-dans:~:text=там%20два%20года.-,pour,на%20две%20недели"
   },
   {
    "id": "choose-009",
@@ -150,7 +158,8 @@
     "Depuis"
    ],
    "ru": "Как давно ты учишь французский?",
-   "why": "Depuis combien de temps + présent."
+   "why": "Depuis combien de temps + présent.",
+   "ref": "29.html#где-куда-когда-как-почему-сколько:~:text=depuis%20combien%20de%20temps,здесь%20живёшь"
   },
   {
    "id": "translate-001",
@@ -162,7 +171,8 @@
     "Il y a une heure que j'attends.",
     "J'attends déjà depuis une heure."
    ],
-   "why": "Продолжается: depuis."
+   "why": "Продолжается: depuis.",
+   "ref": "36.html#pendant-en-pour-русское-за-и-на:~:text=Он%20здесь%20уже%20час,здесь%20уже%20час"
   },
   {
    "id": "translate-002",
@@ -171,7 +181,8 @@
    "a": [
     "Il est parti il y a un an."
    ],
-   "why": "Il y a + срок."
+   "why": "Il y a + срок.",
+   "ref": "36.html#depuis-il-y-a-ça-fait-que-pendant-pour-en-dans:~:text=2020%20/%20два%20года.-,il%20y%20a,два%20года%20назад"
   },
   {
    "id": "translate-003",
@@ -182,7 +193,8 @@
     "On se verra dans une semaine.",
     "À dans une semaine !"
    ],
-   "why": "Dans + срок от сейчас."
+   "why": "Dans + срок от сейчас.",
+   "ref": "36.html#depuis-il-y-a-ça-fait-que-pendant-pour-en-dans:~:text=за%20два%20часа.-,dans,через%20два%20часа"
   }
  ]
 }

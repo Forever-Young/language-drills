@@ -34,7 +34,8 @@
     "siamo"
    ],
    "ru": "Вчера мы ходили в кино.",
-   "why": "Andare — глагол движения к цели, берёт essere."
+   "why": "Andare — глагол движения к цели, берёт essere.",
+   "ref": "07.html#глаголы-которые-берут-essere:~:text=Движение%20к%20цели%20и%20обратно,scendere%2C%20cadere"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "Ho"
    ],
    "ru": "Я переел.",
-   "why": "Переходный глагол mangiare — с avere."
+   "why": "Переходный глагол mangiare — с avere.",
+   "ref": "07.html#основное-правило:~:text=Примеры-,avere,смеялся;%20работал"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "sono"
    ],
    "ru": "Я проснулся поздно.",
-   "why": "Возвратные глаголы всегда с essere."
+   "why": "Возвратные глаголы всегда с essere.",
+   "ref": "07.html#модальные-глаголы-в-деталях:~:text=Правило%20для%20возвратных:%20если,dovuto%20alzarmi"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "è"
    ],
    "ru": "Фильм начался в девять.",
-   "why": "Без дополнения cominciare берёт essere."
+   "why": "Без дополнения cominciare берёт essere.",
+   "ref": "07.html#глаголы-с-двумя-вспомогательными:~:text=cominciare,Я%20начал%20фильм"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "ha"
    ],
    "ru": "Режиссёр начал фильм со сцены войны.",
-   "why": "С прямым дополнением cominciare берёт avere."
+   "why": "С прямым дополнением cominciare берёт avere.",
+   "ref": "07.html#глаголы-с-двумя-вспомогательными:~:text=cominciare,Я%20начал%20фильм"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "sono"
    ],
    "ru": "Каникулы закончились.",
-   "why": "Finire без дополнения — essere, причастие согласуется."
+   "why": "Finire без дополнения — essere, причастие согласуется.",
+   "ref": "07.html#глаголы-с-двумя-вспомогательными:~:text=finire,закончил%20задание"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "Hai"
    ],
    "ru": "Ты закончил работу?",
-   "why": "С прямым дополнением finire — avere."
+   "why": "С прямым дополнением finire — avere.",
+   "ref": "07.html#глаголы-с-двумя-вспомогательными:~:text=finire,закончил%20задание"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "ho"
    ],
    "ru": "Этой ночью я плохо спал.",
-   "why": "Dormire — с avere, хотя дополнения нет."
+   "why": "Dormire — с avere, хотя дополнения нет.",
+   "ref": "07.html#больше-глаголов-какой-вспомогательный:~:text=dormire%2C%20ridere%2C%20piangere%2C,Я%20хорошо%20спал"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "è"
    ],
    "ru": "Сколько это стоило?",
-   "why": "Costare — essere."
+   "why": "Costare — essere.",
+   "ref": "07.html#больше-глаголов-какой-вспомогательный:~:text=costare%2C%20valere,Сколько%20это%20стоило"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "è"
    ],
    "ru": "Мне очень понравился фильм.",
-   "why": "Piacere — essere, согласуется с подлежащим film."
+   "why": "Piacere — essere, согласуется с подлежащим film.",
+   "ref": "07.html#больше-глаголов-какой-вспомогательный:~:text=piacere%2C%20dispiacere,Мне%20понравилось"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "sono"
    ],
    "ru": "Тебе понравились фотографии?",
-   "why": "Подлежащее le foto (ж. р. мн. ч.) → sono piaciute."
+   "why": "Подлежащее le foto (ж. р. мн. ч.) → sono piaciute.",
+   "ref": "07.html#согласование-причастия:~:text=Пример-,essere,Ребята%20уехали"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "Abbiamo"
    ],
    "ru": "Мы шли пешком три часа.",
-   "why": "Camminare — движение без цели, avere."
+   "why": "Camminare — движение без цели, avere.",
+   "ref": "07.html#больше-глаголов-какой-вспомогательный:~:text=camminare%2C%20nuotare%2C%20viaggiare,Я%20много%20ходил"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "è"
    ],
    "ru": "Поезд отправился с опозданием.",
-   "why": "Partire — глагол движения, essere."
+   "why": "Partire — глагол движения, essere.",
+   "ref": "07.html#глаголы-которые-берут-essere:~:text=Движение%20к%20цели%20и%20обратно,scendere%2C%20cadere"
   },
   {
    "id": "choose-014",
@@ -230,7 +243,8 @@
     "ho"
    ],
    "ru": "Я не смог прийти.",
-   "why": "С модальным берут вспомогательный глагол инфинитива (venire → sono potuto), но в разговоре часто и ho potuto."
+   "why": "С модальным берут вспомогательный глагол инфинитива (venire → sono potuto), но в разговоре часто и ho potuto.",
+   "ref": "07.html#модальные-глаголы-в-деталях:~:text=Non%20sono%20potuto%20venire.%20—%20Я%20не%20смог%20прийти.,potuto%20venire"
   },
   {
    "id": "choose-015",
@@ -245,7 +259,8 @@
     "Ho"
    ],
    "ru": "Мне пришлось работать допоздна.",
-   "why": "Lavorare берёт avere, значит и ho dovuto lavorare."
+   "why": "Lavorare берёт avere, значит и ho dovuto lavorare.",
+   "ref": "07.html#модальные-глаголы:~:text=Ho%20dovuto%20lavorare.%20—%20Мне%20пришлось,(lavorare%20—%20avere"
   },
   {
    "id": "choose-016",
@@ -260,7 +275,8 @@
     "partiti"
    ],
    "ru": "Мы уехали в шесть.",
-   "why": "С essere причастие согласуется: мы (м. р. или смешанная группа) — partiti."
+   "why": "С essere причастие согласуется: мы (м. р. или смешанная группа) — partiti.",
+   "ref": "07.html#согласование-причастия:~:text=Пример-,essere,Ребята%20уехали"
   },
   {
    "id": "choose-017",
@@ -275,7 +291,8 @@
     "uscite"
    ],
    "ru": "Девушки ушли рано.",
-   "why": "Ж. р. мн. ч. — -e."
+   "why": "Ж. р. мн. ч. — -e.",
+   "ref": "07.html#согласование-причастия:~:text=Пример-,essere,Ребята%20уехали"
   },
   {
    "id": "choose-018",
@@ -290,7 +307,8 @@
     "è"
    ],
    "ru": "Лаура была в Париже.",
-   "why": "Essere образует passato prossimo с essere: è stata."
+   "why": "Essere образует passato prossimo с essere: è stata.",
+   "ref": "07.html#согласование-причастия:~:text=Пример-,essere,Ребята%20уехали"
   },
   {
    "id": "form-001",
@@ -300,7 +318,8 @@
     "è nata"
    ],
    "ru": "Моя сестра родилась в 1990 году.",
-   "why": "Nascere — essere, согласование: nata."
+   "why": "Nascere — essere, согласование: nata.",
+   "ref": "07.html#глаголы-которые-берут-essere:~:text=Рождение%20и%20смерть,/%20ha%20vissuto"
   },
   {
    "id": "form-002",
@@ -311,7 +330,8 @@
     "siamo rimaste"
    ],
    "ru": "Мы остались дома.",
-   "why": "Rimanere — essere; причастие rimasto."
+   "why": "Rimanere — essere; причастие rimasto.",
+   "ref": "07.html#больше-глаголов-какой-вспомогательный:~:text=restare%2C%20rimanere%2C%20stare,остался%20дома"
   },
   {
    "id": "form-003",
@@ -322,7 +342,8 @@
     "sono salite"
    ],
    "ru": "Они сели в поезд.",
-   "why": "Salire без дополнения — essere."
+   "why": "Salire без дополнения — essere.",
+   "ref": "07.html#глаголы-с-двумя-вспомогательными:~:text=salire%20/%20scendere,поднялся%20по%20лестнице"
   },
   {
    "id": "form-004",
@@ -332,7 +353,8 @@
     "Ho salito"
    ],
    "ru": "Я поднялся по лестнице пешком.",
-   "why": "С прямым дополнением (le scale) salire берёт avere."
+   "why": "С прямым дополнением (le scale) salire берёт avere.",
+   "ref": "07.html#глаголы-с-двумя-вспомогательными:~:text=salire%20/%20scendere,поднялся%20по%20лестнице"
   },
   {
    "id": "form-005",
@@ -342,7 +364,8 @@
     "è aumentato"
    ],
    "ru": "Цена сильно выросла.",
-   "why": "Aumentare без дополнения — essere."
+   "why": "Aumentare без дополнения — essere.",
+   "ref": "07.html#глаголы-с-двумя-вспомогательными:~:text=aumentare%20/%20diminuire,повысило%20налоги"
   },
   {
    "id": "form-006",
@@ -353,7 +376,8 @@
     "sono lavata"
    ],
    "ru": "Я вымыл руки.",
-   "why": "Возвратная форма — essere."
+   "why": "Возвратная форма — essere.",
+   "ref": "07.html#основное-правило:~:text=смеялся;%20работал-,essere,было%20сказано"
   },
   {
    "id": "form-007",
@@ -363,7 +387,8 @@
     "è successo"
    ],
    "ru": "Что случилось?",
-   "why": "Succedere — essere."
+   "why": "Succedere — essere.",
+   "ref": "07.html#глаголы-которые-берут-essere:~:text=Cosa%20è%20successo?%20—%20Что%20случилось"
   },
   {
    "id": "translate-001",
@@ -375,7 +400,8 @@
     "Ieri siamo arrivati.",
     "Ieri siamo arrivate."
    ],
-   "why": "Arrivare — essere, согласование."
+   "why": "Arrivare — essere, согласование.",
+   "ref": "07.html#глаголы-которые-берут-essere:~:text=Движение%20к%20цели%20и%20обратно,scendere%2C%20cadere"
   },
   {
    "id": "translate-002",
@@ -386,7 +412,8 @@
     "Mi sono dimenticato le chiavi.",
     "Mi sono dimenticata le chiavi."
    ],
-   "why": "Dimenticare — avere; dimenticarsi — essere."
+   "why": "Dimenticare — avere; dimenticarsi — essere.",
+   "ref": "17.html#больше-пар:~:text=dimenticare%20/%20dimenticarsi,забыл%20позвонить"
   },
   {
    "id": "translate-003",
@@ -397,7 +424,8 @@
     "È molto stanca.",
     "È stanchissima."
    ],
-   "why": "Stancarsi — essere."
+   "why": "Stancarsi — essere.",
+   "ref": "07.html#согласование-причастия-полная-схема:~:text=Я%20купил%20три.-,Возвратный,Анна%20помылась"
   }
  ]
 }

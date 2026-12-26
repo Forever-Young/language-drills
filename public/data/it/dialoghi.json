@@ -37,7 +37,8 @@
     "Un cappuccino, grazie."
    ],
    "ru": "Бариста: Что будете?",
-   "why": "Достаточно назвать заказ; grazie или per favore — вежливо."
+   "why": "Достаточно назвать заказ; grazie или per favore — вежливо.",
+   "ref": "47.html#кафе-и-ресторан:~:text=Un%20caffè%2C%20per%20favore.,Кофе%2C%20пожалуйста"
   },
   {
    "id": "caffe-002",
@@ -52,7 +53,8 @@
     "No, grazie, basta così."
    ],
    "ru": "Официант: Что-нибудь ещё?",
-   "why": "Basta così — «этого достаточно». Резкое basta! — «хватит!»."
+   "why": "Basta così — «этого достаточно». Резкое basta! — «хватит!».",
+   "ref": "47.html#кафе-и-ресторан"
   },
   {
    "id": "caffe-003",
@@ -66,7 +68,8 @@
    "a": [
     "Il conto, per favore."
    ],
-   "why": "Счёт в ресторане — il conto. Fattura — счёт для фирмы."
+   "why": "Счёт в ресторане — il conto. Fattura — счёт для фирмы.",
+   "ref": "47.html#кафе-и-ресторан:~:text=Il%20conto%2C%20per%20favore.,Счёт%2C%20пожалуйста"
   },
   {
    "id": "caffe-004",
@@ -81,7 +84,8 @@
     "Grazie, do solo un'occhiata."
    ],
    "ru": "Продавщица: Вам помочь?",
-   "why": "Dare un'occhiata — взглянуть."
+   "why": "Dare un'occhiata — взглянуть.",
+   "ref": "47.html#магазин:~:text=Do%20un’occhiata.,Просто%20смотрю"
   },
   {
    "id": "caffe-005",
@@ -95,7 +99,8 @@
    "a": [
     "Ha una taglia più grande?"
    ],
-   "why": "Taglia — размер одежды, numero — обуви."
+   "why": "Taglia — размер одежды, numero — обуви.",
+   "ref": "47.html#одежда-размер-примерка-возврат:~:text=Che%20taglia%20porta?%20—%20Какой%20у,размер%20обуви"
   },
   {
    "id": "medico-001",
@@ -110,7 +115,8 @@
     "Ho mal di gola da ieri."
    ],
    "ru": "Врач: Что вас беспокоит?",
-   "why": "Avere mal di + часть тела."
+   "why": "Avere mal di + часть тела.",
+   "ref": "47.html#больше-ситуаций:~:text=Ho%20mal%20di%20gola.%20Ho%20la%20tosse.,У%20меня%20кашель"
   },
   {
    "id": "medico-002",
@@ -125,7 +131,8 @@
     "Sì, alla penicillina."
    ],
    "ru": "Врач: У вас есть на что-нибудь аллергия?",
-   "why": "Allergico a."
+   "why": "Allergico a.",
+   "ref": "47.html#врач-и-здоровье:~:text=Sono%20allergico%20a…,меня%20аллергия%20на"
   },
   {
    "id": "medico-003",
@@ -140,7 +147,8 @@
     "Sì, alle dieci e mezza."
    ],
    "ru": "Служащий: Вы записаны?",
-   "why": "Appuntamento — и запись, и свидание."
+   "why": "Appuntamento — и запись, и свидание.",
+   "ref": "47.html#учреждения-и-документы:~:text=Vorrei%20prendere%20un%20appuntamento.,записаться%20на%20приём"
   },
   {
    "id": "medico-004",
@@ -155,7 +163,8 @@
     "Sì, il riscaldamento non funziona."
    ],
    "ru": "Хозяин: Какие-то проблемы с квартирой?",
-   "why": "О технике — funzionare, о людях — lavorare."
+   "why": "О технике — funzionare, о людях — lavorare.",
+   "ref": "47.html#больше-ситуаций:~:text=Il%20riscaldamento%20non%20funziona.,Отопление%20не%20работает"
   },
   {
    "id": "amici-001",
@@ -170,7 +179,8 @@
     "Pronto, sono Pavel. C'è Marta?"
    ],
    "ru": "Алло?",
-   "why": "Pronto — «алло», представляются: sono…"
+   "why": "Pronto — «алло», представляются: sono…",
+   "ref": "47.html#телефон:~:text=Pronto?,Алло"
   },
   {
    "id": "amici-002",
@@ -185,7 +195,8 @@
     "Sabato non posso. Ti va bene domenica?"
    ],
    "ru": "Увидимся в субботу?",
-   "why": "Ti va bene…? — «тебе подходит?»."
+   "why": "Ti va bene…? — «тебе подходит?».",
+   "ref": "47.html#больше-ситуаций"
   },
   {
    "id": "amici-003",
@@ -200,7 +211,8 @@
     "Volentieri! A che ora?"
    ],
    "ru": "Не хочешь сходить в кино?",
-   "why": "Ti va di…? — «хочется ли тебе»."
+   "why": "Ti va di…? — «хочется ли тебе».",
+   "ref": "13.html#больше-глаголов-типа-piacere:~:text=хочется%20смеяться.-,andare,Хочешь%20выйти"
   },
   {
    "id": "amici-004",
@@ -215,7 +227,8 @@
     "Bene, e tu? Che mi racconti?"
    ],
    "ru": "Сколько лет! Как ты?",
-   "why": "Quanto tempo! — приветствие после долгой разлуки."
+   "why": "Quanto tempo! — приветствие после долгой разлуки.",
+   "ref": "47.html#больше-ситуаций"
   },
   {
    "id": "amici-005",
@@ -230,7 +243,8 @@
     "Figurati!"
    ],
    "ru": "Большое спасибо за всё!",
-   "why": "Figurati — «не за что»; per favore — «пожалуйста» только в просьбе."
+   "why": "Figurati — «не за что»; per favore — «пожалуйста» только в просьбе.",
+   "ref": "60.html#ошибки-предлоги:~:text=общении:%20раздел%C2%A037.-,50,приглашение:%20раздел%C2%A038"
   }
  ]
 }

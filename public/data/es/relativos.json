@@ -39,7 +39,8 @@
     "que"
    ],
    "ru": "Девушка, которая здесь живёт, — врач.",
-   "why": "Без запятой и без предлога — que, даже о людях."
+   "why": "Без запятой и без предлога — que, даже о людях.",
+   "ref": "23.html#sec-23:~:text=использовать-,que,нейтральной%20конструкции"
   },
   {
    "id": "choose-002",
@@ -54,7 +55,8 @@
     "quienes"
    ],
    "ru": "Друзья, с которыми я путешествую, из Кадиса.",
-   "why": "После предлога о людях — quien / quienes; amigos — множественное число."
+   "why": "После предлога о людях — quien / quienes; amigos — множественное число.",
+   "ref": "23.html#sec-23:~:text=quien%20/%20quienes,замена%20на%20quien"
   },
   {
    "id": "choose-003",
@@ -69,7 +71,8 @@
     "que"
    ],
    "ru": "Это бар, о котором я тебе говорил.",
-   "why": "Hablar de → el bar del que te hablé."
+   "why": "Hablar de → el bar del que te hablé.",
+   "ref": "23.html#предлог-остаётся-при-относительном-слове:~:text=Te%20hablé%20de%20un%20bar%20→%20Este%20es,тебе%20говорил"
   },
   {
    "id": "choose-004",
@@ -84,7 +87,8 @@
     "lo que"
    ],
    "ru": "Я не понимаю того, что ты говоришь.",
-   "why": "«То, что» — lo que."
+   "why": "«То, что» — lo que.",
+   "ref": "23.html#sec-23:~:text=замена%20на%20quien.-,lo%20que,(вся%20ситуация"
   },
   {
    "id": "choose-005",
@@ -99,7 +103,8 @@
     "lo que"
    ],
    "ru": "Он опоздал, что меня очень расстроило.",
-   "why": "Относится ко всей ситуации — lo que."
+   "why": "Относится ко всей ситуации — lo que.",
+   "ref": "23.html#sec-23:~:text=замена%20на%20quien.-,lo%20que,(вся%20ситуация"
   },
   {
    "id": "choose-006",
@@ -114,7 +119,8 @@
     "cuyo"
    ],
    "ru": "У меня есть соседка, чей сын здесь учится.",
-   "why": "Cuyo согласуется с hijo, а не с vecina."
+   "why": "Cuyo согласуется с hijo, а не с vecina.",
+   "ref": "23.html#sec-23:~:text=cuyo%20/%20cuya%20/%20cuyos%20/%20cuyas,соседка%2C%20и%20её%20сын"
   },
   {
    "id": "choose-007",
@@ -129,7 +135,8 @@
     "cuyas"
    ],
    "ru": "Это писатель, чьи романы я обожаю.",
-   "why": "Cuyas согласуется с novelas."
+   "why": "Cuyas согласуется с novelas.",
+   "ref": "23.html#sec-23:~:text=cuyo%20/%20cuya%20/%20cuyos%20/%20cuyas,соседка%2C%20и%20её%20сын"
   },
   {
    "id": "choose-008",
@@ -144,7 +151,8 @@
     "cuya"
    ],
    "ru": "Друзья, в чьём доме мы ночевали, живут в Виго.",
-   "why": "Предлог стоит перед cuyo; согласование с casa."
+   "why": "Предлог стоит перед cuyo; согласование с casa.",
+   "ref": "23.html#cuyo-с-предлогом:~:text=Предлог%2C%20которого%20требует%20глагол,живут%20в%20Виго"
   },
   {
    "id": "choose-009",
@@ -159,7 +167,8 @@
     "cuya"
    ],
    "ru": "Это преподавательница, без чьей помощи я бы не сдал экзамен.",
-   "why": "Sin cuya ayuda — «без чьей помощи»."
+   "why": "Sin cuya ayuda — «без чьей помощи».",
+   "ref": "23.html#cuyo-с-предлогом:~:text=Es%20una%20profesora%20sin%20cuya%20ayuda,сдал%20экзамен"
   },
   {
    "id": "choose-010",
@@ -174,7 +183,8 @@
     "la que"
    ],
    "ru": "Компания, в которой я работаю, маленькая.",
-   "why": "Trabajar en → la empresa en la que trabajo."
+   "why": "Trabajar en → la empresa en la que trabajo.",
+   "ref": "23.html#предлог-остаётся-при-относительном-слове:~:text=Trabajo%20en%20esta%20empresa%20→%20La,donde%20trabajo"
   },
   {
    "id": "choose-011",
@@ -189,7 +199,8 @@
     "donde"
    ],
    "ru": "Это деревня, где я родился.",
-   "why": "О месте — donde или en el que."
+   "why": "О месте — donde или en el que.",
+   "ref": "23.html#sec-23:~:text=donde%20/%20cuando%20/%20como,тем%20же%20смыслом"
   },
   {
    "id": "choose-012",
@@ -204,7 +215,8 @@
     "El que"
    ],
    "ru": "Тот, кто звонил, — твой двоюродный брат.",
-   "why": "«Тот, кто» — el que или quien."
+   "why": "«Тот, кто» — el que или quien.",
+   "ref": "23.html#sec-23:~:text=el%20que%20/%20la%20que%20/%20los%20que%20/,чему%20относимся"
   },
   {
    "id": "choose-013",
@@ -219,7 +231,8 @@
     "la que"
    ],
    "ru": "Причина, по которой я ушёл, другая.",
-   "why": "Razón — женский род: por la que."
+   "why": "Razón — женский род: por la que.",
+   "ref": "23.html#sec-23:~:text=el%20que%20/%20la%20que%20/%20los%20que%20/,чему%20относимся"
   },
   {
    "id": "choose-014",
@@ -234,7 +247,8 @@
     "que"
    ],
    "ru": "Помнишь день, когда мы познакомились?",
-   "why": "El día en que — «день, когда»."
+   "why": "El día en que — «день, когда».",
+   "ref": "23.html#sec-23:~:text=donde%20/%20cuando%20/%20como,тем%20же%20смыслом"
   },
   {
    "id": "form-001",
@@ -244,7 +258,8 @@
     "cuyas"
    ],
    "ru": "Они живут в доме, окна которого выходят на море.",
-   "why": "Согласование с ventanas."
+   "why": "Согласование с ventanas.",
+   "ref": "23.html#sec-23:~:text=cuyo%20/%20cuya%20/%20cuyos%20/%20cuyas,соседка%2C%20и%20её%20сын"
   },
   {
    "id": "form-002",
@@ -254,7 +269,8 @@
     "cuyo"
    ],
    "ru": "Это город, центр которого пешеходный.",
-   "why": "Согласование с centro, а не с ciudad."
+   "why": "Согласование с centro, а не с ciudad.",
+   "ref": "23.html#sec-23:~:text=cuyo%20/%20cuya%20/%20cuyos%20/%20cuyas,соседка%2C%20и%20её%20сын"
   },
   {
    "id": "error-001",
@@ -264,7 +280,8 @@
     "La chica que vive aquí es rusa."
    ],
    "ru": "Девушка, которая здесь живёт, — русская.",
-   "why": "Без запятой и предлога quien не ставят."
+   "why": "Без запятой и предлога quien не ставят.",
+   "ref": "23.html#sec-23:~:text=quien%20/%20quienes,замена%20на%20quien"
   },
   {
    "id": "error-002",
@@ -275,7 +292,8 @@
     "El bar del cual te hablé está cerrado."
    ],
    "ru": "Бар, о котором я тебе говорил, закрыт.",
-   "why": "Предлог от hablar de остаётся: del que."
+   "why": "Предлог от hablar de остаётся: del que.",
+   "ref": "23.html#предлог-остаётся-при-относительном-слове:~:text=Te%20hablé%20de%20un%20bar%20→%20Este%20es,тебе%20говорил"
   },
   {
    "id": "error-003",
@@ -285,7 +303,8 @@
     "Una vecina cuyo hijo es médico me ayudó."
    ],
    "ru": "Мне помогла соседка, сын которой врач.",
-   "why": "На письме вместо que su — cuyo."
+   "why": "На письме вместо que su — cuyo.",
+   "ref": "23.html#cuyo-с-предлогом:~:text=В%20разговоре%20que%20su%20вместо%20cuyo,письме%20это%20ошибка"
   },
   {
    "id": "translate-001",
@@ -295,7 +314,8 @@
     "Haz lo que quieras.",
     "Haz lo que tú quieras."
    ],
-   "why": "«То, что» — lo que; выбор открыт, поэтому Subjuntivo."
+   "why": "«То, что» — lo que; выбор открыт, поэтому Subjuntivo.",
+   "ref": "23.html#sec-23:~:text=замена%20на%20quien.-,lo%20que,(вся%20ситуация"
   },
   {
    "id": "translate-002",
@@ -306,7 +326,8 @@
     "Es el libro que compré ayer.",
     "Ese es el libro que compré ayer."
    ],
-   "why": "«Который» без предлога — que."
+   "why": "«Который» без предлога — que.",
+   "ref": "23.html#предлог-остаётся-при-относительном-слове:~:text=Necesito%20ese%20documento%20→%20Este,дополнительного%20предлога"
   }
  ]
 }

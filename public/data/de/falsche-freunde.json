@@ -30,7 +30,8 @@
     "Dom"
    ],
    "ru": "Мы осматриваем Кёльнский собор.",
-   "why": "Der Dom — собор; дом — das Haus."
+   "why": "Der Dom — собор; дом — das Haus.",
+   "ref": "36.html#похожи-на-русское-слово:~:text=der%20Dom,Дом%20—%20das%20Haus"
   },
   {
    "id": "choose-002",
@@ -45,7 +46,8 @@
     "Rock"
    ],
    "ru": "На ней короткая юбка.",
-   "why": "Der Rock — юбка."
+   "why": "Der Rock — юбка.",
+   "ref": "36.html#похожи-на-русское-слово:~:text=der%20Rock,die%20Rockmusik"
   },
   {
    "id": "choose-003",
@@ -60,7 +62,8 @@
     "Geschenk"
    ],
    "ru": "Спасибо за чудесный подарок!",
-   "why": "Подарок — das Geschenk; das Gift — яд."
+   "why": "Подарок — das Geschenk; das Gift — яд.",
+   "ref": "36.html#похожи-на-русское-слово:~:text=das%20Gift,das%20Geschenk"
   },
   {
    "id": "choose-004",
@@ -75,7 +78,8 @@
     "Mappe"
    ],
    "ru": "Документы в папке.",
-   "why": "Die Mappe — папка, портфель."
+   "why": "Die Mappe — папка, портфель.",
+   "ref": "36.html#похожи-на-русское-слово:~:text=die%20Mappe,Карта%20—%20die%20Karte"
   },
   {
    "id": "choose-005",
@@ -90,7 +94,8 @@
     "Karten"
    ],
    "ru": "У меня два билета на концерт.",
-   "why": "Die Karte — билет, открытка, карточка."
+   "why": "Die Karte — билет, открытка, карточка.",
+   "ref": "36.html#похожи-на-русское-слово:~:text=—%20die%20Karte.-,die%20Karte,die%20Landkarte"
   },
   {
    "id": "choose-006",
@@ -105,7 +110,8 @@
     "bekomme"
    ],
    "ru": "Завтра я получаю визу.",
-   "why": "Bekommen — получать, а не «становиться» (это werden)."
+   "why": "Bekommen — получать, а не «становиться» (это werden).",
+   "ref": "36.html#похожи-на-английское-слово:~:text=bekommen,Стать%20—%20werden"
   },
   {
    "id": "choose-007",
@@ -120,7 +126,8 @@
     "werden"
    ],
    "ru": "Он хочет стать врачом.",
-   "why": "Стать — werden."
+   "why": "Стать — werden.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=bekommen,Стать%20—%20werden"
   },
   {
    "id": "choose-008",
@@ -135,7 +142,8 @@
     "Also"
    ],
    "ru": "Ну что, пойдём!",
-   "why": "Also — итак, значит; «тоже» — auch."
+   "why": "Also — итак, значит; «тоже» — auch.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=also,пойдём.%20Тоже%20—%20auch"
   },
   {
    "id": "choose-009",
@@ -150,7 +158,8 @@
     "eventuell"
    ],
    "ru": "Я, возможно, приду позже.",
-   "why": "Eventuell — возможно; «в итоге» — schließlich."
+   "why": "Eventuell — возможно; «в итоге» — schließlich.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=eventuell,—%20schließlich"
   },
   {
    "id": "choose-010",
@@ -165,7 +174,8 @@
     "Chef"
    ],
    "ru": "Мой начальник очень строгий.",
-   "why": "Der Chef — начальник; повар — der Koch."
+   "why": "Der Chef — начальник; повар — der Koch.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=der%20Chef,Повар%20—%20der%20Koch"
   },
   {
    "id": "choose-011",
@@ -180,7 +190,8 @@
     "Koch"
    ],
    "ru": "Суп повар приготовил сам.",
-   "why": "Повар — der Koch."
+   "why": "Повар — der Koch.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=der%20Chef,Повар%20—%20der%20Koch"
   },
   {
    "id": "choose-012",
@@ -195,7 +206,8 @@
     "fast"
    ],
    "ru": "Еда почти готова.",
-   "why": "Fast — почти."
+   "why": "Fast — почти.",
+   "ref": "36.html#похожи-на-русское-слово:~:text=fast,Быстро%20—%20schnell"
   },
   {
    "id": "choose-013",
@@ -210,7 +222,8 @@
     "Mehl"
    ],
    "ru": "Килограмм муки, пожалуйста.",
-   "why": "Das Mehl — мука; мел — die Kreide."
+   "why": "Das Mehl — мука; мел — die Kreide.",
+   "ref": "36.html#похожи-на-русское-слово:~:text=das%20Mehl,—%20die%20Kreide"
   },
   {
    "id": "choose-014",
@@ -225,7 +238,8 @@
     "Menü"
    ],
    "ru": "Я возьму комплексный обед № 2 за 9 евро.",
-   "why": "Das Menü — комплексный обед; меню — die Speisekarte."
+   "why": "Das Menü — комплексный обед; меню — die Speisekarte.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=das%20Menü,die%20Speisekarte"
   },
   {
    "id": "choose-015",
@@ -240,7 +254,8 @@
     "Speisekarte"
    ],
    "ru": "Принесите, пожалуйста, меню.",
-   "why": "Меню — die Speisekarte."
+   "why": "Меню — die Speisekarte.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=das%20Menü,die%20Speisekarte"
   },
   {
    "id": "choose-016",
@@ -255,7 +270,8 @@
     "Rente"
    ],
    "ru": "Мой дедушка два года на пенсии.",
-   "why": "Пенсия в Германии — die Rente."
+   "why": "Пенсия в Германии — die Rente.",
+   "ref": "36.html#похожи-на-русское-слово:~:text=die%20Rente,уходит%20на%20пенсию"
   },
   {
    "id": "choose-017",
@@ -270,7 +286,8 @@
     "braves"
    ],
    "ru": "Послушный ребёнок убирает свою комнату.",
-   "why": "Brav — послушный; храбрый — mutig."
+   "why": "Brav — послушный; храбрый — mutig.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=brav,mutig%2C%20tapfer"
   },
   {
    "id": "choose-018",
@@ -285,7 +302,8 @@
     "sensibel"
    ],
    "ru": "Он очень чувствительный, часто плачет.",
-   "why": "Sensibel — чувствительный; разумный — vernünftig."
+   "why": "Sensibel — чувствительный; разумный — vernünftig.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=sensibel,—%20vernünftig"
   },
   {
    "id": "choose-019",
@@ -300,7 +318,8 @@
     "Gymnasium"
    ],
    "ru": "Моя дочь учится в гимназии.",
-   "why": "Das Gymnasium — школа; спортзал — die Turnhalle, das Fitnessstudio."
+   "why": "Das Gymnasium — школа; спортзал — die Turnhalle, das Fitnessstudio.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=das%20Gymnasium,die%20Turnhalle"
   },
   {
    "id": "choose-020",
@@ -315,7 +334,8 @@
     "Mist"
    ],
    "ru": "Вот чёрт!",
-   "why": "Der Mist [разг.] — навоз, ерунда; туман — der Nebel."
+   "why": "Der Mist [разг.] — навоз, ерунда; туман — der Nebel.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=der%20Mist,Туман%20—%20der%20Nebel"
   },
   {
    "id": "choose-021",
@@ -330,7 +350,8 @@
     "Konkurs"
    ],
    "ru": "Фирма обанкротилась.",
-   "why": "Der Konkurs — банкротство; конкурс — der Wettbewerb."
+   "why": "Der Konkurs — банкротство; конкурс — der Wettbewerb.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=der%20Konkurs,der%20Wettbewerb"
   },
   {
    "id": "choose-022",
@@ -345,7 +366,8 @@
     "Fabrik"
    ],
    "ru": "Он работает на фабрике.",
-   "why": "Die Fabrik — фабрика."
+   "why": "Die Fabrik — фабрика.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=die%20Fabrik,Ткань%20—%20der%20Stoff"
   },
   {
    "id": "choose-023",
@@ -360,7 +382,8 @@
     "Tablette"
    ],
    "ru": "Я принимаю таблетку от головной боли.",
-   "why": "Die Tablette — таблетка; планшет — das Tablet."
+   "why": "Die Tablette — таблетка; планшет — das Tablet.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=die%20Tablette,—%20das%20Tablet"
   },
   {
    "id": "choose-024",
@@ -375,7 +398,8 @@
     "Schüler"
    ],
    "ru": "Мой сын — школьник, учится в пятом классе.",
-   "why": "Школьник — der Schüler; der Student — только студент вуза."
+   "why": "Школьник — der Schüler; der Student — только студент вуза.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=Школьник%20—%20der%20Schüler"
   },
   {
    "id": "choose-025",
@@ -390,7 +414,8 @@
     "See"
    ],
    "ru": "Мы плаваем в озере.",
-   "why": "Der See — озеро; die See — море."
+   "why": "Der See — озеро; die See — море.",
+   "ref": "36.html#одно-слово-два-значения-разный-артикль:~:text=der%20/%20die%20See,die%20See%20—%20море"
   },
   {
    "id": "choose-026",
@@ -405,7 +430,8 @@
     "Pension"
    ],
    "ru": "Я живу в маленьком пансионе у моря.",
-   "why": "Die Pension — небольшая гостиница."
+   "why": "Die Pension — небольшая гостиница.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=die%20Pension,остановились%20в%20пансионе"
   },
   {
    "id": "translate-001",
@@ -416,7 +442,8 @@
     "Ich habe einen Brief erhalten.",
     "Ich bekam einen Brief."
    ],
-   "why": "Получать — bekommen."
+   "why": "Получать — bekommen.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=bekommen,Стать%20—%20werden"
   },
   {
    "id": "translate-002",
@@ -426,7 +453,8 @@
     "Mein Chef ist im Urlaub.",
     "Meine Chefin ist im Urlaub."
    ],
-   "why": "Начальник — der Chef."
+   "why": "Начальник — der Chef.",
+   "ref": "36.html#похожи-на-английское-слово:~:text=der%20Chef,Повар%20—%20der%20Koch"
   }
  ]
 }

@@ -21,7 +21,8 @@
     "Tu ne me l'as jamais dit."
    ],
    "ru": "Ты мне никогда этого не говорил.",
-   "why": "Ne me l'as jamais dit: местоимения между ne и глаголом."
+   "why": "Ne me l'as jamais dit: местоимения между ne и глаголом.",
+   "ref": "19.html#порядок-слов-подлежащее-глагол-дополнение:~:text=Je%20lui%20parle.%20Je%20ne%20le%20vois%20pas.%20—%20Я%20его%20вижу"
   },
   {
    "id": "build-002",
@@ -30,7 +31,8 @@
     "Ne le dis à personne."
    ],
    "ru": "Никому этого не говори.",
-   "why": "В запрете местоимение — перед глаголом."
+   "why": "В запрете местоимение — перед глаголом.",
+   "ref": "04.html#impératif:~:text=Отрицание.%20Обычный%20порядок:,Не%20делай%20этого"
   },
   {
    "id": "build-003",
@@ -39,7 +41,8 @@
     "Je voudrais réserver une table pour deux."
    ],
    "ru": "Я бы хотел забронировать столик на двоих.",
-   "why": "Je voudrais + инфинитив."
+   "why": "Je voudrais + инфинитив.",
+   "ref": "02.html#conditionnel-и-хотел-бы:~:text=почти%20грубо)-,Я%20бы%20хотел%20кофе,(вежливо%2C%20нормально"
   },
   {
    "id": "build-004",
@@ -48,7 +51,8 @@
     "Je ne travaille plus dans cette entreprise."
    ],
    "ru": "Я больше не работаю в этой фирме.",
-   "why": "Ne… plus — больше не."
+   "why": "Ne… plus — больше не.",
+   "ref": "31.html#отрицание-ne-pas-и-друзья:~:text=никогда%20не%20лжёт.-,ne…%20plus,больше%20не%20курю"
   },
   {
    "id": "build-005",
@@ -57,7 +61,8 @@
     "Je n'ai pas encore fini ce livre."
    ],
    "ru": "Я ещё не дочитал эту книгу.",
-   "why": "Pas encore — между ai и причастием."
+   "why": "Pas encore — между ai и причастием.",
+   "ref": "31.html#отрицание-ne-pas-и-друзья:~:text=больше%20не%20курю.-,ne…%20pas%20encore,—%20Я%20ещё%20не%20ел"
   },
   {
    "id": "build-006",
@@ -66,7 +71,8 @@
     "Le livre que tu m'as prêté est excellent."
    ],
    "ru": "Книга, которую ты мне одолжил, отличная.",
-   "why": "Que вводит придаточное сразу после le livre."
+   "why": "Que вводит придаточное сразу после le livre.",
+   "ref": "28.html#qui-que-dont-où-главная-схема:~:text=прямое%20дополнение,которую%20я%20читаю"
   },
   {
    "id": "build-007",
@@ -75,7 +81,8 @@
     "Je ne pense pas qu'il vienne ce soir."
    ],
    "ru": "Не думаю, что он сегодня придёт.",
-   "why": "Ne pas penser que + subjonctif."
+   "why": "Ne pas penser que + subjonctif.",
+   "ref": "10.html#вопросы-и-отрицания:~:text=Je%20pense%20qu’il%20viendra.%20—%20Думаю%2C,возможны%20оба"
   },
   {
    "id": "build-008",
@@ -85,7 +92,8 @@
     "Je ne serais pas venu si j'avais su."
    ],
    "ru": "Если бы я знал, я бы не пришёл.",
-   "why": "Упущенное условие."
+   "why": "Упущенное условие.",
+   "ref": "12.html#три-основных-типа:~:text=Нереальное%2C%20прошлое,предупредил%2C%20я%20бы%20пришёл"
   },
   {
    "id": "build-009",
@@ -94,7 +102,8 @@
     "C'est le meilleur film que j'aie jamais vu."
    ],
    "ru": "Это лучший фильм, который я видел.",
-   "why": "После превосходной степени — subjonctif."
+   "why": "После превосходной степени — subjonctif.",
+   "ref": "10.html#что-трудно:~:text=После%20superlatif%20и%20le%20seul,который%20я%20видел"
   },
   {
    "id": "build-010",
@@ -103,7 +112,8 @@
     "Plus je dors plus je suis fatigué."
    ],
    "ru": "Чем больше сплю, тем больше устаю.",
-   "why": "Plus…, plus…"
+   "why": "Plus…, plus…",
+   "ref": "30.html#чем-больше:~:text=Пример%20и%20перевод-,plus…%2C%20plus…,слов%20запоминаю"
   },
   {
    "id": "build-011",
@@ -112,7 +122,8 @@
     "Ça fait longtemps qu'on ne s'est pas vus."
    ],
    "ru": "Мы давно не виделись.",
-   "why": "Ça fait… que."
+   "why": "Ça fait… que.",
+   "ref": "36.html#depuis-il-y-a-ça-fait-que-pendant-pour-en-dans:~:text=ça%20fait…%20que%20/%20il%20y%20a…%20que,уже%20два%20года"
   },
   {
    "id": "build-012",
@@ -122,7 +133,8 @@
     "Demain je vais te le montrer."
    ],
    "ru": "Завтра я тебе это покажу.",
-   "why": "Местоимения — перед инфинитивом: te le montrer."
+   "why": "Местоимения — перед инфинитивом: te le montrer.",
+   "ref": "25.html#место-перед-глаголом:~:text=Je%20l’ai%20vu.%20Je%20vais%20le%20voir"
   },
   {
    "id": "build-013",
@@ -131,7 +143,8 @@
     "Pourriez-vous me dire où est la gare ?"
    ],
    "ru": "Не могли бы вы сказать, где вокзал?",
-   "why": "Pourriez-vous + инфинитив."
+   "why": "Pourriez-vous + инфинитив.",
+   "ref": "41.html#вежливое-conditionnel-и-вопрос:~:text=Pourriez%2Dvous%20me%20dire…?%20—%20Не%20могли%20бы%20вы%20сказать"
   },
   {
    "id": "build-014",
@@ -140,7 +153,8 @@
     "C'est moi qui ai préparé le dîner."
    ],
    "ru": "Это я приготовил ужин.",
-   "why": "C'est moi qui + ai."
+   "why": "C'est moi qui + ai.",
+   "ref": "28.html#согласование-cest-moi-qui:~:text=C’est%20moi%20qui%20ai%20raison%20(с,raison%20тоже%20слышно"
   }
  ]
 }

@@ -34,7 +34,8 @@
     "varme"
    ],
    "ru": "Здесь тепло.",
-   "why": "Безличная оценка — -e."
+   "why": "Безличная оценка — -e.",
+   "ref": "10.html#adverbs-comparison:~:text=Estas%20varme%20ĉi%20tie"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "varma"
    ],
    "ru": "Кофе горячий.",
-   "why": "Признак предмета — -a."
+   "why": "Признак предмета — -a.",
+   "ref": "10.html#adverbs-comparison:~:text=La%20kafo%20estas%20varma"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "utile"
    ],
    "ru": "Полезно читать каждый день.",
-   "why": "Оценка действия — -e."
+   "why": "Оценка действия — -e.",
+   "ref": "10.html#adverbs-comparison:~:text=Estas%20utile%20legi%20ĉiutage"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "klare"
    ],
    "ru": "Она говорит ясно.",
-   "why": "Способ — -e."
+   "why": "Способ — -e.",
+   "ref": "10.html#adverbs-comparison:~:text=Ŝi%20parolas%20klare"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "ol"
    ],
    "ru": "Мой брат выше меня.",
-   "why": "Pli … ol."
+   "why": "Pli … ol.",
+   "ref": "10.html#adverbs-comparison:~:text=Ŝi%20parolas%20pli%20klare%20ol%20mi"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "kiel"
    ],
    "ru": "Она такого же роста, как ты.",
-   "why": "Tiel … kiel."
+   "why": "Tiel … kiel.",
+   "ref": "10.html#adverbs-comparison:~:text=Равная%20степень,ясно%2C%20как%20вы"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "el"
    ],
    "ru": "Он самый высокий из всех.",
-   "why": "La plej … el."
+   "why": "La plej … el.",
+   "ref": "10.html#adverbs-comparison:~:text=Верхняя%20степень,говорит%20яснее%20всех"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "tre"
    ],
    "ru": "Это очень хорошо.",
-   "why": "Степень признака — tre."
+   "why": "Степень признака — tre.",
+   "ref": "10.html#adverbs-comparison:~:text=Tre%20относится%20к%20степени%20признака%2C,слишком%20тёплый"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "multe"
    ],
    "ru": "Он много работает.",
-   "why": "Количество действия — multe."
+   "why": "Количество действия — multe.",
+   "ref": "10.html#adverbs-comparison:~:text=Tre%20относится%20к%20степени%20признака%2C,слишком%20тёплый"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "jam"
    ],
    "ru": "Ты уже поел?",
-   "why": "Уже — jam."
+   "why": "Уже — jam.",
+   "ref": "10.html#adverbs-comparison:~:text=У%20самостоятельных%20наречий%20и,только%2C%20eĉ%20—%20даже"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "ankoraŭ"
    ],
    "ru": "Я ещё не поел.",
-   "why": "Ещё (не) — ankoraŭ ne."
+   "why": "Ещё (не) — ankoraŭ ne.",
+   "ref": "10.html#adverbs-comparison:~:text=У%20самостоятельных%20наречий%20и,только%2C%20eĉ%20—%20даже"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "ankoraŭ"
    ],
    "ru": "Я всё ещё там работаю.",
-   "why": "Всё ещё — ankoraŭ."
+   "why": "Всё ещё — ankoraŭ.",
+   "ref": "10.html#adverbs-comparison:~:text=Mi%20ankoraŭ%20laboras.%20—%20Я%20всё%20ещё%20работаю"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "jam ne"
    ],
    "ru": "Я там больше не работаю.",
-   "why": "Больше не — jam ne."
+   "why": "Больше не — jam ne.",
+   "ref": "10.html#adverbs-comparison:~:text=Mi%20ne%20plu%20laboras%20tie.%20—%20Я%20там%20больше%20не%20работаю"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "Nur"
    ],
    "ru": "Только Ана прочитала письмо.",
-   "why": "Nur перед словом, к которому относится."
+   "why": "Nur перед словом, к которому относится.",
+   "ref": "10.html#adverbs-comparison:~:text=Nur%20Ana%20legis%20la%20leteron.%20—%20Только%20Ана%20прочитала%20письмо"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "ankaŭ"
    ],
    "ru": "Я тоже хочу прийти.",
-   "why": "Тоже — ankaŭ."
+   "why": "Тоже — ankaŭ.",
+   "ref": "10.html#adverbs-comparison:~:text=Mi%20ankoraŭ%20laboras.%20—%20Я%20всё%20ещё%20работаю"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "tro"
    ],
    "ru": "Комната слишком маленькая.",
-   "why": "Слишком — tro."
+   "why": "Слишком — tro.",
+   "ref": "10.html#adverbs-comparison:~:text=Tre%20относится%20к%20степени%20признака%2C,слишком%20тёплый"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "malpli"
    ],
    "ru": "Эта книга менее интересная, чем та.",
-   "why": "Менее — malpli."
+   "why": "Менее — malpli.",
+   "ref": "10.html#adverbs-comparison:~:text=У%20прилагательных%20обычны%20pli,самый%20большой"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "ĵus"
    ],
    "ru": "Он только что приехал.",
-   "why": "Только что — ĵus."
+   "why": "Только что — ĵus.",
+   "ref": "44.html#указатель-с-я:~:text=Только%20что,только%20что%20приехал"
   },
   {
    "id": "choose-019",
@@ -304,7 +322,8 @@
     "rapide"
    ],
    "ru": "Приходи как можно скорее!",
-   "why": "Kiel eble plej + наречие."
+   "why": "Kiel eble plej + наречие.",
+   "ref": "10.html#чем-больше:~:text=kiel%20eble%20plej,можно%20быстрее"
   },
   {
    "id": "choose-020",
@@ -319,7 +338,8 @@
     "Ju"
    ],
    "ru": "Чем больше, тем лучше.",
-   "why": "Ju … des."
+   "why": "Ju … des.",
+   "ref": "10.html#чем-больше:~:text=ju%20pli%20+%20признак,раньше%2C%20тем%20лучше"
   },
   {
    "id": "form-001",
@@ -329,7 +349,8 @@
     "bele"
    ],
    "ru": "Она красиво поёт.",
-   "why": "Наречие -e."
+   "why": "Наречие -e.",
+   "ref": "10.html#adverbs-comparison:~:text=Способ%20действия,говорит%20ясно"
   },
   {
    "id": "form-002",
@@ -339,7 +360,8 @@
     "malvarme"
    ],
    "ru": "Сегодня холодно.",
-   "why": "Безличное -e."
+   "why": "Безличное -e.",
+   "ref": "10.html#adverbs-comparison:~:text=Безличная%20оценка,Здесь%20тепло"
   },
   {
    "id": "form-003",
@@ -349,7 +371,8 @@
     "pli granda"
    ],
    "ru": "Этот дом больше того.",
-   "why": "Pli granda."
+   "why": "Pli granda.",
+   "ref": "10.html#adverbs-comparison:~:text=У%20прилагательных%20обычны%20pli,самый%20большой"
   },
   {
    "id": "form-004",
@@ -359,7 +382,8 @@
     "plej"
    ],
    "ru": "Она лучшая студентка.",
-   "why": "La plej."
+   "why": "La plej.",
+   "ref": "10.html#adverbs-comparison:~:text=Верхняя%20степень,говорит%20яснее%20всех"
   },
   {
    "id": "form-005",
@@ -369,7 +393,8 @@
     "jam"
    ],
    "ru": "Я уже закончил.",
-   "why": "Jam."
+   "why": "Jam.",
+   "ref": "10.html#adverbs-comparison:~:text=У%20самостоятельных%20наречий%20и,только%2C%20eĉ%20—%20даже"
   },
   {
    "id": "translate-001",
@@ -379,7 +404,8 @@
     "Estas malvarme ĉi tie.",
     "Ĉi tie estas malvarme."
    ],
-   "why": "Безличное — -e."
+   "why": "Безличное — -e.",
+   "ref": "10.html#adverbs-comparison:~:text=Безличная%20оценка,Здесь%20тепло"
   },
   {
    "id": "translate-002",
@@ -389,7 +415,8 @@
     "Li estas pli aĝa ol mi.",
     "Li estas pli maljuna ol mi."
    ],
-   "why": "Pli … ol."
+   "why": "Pli … ol.",
+   "ref": "10.html#adverbs-comparison:~:text=Сравнение,говорит%20яснее%20меня"
   }
  ]
 }

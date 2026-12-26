@@ -31,7 +31,8 @@
     "de"
    ],
    "ru": "Вас не затруднит сделать потише?",
-   "why": "Ça vous dérange de + инфинитив, если действует собеседник."
+   "why": "Ça vous dérange de + инфинитив, если действует собеседник.",
+   "ref": "55.html#попросить:~:text=вы%20повторить?-,вежливо,сделать%20потише"
   },
   {
    "id": "choose-002",
@@ -46,7 +47,8 @@
     "ouvre"
    ],
    "ru": "Вы не против, если я открою окно?",
-   "why": "После si — présent."
+   "why": "После si — présent.",
+   "ref": "55.html#разрешение:~:text=Ça%20vous%20dérange%20si%20j’ouvre,я%20открою%20окно"
   },
   {
    "id": "choose-003",
@@ -61,7 +63,8 @@
     "signerais"
    ],
    "ru": "На твоём месте я бы не подписывал.",
-   "why": "À ta place + conditionnel."
+   "why": "À ta place + conditionnel.",
+   "ref": "55.html#посоветовать:~:text=à%20ta%20place%20+%20conditionnel,не%20подписывал"
   },
   {
    "id": "choose-004",
@@ -76,7 +79,8 @@
     "de"
    ],
    "ru": "Советую забронировать.",
-   "why": "Conseiller de."
+   "why": "Conseiller de.",
+   "ref": "55.html#посоветовать:~:text=je%20te%20conseille%20de%20+%20инфинитив,забронировать"
   },
   {
    "id": "choose-005",
@@ -91,7 +95,8 @@
     "devrais"
    ],
    "ru": "Тебе бы немного отдохнуть.",
-   "why": "Conditionnel смягчает совет."
+   "why": "Conditionnel смягчает совет.",
+   "ref": "55.html#посоветовать:~:text=tu%20devrais%20+%20инфинитив,немного%20отдохнуть"
   },
   {
    "id": "choose-006",
@@ -106,7 +111,8 @@
     "prenait"
    ],
    "ru": "А что, если поехать поездом?",
-   "why": "Et si + imparfait — предложение."
+   "why": "Et si + imparfait — предложение.",
+   "ref": "55.html#посоветовать:~:text=et%20si%20+%20imparfait?,поехать%20поездом"
   },
   {
    "id": "choose-007",
@@ -121,7 +127,8 @@
     "que"
    ],
    "ru": "Обещаю, это больше не повторится.",
-   "why": "Разные подлежащие: promettre que."
+   "why": "Разные подлежащие: promettre que.",
+   "ref": "55.html#обещания:~:text=Je%20te%20promets%20que%20ça%20n’arrivera,не%20повторится"
   },
   {
    "id": "choose-008",
@@ -136,7 +143,8 @@
     "aurais"
    ],
    "ru": "Мог бы и предупредить!",
-   "why": "Conditionnel passé — упрёк."
+   "why": "Conditionnel passé — упрёк.",
+   "ref": "55.html#упрёки:~:text=Tu%20aurais%20pu%20prévenir!%20—%20Мог%20бы%20и%20предупредить"
   },
   {
    "id": "reply-001",
@@ -150,7 +158,8 @@
    "a": [
     "Excusez-moi, vous pourriez nous prendre en photo ?"
    ],
-   "why": "Незнакомому — vous и conditionnel. В третьем варианте фотографируете вы."
+   "why": "Незнакомому — vous и conditionnel. В третьем варианте фотографируете вы.",
+   "ref": "55.html#попросить:~:text=вежливо,вы%20повторить"
   },
   {
    "id": "reply-002",
@@ -164,7 +173,8 @@
    "a": [
     "Ça arrive à tout le monde."
    ],
-   "why": "«Со всеми бывает». Je te l'avais bien dit — «я же говорил», tant pis pour toi — «тем хуже для тебя»."
+   "why": "«Со всеми бывает». Je te l'avais bien dit — «я же говорил», tant pis pour toi — «тем хуже для тебя».",
+   "ref": "55.html#утешить:~:text=Ça%20arrive%20à%20tout%20le%20monde.%20—%20Со%20всеми%20бывает"
   },
   {
    "id": "reply-003",
@@ -178,7 +188,8 @@
    "a": [
     "Bien sûr, tu peux compter sur moi !"
    ],
-   "why": "«Можешь на меня рассчитывать»."
+   "why": "«Можешь на меня рассчитывать».",
+   "ref": "55.html#обещания:~:text=Tu%20peux%20compter%20sur%20moi.%20—%20Можешь%20на%20меня%20рассчитывать"
   },
   {
    "id": "reply-004",
@@ -192,7 +203,8 @@
    "a": [
     "Je m'en occupe."
    ],
-   "why": "Je m'en occupe — «я этим займусь», je m'en fiche — «мне плевать»."
+   "why": "Je m'en occupe — «я этим займусь», je m'en fiche — «мне плевать».",
+   "ref": "55.html#обещания:~:text=Je%20m’en%20occupe.%20—%20Я%20этим%20займусь"
   }
  ]
 }

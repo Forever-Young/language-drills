@@ -34,7 +34,8 @@
     "è"
    ],
    "ru": "Я знаю, что Лука в офисе.",
-   "why": "Sapere — уверенность, факт: indicativo."
+   "why": "Sapere — уверенность, факт: indicativo.",
+   "ref": "09.html#чек-лист-выбора:~:text=Главная%20часть%20выражает%20знание%2C,следующий%20вопрос"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "sia"
    ],
    "ru": "Думаю, Лука в офисе.",
-   "why": "Мнение (pensare) — congiuntivo."
+   "why": "Мнение (pensare) — congiuntivo.",
+   "ref": "09.html#глаголы-с-двумя-конструкциями:~:text=pensare,Думаю%20уехать"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "di partire"
    ],
    "ru": "Я думаю уехать завтра.",
-   "why": "Подлежащее одно и то же — di + инфинитив."
+   "why": "Подлежащее одно и то же — di + инфинитив.",
+   "ref": "09.html#глаголы-с-двумя-конструкциями:~:text=sperare,spero%20che%20viene"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "di tornare"
    ],
    "ru": "Надеюсь скоро вернуться.",
-   "why": "Одно подлежащее — sperare di + инфинитив."
+   "why": "Одно подлежащее — sperare di + инфинитив.",
+   "ref": "09.html#глаголы-с-двумя-конструкциями:~:text=sperare,spero%20che%20viene"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "torni"
    ],
    "ru": "Надеюсь, ты скоро вернёшься.",
-   "why": "Разные подлежащие — che + congiuntivo."
+   "why": "Разные подлежащие — che + congiuntivo.",
+   "ref": "09.html#infinito-подлежащее-одно-и-то-же:~:text=Spero%20che%20lui%20vinca.%20—%20Надеюсь%2C,Надеюсь%20выиграть"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "sono"
    ],
    "ru": "Правда, я устал.",
-   "why": "È vero che — утверждение факта: indicativo."
+   "why": "È vero che — утверждение факта: indicativo.",
+   "ref": "09.html#пары-факт-предположение:~:text=È%20vero%20che%20ha%20ragione.%20—%20Это,Неправда%2C%20что%20он%20прав"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "piova"
    ],
    "ru": "Возможно, завтра будет дождь.",
-   "why": "Возможность — congiuntivo."
+   "why": "Возможность — congiuntivo.",
+   "ref": "09.html#congiuntivo-vs-indicativo:~:text=è%20probabile%2C%20può%20darsi,пойдёт%20дождь"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "sia"
    ],
    "ru": "Я рад, что ты здесь.",
-   "why": "Чувство (essere contento che) — congiuntivo."
+   "why": "Чувство (essere contento che) — congiuntivo.",
+   "ref": "09.html#congiuntivo-vs-indicativo:~:text=ho%20paura%2C%20temo%2C%20mi%20dispiace%2C,что%20ты%20болен"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "essere"
    ],
    "ru": "Я рад, что я здесь.",
-   "why": "Одно подлежащее — di + инфинитив."
+   "why": "Одно подлежащее — di + инфинитив.",
+   "ref": "09.html#чек-лист-выбора:~:text=Подлежащее%20обеих%20частей%20одно%20и%20то%20же?,+%20congiuntivo"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "sia"
    ],
    "ru": "Хотя уже поздно, я продолжаю работать.",
-   "why": "Benché всегда требует congiuntivo."
+   "why": "Benché всегда требует congiuntivo.",
+   "ref": "09.html#союзы-требующие-congiuntivo:~:text=Benché%20sia%20stanco%2C%20lavora.%20—%20Хотя%20он%20устал%2C%20он%20работает"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "parta"
    ],
    "ru": "Я позвоню тебе до того, как ты уедешь.",
-   "why": "Prima che + congiuntivo (разные подлежащие)."
+   "why": "Prima che + congiuntivo (разные подлежащие).",
+   "ref": "09.html#infinito-подлежащее-одно-и-то-же:~:text=Prima%20che%20tu%20parta%2C%20ci%20vediamo.,отъездом%20увидимся"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "partire"
    ],
    "ru": "Я позвоню тебе перед отъездом.",
-   "why": "Одно подлежащее — prima di + инфинитив."
+   "why": "Одно подлежащее — prima di + инфинитив.",
+   "ref": "09.html#infinito-подлежащее-одно-и-то-же:~:text=Prima%20che%20tu%20parta%2C%20ci%20vediamo.,отъездом%20увидимся"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "sappia"
    ],
    "ru": "Говорю тебе, чтобы ты знал правду.",
-   "why": "Perché в значении «чтобы» — congiuntivo."
+   "why": "Perché в значении «чтобы» — congiuntivo.",
+   "ref": "29.html#perché-poiché-siccome-dato-che-visto-che:~:text=perché%20+%20congiuntivo,чтобы%20ты%20понял"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "sono"
    ],
    "ru": "Я не приду, потому что устал.",
-   "why": "Perché «потому что» — indicativo."
+   "why": "Perché «потому что» — indicativo.",
+   "ref": "03.html#ловушки-слова-после-которых-congiuntivo-не-нужен:~:text=perché%20(причина),потому%20что%20устал"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "abbia"
    ],
    "ru": "Я ищу дом, в котором был бы сад.",
-   "why": "Искомое, ещё не найденное — congiuntivo."
+   "why": "Искомое, ещё не найденное — congiuntivo.",
+   "ref": "09.html#congiuntivo-после-относительных-конструкций:~:text=Cerco%20una%20segretaria%20che%20sappia,неизвестно%2C%20найду%20ли"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "ha"
    ],
    "ru": "У меня дом с садом.",
-   "why": "Реальный предмет — indicativo."
+   "why": "Реальный предмет — indicativo.",
+   "ref": "09.html#congiuntivo-после-относительных-конструкций:~:text=Ho%20una%20segretaria%20che%20sa%20l’inglese.,(реальный%20человек"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "abbia"
    ],
    "ru": "Это самый красивый фильм, который я видел.",
-   "why": "После превосходной степени — congiuntivo."
+   "why": "После превосходной степени — congiuntivo.",
+   "ref": "09.html#congiuntivo-после-относительных-конструкций:~:text=È%20il%20più%20bel%20film%20che%20io%20abbia,превосходной%20степени"
   },
   {
    "id": "choose-018",
@@ -290,7 +307,8 @@
     "possa"
    ],
    "ru": "Не знаю, смогу ли я прийти.",
-   "why": "После non so se допустимо и indicativo (разговорно), и congiuntivo (книжнее)."
+   "why": "После non so se допустимо и indicativo (разговорно), и congiuntivo (книжнее).",
+   "ref": "09.html#congiuntivo-vs-indicativo:~:text=non%20so%20se%2C%20non%20sono%20sicuro,что%20это%20правда"
   },
   {
    "id": "choose-019",
@@ -305,7 +323,8 @@
     "sono"
    ],
    "ru": "Когда приеду, позвоню тебе.",
-   "why": "Dopo che — indicativo."
+   "why": "Dopo che — indicativo.",
+   "ref": "09.html#сравнение-с-испанским:~:text=dopo%20che"
   },
   {
    "id": "choose-020",
@@ -320,7 +339,8 @@
     "avere"
    ],
    "ru": "Нужно иметь терпение.",
-   "why": "Обобщённо, без лица — инфинитив."
+   "why": "Обобщённо, без лица — инфинитив.",
+   "ref": "09.html#infinito-подлежащее-одно-и-то-же"
   },
   {
    "id": "form-001",
@@ -330,7 +350,8 @@
     "abbia"
    ],
    "ru": "Думаю, ты прав.",
-   "why": "Credere che — congiuntivo: tu abbia."
+   "why": "Credere che — congiuntivo: tu abbia.",
+   "ref": "09.html#infinito-подлежащее-одно-и-то-же:~:text=Credo%20che%20tu%20abbia%20ragione.,Думаю%2C%20что%20я%20прав"
   },
   {
    "id": "form-002",
@@ -340,7 +361,8 @@
     "sia"
    ],
    "ru": "Мне кажется, он устал.",
-   "why": "Mi sembra che — congiuntivo."
+   "why": "Mi sembra che — congiuntivo.",
+   "ref": "09.html#глаголы-с-двумя-конструкциями:~:text=sembrare%2C%20parere,кажется%2C%20я%20ошибся"
   },
   {
    "id": "form-003",
@@ -350,7 +372,8 @@
     "veniate"
    ],
    "ru": "Я хочу, чтобы вы пошли с нами.",
-   "why": "Volere che — congiuntivo."
+   "why": "Volere che — congiuntivo.",
+   "ref": "09.html#infinito-подлежащее-одно-и-то-же:~:text=Voglio%20che%20tu%20venga.%20—%20Хочу%2C,—%20Хочу%20прийти"
   },
   {
    "id": "form-004",
@@ -360,7 +383,8 @@
     "facesse"
    ],
    "ru": "Несмотря на холод, мы вышли.",
-   "why": "Nonostante + congiuntivo; главное в прошлом → imperfetto."
+   "why": "Nonostante + congiuntivo; главное в прошлом → imperfetto.",
+   "ref": "09.html#союзы-требующие-congiuntivo"
   },
   {
    "id": "form-005",
@@ -370,7 +394,8 @@
     "sia"
    ],
    "ru": "Я делаю это, чтобы ты был счастлив.",
-   "why": "Affinché — congiuntivo."
+   "why": "Affinché — congiuntivo.",
+   "ref": "09.html#союзы-требующие-congiuntivo:~:text=Te%20lo%20dico%20affinché%20tu%20capisca.,чтобы%20ты%20понял"
   },
   {
    "id": "form-006",
@@ -381,7 +406,8 @@
     "verrà"
    ],
    "ru": "Я уверен, что она придёт.",
-   "why": "Уверенность — indicativo."
+   "why": "Уверенность — indicativo.",
+   "ref": "09.html#чек-лист-выбора:~:text=Главная%20часть%20выражает%20знание%2C,следующий%20вопрос"
   },
   {
    "id": "translate-001",
@@ -393,7 +419,8 @@
     "Penso che lui sia a casa.",
     "Credo che lui sia a casa."
    ],
-   "why": "Мнение — congiuntivo."
+   "why": "Мнение — congiuntivo.",
+   "ref": "09.html#глаголы-с-двумя-конструкциями:~:text=pensare,Думаю%20уехать"
   },
   {
    "id": "translate-002",
@@ -404,7 +431,8 @@
     "Io so che è a casa.",
     "So che lui è a casa."
    ],
-   "why": "Уверенность — indicativo."
+   "why": "Уверенность — indicativo.",
+   "ref": "09.html#чек-лист-выбора:~:text=Главная%20часть%20выражает%20знание%2C,следующий%20вопрос"
   },
   {
    "id": "translate-003",
@@ -414,7 +442,8 @@
     "Spero di vederti presto.",
     "Spero di rivederti presto."
    ],
-   "why": "Одно подлежащее — di + инфинитив."
+   "why": "Одно подлежащее — di + инфинитив.",
+   "ref": "09.html#infinito-подлежащее-одно-и-то-же:~:text=Spero%20che%20lui%20vinca.%20—%20Надеюсь%2C,Надеюсь%20выиграть"
   }
  ]
 }

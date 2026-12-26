@@ -34,7 +34,8 @@
     "Lo lamento"
    ],
    "ru": "Сожалеем, мест не осталось. (Вежливый ответ фирмы.)",
-   "why": "Lo lamento — официальный отказ. Perdona говорят на «ты», me arrepiento — о собственном решении."
+   "why": "Lo lamento — официальный отказ. Perdona говорят на «ты», me arrepiento — о собственном решении.",
+   "ref": "49.html#извинения-и-сожаление:~:text=Lo%20lamento.,мест%20не%20осталось"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "Disculpe"
    ],
    "ru": "Извините, вы не знаете, где остановка? (Незнакомому человеку.)",
-   "why": "Чтобы обратиться к незнакомому, говорят disculpe или perdone. Lo siento — «мне жаль»."
+   "why": "Чтобы обратиться к незнакомому, говорят disculpe или perdone. Lo siento — «мне жаль».",
+   "ref": "49.html#извинения-и-сожаление:~:text=Disculpa.%20/%20Disculpe.,беспокойство"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "Lo siento"
    ],
    "ru": "— Мой дедушка умер на прошлой неделе. — Мне очень жаль.",
-   "why": "Чужая беда, вины говорящего нет: lo siento."
+   "why": "Чужая беда, вины говорящего нет: lo siento.",
+   "ref": "49.html#извинения-и-сожаление:~:text=Lo%20siento.,Мне%20очень%20жаль"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "Siento"
    ],
    "ru": "Соболезную твоей утрате.",
-   "why": "Причина названа существительным, поэтому lo не нужно: siento tu pérdida."
+   "why": "Причина названа существительным, поэтому lo не нужно: siento tu pérdida.",
+   "ref": "49.html#извинения-и-сожаление:~:text=Соболезнования:%20Siento%20mucho,твоей%20утрате"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "de"
    ],
    "ru": "Я жалею, что продал велосипед.",
-   "why": "Arrepentirse de — предлог всегда de."
+   "why": "Arrepentirse de — предлог всегда de.",
+   "ref": "49.html#извинения-и-сожаление:~:text=Глагол%20всегда%20с%20me%2C%20te%2C%20se,se%20arrepienten"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "por"
    ],
    "ru": "Извини, что не ответил раньше.",
-   "why": "Perdón por + инфинитив: за что извиняемся."
+   "why": "Perdón por + инфинитив: за что извиняемся.",
+   "ref": "49.html#извинения-и-сожаление:~:text=perdón%20por%20+%20инфинитив%20/%20существительное,Прости%20за%20путаницу"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "puedas"
    ],
    "ru": "Жаль, что ты не можешь завтра прийти.",
-   "why": "Siento que в значении «жаль» требует Subjuntivo."
+   "why": "Siento que в значении «жаль» требует Subjuntivo.",
+   "ref": "49.html#извинения-и-сожаление:~:text=sentir%20/%20lamentar%20+%20que%20+%20Subjuntivo,пропустил%20праздник"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "va"
    ],
    "ru": "Я чувствую, что что-то не так.",
-   "why": "Siento que в значении «чувствую» — Indicativo."
+   "why": "Siento que в значении «чувствую» — Indicativo.",
+   "ref": "19.html#sentir-sentirse:~:text=sentir%20que%20+%20Indicativo,что%2Dто%20не%20так"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "llegar"
    ],
    "ru": "Прости, что опоздал.",
-   "why": "Подлежащее одно и то же, поэтому инфинитив: siento llegar tarde."
+   "why": "Подлежащее одно и то же, поэтому инфинитив: siento llegar tarde.",
+   "ref": "49.html#извинения-и-сожаление:~:text=sentir%20/%20lamentar%20+%20инфинитив,вам%20эту%20новость"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "me arrepiento"
    ],
    "ru": "Я ушёл с праздника, но не жалею об этом.",
-   "why": "О собственном решении — arrepentirse, всегда с me, te, se."
+   "why": "О собственном решении — arrepentirse, всегда с me, te, se.",
+   "ref": "49.html#извинения-и-сожаление:~:text=Глагол%20всегда%20с%20me%2C%20te%2C%20se,se%20arrepienten"
   },
   {
    "id": "form-001",
@@ -179,7 +189,8 @@
     "haberte gritado"
    ],
    "ru": "Прости, что я вчера на тебя накричал.",
-   "why": "Уже случилось: haber + причастие. Местоимение присоединяется к haber."
+   "why": "Уже случилось: haber + причастие. Местоимение присоединяется к haber.",
+   "ref": "49.html#извинения-и-сожаление:~:text=sentir%20/%20lamentar%20+%20haber%20+,предупредили%20раньше"
   },
   {
    "id": "form-002",
@@ -189,7 +200,8 @@
     "haber avisado"
    ],
    "ru": "Сожалеем, что не предупредили раньше.",
-   "why": "Lamentar + haber + причастие — о том, что уже сделано или не сделано."
+   "why": "Lamentar + haber + причастие — о том, что уже сделано или не сделано.",
+   "ref": "49.html#извинения-и-сожаление:~:text=sentir%20/%20lamentar%20+%20haber%20+,предупредили%20раньше"
   },
   {
    "id": "form-003",
@@ -199,7 +211,8 @@
     "se arrepiente"
    ],
    "ru": "Она обо всём жалеет.",
-   "why": "В настоящем времени e → ie: se arrepiente."
+   "why": "В настоящем времени e → ie: se arrepiente.",
+   "ref": "49.html#извинения-и-сожаление:~:text=Глагол%20всегда%20с%20me%2C%20te%2C%20se,se%20arrepienten"
   },
   {
    "id": "form-004",
@@ -209,7 +222,8 @@
     "nos arrepentimos"
    ],
    "ru": "Мы ни о чём не жалеем.",
-   "why": "В форме nosotros гласная не меняется: nos arrepentimos."
+   "why": "В форме nosotros гласная не меняется: nos arrepentimos.",
+   "ref": "49.html#извинения-и-сожаление:~:text=Глагол%20всегда%20с%20me%2C%20te%2C%20se,se%20arrepienten"
   },
   {
    "id": "form-005",
@@ -221,7 +235,8 @@
     "te hayas perdido"
    ],
    "ru": "Жаль, что ты вчера пропустил праздник.",
-   "why": "Siento que + Subjuntivo; о прошлом — te perdieras или te hayas perdido."
+   "why": "Siento que + Subjuntivo; о прошлом — te perdieras или te hayas perdido.",
+   "ref": "49.html#извинения-и-сожаление:~:text=sentir%20/%20lamentar%20+%20que%20+%20Subjuntivo,пропустил%20праздник"
   },
   {
    "id": "form-006",
@@ -232,7 +247,8 @@
     "hubiese comprado"
    ],
    "ru": "Лучше бы я не покупал ту машину.",
-   "why": "Сожаление о прошлом: ojalá + Pluscuamperfecto de Subjuntivo."
+   "why": "Сожаление о прошлом: ojalá + Pluscuamperfecto de Subjuntivo.",
+   "ref": "49.html#извинения-и-сожаление:~:text=Ojalá%20no%20hubiera%20abierto%20ese,открывал%20то%20письмо"
   },
   {
    "id": "form-007",
@@ -243,7 +259,8 @@
     "hubiese hecho"
    ],
    "ru": "Надо было мне его послушать.",
-   "why": "Причастие от hacer — hecho: hubiera hecho."
+   "why": "Причастие от hacer — hecho: hubiera hecho.",
+   "ref": "49.html#извинения-и-сожаление:~:text=Ojalá%20(no)%20+%20Pluscuamperfecto,его%20послушать"
   },
   {
    "id": "form-008",
@@ -253,7 +270,8 @@
     "haberte llamado"
    ],
    "ru": "Мне следовало вчера тебе позвонить.",
-   "why": "Debería + haber + причастие — «следовало, но не сделал»."
+   "why": "Debería + haber + причастие — «следовало, но не сделал».",
+   "ref": "49.html#извинения-и-сожаление:~:text=Debería%20/%20tendría%20que%20+%20haber,я%20это%20сказал"
   },
   {
    "id": "form-009",
@@ -263,7 +281,8 @@
     "haber dicho"
    ],
    "ru": "Зря я это сказал.",
-   "why": "Tendría que + haber + причастие. Причастие от decir — dicho."
+   "why": "Tendría que + haber + причастие. Причастие от decir — dicho.",
+   "ref": "49.html#извинения-и-сожаление:~:text=Debería%20/%20tendría%20que%20+%20haber,я%20это%20сказал"
   },
   {
    "id": "translate-001",
@@ -275,7 +294,8 @@
     "Lo siento muchísimo.",
     "Lo siento de verdad."
    ],
-   "why": "Причина не названа, поэтому нужно lo."
+   "why": "Причина не названа, поэтому нужно lo.",
+   "ref": "49.html#извинения-и-сожаление:~:text=Lo%20siento.,Мне%20очень%20жаль"
   },
   {
    "id": "translate-002",
@@ -285,7 +305,8 @@
     "No me arrepiento de nada.",
     "Yo no me arrepiento de nada."
    ],
-   "why": "Arrepentirse de; при nada после глагола нужно no."
+   "why": "Arrepentirse de; при nada после глагола нужно no.",
+   "ref": "49.html#извинения-и-сожаление:~:text=No%20me%20arrepiento%20de%20nada.%20—%20Я%20ни%20о%20чём%20не%20жалею"
   },
   {
    "id": "translate-003",
@@ -299,7 +320,8 @@
     "Disculpa por lo de ayer.",
     "Lamento lo de ayer."
    ],
-   "why": "Lo de ayer — «вчерашнее»: siento lo de… или perdón por lo de…"
+   "why": "Lo de ayer — «вчерашнее»: siento lo de… или perdón por lo de…",
+   "ref": "49.html#извинения-и-сожаление:~:text=sentir%20/%20lamentar%20+%20существительное,за%20вчерашнее"
   },
   {
    "id": "translate-004",
@@ -324,7 +346,8 @@
     "Lamento las molestias.",
     "Lamento molestarle."
    ],
-   "why": "Готовая формула: disculpe la molestia."
+   "why": "Готовая формула: disculpe la molestia.",
+   "ref": "49.html#извинения-и-сожаление:~:text=Disculpa.%20/%20Disculpe.,беспокойство"
   },
   {
    "id": "translate-005",
@@ -338,7 +361,8 @@
     "Te vas a arrepentir de esto.",
     "Te vas a arrepentir de eso."
    ],
-   "why": "Arrepentirse в будущем: te arrepentirás или te vas a arrepentir."
+   "why": "Arrepentirse в будущем: te arrepentirás или te vas a arrepentir.",
+   "ref": "49.html#извинения-и-сожаление:~:text=Piénsalo%20bien%2C%20que%20luego%20te,потом%20пожалеешь"
   },
   {
    "id": "translate-006",
@@ -358,7 +382,8 @@
     "No tendría que haber dicho esto.",
     "No debería haber dicho esto."
    ],
-   "why": "No tendría que / no debería + haber + причастие."
+   "why": "No tendría que / no debería + haber + причастие.",
+   "ref": "49.html#извинения-и-сожаление:~:text=Debería%20/%20tendría%20que%20+%20haber,я%20это%20сказал"
   }
  ]
 }

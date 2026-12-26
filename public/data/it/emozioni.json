@@ -31,7 +31,8 @@
     "sia"
    ],
    "ru": "Рад, что ты здесь.",
-   "why": "Чувство о другом — congiuntivo."
+   "why": "Чувство о другом — congiuntivo.",
+   "ref": "50.html#радость:~:text=Чувство%20о%20другом%20человеке%20требует,ho%20paura%20che"
   },
   {
    "id": "choose-002",
@@ -46,7 +47,8 @@
     "di"
    ],
    "ru": "Рад, что я здесь.",
-   "why": "Одно подлежащее — di + инфинитив."
+   "why": "Одно подлежащее — di + инфинитив.",
+   "ref": "50.html#радость:~:text=Если%20чувствует%20и%20действует,Рад%2C%20что%20я%20здесь"
   },
   {
    "id": "choose-003",
@@ -61,7 +63,8 @@
     "dà"
    ],
    "ru": "Меня раздражает шум.",
-   "why": "Dare fastidio."
+   "why": "Dare fastidio.",
+   "ref": "50.html#злость:~:text=Mi%20dà%20fastidio%20il%20rumore.%20—%20Меня%20раздражает%20шум"
   },
   {
    "id": "choose-004",
@@ -76,7 +79,8 @@
     "stufo"
    ],
    "ru": "Мне надоело ждать.",
-   "why": "Essere stufo di."
+   "why": "Essere stufo di.",
+   "ref": "50.html#надоело:~:text=Sono%20stufo%20di%20aspettare.%20—%20Мне%20надоело%20ждать"
   },
   {
    "id": "choose-005",
@@ -91,7 +95,8 @@
     "dei"
    ],
    "ru": "Я боюсь собак.",
-   "why": "Avere paura di + артикль: dei."
+   "why": "Avere paura di + артикль: dei.",
+   "ref": "50.html#страх:~:text=Ho%20paura%20dei%20cani.%20—%20Я%20боюсь%20собак"
   },
   {
    "id": "choose-006",
@@ -106,7 +111,8 @@
     "sia"
    ],
    "ru": "Боюсь, что уже поздно.",
-   "why": "Avere paura che + congiuntivo."
+   "why": "Avere paura che + congiuntivo.",
+   "ref": "50.html#страх:~:text=Ho%20paura%20che%20sia%20tardi.%20—%20Боюсь%2C%20что%20уже%20поздно"
   },
   {
    "id": "choose-007",
@@ -121,7 +127,8 @@
     "di"
    ],
    "ru": "Не могу дождаться отъезда!",
-   "why": "Non vedere l'ora di."
+   "why": "Non vedere l'ora di.",
+   "ref": "50.html#радость:~:text=Non%20vedo%20l’ora%20di%20partire.%20—%20Не%20могу%20дождаться%20отъезда"
   },
   {
    "id": "choose-008",
@@ -136,7 +143,8 @@
     "manchi"
    ],
    "ru": "Я скучаю по тебе, Марта! Когда вернёшься?",
-   "why": "«Ты мне недостаёшь»: подлежащее — tu."
+   "why": "«Ты мне недостаёшь»: подлежащее — tu.",
+   "ref": "50.html#грусть:~:text=Mi%20manchi.%20—%20Я%20по%20тебе%20скучаю"
   },
   {
    "id": "reply-001",
@@ -150,7 +158,8 @@
    "a": [
     "Che bello, sono contento per te!"
    ],
-   "why": "Che peccato — «как жаль», che barba — «скукотища»."
+   "why": "Che peccato — «как жаль», che barba — «скукотища».",
+   "ref": "50.html#радость:~:text=Che%20bello%20vederti!%20—%20Как%20здорово%20тебя%20видеть"
   },
   {
    "id": "reply-002",
@@ -164,7 +173,8 @@
    "a": [
     "Meno male!"
    ],
-   "why": "Meno male — «слава богу»."
+   "why": "Meno male — «слава богу».",
+   "ref": "50.html#облегчение:~:text=Meno%20male!%20—%20Слава%20богу"
   },
   {
    "id": "reply-003",
@@ -178,7 +188,8 @@
    "a": [
     "Che hai?"
    ],
-   "why": "Che hai? — «что с тобой?», буквально «что у тебя»."
+   "why": "Che hai? — «что с тобой?», буквально «что у тебя».",
+   "ref": "50.html#о-настроении:~:text=Che%20hai?%20Cosa%20c’è%20che%20non%20va?%20—%20Что%20с%20тобой?%20Что%20не%20так"
   }
  ]
 }

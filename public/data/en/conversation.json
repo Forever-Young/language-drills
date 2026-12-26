@@ -31,7 +31,8 @@
     "way"
    ],
    "ru": "Кстати, как твоя мама?",
-   "why": "By the way — кстати."
+   "why": "By the way — кстати.",
+   "ref": "61.html#сменить-тему:~:text=By%20the%20way%2C%20how’s%20your%20mum?%20—%20Кстати%2C%20как%20твоя%20мама"
   },
   {
    "id": "choose-002",
@@ -46,7 +47,8 @@
     "tip"
    ],
    "ru": "Вертится на языке.",
-   "why": "On the tip of my tongue."
+   "why": "On the tip of my tongue.",
+   "ref": "61.html#выиграть-время:~:text=It’s%20on%20the%20tip%20of%20my%20tongue.%20—%20Вертится%20на%20языке"
   },
   {
    "id": "choose-003",
@@ -61,7 +63,8 @@
     "mean"
    ],
    "ru": "Понимаешь, о чём я?",
-   "why": "Mean — иметь в виду."
+   "why": "Mean — иметь в виду.",
+   "ref": "61.html#понимание:~:text=What%20do%20you%20mean?%20—%20Что%20ты%20имеешь%20в%20виду"
   },
   {
    "id": "choose-004",
@@ -76,7 +79,8 @@
     "interrupt"
    ],
    "ru": "Извини, что перебиваю, но есть проблема.",
-   "why": "Sorry to + глагол."
+   "why": "Sorry to + глагол.",
+   "ref": "61.html#перебить:~:text=Sorry%20to%20interrupt%2C%20but…%20—%20Извини%2C%20что%20перебиваю%2C%20но"
   },
   {
    "id": "choose-005",
@@ -91,7 +95,8 @@
     "have"
    ],
    "ru": "Я переехал в Лидс. — Да ты что?",
-   "why": "Короткий вопрос повторяет вспомогательный глагол."
+   "why": "Короткий вопрос повторяет вспомогательный глагол.",
+   "ref": "61.html#слушать:~:text=Короткий%20вопрос%20повторяет%20вспомогательный,переехал.%20—%20Да%20ты%20что"
   },
   {
    "id": "choose-006",
@@ -106,7 +111,8 @@
     "did"
    ],
    "ru": "Я съездил в Рим. — Да? Правда?",
-   "why": "Past Simple → did."
+   "why": "Past Simple → did.",
+   "ref": "61.html#слушать:~:text=Oh%2C%20did%20you?%20—%20Да?%20Правда"
   },
   {
    "id": "choose-007",
@@ -121,7 +127,8 @@
     "better"
    ],
    "ru": "Ладно, мне пора.",
-   "why": "I'd better be going."
+   "why": "I'd better be going.",
+   "ref": "61.html#закончить-разговор:~:text=Right%2C%20I’d%20better%20be%20going.%20—%20Ладно%2C%20мне%20пора"
   },
   {
    "id": "reply-001",
@@ -135,7 +142,8 @@
    "a": [
     "Sorry, I didn't catch that."
    ],
-   "why": "«Извините, не расслышал»."
+   "why": "«Извините, не расслышал».",
+   "ref": "61.html#понимание:~:text=Sorry%2C%20I%20didn’t%20catch%20that.%20—%20Извините%2C%20я%20не%20расслышал"
   },
   {
    "id": "reply-002",
@@ -149,7 +157,8 @@
    "a": [
     "Really? And then what?"
    ],
-   "why": "Whatever — «мне всё равно», so what? — «ну и что?»."
+   "why": "Whatever — «мне всё равно», so what? — «ну и что?».",
+   "ref": "61.html#слушать:~:text=Really?%20And%20then%20what?%20—%20Правда?%20И%20что%20потом"
   },
   {
    "id": "reply-003",
@@ -163,7 +172,8 @@
    "a": [
     "Well, let me think…"
    ],
-   "why": "Never mind — «неважно», well done — «молодец»."
+   "why": "Never mind — «неважно», well done — «молодец».",
+   "ref": "61.html#выиграть-время:~:text=Well%2C%20let%20me%20think…%20—%20Ну%2C%20дай%20подумать"
   },
   {
    "id": "reply-004",
@@ -177,7 +187,8 @@
    "a": [
     "I'll give you a call. Bye!"
    ],
-   "why": "Call someone names — «обзывать»."
+   "why": "Call someone names — «обзывать».",
+   "ref": "61.html#закончить-разговор:~:text=I’ll%20give%20you%20a%20call.%20—%20Я%20тебе%20позвоню"
   },
   {
    "id": "reply-005",
@@ -191,7 +202,8 @@
    "a": [
     "It can't be helped."
    ],
-   "why": "It can't be helped — «ничего не поделаешь»; no way — «ни за что»."
+   "why": "It can't be helped — «ничего не поделаешь»; no way — «ни за что».",
+   "ref": "59.html#смириться:~:text=It%20can’t%20be%20helped.%20—%20Ничего%20не%20поделаешь"
   },
   {
    "id": "reply-006",
@@ -205,7 +217,8 @@
    "a": [
     "I'd rather not talk about it."
    ],
-   "why": "It's none of your business — «не твоё дело», это грубо."
+   "why": "It's none of your business — «не твоё дело», это грубо.",
+   "ref": "61.html#сменить-тему:~:text=I’d%20rather%20not%20talk%20about%20it.,этом%20не%20говорить"
   }
  ]
 }

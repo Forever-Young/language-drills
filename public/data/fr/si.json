@@ -34,7 +34,8 @@
     "pleut"
    ],
    "ru": "Если пойдёт дождь, я останусь дома.",
-   "why": "Реальное условие: si + présent. Futur после si не ставят."
+   "why": "Реальное условие: si + présent. Futur после si не ставят.",
+   "ref": "12.html#как-не-ошибиться:~:text=Если%20завтра%20будет%20дождь%2C%20я,resterai%20à%20la%20maison"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "ira"
    ],
    "ru": "Если ты придёшь, мы пойдём в кино.",
-   "why": "Si + présent → futur."
+   "why": "Si + présent → futur.",
+   "ref": "12.html#реальное-условие-варианты:~:text=устал%2C%20отдохни.-,si%20+%20présent,тебе%20заплачу"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "avais"
    ],
    "ru": "Если бы у меня было время, я бы пришёл.",
-   "why": "Si + imparfait → conditionnel."
+   "why": "Si + imparfait → conditionnel.",
+   "ref": "12.html#три-основных-типа:~:text=Нереальное%2C%20настоящее,время%2C%20я%20бы%20пришёл"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "viendrais"
    ],
    "ru": "Если бы у меня было время, я бы пришёл.",
-   "why": "Главное — conditionnel présent."
+   "why": "Главное — conditionnel présent.",
+   "ref": "12.html#три-основных-типа:~:text=Нереальное%2C%20настоящее,время%2C%20я%20бы%20пришёл"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "serais"
    ],
    "ru": "Если бы я знал, я бы пришёл.",
-   "why": "Si + plus-que-parfait → conditionnel passé; venir — с être."
+   "why": "Si + plus-que-parfait → conditionnel passé; venir — с être.",
+   "ref": "12.html#три-основных-типа:~:text=Нереальное%2C%20прошлое,предупредил%2C%20я%20бы%20пришёл"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "étais venu"
    ],
    "ru": "Если бы ты пришёл раньше, увидел бы Поля.",
-   "why": "Прошлое нереальное: si + plus-que-parfait."
+   "why": "Прошлое нереальное: si + plus-que-parfait.",
+   "ref": "12.html#три-основных-типа:~:text=Нереальное%2C%20прошлое,предупредил%2C%20я%20бы%20пришёл"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "étais"
    ],
    "ru": "Если бы я был богат, я бы путешествовал.",
-   "why": "После si — imparfait, не conditionnel."
+   "why": "После si — imparfait, не conditionnel.",
+   "ref": "12.html#нереальное-условие:~:text=Si%20j’étais%20riche%2C%20j’achèterais,бы%20не%20пришёл"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "repose-toi"
    ],
    "ru": "Если устал — отдохни!",
-   "why": "Si + présent → impératif."
+   "why": "Si + présent → impératif.",
+   "ref": "12.html#реальное-условие-варианты:~:text=она%20закипит.-,si%20+%20présent,устал%2C%20отдохни"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "parlerais"
    ],
    "ru": "На твоём месте я бы с ним поговорил.",
-   "why": "Si j'étais toi + conditionnel."
+   "why": "Si j'étais toi + conditionnel.",
+   "ref": "12.html#нереальное-условие:~:text=Si%20j’étais%20riche%2C%20j’achèterais,бы%20не%20пришёл"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "allait"
    ],
    "ru": "Может, сходим в кино?",
-   "why": "Si + imparfait в вопросе — предложение «а не…»."
+   "why": "Si + imparfait в вопросе — предложение «а не…».",
+   "ref": "12.html#si-в-других-функциях:~:text=Просьба%2C%20предложение,сходить%20в%20кино"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "aurais"
    ],
    "ru": "Если бы я учился, сейчас у меня была бы работа получше.",
-   "why": "Условие в прошлом, следствие сейчас — conditionnel présent."
+   "why": "Условие в прошлом, следствие сейчас — conditionnel présent.",
+   "ref": "12.html#нереальное-условие:~:text=Смешанные%20типы:%20Si%20tu%20avais,был%20бы%20врачом"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "viendra"
    ],
    "ru": "Не знаю, придёт ли он завтра.",
-   "why": "Si «ли» — это не условие: futur после него возможен."
+   "why": "Si «ли» — это не условие: futur после него возможен.",
+   "ref": "12.html#si-в-других-функциях:~:text=Косвенный%20вопрос,это%20не%20условие"
   },
   {
    "id": "form-001",
@@ -209,7 +221,8 @@
     "veux"
    ],
    "ru": "Если хочешь, можем уйти.",
-   "why": "Реальное условие: présent."
+   "why": "Реальное условие: présent.",
+   "ref": "12.html#реальное-условие-варианты:~:text=si%20+%20passé%20composé,закончил%2C%20можешь%20идти"
   },
   {
    "id": "form-002",
@@ -219,7 +232,8 @@
     "avions"
    ],
    "ru": "Если бы у нас были деньги, мы купили бы дом.",
-   "why": "Si + imparfait."
+   "why": "Si + imparfait.",
+   "ref": "12.html#три-основных-типа:~:text=Нереальное%2C%20настоящее,время%2C%20я%20бы%20пришёл"
   },
   {
    "id": "form-003",
@@ -229,7 +243,8 @@
     "saurait"
    ],
    "ru": "Если бы она была здесь, она знала бы, что делать.",
-   "why": "Conditionnel: saurait."
+   "why": "Conditionnel: saurait.",
+   "ref": "12.html#три-основных-типа:~:text=Нереальное%2C%20настоящее,время%2C%20я%20бы%20пришёл"
   },
   {
    "id": "form-004",
@@ -239,7 +254,8 @@
     "prenez"
    ],
    "ru": "Если поедете поездом, приедете вовремя.",
-   "why": "Si + présent → futur."
+   "why": "Si + présent → futur.",
+   "ref": "12.html#реальное-условие-варианты:~:text=устал%2C%20отдохни.-,si%20+%20présent,тебе%20заплачу"
   },
   {
    "id": "form-005",
@@ -249,7 +265,8 @@
     "aurais aidé"
    ],
    "ru": "Если бы ты мне позвонил, я бы тебе помог.",
-   "why": "Conditionnel passé."
+   "why": "Conditionnel passé.",
+   "ref": "12.html#как-не-ошибиться:~:text=Если%20бы%20я%20знал%2C%20я%20бы%20помог%20(тогда).,j’aurais%20aidé"
   },
   {
    "id": "form-006",
@@ -259,7 +276,8 @@
     "fait"
    ],
    "ru": "Если завтра будет хорошая погода, пойдём на пляж.",
-   "why": "Si + présent."
+   "why": "Si + présent.",
+   "ref": "12.html#реальное-условие-варианты:~:text=устал%2C%20отдохни.-,si%20+%20présent,тебе%20заплачу"
   },
   {
    "id": "form-007",
@@ -269,7 +287,8 @@
     "étais"
    ],
    "ru": "На твоём месте я бы согласился.",
-   "why": "Si + imparfait."
+   "why": "Si + imparfait.",
+   "ref": "12.html#нереальное-условие:~:text=Si%20j’étais%20riche%2C%20j’achèterais,бы%20не%20пришёл"
   },
   {
    "id": "form-008",
@@ -279,7 +298,8 @@
     "n'aurions pas raté"
    ],
    "ru": "Если бы мы выехали раньше, не опоздали бы на поезд.",
-   "why": "Conditionnel passé с отрицанием."
+   "why": "Conditionnel passé с отрицанием.",
+   "ref": "12.html#три-основных-типа:~:text=Нереальное%2C%20прошлое,предупредил%2C%20я%20бы%20пришёл"
   },
   {
    "id": "form-009",
@@ -289,7 +309,8 @@
     "ferais"
    ],
    "ru": "Что бы ты сделал, если бы выиграл в лотерею?",
-   "why": "Conditionnel: ferais."
+   "why": "Conditionnel: ferais.",
+   "ref": "12.html#другие-союзы-условия:~:text=Conditionnel%20без%20si:%20условие,какие%20деньги"
   },
   {
    "id": "form-010",
@@ -299,7 +320,8 @@
     "finis"
    ],
    "ru": "Если закончишь рано, позвони.",
-   "why": "Si + présent."
+   "why": "Si + présent.",
+   "ref": "12.html#реальное-условие-варианты:~:text=она%20закипит.-,si%20+%20présent,устал%2C%20отдохни"
   },
   {
    "id": "form-011",
@@ -309,7 +331,8 @@
     "avais su"
    ],
    "ru": "Если бы я знал, я бы не пришёл.",
-   "why": "Si + plus-que-parfait."
+   "why": "Si + plus-que-parfait.",
+   "ref": "12.html#три-основных-типа:~:text=Нереальное%2C%20прошлое,предупредил%2C%20я%20бы%20пришёл"
   },
   {
    "id": "translate-001",
@@ -320,7 +343,8 @@
     "Si j'avais su, je te l'aurais dit.",
     "Si je le savais, je te le dirais."
    ],
-   "why": "Si + imparfait → conditionnel; о прошлом — plus-que-parfait."
+   "why": "Si + imparfait → conditionnel; о прошлом — plus-que-parfait.",
+   "ref": "12.html#три-основных-типа:~:text=Нереальное%2C%20настоящее,время%2C%20я%20бы%20пришёл"
   },
   {
    "id": "translate-002",
@@ -332,7 +356,8 @@
     "S'il pleut, nous resterons chez nous.",
     "S'il pleut, on reste à la maison."
    ],
-   "why": "Si + présent → futur."
+   "why": "Si + présent → futur.",
+   "ref": "12.html#как-не-ошибиться:~:text=Если%20завтра%20будет%20дождь%2C%20я,resterai%20à%20la%20maison"
   },
   {
    "id": "translate-003",
@@ -344,7 +369,8 @@
     "Si j'étais toi, j'y irais.",
     "À ta place, j'y irais."
    ],
-   "why": "Si j'étais toi / à ta place + conditionnel."
+   "why": "Si j'étais toi / à ta place + conditionnel.",
+   "ref": "12.html#нереальное-условие:~:text=Si%20j’étais%20riche%2C%20j’achèterais,бы%20не%20пришёл"
   }
  ]
 }

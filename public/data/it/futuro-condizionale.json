@@ -34,7 +34,8 @@
     "andrò"
    ],
    "ru": "Завтра я поеду в Рим.",
-   "why": "Andare сокращает основу: andr- → andrò."
+   "why": "Andare сокращает основу: andr- → andrò.",
+   "ref": "01.html#futuro-semplice:~:text=Короткие%20и%20неправильные%20основы:,tenere%20—%20terrò"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "avrò"
    ],
    "ru": "В следующем году мне исполнится двадцать.",
-   "why": "Avere: avrò — будущее; avrei — condizionale."
+   "why": "Avere: avrò — будущее; avrei — condizionale.",
+   "ref": "01.html#futuro-semplice:~:text=Короткие%20и%20неправильные%20основы:,tenere%20—%20terrò"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "sarò"
    ],
    "ru": "Когда вырасту, буду врачом.",
-   "why": "Essere в будущем — sarò. После quando о будущем итальянец ставит futuro."
+   "why": "Essere в будущем — sarò. После quando о будущем итальянец ставит futuro.",
+   "ref": "01.html#futuro-semplice:~:text=Короткие%20и%20неправильные%20основы:,tenere%20—%20terrò"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "Vorrei"
    ],
    "ru": "Я бы хотел кофе, пожалуйста.",
-   "why": "Вежливая просьба — condizionale vorrei."
+   "why": "Вежливая просьба — condizionale vorrei.",
+   "ref": "02.html#значения:~:text=Vorrei%20un%20caffè"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "Potresti"
    ],
    "ru": "Ты не мог бы мне помочь?",
-   "why": "Вежливая просьба: potresti. Основа potr-."
+   "why": "Вежливая просьба: potresti. Основа potr-.",
+   "ref": "02.html#значения:~:text=Вежливая%20просьба"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "parlerei"
    ],
    "ru": "На твоём месте я бы с ним поговорил.",
-   "why": "У глаголов на -are в futuro и condizionale a → e: parlerei."
+   "why": "У глаголов на -are в futuro и condizionale a → e: parlerei.",
+   "ref": "02.html#condizionale-semplice:~:text=parlerei"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "mangeremo"
    ],
    "ru": "Сегодня вечером мы будем есть пиццу.",
-   "why": "Mangiare теряет i: mangerò, mangeremo."
+   "why": "Mangiare теряет i: mangerò, mangeremo.",
+   "ref": "01.html#futuro-semplice:~:text=Основа%20берётся%20от%20инфинитива:,(comincerò%2C%20mangerò"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "verrò"
    ],
    "ru": "Завтра я приду к тебе в гости.",
-   "why": "Venire: основа verr- (verrò, verrai)."
+   "why": "Venire: основа verr- (verrò, verrai).",
+   "ref": "01.html#futuro-semplice:~:text=Короткие%20и%20неправильные%20основы:,tenere%20—%20terrò"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "sarà"
    ],
    "ru": "Не знаю, где Марко: наверное, дома.",
-   "why": "Futuro выражает предположение о настоящем: sarà a casa."
+   "why": "Futuro выражает предположение о настоящем: sarà a casa.",
+   "ref": "01.html#futuro-semplice:~:text=предположение%20о%20настоящем:,Наверное%2C%20дома"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "sarebbe venuto"
    ],
    "ru": "Он сказал, что придёт на следующий день.",
-   "why": "Будущее в прошедшем по-итальянски — condizionale composto."
+   "why": "Будущее в прошедшем по-итальянски — condizionale composto.",
+   "ref": "02.html#futuro-nel-passato-sarebbe-venuto:~:text=В%20пересказе%20прошлого%20итальянский,прошлого%20момента"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "Sarebbe"
    ],
    "ru": "Было бы здорово поехать на море!",
-   "why": "Мечта, «было бы» — condizionale sarebbe."
+   "why": "Мечта, «было бы» — condizionale sarebbe.",
+   "ref": "02.html#значения:~:text=Желание,бы%20хотел%20кофе"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "si sarebbe"
    ],
    "ru": "По данным газеты, министр подал в отставку.",
-   "why": "Condizionale передаёт непроверенную информацию: «якобы»."
+   "why": "Condizionale передаёт непроверенную информацию: «якобы».",
+   "ref": "02.html#значения:~:text=Сомнение%2C%20слух,уйдёт%20в%20отставку"
   },
   {
    "id": "form-001",
@@ -209,7 +221,8 @@
     "pioverà"
    ],
    "ru": "Завтра будет дождь.",
-   "why": "Piovere → pioverà."
+   "why": "Piovere → pioverà.",
+   "ref": "01.html#futuro-semplice:~:text=будущее:%20Domani%20pioverà.%20—%20Завтра%20будет%20дождь"
   },
   {
    "id": "form-002",
@@ -219,7 +232,8 @@
     "finirò"
    ],
    "ru": "Через час я закончу.",
-   "why": "Futuro от finire: finirò, без -isc-."
+   "why": "Futuro от finire: finirò, без -isc-.",
+   "ref": "01.html#futuro-semplice:~:text=Основа%20берётся%20от%20инфинитива:,(comincerò%2C%20mangerò"
   },
   {
    "id": "form-003",
@@ -229,7 +243,8 @@
     "vedrai"
    ],
    "ru": "Когда увидишь Луку, передай привет.",
-   "why": "Vedere сокращает основу: vedr-."
+   "why": "Vedere сокращает основу: vedr-.",
+   "ref": "01.html#futuro-semplice:~:text=Короткие%20и%20неправильные%20основы:,tenere%20—%20terrò"
   },
   {
    "id": "form-004",
@@ -239,7 +254,8 @@
     "farete"
    ],
    "ru": "Что вы будете делать этим летом?",
-   "why": "Fare: farò, farai, farà, faremo, farete, faranno."
+   "why": "Fare: farò, farai, farà, faremo, farete, faranno.",
+   "ref": "01.html#futuro-semplice:~:text=Короткие%20и%20неправильные%20основы:,tenere%20—%20terrò"
   },
   {
    "id": "form-005",
@@ -249,7 +265,8 @@
     "Dovresti"
    ],
    "ru": "Тебе следовало бы больше заниматься.",
-   "why": "Dovere: dovr- → dovresti, совет."
+   "why": "Dovere: dovr- → dovresti, совет.",
+   "ref": "02.html#значения:~:text=Dovresti%20dormire%20di%20più"
   },
   {
    "id": "form-006",
@@ -259,7 +276,8 @@
     "piacerebbe"
    ],
    "ru": "Мы бы с удовольствием пошли с вами.",
-   "why": "Piacere в condizionale — piacerebbe (подлежащее — «пойти»)."
+   "why": "Piacere в condizionale — piacerebbe (подлежащее — «пойти»).",
+   "ref": "13.html#piacere-формы-и-время:~:text=Мне%20понравится.-,condizionale,/%20хотелось%20бы"
   },
   {
    "id": "form-007",
@@ -269,7 +287,8 @@
     "direi"
    ],
    "ru": "На твоём месте я бы этого не говорил.",
-   "why": "Dire в condizionale — direi."
+   "why": "Dire в condizionale — direi.",
+   "ref": "02.html#condizionale-semplice:~:text=Неправильные%20основы%20те%20же%2C,farei%2C%20berrei"
   },
   {
    "id": "form-008",
@@ -279,7 +298,8 @@
     "rimarranno"
    ],
    "ru": "Они останутся здесь до понедельника.",
-   "why": "Rimanere: основа rimarr- (rimarrò, rimarranno)."
+   "why": "Rimanere: основа rimarr- (rimarrò, rimarranno).",
+   "ref": "01.html#futuro-semplice:~:text=Короткие%20и%20неправильные%20основы:,tenere%20—%20terrò"
   },
   {
    "id": "form-009",
@@ -289,7 +309,8 @@
     "Berrei"
    ],
    "ru": "Я бы с удовольствием выпил бокал вина.",
-   "why": "Bere: основа berr- → berrei."
+   "why": "Bere: основа berr- → berrei.",
+   "ref": "02.html#condizionale-semplice:~:text=Неправильные%20основы%20те%20же%2C,farei%2C%20berrei"
   },
   {
    "id": "form-010",
@@ -299,7 +320,8 @@
     "pagherò"
    ],
    "ru": "Я заплачу тебе завтра.",
-   "why": "Перед e добавляется h: pagherò."
+   "why": "Перед e добавляется h: pagherò.",
+   "ref": "01.html#futuro-semplice:~:text=Основа%20берётся%20от%20инфинитива:,(comincerò%2C%20mangerò"
   },
   {
    "id": "form-011",
@@ -309,7 +331,8 @@
     "avrai"
    ],
    "ru": "Я уверен, что у тебя всё получится.",
-   "why": "Avere → avrai."
+   "why": "Avere → avrai.",
+   "ref": "01.html#futuro-semplice:~:text=Короткие%20и%20неправильные%20основы:,tenere%20—%20terrò"
   },
   {
    "id": "form-012",
@@ -319,7 +342,8 @@
     "verrei"
    ],
    "ru": "Если бы мог, я бы сразу пришёл.",
-   "why": "Venire в condizionale — verrei."
+   "why": "Venire в condizionale — verrei.",
+   "ref": "02.html#ловушки:~:text=Не%20ставьте%20condizionale%20после,potessi%2C%20verrei"
   },
   {
    "id": "translate-001",
@@ -330,7 +354,8 @@
     "Vorrei un tè, per favore.",
     "Io vorrei un tè."
    ],
-   "why": "Вежливое «хотел бы» — vorrei."
+   "why": "Вежливое «хотел бы» — vorrei.",
+   "ref": "02.html#значения:~:text=Желание,бы%20хотел%20кофе"
   },
   {
    "id": "translate-002",
@@ -342,7 +367,8 @@
     "Andremo in Italia d'estate.",
     "D'estate andremo in Italia."
    ],
-   "why": "Andare в будущем: andremo."
+   "why": "Andare в будущем: andremo.",
+   "ref": "01.html#futuro-semplice:~:text=Короткие%20и%20неправильные%20основы:,tenere%20—%20terrò"
   },
   {
    "id": "translate-003",
@@ -351,7 +377,8 @@
    "a": [
     "Potresti chiudere la finestra?"
    ],
-   "why": "Просьба — condizionale potresti."
+   "why": "Просьба — condizionale potresti.",
+   "ref": "02.html#значения:~:text=Вежливая%20просьба"
   },
   {
    "id": "translate-004",
@@ -361,7 +388,8 @@
     "Avrà trent'anni.",
     "Avrà trenta anni."
    ],
-   "why": "Futuro для предположения: avrà."
+   "why": "Futuro для предположения: avrà.",
+   "ref": "01.html#futuro-semplice:~:text=предположение%20о%20настоящем:,Наверное%2C%20дома"
   }
  ]
 }

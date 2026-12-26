@@ -30,7 +30,8 @@
     "diventata"
    ],
    "ru": "Моя сестра стала врачом.",
-   "why": "Профессия — diventare."
+   "why": "Профессия — diventare.",
+   "ref": "15.html#стать:~:text=Пример%20и%20перевод-,diventare,стало%20грустно"
   },
   {
    "id": "choose-002",
@@ -45,7 +46,8 @@
     "fatto"
    ],
    "ru": "Пойдём, уже поздно.",
-   "why": "Farsi tardi — «становиться поздно»."
+   "why": "Farsi tardi — «становиться поздно».",
+   "ref": "15.html#стать:~:text=стал%20королём.-,farsi,принарядилась"
   },
   {
    "id": "choose-003",
@@ -60,7 +62,8 @@
     "rimasto"
    ],
    "ru": "Я потерял дар речи.",
-   "why": "Rimanere — оказаться в состоянии после события."
+   "why": "Rimanere — оказаться в состоянии после события.",
+   "ref": "15.html#стать:~:text=rimanere%20/%20restare,осталась%20вдовой"
   },
   {
    "id": "choose-004",
@@ -75,7 +78,8 @@
     "diventato"
    ],
    "ru": "Он покраснел от стыда.",
-   "why": "Цвет лица — diventare rosso."
+   "why": "Цвет лица — diventare rosso.",
+   "ref": "15.html#стать:~:text=Пример%20и%20перевод-,diventare,стало%20грустно"
   },
   {
    "id": "choose-005",
@@ -90,7 +94,8 @@
     "diventata"
    ],
    "ru": "С этим фильмом она стала знаменитой.",
-   "why": "Новое качество — diventare."
+   "why": "Новое качество — diventare.",
+   "ref": "15.html#стать:~:text=Пример%20и%20перевод-,diventare,стало%20грустно"
   },
   {
    "id": "choose-006",
@@ -105,7 +110,8 @@
     "venuta"
    ],
    "ru": "Мне захотелось есть.",
-   "why": "Venire fame, sete, sonno — «захотелось»."
+   "why": "Venire fame, sete, sonno — «захотелось».",
+   "ref": "15.html#часто-употребляемые-фразы:~:text=Mi%20è%20venuto%20sonno.%20—%20Мне%20захотелось%20спать"
   },
   {
    "id": "choose-007",
@@ -120,7 +126,8 @@
     "rimasta"
    ],
    "ru": "Она овдовела совсем молодой.",
-   "why": "Rimanere vedova — овдоветь."
+   "why": "Rimanere vedova — овдоветь.",
+   "ref": "15.html#стать:~:text=rimanere%20/%20restare,осталась%20вдовой"
   },
   {
    "id": "choose-008",
@@ -135,7 +142,8 @@
     "cominciato"
    ],
    "ru": "Стал идти дождь.",
-   "why": "«Стать» + действие — cominciare a."
+   "why": "«Стать» + действие — cominciare a.",
+   "ref": "07.html#глаголы-с-двумя-вспомогательными:~:text=cominciare,Я%20начал%20фильм"
   },
   {
    "id": "translate-001",
@@ -148,7 +156,8 @@
     "È diventato professore.",
     "È diventato maestro."
    ],
-   "why": "Профессия — diventare."
+   "why": "Профессия — diventare.",
+   "ref": "15.html#стать:~:text=Пример%20и%20перевод-,diventare,стало%20грустно"
   },
   {
    "id": "translate-002",
@@ -160,7 +169,8 @@
     "Sta diventando freddo.",
     "Fa sempre più freddo."
    ],
-   "why": "О погоде: comincia a fare freddo."
+   "why": "О погоде: comincia a fare freddo.",
+   "ref": "15.html#часто-употребляемые-фразы:~:text=Si%20sta%20facendo%20buio.%20—%20Темнеет"
   },
   {
    "id": "translate-003",
@@ -169,7 +179,8 @@
    "a": [
     "Mi è venuto sonno."
    ],
-   "why": "Venire sonno: сон «приходит»."
+   "why": "Venire sonno: сон «приходит».",
+   "ref": "15.html#часто-употребляемые-фразы:~:text=Mi%20è%20venuto%20sonno.%20—%20Мне%20захотелось%20спать"
   }
  ]
 }

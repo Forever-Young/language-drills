@@ -34,7 +34,8 @@
     "hätte"
    ],
    "ru": "Если бы у меня было время, я бы пошёл с вами.",
-   "why": "Нереальное условие — Konjunktiv II: hätte."
+   "why": "Нереальное условие — Konjunktiv II: hätte.",
+   "ref": "16.html#три-типа-условий:~:text=Нереальное%20(настоящее),время%2C%20я%20бы%20пришёл"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "wäre"
    ],
    "ru": "Если бы я был богат, я бы путешествовал.",
-   "why": "Sein в Konjunktiv II — wäre."
+   "why": "Sein в Konjunktiv II — wäre.",
+   "ref": "03.html#где-нужен-konjunktiv-ii:~:text=Wenn%20ich%20reich%20wäre%2C%20würde,бы%20купил%20дом"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "Könnten"
    ],
    "ru": "Не могли бы вы мне помочь?",
-   "why": "Вежливая просьба — könnten."
+   "why": "Вежливая просьба — könnten.",
+   "ref": "03.html#где-нужен-konjunktiv-ii:~:text=Können%20Sie%20mir%20helfen?%20—%20Вы,вы%20мне%20помочь"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "hätte"
    ],
    "ru": "Я бы выпил кофе.",
-   "why": "Вежливый заказ — ich hätte gern."
+   "why": "Вежливый заказ — ich hätte gern.",
+   "ref": "03.html#типичные-ошибки:~:text=Пропущенный%20Konjunktiv%20вежливости,Ich%20hätte%20gern"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "möchte"
    ],
    "ru": "Я хотел бы забронировать номер.",
-   "why": "Möchte — Konjunktiv II от mögen, вежливое «хотел бы»."
+   "why": "Möchte — Konjunktiv II от mögen, вежливое «хотел бы».",
+   "ref": "03.html#где-нужен-konjunktiv-ii:~:text=Ich%20möchte%20einen%20Tee.%20—%20Я%20хочу,—%20Мне%20бы%20чаю"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "würde"
    ],
    "ru": "На твоём месте я бы пошёл к врачу.",
-   "why": "Совет — würde + инфинитив."
+   "why": "Совет — würde + инфинитив.",
+   "ref": "03.html#где-нужен-konjunktiv-ii:~:text=An%20deiner%20Stelle%20würde%20ich,я%20бы%20не%20ждал"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "würde"
    ],
    "ru": "Если бы не дождь, мы бы пошли гулять.",
-   "why": "У большинства глаголов — würde + инфинитив."
+   "why": "У большинства глаголов — würde + инфинитив.",
+   "ref": "03.html#konjunktiv-ii:~:text=В%20остальных%20случаях%20в%20речи,бы%20мне%20помог"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "hätte"
    ],
    "ru": "Если бы я это знал, я бы пришёл.",
-   "why": "Прошлое: hätte / wäre + Partizip II."
+   "why": "Прошлое: hätte / wäre + Partizip II.",
+   "ref": "16.html#нереальное-условие-прошлое:~:text=Wenn%20ich%20das%20gewusst%20hätte%2C,бы%20не%20пришёл"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "wäre"
    ],
    "ru": "Если бы я это знал, я бы пришёл.",
-   "why": "Kommen — с sein: wäre gekommen."
+   "why": "Kommen — с sein: wäre gekommen.",
+   "ref": "16.html#нереальное-условие-прошлое:~:text=Wenn%20ich%20das%20gewusst%20hätte%2C,бы%20не%20пришёл"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "hättest"
    ],
    "ru": "Тебе следовало прийти раньше.",
-   "why": "Упрёк: hätte + инфинитив + sollen."
+   "why": "Упрёк: hätte + инфинитив + sollen.",
+   "ref": "16.html#нереальное-условие-прошлое:~:text=Модальные:%20Du%20hättest%20ihn%20anrufen,Я%20мог%20бы%20уйти"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "hätte"
    ],
    "ru": "Если бы у меня было больше времени!",
-   "why": "Желание — Konjunktiv II."
+   "why": "Желание — Konjunktiv II.",
+   "ref": "03.html#конъюнктив:~:text=Пример-,Konjunktiv%20II,время%2C%20я%20бы%20пришёл"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "wäre"
    ],
    "ru": "Он делает вид, будто болен.",
-   "why": "Als ob / als — Konjunktiv II."
+   "why": "Als ob / als — Konjunktiv II.",
+   "ref": "03.html#где-нужен-konjunktiv-ii:~:text=5.%20Сравнение%20«как%20будто».%20als,будто%20всё%20знает"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "bleiben"
    ],
    "ru": "Если завтра пойдёт дождь, мы останемся дома.",
-   "why": "Реальное условие — индикатив."
+   "why": "Реальное условие — индикатив.",
+   "ref": "16.html#три-типа-условий:~:text=Реальное,останусь%20дома"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "wäre"
    ],
    "ru": "Было бы здорово, если бы ты пошёл с нами.",
-   "why": "«Было бы» — wäre."
+   "why": "«Было бы» — wäre.",
+   "ref": "16.html#нереальное-условие-настоящее-и-будущее:~:text=Без%20wenn:%20Hätte%20ich%20Zeit%2C%20käme,тобой%2C%20пошёл%20бы"
   },
   {
    "id": "form-001",
@@ -239,7 +253,8 @@
     "wäre"
    ],
    "ru": "Будь я на твоём месте, я бы этого не делал.",
-   "why": "Sein → wäre."
+   "why": "Sein → wäre.",
+   "ref": "16.html#нереальное-условие-настоящее-и-будущее:~:text=Wenn%20ich%20du%20wäre%2C%20…,этого%20делать"
   },
   {
    "id": "form-002",
@@ -249,7 +264,8 @@
     "Könntest"
    ],
    "ru": "Не мог бы ты дать мне соль?",
-   "why": "Können → könntest."
+   "why": "Können → könntest.",
+   "ref": "03.html#konjunktiv-ii:~:text=könntest"
   },
   {
    "id": "form-003",
@@ -259,7 +275,8 @@
     "würden"
    ],
    "ru": "Мы бы с удовольствием пришли.",
-   "why": "Würden + инфинитив."
+   "why": "Würden + инфинитив.",
+   "ref": "16.html#нереальное-условие-настоящее-и-будущее:~:text=Wenn%20wir%20mehr%20Geld%20hätten%2C,путешествовали%20бы"
   },
   {
    "id": "form-004",
@@ -269,7 +286,8 @@
     "hätte"
    ],
    "ru": "Если бы у него были деньги, он купил бы машину.",
-   "why": "Haben → hätte."
+   "why": "Haben → hätte.",
+   "ref": "03.html#типичные-ошибки:~:text=Wenn%20ich%20würde%20Zeit%20haben%20…,ich%20Zeit%20hätte"
   },
   {
    "id": "form-005",
@@ -279,7 +297,8 @@
     "solltest"
    ],
    "ru": "Тебе следовало бы меньше работать.",
-   "why": "Совет — solltest."
+   "why": "Совет — solltest.",
+   "ref": "03.html#где-нужен-konjunktiv-ii:~:text=4.%20Совет.%20Du%20solltest%20zum%20Arzt,сходить%20к%20врачу"
   },
   {
    "id": "form-006",
@@ -289,7 +308,8 @@
     "wüsste"
    ],
    "ru": "Если бы я это знал, я бы тебе сказал.",
-   "why": "Wissen → wüsste."
+   "why": "Wissen → wüsste.",
+   "ref": "03.html#konjunktiv-ii:~:text=Формой%20Konjunktiv%20II%20пользуются,было%20бы%20здорово"
   },
   {
    "id": "form-007",
@@ -299,7 +319,8 @@
     "wären"
    ],
    "ru": "Если бы мы выехали раньше, успели бы на поезд.",
-   "why": "Losfahren — с sein: wären losgefahren."
+   "why": "Losfahren — с sein: wären losgefahren.",
+   "ref": "03.html#konjunktiv-ii:~:text=wären"
   },
   {
    "id": "form-008",
@@ -309,7 +330,8 @@
     "hätte"
    ],
    "ru": "Я бы этого не сделал.",
-   "why": "Прошлое: hätte + Partizip II."
+   "why": "Прошлое: hätte + Partizip II.",
+   "ref": "16.html#нереальное-условие-прошлое:~:text=В%20обеих%20частях%20—%20hätte%20/%20wäre,навестил%20тебя"
   },
   {
    "id": "form-009",
@@ -319,7 +341,8 @@
     "Dürfte"
    ],
    "ru": "Можно на минутку вас побеспокоить?",
-   "why": "Очень вежливо — dürfte."
+   "why": "Очень вежливо — dürfte.",
+   "ref": "05.html#dürfen:~:text=вежливая%20просьба,чём%20спросить"
   },
   {
    "id": "form-010",
@@ -329,7 +352,8 @@
     "gäbe"
    ],
    "ru": "Была бы ещё одна возможность.",
-   "why": "Geben → gäbe."
+   "why": "Geben → gäbe.",
+   "ref": "03.html#konjunktiv-ii:~:text=Формой%20Konjunktiv%20II%20пользуются,было%20бы%20здорово"
   },
   {
    "id": "translate-001",
@@ -341,7 +365,8 @@
     "Wenn ich es gewusst hätte, hätte ich es dir gesagt.",
     "Wenn ich das wüsste, würde ich es dir sagen."
    ],
-   "why": "Настоящее: wüsste … würde; прошлое: hätte gewusst … hätte gesagt."
+   "why": "Настоящее: wüsste … würde; прошлое: hätte gewusst … hätte gesagt.",
+   "ref": "16.html#три-типа-условий:~:text=Нереальное%20(настоящее),время%2C%20я%20бы%20пришёл"
   },
   {
    "id": "translate-002",
@@ -353,7 +378,8 @@
     "Ich hätte gerne einen Kaffee.",
     "Ich möchte gern einen Kaffee."
    ],
-   "why": "Вежливо — hätte gern или möchte."
+   "why": "Вежливо — hätte gern или möchte.",
+   "ref": "03.html#где-нужен-konjunktiv-ii:~:text=Ich%20möchte%20einen%20Tee.%20—%20Я%20хочу,—%20Мне%20бы%20чаю"
   },
   {
    "id": "translate-003",
@@ -364,7 +390,8 @@
     "Könnten Sie das bitte wiederholen?",
     "Könnten Sie bitte wiederholen?"
    ],
-   "why": "Könnten — вежливая просьба."
+   "why": "Könnten — вежливая просьба.",
+   "ref": "05.html#können:~:text=просьба%20(Konj.%20II),вы%20повторить"
   }
  ]
 }

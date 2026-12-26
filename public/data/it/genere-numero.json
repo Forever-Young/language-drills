@@ -34,7 +34,8 @@
     "un"
    ],
    "ru": "Это трудная задача.",
-   "why": "Problema — мужского рода, хотя на -a: un problema, i problemi."
+   "why": "Problema — мужского рода, хотя на -a: un problema, i problemi.",
+   "ref": "19.html#род:~:text=Греческие%20на%20%2Dma,programma%2C%20il%20tema"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "caldo"
    ],
    "ru": "Климат здесь жаркий.",
-   "why": "Clima — мужского рода, хотя на -a."
+   "why": "Clima — мужского рода, хотя на -a.",
+   "ref": "19.html#род:~:text=Греческие%20на%20%2Dma,programma%2C%20il%20tema"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "fredda"
    ],
    "ru": "У меня холодная рука.",
-   "why": "La mano — женского рода, хотя на -o."
+   "why": "La mano — женского рода, хотя на -o.",
+   "ref": "19.html#неправильные-множественные:~:text=la%20mano,le%20mani"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "mani"
    ],
    "ru": "У меня болят руки.",
-   "why": "La mano → le mani."
+   "why": "La mano → le mani.",
+   "ref": "19.html#неправильные-множественные:~:text=la%20mano,le%20mani"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "uova"
    ],
    "ru": "Я купил дюжину яиц.",
-   "why": "L'uovo → le uova: мн. ч. на -a, женского рода."
+   "why": "L'uovo → le uova: мн. ч. на -a, женского рода.",
+   "ref": "19.html#мужской-род-с-женским-мн.-числом-на--a:~:text=Некоторые%20слова%20мужского%20рода,(стены%20города"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "fresche"
    ],
    "ru": "Яйца свежие.",
-   "why": "Le uova — женского рода мн. ч., поэтому fresche."
+   "why": "Le uova — женского рода мн. ч., поэтому fresche.",
+   "ref": "19.html#мужской-род-с-женским-мн.-числом-на--a:~:text=Некоторые%20слова%20мужского%20рода,(стены%20города"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "città"
    ],
    "ru": "Я побывал во многих итальянских городах.",
-   "why": "Слова с ударением на последнем слоге не меняются: la città → le città."
+   "why": "Слова с ударением на последнем слоге не меняются: la città → le città.",
+   "ref": "19.html#множественное-число:~:text=ударная%20гласная%2C%20сокращения%2C,l’auto%20→%20le%20auto"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "rotta"
    ],
    "ru": "Радио сломалось.",
-   "why": "La radio — женского рода, хотя на -o; во мн. ч. не меняется."
+   "why": "La radio — женского рода, хотя на -o; во мн. ч. не меняется.",
+   "ref": "19.html#слова-с-неправильным-числом:~:text=Сокращённые,cinema%20→%20i%20cinema"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "bella"
    ],
    "ru": "Фотография красивая.",
-   "why": "La foto — женского рода (от fotografia)."
+   "why": "La foto — женского рода (от fotografia).",
+   "ref": "19.html#слова-с-неправильным-числом:~:text=Сокращённые,cinema%20→%20i%20cinema"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "belle"
    ],
    "ru": "Фотографии красивые.",
-   "why": "Foto во мн. ч. не меняется: le foto."
+   "why": "Foto во мн. ч. не меняется: le foto.",
+   "ref": "19.html#слова-с-неправильным-числом:~:text=Сокращённые,cinema%20→%20i%20cinema"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "amici"
    ],
    "ru": "Мои друзья живут в Неаполе.",
-   "why": "Amico → amici (звук «ч»)."
+   "why": "Amico → amici (звук «ч»).",
+   "ref": "19.html#особые-случаи:~:text=Исключения,greco%20→%20greci"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "parenti"
    ],
    "ru": "Завтра приезжают родственники жены.",
-   "why": "Il parente → i parenti: -e → -i."
+   "why": "Il parente → i parenti: -e → -i.",
+   "ref": "19.html#множественное-число"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "testa"
    ],
    "ru": "У меня болит голова.",
-   "why": "La testa — голова; il testo — текст."
+   "why": "La testa — голова; il testo — текст.",
+   "ref": "20.html#когда-артикль-нужен:~:text=Части%20тела%2C%20одежда,болит%20голова"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "serio"
    ],
    "ru": "Тема фильма серьёзная.",
-   "why": "Tema — мужского рода, хотя на -a."
+   "why": "Tema — мужского рода, хотя на -a.",
+   "ref": "19.html#род:~:text=Греческие%20на%20%2Dma,programma%2C%20il%20tema"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "pittrice"
    ],
    "ru": "Моя сестра художница.",
-   "why": "Pittore → pittrice: -tore → -trice."
+   "why": "Pittore → pittrice: -tore → -trice.",
+   "ref": "19.html#женский-род-профессий:~:text=la%20pittrice"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "cantante"
    ],
    "ru": "Моя подруга хорошая певица.",
-   "why": "Слова на -nte одинаковы в обоих родах: il / la cantante."
+   "why": "Слова на -nte одинаковы в обоих родах: il / la cantante.",
+   "ref": "19.html#больше-о-роде:~:text=il%20cantante%20/%20la%20cantante"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "nuovo"
    ],
    "ru": "Программа новая.",
-   "why": "Programma — мужского рода, как problema, tema, sistema."
+   "why": "Programma — мужского рода, как problema, tema, sistema.",
+   "ref": "19.html#род:~:text=Греческие%20на%20%2Dma,programma%2C%20il%20tema"
   },
   {
    "id": "form-001",
@@ -284,7 +301,8 @@
     "medici"
    ],
    "ru": "Врачи приехали.",
-   "why": "Medico → medici: ударение на третьем от конца слоге — -ci."
+   "why": "Medico → medici: ударение на третьем от конца слоге — -ci.",
+   "ref": "19.html#особые-случаи:~:text=co%20→%20%2Dci%2C%20если%20ударение%20на,→%20i%20simpatici"
   },
   {
    "id": "form-002",
@@ -294,7 +312,8 @@
     "tedeschi"
    ],
    "ru": "Я видел в Риме много немцев.",
-   "why": "Tedesco → tedeschi: ударение на предпоследнем — -chi."
+   "why": "Tedesco → tedeschi: ударение на предпоследнем — -chi.",
+   "ref": "19.html#особые-случаи:~:text=co%20→%20%2Dchi%2C%20%2Dgo%20→%20%2Dghi%2C%20если,lago%20→%20i%20laghi"
   },
   {
    "id": "form-003",
@@ -304,7 +323,8 @@
     "laghi"
    ],
    "ru": "Северные озёра очень красивы.",
-   "why": "Lago → laghi: h сохраняет звук «г»."
+   "why": "Lago → laghi: h сохраняет звук «г».",
+   "ref": "19.html#множественное-число-сложные-случаи:~:text=lago%20→%20laghi%2C%20luogo%20→%20luoghi"
   },
   {
    "id": "form-004",
@@ -314,7 +334,8 @@
     "amiche"
    ],
    "ru": "Подруги Анны милые.",
-   "why": "Amica → amiche."
+   "why": "Amica → amiche.",
+   "ref": "19.html#множественное-число-сложные-случаи:~:text=amica%20→%20amiche%2C%20riga%20→%20righe"
   },
   {
    "id": "form-005",
@@ -324,7 +345,8 @@
     "braccia"
    ],
    "ru": "У меня две сильные руки.",
-   "why": "Il braccio → le braccia."
+   "why": "Il braccio → le braccia.",
+   "ref": "19.html#мужской-род-с-женским-мн.-числом-на--a:~:text=Некоторые%20слова%20мужского%20рода,(стены%20города"
   },
   {
    "id": "form-006",
@@ -334,7 +356,8 @@
     "dita"
    ],
    "ru": "У меня длинные пальцы.",
-   "why": "Il dito → le dita."
+   "why": "Il dito → le dita.",
+   "ref": "19.html#мужской-род-с-женским-мн.-числом-на--a:~:text=Некоторые%20слова%20мужского%20рода,(стены%20города"
   },
   {
    "id": "form-007",
@@ -344,7 +367,8 @@
     "uomini"
    ],
    "ru": "В машине трое мужчин.",
-   "why": "Uomo → uomini — неправильная форма."
+   "why": "Uomo → uomini — неправильная форма.",
+   "ref": "19.html#неправильные-множественные:~:text=l’uomo,gli%20uomini"
   },
   {
    "id": "form-008",
@@ -354,7 +378,8 @@
     "paia"
    ],
    "ru": "Я купил две пары обуви.",
-   "why": "Il paio → le paia."
+   "why": "Il paio → le paia.",
+   "ref": "19.html#неправильные-множественные:~:text=le%20ali-,il%20paio,le%20paia"
   },
   {
    "id": "form-009",
@@ -364,7 +389,8 @@
     "farmacie"
    ],
    "ru": "Аптеки закрыты.",
-   "why": "Farmacia → farmacie: ударное -ia сохраняет i."
+   "why": "Farmacia → farmacie: ударное -ia сохраняет i.",
+   "ref": "19.html#особые-случаи:~:text=cia%20/%20%2Dgia%20→%20%2Dcie%20/%20%2Dgie%2C%20если,→%20le%20camicie"
   },
   {
    "id": "form-010",
@@ -374,7 +400,8 @@
     "problemi"
    ],
    "ru": "Проблем много.",
-   "why": "Il problema → i problemi."
+   "why": "Il problema → i problemi.",
+   "ref": "19.html#множественное-число:~:text=a%20(м.),turista%20→%20i%20turisti"
   },
   {
    "id": "form-011",
@@ -384,7 +411,8 @@
     "articoli"
    ],
    "ru": "Я прочитал две интересные статьи.",
-   "why": "L'articolo → gli articoli."
+   "why": "L'articolo → gli articoli.",
+   "ref": "19.html#множественное-число"
   },
   {
    "id": "translate-001",
@@ -394,7 +422,8 @@
     "Questi sono i miei amici.",
     "Sono i miei amici."
    ],
-   "why": "Amico → amici."
+   "why": "Amico → amici.",
+   "ref": "19.html#особые-случаи:~:text=Исключения,greco%20→%20greci"
   },
   {
    "id": "translate-002",
@@ -403,7 +432,8 @@
    "a": [
     "Ho due mani."
    ],
-   "why": "La mano → le mani."
+   "why": "La mano → le mani.",
+   "ref": "19.html#неправильные-множественные:~:text=la%20mano,le%20mani"
   }
  ]
 }

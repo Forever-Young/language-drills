@@ -34,7 +34,8 @@
     "sois"
    ],
    "ru": "Тебе нужно быть терпеливым.",
-   "why": "Être в subjonctif: que je sois, que tu sois."
+   "why": "Être в subjonctif: que je sois, que tu sois.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=qu’ils-,être,soient"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "ait"
    ],
    "ru": "Я хочу, чтобы он оказался прав.",
-   "why": "Avoir: qu'il ait."
+   "why": "Avoir: qu'il ait.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=ait"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "partions"
    ],
    "ru": "Нам надо уходить сейчас.",
-   "why": "Nous в subjonctif — -ions: que nous partions."
+   "why": "Nous в subjonctif — -ions: que nous partions.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=Основа%20—%20форма%20ils%20présent,nous%20buvions"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "puisse"
    ],
    "ru": "Сомневаюсь, что она сможет прийти.",
-   "why": "Pouvoir: qu'elle puisse."
+   "why": "Pouvoir: qu'elle puisse.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=fassent-,pouvoir,puissent"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "fasses"
    ],
    "ru": "Тебе нужно сделать уроки.",
-   "why": "Faire: que je fasse, que tu fasses."
+   "why": "Faire: que je fasse, que tu fasses.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=fasses"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "soit"
    ],
    "ru": "Хотя уже поздно, я ещё работаю.",
-   "why": "Bien que — всегда subjonctif."
+   "why": "Bien que — всегда subjonctif.",
+   "ref": "10.html#таблица-самых-частых-союзов:~:text=его%20не%20увидел.-,bien%20que%2C%20quoique,устал%2C%20он%20работает"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "soyez"
    ],
    "ru": "Я рад, что вы здесь.",
-   "why": "Чувство + que → subjonctif: que vous soyez."
+   "why": "Чувство + que → subjonctif: que vous soyez.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=soyez"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "aille"
    ],
    "ru": "Мне нужно сходить в банк.",
-   "why": "Aller: que j'aille, que nous allions."
+   "why": "Aller: que j'aille, que nous allions.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=aller,aillent"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "saches"
    ],
    "ru": "Я хочу, чтобы ты знал правду.",
-   "why": "Savoir: que je sache."
+   "why": "Savoir: que je sache.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=saches"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "aies été"
    ],
    "ru": "Мне жаль, что ты болел.",
-   "why": "Действие раньше — subjonctif passé: que tu aies été."
+   "why": "Действие раньше — subjonctif passé: que tu aies été.",
+   "ref": "03.html#subjonctif-passé:~:text=avoir%20/%20être%20в%20subjonctif%20présent,qu’elle%20soit%20partie"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "soit parti"
    ],
    "ru": "Возможно, он уже ушёл.",
-   "why": "Возможность + действие раньше — subjonctif passé."
+   "why": "Возможность + действие раньше — subjonctif passé.",
+   "ref": "03.html#выбор-présent-или-passé:~:text=чтобы%20он%20пришёл.-,Раньше,Жалею%2C%20что%20он%20ушёл"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "sache"
    ],
    "ru": "Я ищу кого-нибудь, кто умеет говорить по-китайски.",
-   "why": "Человек пока неизвестен — subjonctif."
+   "why": "Человек пока неизвестен — subjonctif.",
+   "ref": "10.html#что-трудно:~:text=Если%20ищем%20что%2Dто%2C%20чего%20может,китайский.%20(indic"
   },
   {
    "id": "form-001",
@@ -209,7 +221,8 @@
     "viennes"
    ],
    "ru": "Тебе нужно прийти завтра.",
-   "why": "Venir: que je vienne, que nous venions."
+   "why": "Venir: que je vienne, que nous venions.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=vienne-,viennes"
   },
   {
    "id": "form-002",
@@ -219,7 +232,8 @@
     "preniez"
    ],
    "ru": "Я хочу, чтобы вы взяли такси.",
-   "why": "Prendre: que je prenne, que vous preniez."
+   "why": "Prendre: que je prenne, que vous preniez.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=Основа%20—%20форма%20ils%20présent,nous%20buvions"
   },
   {
    "id": "form-003",
@@ -229,7 +243,8 @@
     "finissent"
    ],
    "ru": "Им нужно закончить до полудня.",
-   "why": "Основа от ils finissent + -ent."
+   "why": "Основа от ils finissent + -ent.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=Основа%20—%20форма%20ils%20présent,nous%20buvions"
   },
   {
    "id": "form-004",
@@ -239,7 +254,8 @@
     "restes"
    ],
    "ru": "Я предпочитаю, чтобы ты остался здесь.",
-   "why": "-er: que tu restes."
+   "why": "-er: que tu restes.",
+   "ref": "03.html#сравнение-с-русским-английским-испанским-и-итальянским:~:text=Français-,Желание,que%20tu%20viennes"
   },
   {
    "id": "form-005",
@@ -249,7 +265,8 @@
     "soyons"
    ],
    "ru": "Нам нужно быть осторожными.",
-   "why": "Être: que nous soyons."
+   "why": "Être: que nous soyons.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=soyons"
   },
   {
    "id": "form-006",
@@ -259,7 +276,8 @@
     "pleuve"
    ],
    "ru": "Боюсь, что пойдёт дождь.",
-   "why": "Pleuvoir: qu'il pleuve; ne здесь не отрицание."
+   "why": "Pleuvoir: qu'il pleuve; ne здесь не отрицание.",
+   "ref": "31.html#отрицание-ne-pas-и-друзья:~:text=À%20moins%20qu’il%20ne%20pleuve"
   },
   {
    "id": "form-007",
@@ -269,7 +287,8 @@
     "fasse"
    ],
    "ru": "Мне надо сходить за продуктами.",
-   "why": "Faire: que je fasse."
+   "why": "Faire: que je fasse.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=aillent-,faire,fassent"
   },
   {
    "id": "form-008",
@@ -279,7 +298,8 @@
     "ait"
    ],
    "ru": "Я хочу, чтобы у неё было время.",
-   "why": "Avoir: qu'elle ait."
+   "why": "Avoir: qu'elle ait.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=ait"
   },
   {
    "id": "form-009",
@@ -289,7 +309,8 @@
     "partes"
    ],
    "ru": "Перед тем как ты уйдёшь, поедим.",
-   "why": "Avant que + subjonctif."
+   "why": "Avant que + subjonctif.",
+   "ref": "10.html#таблица-самых-частых-союзов:~:text=ушёл%2C%20я%20заплакал.-,avant%20que,пока%20он%20не%20ушёл"
   },
   {
    "id": "form-010",
@@ -299,7 +320,8 @@
     "compreniez"
    ],
    "ru": "Чтобы вы поняли, я повторю.",
-   "why": "Pour que + subjonctif."
+   "why": "Pour que + subjonctif.",
+   "ref": "10.html#таблица-самых-частых-союзов:~:text=он%20не%20придёт.-,pour%20que%2C%20afin%20que,тебя%20получилось"
   },
   {
    "id": "form-011",
@@ -309,7 +331,8 @@
     "aille"
    ],
    "ru": "Нам надо сходить на рынок.",
-   "why": "On = он по форме: qu'on aille."
+   "why": "On = он по форме: qu'on aille.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=aller,aillent"
   },
   {
    "id": "form-012",
@@ -319,7 +342,8 @@
     "veuille"
    ],
    "ru": "Не думаю, что он захочет прийти.",
-   "why": "Vouloir: qu'il veuille."
+   "why": "Vouloir: qu'il veuille.",
+   "ref": "03.html#présent-du-subjonctif-образование:~:text=sachent-,vouloir,veuillent"
   },
   {
    "id": "translate-001",
@@ -330,7 +354,8 @@
     "Tu dois partir.",
     "Il faut que tu t'en ailles."
    ],
-   "why": "Il faut que + subjonctif."
+   "why": "Il faut que + subjonctif.",
+   "ref": "09.html#falloir-и-devoir-надо-по-французски:~:text=Il%20faut%20que%20tu%20partes"
   },
   {
    "id": "translate-002",
@@ -339,7 +364,8 @@
    "a": [
     "Je veux que tu viennes."
    ],
-   "why": "Vouloir que + subjonctif."
+   "why": "Vouloir que + subjonctif.",
+   "ref": "03.html#сравнение-с-русским-английским-испанским-и-итальянским:~:text=je%20veux%20que%20tu%20viennes"
   },
   {
    "id": "translate-003",
@@ -349,7 +375,8 @@
     "Bien qu'il soit fatigué, il travaille.",
     "Quoiqu'il soit fatigué, il travaille."
    ],
-   "why": "Bien que — subjonctif."
+   "why": "Bien que — subjonctif.",
+   "ref": "10.html#таблица-самых-частых-союзов:~:text=его%20не%20увидел.-,bien%20que%2C%20quoique,устал%2C%20он%20работает"
   }
  ]
 }

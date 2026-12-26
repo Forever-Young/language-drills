@@ -30,7 +30,8 @@
     "als"
    ],
    "ru": "Он выше меня.",
-   "why": "После сравнительной степени — als."
+   "why": "После сравнительной степени — als.",
+   "ref": "26.html#типичные-ошибки:~:text=Er%20ist%20größer%20wie%20ich%20→%20größer%20als%20ich"
   },
   {
    "id": "choose-002",
@@ -45,7 +46,8 @@
     "wie"
    ],
    "ru": "Ей столько же лет, сколько мне.",
-   "why": "So… wie — равенство."
+   "why": "So… wie — равенство.",
+   "ref": "26.html#сравнение-als-wie-so-wie:~:text=После%20равенства%20—%20wie:%20so%20groß%20wie"
   },
   {
    "id": "choose-003",
@@ -60,7 +62,8 @@
     "desto"
    ],
    "ru": "Чем раньше, тем лучше.",
-   "why": "Je…, desto…"
+   "why": "Je…, desto…",
+   "ref": "26.html#чем-больше:~:text=je…%2C%20desto%20besser,раньше%2C%20тем%20лучше"
   },
   {
    "id": "choose-004",
@@ -75,7 +78,8 @@
     "immer"
    ],
    "ru": "Становится всё холоднее.",
-   "why": "Immer + сравнительная степень."
+   "why": "Immer + сравнительная степень.",
+   "ref": "26.html#чем-больше:~:text=immer%20+%20сравнительная%20степень,всё%20холоднее"
   },
   {
    "id": "choose-005",
@@ -90,7 +94,8 @@
     "beste"
    ],
    "ru": "Это лучший фильм года.",
-   "why": "Перед существительным — der beste."
+   "why": "Перед существительным — der beste.",
+   "ref": "26.html#superlativ:~:text=Атрибут:%20der%20/%20die%20/%20das%20+,schönsten%20Kleid"
   },
   {
    "id": "choose-006",
@@ -105,7 +110,8 @@
     "am liebsten"
    ],
    "ru": "Больше всего я люблю пиццу.",
-   "why": "Gern — lieber — am liebsten."
+   "why": "Gern — lieber — am liebsten.",
+   "ref": "26.html#наречия-и-gern:~:text=Ich%20esse%20am%20liebsten%20Pizza.%20—%20Я%20люблю%20плавать"
   },
   {
    "id": "choose-007",
@@ -120,7 +126,8 @@
     "lieber"
    ],
    "ru": "Чай я люблю больше, чем кофе.",
-   "why": "Gern → lieber."
+   "why": "Gern → lieber.",
+   "ref": "26.html#наречия-и-gern:~:text=Как%20выражать%20предпочтение:,охотнее%2C%20чем%20кофе"
   },
   {
    "id": "choose-008",
@@ -135,7 +142,8 @@
     "mehr"
    ],
    "ru": "У меня больше времени, чем у тебя.",
-   "why": "Mehr не склоняется; mehrere — «несколько»."
+   "why": "Mehr не склоняется; mehrere — «несколько».",
+   "ref": "26.html#нюансы-русскоязычных:~:text=Много»%20→%20viel%2C%20«больше»%20→%20mehr,weniger%20Geld"
   },
   {
    "id": "form-001",
@@ -145,7 +153,8 @@
     "wärmer"
    ],
    "ru": "Сегодня теплее, чем вчера.",
-   "why": "Умлаут: warm → wärmer."
+   "why": "Умлаут: warm → wärmer.",
+   "ref": "26.html#три-степени:~:text=wärmer"
   },
   {
    "id": "form-002",
@@ -155,7 +164,8 @@
     "besser"
    ],
    "ru": "Твоё предложение лучше моего.",
-   "why": "Gut → besser."
+   "why": "Gut → besser.",
+   "ref": "26.html#исключения:~:text=besser"
   },
   {
    "id": "form-003",
@@ -165,7 +175,8 @@
     "größer"
    ],
    "ru": "Берлин больше Гамбурга.",
-   "why": "Groß → größer."
+   "why": "Groß → größer.",
+   "ref": "26.html#сравнение-als-wie-so-wie:~:text=Komparativ%20+%20als,больше%20Гамбурга"
   },
   {
    "id": "form-004",
@@ -175,7 +186,8 @@
     "höher"
    ],
    "ru": "Башня выше церкви.",
-   "why": "Hoch → höher, без c."
+   "why": "Hoch → höher, без c.",
+   "ref": "26.html#исключения:~:text=höher"
   },
   {
    "id": "form-005",
@@ -185,7 +197,8 @@
     "schnellsten"
    ],
    "ru": "Он бегает быстрее всех.",
-   "why": "Am … -sten."
+   "why": "Am … -sten.",
+   "ref": "26.html#superlativ:~:text=Предикатив:%20am%20+%20%2Dsten:%20Er,быстрее%20всех"
   },
   {
    "id": "form-006",
@@ -195,7 +208,8 @@
     "längste"
    ],
    "ru": "Это самая длинная река Европы.",
-   "why": "Lang → der längste."
+   "why": "Lang → der längste.",
+   "ref": "26.html#три-степени:~:text=lang%20—%20длинный,am%20längsten"
   }
  ]
 }

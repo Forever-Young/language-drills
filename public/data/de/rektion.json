@@ -34,7 +34,8 @@
     "dir"
    ],
    "ru": "Я тебе помогаю.",
-   "why": "Helfen — с Dativ."
+   "why": "Helfen — с Dativ.",
+   "ref": "11.html#глаголы-с-dativ:~:text=Ich%20helfe%20dir"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "dich"
    ],
    "ru": "Я спрашиваю тебя.",
-   "why": "Fragen — с Akkusativ."
+   "why": "Fragen — с Akkusativ.",
+   "ref": "11.html#глаголы-с-akkusativ-в-отличие-от-русского:~:text=fragen,спрашиваю%20его%20(у%20него"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "mich"
    ],
    "ru": "Позвони мне завтра!",
-   "why": "Anrufen — с Akkusativ, в отличие от русского «звонить кому»."
+   "why": "Anrufen — с Akkusativ, в отличие от русского «звонить кому».",
+   "ref": "11.html#глаголы-с-akkusativ-в-отличие-от-русского:~:text=anrufen,Позвоню%20тебе"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "mir"
    ],
    "ru": "Мне нравится это платье.",
-   "why": "Gefallen — с Dativ, подлежащее — то, что нравится."
+   "why": "Gefallen — с Dativ, подлежащее — то, что нравится.",
+   "ref": "11.html#глаголы-с-dativ:~:text=Das%20Buch%20gefällt%20mir"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "Ihnen"
    ],
    "ru": "Благодарю вас за помощь.",
-   "why": "Danken — с Dativ."
+   "why": "Danken — с Dativ.",
+   "ref": "11.html#глаголы-с-dativ:~:text=Ich%20danke%20Ihnen"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "seiner Mutter"
    ],
    "ru": "Он поздравляет маму с днём рождения.",
-   "why": "Gratulieren — с Dativ."
+   "why": "Gratulieren — с Dativ.",
+   "ref": "11.html#глаголы-с-dativ:~:text=gratulieren,днём%20рождения"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "auf"
    ],
    "ru": "Я жду автобус.",
-   "why": "Warten auf + Akkusativ."
+   "why": "Warten auf + Akkusativ.",
+   "ref": "11.html#глаголы-с-предлогом-präpositionalverben:~:text=warten%20auf%20+%20Akk.%20—%20ждать:,warte%20den%20Bus"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "an"
    ],
    "ru": "Я часто думаю о тебе.",
-   "why": "Denken an + Akkusativ."
+   "why": "Denken an + Akkusativ.",
+   "ref": "11.html#глаголы-с-предлогом-präpositionalverben:~:text=denken%20an,Думаю%20о%20тебе"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "über"
    ],
    "ru": "Мы говорим о проблеме.",
-   "why": "Sprechen über + Akkusativ."
+   "why": "Sprechen über + Akkusativ.",
+   "ref": "11.html#глаголы-с-предлогом-präpositionalverben:~:text=sprechen%20über,Говорим%20о%20погоде"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "auf"
    ],
    "ru": "Я радуюсь предстоящему отпуску.",
-   "why": "Sich freuen auf — о будущем."
+   "why": "Sich freuen auf — о будущем.",
+   "ref": "11.html#глаголы-с-предлогом-präpositionalverben:~:text=sich%20freuen%20auf,предстоящему%20отпуску"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "über"
    ],
    "ru": "Я радуюсь твоему подарку.",
-   "why": "Sich freuen über — о том, что уже есть."
+   "why": "Sich freuen über — о том, что уже есть.",
+   "ref": "11.html#глаголы-с-предлогом-präpositionalverben:~:text=sich%20freuen%20über,Рад%20подарку"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "für"
    ],
    "ru": "Я интересуюсь музыкой.",
-   "why": "Sich interessieren für."
+   "why": "Sich interessieren für.",
+   "ref": "11.html#глаголы-с-предлогом-präpositionalverben:~:text=sich%20interessieren%20für,Интересуюсь%20музыкой"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "vor"
    ],
    "ru": "Он боится собак.",
-   "why": "Angst haben vor + Dativ."
+   "why": "Angst haben vor + Dativ.",
+   "ref": "11.html#глаголы-с-предлогом-präpositionalverben:~:text=Angst%20haben%20vor,Боюсь%20собак"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "von"
    ],
    "ru": "Это зависит от тебя.",
-   "why": "Abhängen von."
+   "why": "Abhängen von.",
+   "ref": "11.html#глаголы-с-предлогом-präpositionalverben:~:text=abhängen%20von,Зависит%20от%20погоды"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "dir"
    ],
    "ru": "Я даю тебе книгу.",
-   "why": "Geben: кому — Dativ, что — Akkusativ."
+   "why": "Geben: кому — Dativ, что — Akkusativ.",
+   "ref": "11.html#глаголы-с-akkusativ-и-dativ-одновременно:~:text=Geben%2C%20schicken%2C%20zeigen%2C%20schenken%2C,предмет%20—%20Akkusativ"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "mir"
    ],
    "ru": "Можешь мне это объяснить?",
-   "why": "Erklären: кому — Dativ."
+   "why": "Erklären: кому — Dativ.",
+   "ref": "11.html#глаголы-с-akkusativ-и-dativ-одновременно:~:text=Geben%2C%20schicken%2C%20zeigen%2C%20schenken%2C,предмет%20—%20Akkusativ"
   },
   {
    "id": "choose-017",
@@ -275,7 +291,8 @@
     "Auf was"
    ],
    "ru": "Чего ты ждёшь?",
-   "why": "Вопрос к вещи с предлогом — wo(r)- + предлог; разговорно auf was."
+   "why": "Вопрос к вещи с предлогом — wo(r)- + предлог; разговорно auf was.",
+   "ref": "11.html#dar--и-wor--местоименные-наречия:~:text=Auf%20wen%20wartest%20du?%20—%20Кого,Чего%20ты%20ждёшь"
   },
   {
    "id": "choose-018",
@@ -290,7 +307,8 @@
     "darauf"
    ],
    "ru": "Я этого жду.",
-   "why": "О вещи — da(r)- + предлог."
+   "why": "О вещи — da(r)- + предлог.",
+   "ref": "11.html#dar--и-wor--местоименные-наречия:~:text=Ich%20warte%20auf%20ihn.%20—%20Я%20жду,—%20Я%20жду%20этого"
   },
   {
    "id": "choose-019",
@@ -305,7 +323,8 @@
     "An wen"
    ],
    "ru": "О ком ты думаешь? — О маме.",
-   "why": "О человеке — предлог + wen / wem, не wo-."
+   "why": "О человеке — предлог + wen / wem, не wo-.",
+   "ref": "11.html#dar--и-wor--местоименные-наречия:~:text=An%20wen%20denkst%20du?%20—%20О%20ком%20ты,чём%20ты%20думаешь"
   },
   {
    "id": "choose-020",
@@ -320,7 +339,8 @@
     "mit"
    ],
    "ru": "Он доволен своей работой.",
-   "why": "Zufrieden mit + Dativ."
+   "why": "Zufrieden mit + Dativ.",
+   "ref": "25.html#прилагательные-с-предлогом-и-управлением:~:text=Ich%20bin%20mit%20dem%20Ergebnis%20zufrieden.%20—%20Я%20доволен%20результатом"
   },
   {
    "id": "form-001",
@@ -330,7 +350,8 @@
     "dir"
    ],
    "ru": "Поздравляю тебя с днём рождения.",
-   "why": "Gratulieren — Dativ."
+   "why": "Gratulieren — Dativ.",
+   "ref": "11.html#глаголы-с-dativ:~:text=gratulieren,днём%20рождения"
   },
   {
    "id": "form-002",
@@ -340,7 +361,8 @@
     "mir"
    ],
    "ru": "Это моё.",
-   "why": "Gehören — Dativ."
+   "why": "Gehören — Dativ.",
+   "ref": "11.html#глаголы-с-dativ:~:text=gehören,принадлежит%20моему%20брату"
   },
   {
    "id": "form-003",
@@ -350,7 +372,8 @@
     "dich"
    ],
    "ru": "Я тебя вчера видел.",
-   "why": "Sehen — Akkusativ."
+   "why": "Sehen — Akkusativ.",
+   "ref": "27.html#личные-местоимения:~:text=dich"
   },
   {
    "id": "form-004",
@@ -360,7 +383,8 @@
     "auf"
    ],
    "ru": "Мы ждём тебя.",
-   "why": "Warten auf."
+   "why": "Warten auf.",
+   "ref": "11.html#глаголы-с-предлогом-präpositionalverben:~:text=Перевод-,warten%20auf,Жду%20тебя"
   },
   {
    "id": "form-005",
@@ -370,7 +394,8 @@
     "dir"
    ],
    "ru": "Я тебе верю.",
-   "why": "Glauben + человек — Dativ."
+   "why": "Glauben + человек — Dativ.",
+   "ref": "11.html#глаголы-с-dativ:~:text=glauben,—%20верю%20в%20Бога"
   },
   {
    "id": "form-006",
@@ -380,7 +405,8 @@
     "an"
    ],
    "ru": "Она вспоминает отпуск.",
-   "why": "Sich erinnern an + Akkusativ."
+   "why": "Sich erinnern an + Akkusativ.",
+   "ref": "11.html#глаголы-с-предлогом-präpositionalverben:~:text=sich%20erinnern%20an,Помню%20тот%20день"
   },
   {
    "id": "translate-001",
@@ -390,7 +416,8 @@
     "Ich helfe dir.",
     "Ich werde dir helfen."
    ],
-   "why": "Helfen — Dativ."
+   "why": "Helfen — Dativ.",
+   "ref": "11.html#глаголы-с-dativ:~:text=Ich%20helfe%20dir"
   },
   {
    "id": "translate-002",
@@ -401,7 +428,8 @@
     "Berlin gefällt mir.",
     "Ich mag Berlin."
    ],
-   "why": "Gefallen — Dativ; mögen — Akkusativ."
+   "why": "Gefallen — Dativ; mögen — Akkusativ.",
+   "ref": "11.html#перевёртыши-кто-подлежащее-у-gefallen-fehlen-schmecken:~:text=Gefallen%20и%20mögen:%20Ich%20mag%20Kaffee,нравится%20этот%20кофе"
   },
   {
    "id": "translate-003",
@@ -410,7 +438,8 @@
    "a": [
     "Ich warte auf dich."
    ],
-   "why": "Warten auf + Akkusativ."
+   "why": "Warten auf + Akkusativ.",
+   "ref": "11.html#глаголы-с-предлогом-präpositionalverben:~:text=Ich%20warte%20auf%20dich"
   }
  ]
 }

@@ -34,7 +34,8 @@
     "'ve been waiting"
    ],
    "ru": "Я жду тебя уже час!",
-   "why": "Длительность до сих пор — Continuous."
+   "why": "Длительность до сих пор — Continuous.",
+   "ref": "04.html#for-и-since:~:text=for%20+%20срок,Я%20жду%20уже%20час"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "'ve written"
    ],
    "ru": "Сегодня утром я написал три письма.",
-   "why": "Количество, результат — Simple."
+   "why": "Количество, результат — Simple.",
+   "ref": "04.html#различие:~:text=Количество:%20I’ve%20written%20three,утро%20пишу%20письма"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "'s been working"
    ],
    "ru": "Она устала, потому что работала весь день.",
-   "why": "Видимое следствие процесса — Continuous."
+   "why": "Видимое следствие процесса — Continuous.",
+   "ref": "04.html#недавнее-действие-и-его-следы:~:text=Continuous%20часто%20объясняет,ночь%20работал"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "'ve known"
    ],
    "ru": "Я знаю её десять лет.",
-   "why": "Know — состояние, только Simple."
+   "why": "Know — состояние, только Simple.",
+   "ref": "04.html#for-и-since:~:text=Для%20глаголов%20состояния%20(know%2C,been%20knowing"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "'s been raining"
    ],
    "ru": "Дождь идёт с утра.",
-   "why": "Процесс до сих пор — Continuous."
+   "why": "Процесс до сих пор — Continuous.",
+   "ref": "04.html#как-считать-и-как-мерить:~:text=Сколько%20времени%20идёт%20процесс,читает%20с%20обеда"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "'ve finished"
    ],
    "ru": "Я дочитал книгу. Можешь взять.",
-   "why": "Законченный результат — Simple."
+   "why": "Законченный результат — Simple.",
+   "ref": "04.html#различие:~:text=Результат%2C%20завершённость:%20I’ve,что%20закончил"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "have you been learning"
    ],
    "ru": "Сколько ты уже учишь английский?",
-   "why": "How long до сих пор — Perfect Continuous."
+   "why": "How long до сих пор — Perfect Continuous.",
+   "ref": "04.html#for-и-since:~:text=её%20со%20школы.-,how%20long,изучаете%20английский"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "have you read"
    ],
    "ru": "Сколько страниц ты прочитал?",
-   "why": "How many — Simple."
+   "why": "How many — Simple.",
+   "ref": "04.html#различие:~:text=How%20much%20/%20how%20many?%20—%20How,ты%20уже%20читаешь"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "have you been doing"
    ],
    "ru": "У тебя грязные руки. Чем ты занимался?",
-   "why": "Следы процесса — Continuous."
+   "why": "Следы процесса — Continuous.",
+   "ref": "04.html#различие:~:text=Опыт:%20I’ve%20seen%20this%20film.,глаза.%20Ты%20плакал"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "since"
    ],
    "ru": "Мы живём здесь с 2018 года.",
-   "why": "Точка отсчёта — since."
+   "why": "Точка отсчёта — since.",
+   "ref": "04.html#for-и-since:~:text=since%20+%20момент,здесь%20с%202018%20года"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "for"
    ],
    "ru": "Мы живём здесь шесть лет.",
-   "why": "Период — for."
+   "why": "Период — for.",
+   "ref": "04.html#for-и-since:~:text=for%20+%20срок,Я%20жду%20уже%20час"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "'ve had"
    ],
    "ru": "Эта машина у меня с 2020 года.",
-   "why": "Have «владеть» — Simple."
+   "why": "Have «владеть» — Simple.",
+   "ref": "04.html#for-и-since:~:text=Для%20глаголов%20состояния%20(know%2C,been%20knowing"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "'s been trying"
    ],
    "ru": "Он весь день пытается тебе дозвониться.",
-   "why": "Повторяющиеся попытки до сих пор — Continuous."
+   "why": "Повторяющиеся попытки до сих пор — Continuous.",
+   "ref": "04.html#как-считать-и-как-мерить:~:text=Сколько%20времени%20идёт%20процесс,читает%20с%20обеда"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "'s eaten"
    ],
    "ru": "Кто-то съел мою шоколадку! Ничего не осталось.",
-   "why": "Съел полностью — Simple."
+   "why": "Съел полностью — Simple.",
+   "ref": "04.html#незавершённое-и-завершённое:~:text=Who%20has%20eaten%20my%20sandwich?,бутерброд?%20(его%20нет"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "'s been eating"
    ],
    "ru": "Кто-то ел мою шоколадку! Осталась половина.",
-   "why": "Действие не доведено до конца — Continuous."
+   "why": "Действие не доведено до конца — Continuous.",
+   "ref": "04.html#незавершённое-и-завершённое:~:text=Who%20has%20been%20eating%20my%20sandwich?,месте%2C%20но%20надкушен"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "'ve been doing"
    ],
    "ru": "Я делаю домашнее задание, но ещё не закончил.",
-   "why": "Незаконченное — Continuous."
+   "why": "Незаконченное — Continuous.",
+   "ref": "04.html#незавершённое-и-завершённое:~:text=I’ve%20been%20painting%20the%20room.,краска%20на%20руках"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "'s been"
    ],
    "ru": "На этой неделе он опаздывает уже второй раз.",
-   "why": "It's the second time — Present Perfect Simple."
+   "why": "It's the second time — Present Perfect Simple.",
+   "ref": "03.html#первый-раз-самый-и-суперлатив:~:text=После%20It’s%20the%20first%20time…%2C,лечу%20впервые"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "haven't been sleeping"
    ],
    "ru": "В последнее время я плохо сплю.",
-   "why": "Lately — Present Perfect (Continuous для процесса)."
+   "why": "Lately — Present Perfect (Continuous для процесса).",
+   "ref": "03.html#маркеры-present-perfect:~:text=recently%2C%20lately,давно%20её%20не%20видел"
   },
   {
    "id": "choose-019",
@@ -304,7 +322,8 @@
     "'ve been"
    ],
    "ru": "Они женаты двадцать лет.",
-   "why": "Be — Simple: have been."
+   "why": "Be — Simple: have been.",
+   "ref": "04.html#когда-continuous-не-подходит:~:text=Состояние:%20I’ve%20been%20here%20since%20nine.%20(с%20be%20—%20Simple"
   },
   {
    "id": "form-001",
@@ -315,7 +334,8 @@
     "have been studying"
    ],
    "ru": "Я занимался всю ночь, поэтому без сил.",
-   "why": "Процесс и следствие."
+   "why": "Процесс и следствие.",
+   "ref": "04.html#типичные-ошибки-русскоязычных:~:text=I’m%20studying%20English%20for%20three,for%20three%20years"
   },
   {
    "id": "form-002",
@@ -326,7 +346,8 @@
     "'s visited"
    ],
    "ru": "Она побывала в двенадцати странах.",
-   "why": "Количество — Simple."
+   "why": "Количество — Simple.",
+   "ref": "04.html#как-считать-и-как-мерить:~:text=Сколько%20сделано%20→%20Simple:%20She,прочла%20пять%20книг"
   },
   {
    "id": "form-003",
@@ -336,7 +357,8 @@
     "have you been waiting"
    ],
    "ru": "Ты давно ждёшь?",
-   "why": "Длительность — Continuous."
+   "why": "Длительность — Continuous.",
+   "ref": "04.html#for-и-since:~:text=её%20со%20школы.-,how%20long,изучаете%20английский"
   },
   {
    "id": "form-004",
@@ -347,7 +369,8 @@
     "have not seen"
    ],
    "ru": "Я не видел его с понедельника.",
-   "why": "Отрицание о периоде — обычно Simple."
+   "why": "Отрицание о периоде — обычно Simple.",
+   "ref": "04.html#for-и-since:~:text=После%20for%20(срок)%20и%20since%20(отсчёт),или%20Continuous"
   },
   {
    "id": "form-005",
@@ -358,7 +381,8 @@
     "have been walking"
    ],
    "ru": "Мы идём уже несколько часов. Давай отдохнём.",
-   "why": "Длительность — Continuous."
+   "why": "Длительность — Continuous.",
+   "ref": "04.html#различие:~:text=Количество:%20I’ve%20written%20three,утро%20пишу%20письма"
   },
   {
    "id": "form-006",
@@ -369,7 +393,8 @@
     "'s owned"
    ],
    "ru": "Этот дом принадлежит ему много лет.",
-   "why": "Own — состояние."
+   "why": "Own — состояние.",
+   "ref": "04.html#for-и-since:~:text=Для%20глаголов%20состояния%20(know%2C,been%20knowing"
   },
   {
    "id": "translate-001",
@@ -383,7 +408,8 @@
     "I've studied English for five years.",
     "I have studied English for five years."
    ],
-   "why": "До сих пор — Perfect Continuous с for."
+   "why": "До сих пор — Perfect Continuous с for.",
+   "ref": "04.html#типичные-ошибки-русскоязычных:~:text=I’m%20studying%20English%20for%20three,for%20three%20years"
   },
   {
    "id": "translate-002",
@@ -395,7 +421,8 @@
     "I've known him since I was a child.",
     "I have known him since I was a child."
    ],
-   "why": "Know — Simple, since."
+   "why": "Know — Simple, since.",
+   "ref": "04.html#for-и-since:~:text=since%20+%20предложение,знаю%20её%20со%20школы"
   }
  ]
 }

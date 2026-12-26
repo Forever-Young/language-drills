@@ -34,7 +34,8 @@
     "Viens"
    ],
    "ru": "Иди сюда!",
-   "why": "Impératif для tu — форма présent без местоимения: viens."
+   "why": "Impératif для tu — форма présent без местоимения: viens.",
+   "ref": "04.html#impératif:~:text=Формы%20tu%2C%20nous%2C%20vous;%20совпадают,без%20подлежащего"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "Fais"
    ],
    "ru": "Будь внимателен!",
-   "why": "Faire: fais, faisons, faites."
+   "why": "Faire: fais, faisons, faites.",
+   "ref": "04.html#impératif:~:text=Формы%20tu%2C%20nous%2C%20vous;%20совпадают,без%20подлежащего"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "Ferme"
    ],
    "ru": "Закрой дверь, пожалуйста.",
-   "why": "У глаголов на -er в impératif для tu нет -s: ferme."
+   "why": "У глаголов на -er в impératif для tu нет -s: ferme.",
+   "ref": "04.html#impératif:~:text=У%20глаголов%20на%20%2Der%20(и%20ouvrir%2C,открой!%20—%20иди"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "Dis"
    ],
    "ru": "Скажи мне правду!",
-   "why": "Утвердительный impératif: местоимение после глагола через дефис."
+   "why": "Утвердительный impératif: местоимение после глагола через дефис.",
+   "ref": "04.html#impératif:~:text=Moi%20/%20toi%20вместо%20me%20/%20te%20(после,Встань%2C%20скажи%20мне"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "Dis-le-moi"
    ],
    "ru": "Скажи мне это!",
-   "why": "Порядок: глагол — прямое (le) — косвенное (moi)."
+   "why": "Порядок: глагол — прямое (le) — косвенное (moi).",
+   "ref": "04.html#impératif:~:text=Пойдём.%20Порядок:%20прямое%20дополнение,скажи%20ему%20это"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "me le"
    ],
    "ru": "Не говори мне этого!",
-   "why": "При отрицании местоимения стоят перед глаголом: ne me le dis pas."
+   "why": "При отрицании местоимения стоят перед глаголом: ne me le dis pas.",
+   "ref": "04.html#impératif:~:text=В%20отрицательной%20форме%20порядок,le%20donne%20pas"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "Lève-toi"
    ],
    "ru": "Вставай!",
-   "why": "После глагола te → toi."
+   "why": "После глагола te → toi.",
+   "ref": "04.html#impératif:~:text=Moi%20/%20toi%20вместо%20me%20/%20te%20(после,Встань%2C%20скажи%20мне"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "t'inquiète"
    ],
    "ru": "Не волнуйся!",
-   "why": "При отрицании местоимение — перед глаголом: ne t'inquiète pas."
+   "why": "При отрицании местоимение — перед глаголом: ne t'inquiète pas.",
+   "ref": "04.html#impératif:~:text=Отрицание.%20Обычный%20порядок:,Не%20делай%20этого"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "Vas-y"
    ],
    "ru": "Давай, иди!",
-   "why": "Перед y возвращается -s: vas-y."
+   "why": "Перед y возвращается -s: vas-y.",
+   "ref": "04.html#impératif:~:text=Vas%2Dy!%20Manges%2Den!%20—%20Расскажи%20об%20этом"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "Soyez"
    ],
    "ru": "Будьте терпеливы!",
-   "why": "Être: sois, soyons, soyez."
+   "why": "Être: sois, soyons, soyez.",
+   "ref": "04.html#impératif:~:text=soyez"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "N'aie pas"
    ],
    "ru": "Не бойся!",
-   "why": "Avoir: aie, ayons, ayez."
+   "why": "Avoir: aie, ayons, ayez.",
+   "ref": "04.html#impératif:~:text=vouloir-,tu,veuille"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "Partons"
    ],
    "ru": "Пойдём вместе!",
-   "why": "Форма «мы» — призыв «давай»."
+   "why": "Форма «мы» — призыв «давай».",
+   "ref": "04.html#impératif:~:text=veuille-,nous,sachons"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "en prenant"
    ],
    "ru": "Он поёт, принимая душ.",
-   "why": "Gérondif — en + причастие на -ant: одновременное действие."
+   "why": "Gérondif — en + причастие на -ant: одновременное действие.",
+   "ref": "04.html#participe-présent-gérondif-и-adjectif-verbal:~:text=письменная%20речь-,Gérondif,условие%2C%20причина"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "en forgeant"
    ],
    "ru": "Навык приходит с практикой. (Буквально: куя, становятся кузнецом.)",
-   "why": "Gérondif показывает способ: en forgeant."
+   "why": "Gérondif показывает способ: en forgeant.",
+   "ref": "04.html#participe-présent-gérondif-и-adjectif-verbal:~:text=письменная%20речь-,Gérondif,условие%2C%20причина"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "attende"
    ],
    "ru": "Пусть подождёт!",
-   "why": "«Пусть» — que + subjonctif."
+   "why": "«Пусть» — que + subjonctif.",
+   "ref": "04.html#приказ-без-императива:~:text=que%20+%20subjonctif,не%20двигаться"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "à"
    ],
    "ru": "Дети, за стол!",
-   "why": "Позвать к делу — à + место."
+   "why": "Позвать к делу — à + место.",
+   "ref": "04.html#приказ-без-императива:~:text=à%20/%20au%20+%20место%20или%20дело,travail!%20—%20За%20работу"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "entrer"
    ],
    "ru": "Вход запрещён.",
-   "why": "После défense de — инфинитив."
+   "why": "После défense de — инфинитив.",
+   "ref": "04.html#приказ-без-императива:~:text=défense%20de%20/%20prière%20de%20+%20инфинитив,не%20беспокоить"
   },
   {
    "id": "form-001",
@@ -284,7 +301,8 @@
     "Prenez"
    ],
    "ru": "Сверните на первую улицу направо.",
-   "why": "Vous: prenez."
+   "why": "Vous: prenez.",
+   "ref": "04.html#impératif:~:text=parlez,veuillez"
   },
   {
    "id": "form-002",
@@ -294,7 +312,8 @@
     "Attends"
    ],
    "ru": "Подожди минутку!",
-   "why": "Attendre: attends."
+   "why": "Attendre: attends.",
+   "ref": "04.html#impératif:~:text=vouloir-,tu,veuille"
   },
   {
    "id": "form-003",
@@ -304,7 +323,8 @@
     "Allons"
    ],
    "ru": "Пойдём в кино!",
-   "why": "Aller, «мы»: allons."
+   "why": "Aller, «мы»: allons.",
+   "ref": "04.html#impératif:~:text=allons"
   },
   {
    "id": "form-004",
@@ -315,7 +335,8 @@
     "Assoyez"
    ],
    "ru": "Садитесь, пожалуйста.",
-   "why": "S'asseoir: asseyez-vous."
+   "why": "S'asseoir: asseyez-vous.",
+   "ref": "04.html#impératif:~:text=Dis%2Dlui.%20Asseyez%2Dvous"
   },
   {
    "id": "form-005",
@@ -325,7 +346,8 @@
     "Donne"
    ],
    "ru": "Дай мне это.",
-   "why": "-er без -s: donne."
+   "why": "-er без -s: donne.",
+   "ref": "04.html#impératif:~:text=С%20местоимениями.%20В%20утвердительной,Donne%2Dle%2Dmoi"
   },
   {
    "id": "form-006",
@@ -335,7 +357,8 @@
     "Sachez"
    ],
    "ru": "Знайте, что это запрещено.",
-   "why": "Savoir: sache, sachons, sachez."
+   "why": "Savoir: sache, sachons, sachez.",
+   "ref": "04.html#impératif:~:text=sachez"
   },
   {
    "id": "form-007",
@@ -345,7 +368,8 @@
     "Manges"
    ],
    "ru": "Съешь немного!",
-   "why": "Перед en у глаголов на -er возвращается -s: manges-en."
+   "why": "Перед en у глаголов на -er возвращается -s: manges-en.",
+   "ref": "04.html#impératif:~:text=Vas%2Dy!%20Manges%2Den!%20—%20Расскажи%20об%20этом"
   },
   {
    "id": "form-008",
@@ -355,7 +379,8 @@
     "courant"
    ],
    "ru": "Он упал на бегу.",
-   "why": "Gérondif: en courant."
+   "why": "Gérondif: en courant.",
+   "ref": "04.html#частые-неличные-конструкции:~:text=Il%20est%20tombé%20en%20courant"
   },
   {
    "id": "form-009",
@@ -365,7 +390,8 @@
     "faisant"
    ],
    "ru": "Занимаясь спортом, остаёшься в форме.",
-   "why": "Faire → faisant."
+   "why": "Faire → faisant.",
+   "ref": "04.html#participe-présent-gérondif-и-adjectif-verbal:~:text=письменная%20речь-,Gérondif,условие%2C%20причина"
   },
   {
    "id": "translate-001",
@@ -375,7 +401,8 @@
     "Appelle-moi demain.",
     "Téléphone-moi demain."
    ],
-   "why": "Местоимение после глагола: appelle-moi."
+   "why": "Местоимение после глагола: appelle-moi.",
+   "ref": "04.html#impératif:~:text=С%20местоимениями.%20В%20утвердительной,Donne%2Dle%2Dmoi"
   },
   {
    "id": "translate-002",
@@ -385,7 +412,8 @@
     "Ne touche pas !",
     "Touche pas !"
    ],
-   "why": "Ne … pas вокруг глагола."
+   "why": "Ne … pas вокруг глагола.",
+   "ref": "04.html#impératif:~:text=Отрицание.%20Обычный%20порядок:,Не%20делай%20этого"
   },
   {
    "id": "translate-003",
@@ -396,7 +424,8 @@
     "Donnez-moi ça, s'il vous plaît.",
     "Donnez-la-moi, s'il vous plaît."
    ],
-   "why": "Порядок: глагол — le — moi."
+   "why": "Порядок: глагол — le — moi.",
+   "ref": "04.html#impératif:~:text=Пойдём.%20Порядок:%20прямое%20дополнение,скажи%20ему%20это"
   }
  ]
 }

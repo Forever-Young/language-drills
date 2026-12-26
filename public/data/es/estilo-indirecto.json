@@ -31,7 +31,8 @@
     "estaba"
    ],
    "ru": "Ана сказала, что устала. Сказано было: «Estoy cansada.»",
-   "why": "После dijo настоящее обычно становится Imperfecto: estoy → estaba."
+   "why": "После dijo настоящее обычно становится Imperfecto: estoy → estaba.",
+   "ref": "15.html#косвенная-речь-передаём-сообщение-от-своей-точки-отсчёта:~:text=Estoy%20cansada».%20—%20Я%20устала.,устала%20(тогда"
   },
   {
    "id": "choose-002",
@@ -46,7 +47,8 @@
     "vendría"
    ],
    "ru": "Он сказал, что придёт на следующий день. Сказано было: «Vendré mañana.»",
-   "why": "Будущее в прошлом передаёт Condicional."
+   "why": "Будущее в прошлом передаёт Condicional.",
+   "ref": "15.html#indicativo-соотносим-события:~:text=Тогда:%20sabía%20que…,относительно%20прошлого"
   },
   {
    "id": "choose-003",
@@ -61,7 +63,8 @@
     "ayudara"
    ],
    "ru": "Он попросил меня помочь ему. Сказано было: «Ayúdame.»",
-   "why": "Просьба: pedir que + Subjuntivo, а после прошедшего — Imperfecto de Subjuntivo."
+   "why": "Просьба: pedir que + Subjuntivo, а после прошедшего — Imperfecto de Subjuntivo.",
+   "ref": "15.html#просьба-приказ-вопрос-разные-схемы:~:text=Cierra%20la%20puerta»%20→%20Me%20pidió,через%20que%20cerraba"
   },
   {
    "id": "choose-004",
@@ -76,7 +79,8 @@
     "si"
    ],
    "ru": "Он спросил, голоден ли я. Сказано было: «¿Tienes hambre?»",
-   "why": "Вопрос без вопросительного слова вводит si — «ли»."
+   "why": "Вопрос без вопросительного слова вводит si — «ли».",
+   "ref": "15.html#просьба-приказ-вопрос-разные-схемы:~:text=Vienes%20mañana?»%20→%20Me%20preguntó,без%20ударения"
   },
   {
    "id": "choose-005",
@@ -91,7 +95,8 @@
     "había visto"
    ],
    "ru": "Он сказал, что уже видел это. Сказано было: «Ya lo he visto.»",
-   "why": "После dijo Perfecto становится Pluscuamperfecto."
+   "why": "После dijo Perfecto становится Pluscuamperfecto.",
+   "ref": "15.html#косвенная-речь-передаём-сообщение-от-своей-точки-отсчёта:~:text=He%20perdido%20las%20llaves».%20—%20Я,до%20разговора"
   },
   {
    "id": "choose-006",
@@ -106,7 +111,8 @@
     "fume"
    ],
    "ru": "Врач говорит, чтобы я меньше курил. Сказано было: «Fume menos.»",
-   "why": "Decir que в значении «велеть» требует Subjuntivo."
+   "why": "Decir que в значении «велеть» требует Subjuntivo.",
+   "ref": "15.html#просьба-приказ-вопрос-разные-схемы:~:text=Baja%20la%20música»%20→%20Dice%20/%20Ha,сделал%20музыку%20тише"
   },
   {
    "id": "choose-007",
@@ -121,7 +127,8 @@
     "vivía"
    ],
    "ru": "Он спросил, где я живу. Сказано было: «¿Dónde vives?»",
-   "why": "Косвенный вопрос — Indicativo: vives → vivía."
+   "why": "Косвенный вопрос — Indicativo: vives → vivía.",
+   "ref": "15.html#просьба-приказ-вопрос-разные-схемы:~:text=Dónde%20vives?»%20→%20Me%20preguntó,не%20добавляется"
   },
   {
    "id": "choose-008",
@@ -136,7 +143,8 @@
     "tiene"
    ],
    "ru": "Марта говорит, что хочет спать. Сказано было: «Tengo sueño.»",
-   "why": "После dice que время не меняется, меняется только лицо."
+   "why": "После dice que время не меняется, меняется только лицо.",
+   "ref": "15.html#косвенная-речь-передаём-сообщение-от-своей-точки-отсчёта:~:text=При%20настоящем%20вводящем%20глаголе,говорит%2C%20что%20устала"
   },
   {
    "id": "choose-009",
@@ -151,7 +159,8 @@
     "esperáramos"
    ],
    "ru": "Нам велели подождать. Сказано было: «Esperad aquí.»",
-   "why": "Приказ в прошлом — Imperfecto de Subjuntivo."
+   "why": "Приказ в прошлом — Imperfecto de Subjuntivo.",
+   "ref": "15.html#просьба-приказ-вопрос-разные-схемы:~:text=Cierra%20la%20puerta»%20→%20Me%20pidió,через%20que%20cerraba"
   },
   {
    "id": "transform-001",
@@ -162,7 +171,8 @@
    ],
    "ru": "Я дома.",
    "task": "Начните: Luis dijo que…",
-   "why": "Estoy → estaba."
+   "why": "Estoy → estaba.",
+   "ref": "15.html#косвенная-речь-передаём-сообщение-от-своей-точки-отсчёта:~:text=Estoy%20cansada».%20—%20Я%20устала.,устала%20(тогда"
   },
   {
    "id": "transform-002",
@@ -173,7 +183,8 @@
    ],
    "ru": "У меня нет денег.",
    "task": "Начните: Luis dijo que…",
-   "why": "Tengo → tenía."
+   "why": "Tengo → tenía.",
+   "ref": "15.html#просьба-приказ-вопрос-разные-схемы:~:text=Me%20dijo%20que%20estuviera%20tranquilo,волноваться:%20побуждение"
   },
   {
    "id": "transform-003",
@@ -184,7 +195,8 @@
    ],
    "ru": "Я тебе позвоню.",
    "task": "Начните: Luis me dijo que…",
-   "why": "Llamaré → llamaría, te → me."
+   "why": "Llamaré → llamaría, te → me.",
+   "ref": "15.html#косвенная-речь-передаём-сообщение-от-своей-точки-отсчёта:~:text=Te%20llamaré».%20—%20Я%20тебе%20позвоню.,→%20Condicional"
   },
   {
    "id": "transform-004",
@@ -195,7 +207,8 @@
    ],
    "ru": "Я потерял ключи.",
    "task": "Начните: Luis dijo que…",
-   "why": "He perdido → había perdido."
+   "why": "He perdido → había perdido.",
+   "ref": "15.html#косвенная-речь-передаём-сообщение-от-своей-точки-отсчёта:~:text=He%20perdido%20las%20llaves».%20—%20Я,до%20разговора"
   },
   {
    "id": "transform-005",
@@ -206,7 +219,8 @@
    ],
    "ru": "Хочешь кофе?",
    "task": "Начните: Luis me preguntó…",
-   "why": "Вопрос без вопросительного слова: si; quieres → quería."
+   "why": "Вопрос без вопросительного слова: si; quieres → quería.",
+   "ref": "15.html#просьба-приказ-вопрос-разные-схемы:~:text=Vienes%20mañana?»%20→%20Me%20preguntó,без%20ударения"
   },
   {
    "id": "transform-006",
@@ -217,7 +231,8 @@
    ],
    "ru": "Когда ты приезжаешь?",
    "task": "Начните: Luis me preguntó…",
-   "why": "Cuándo сохраняет ударение; llegas → llegaba."
+   "why": "Cuándo сохраняет ударение; llegas → llegaba.",
+   "ref": "15.html#просьба-приказ-вопрос-разные-схемы:~:text=Dónde%20vives?»%20→%20Me%20preguntó,не%20добавляется"
   },
   {
    "id": "transform-007",
@@ -229,7 +244,8 @@
    ],
    "ru": "Закрой дверь.",
    "task": "Начните: Luis me pidió que…",
-   "why": "Pidió que + Imperfecto de Subjuntivo."
+   "why": "Pidió que + Imperfecto de Subjuntivo.",
+   "ref": "15.html#просьба-приказ-вопрос-разные-схемы:~:text=Cierra%20la%20puerta»%20→%20Me%20pidió,через%20que%20cerraba"
   },
   {
    "id": "transform-008",
@@ -241,7 +257,8 @@
    ],
    "ru": "Не беспокойся.",
    "task": "Начните: Luis me dijo que…",
-   "why": "Запрет тоже передаёт Subjuntivo; te → me."
+   "why": "Запрет тоже передаёт Subjuntivo; te → me.",
+   "ref": "15.html#просьба-приказ-вопрос-разные-схемы:~:text=No%20llegues%20tarde»%20→%20Me%20dijo,не%20опаздывать"
   }
  ]
 }

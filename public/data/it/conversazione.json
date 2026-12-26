@@ -31,7 +31,8 @@
     "Senti"
    ],
    "ru": "Слушай, Марта, есть минутка?",
-   "why": "Другу — senti, на Lei — senta."
+   "why": "Другу — senti, на Lei — senta.",
+   "ref": "51.html#разговор-целиком:~:text=Senti%2C%20Marta%2C%20hai%20un%20minuto?%20—%20Слушай%2C%20Марта%2C%20есть%20минутка"
   },
   {
    "id": "choose-002",
@@ -46,7 +47,8 @@
     "proposito"
    ],
    "ru": "Кстати, как твоя мама?",
-   "why": "A proposito — кстати."
+   "why": "A proposito — кстати.",
+   "ref": "51.html#сменить-тему:~:text=A%20proposito%2C%20come%20sta%20tua%20madre?%20—%20Кстати%2C%20как%20твоя%20мама"
   },
   {
    "id": "choose-003",
@@ -61,7 +63,8 @@
     "spiego"
    ],
    "ru": "Я понятно объясняю? — Да, понял.",
-   "why": "Mi spiego? — вежливая проверка."
+   "why": "Mi spiego? — вежливая проверка.",
+   "ref": "51.html#понимание:~:text=Mi%20spiego?%20—%20Я%20понятно%20объясняю"
   },
   {
    "id": "choose-004",
@@ -76,7 +79,8 @@
     "interrompo"
    ],
    "ru": "Извини, что перебиваю, но есть проблема.",
-   "why": "Scusa se + Indicativo."
+   "why": "Scusa se + Indicativo.",
+   "ref": "51.html#перебить:~:text=Scusa%20se%20ti%20interrompo%2C%20ma…%20—%20Извини%2C%20что%20перебиваю%2C%20но"
   },
   {
    "id": "choose-005",
@@ -91,7 +95,8 @@
     "lingua"
    ],
    "ru": "Вертится на языке.",
-   "why": "Sulla punta della lingua."
+   "why": "Sulla punta della lingua.",
+   "ref": "51.html#выиграть-время:~:text=Ce%20l’ho%20sulla%20punta%20della%20lingua.%20—%20Вертится%20на%20языке"
   },
   {
    "id": "choose-006",
@@ -106,7 +111,8 @@
     "andare"
    ],
    "ru": "Ладно, мне пора.",
-   "why": "Devo andare — обычное начало прощания."
+   "why": "Devo andare — обычное начало прощания.",
+   "ref": "51.html#закончить-разговор:~:text=Va%20be’%2C%20adesso%20devo%20andare.%20—%20Ладно%2C%20мне%20пора"
   },
   {
    "id": "reply-001",
@@ -120,7 +126,8 @@
    "a": [
     "Come, scusa?"
    ],
-   "why": "Come, scusa? — «как, прости?». Come mai? — «почему это?»."
+   "why": "Come, scusa? — «как, прости?». Come mai? — «почему это?».",
+   "ref": "51.html#понимание:~:text=Come%2C%20scusa?%20—%20Как%2C%20прости"
   },
   {
    "id": "reply-002",
@@ -134,7 +141,8 @@
    "a": [
     "Ma dai! E poi?"
    ],
-   "why": "«Да ну! И что потом?» Fa lo stesso — «всё равно»."
+   "why": "«Да ну! И что потом?» Fa lo stesso — «всё равно».",
+   "ref": "51.html#слушать:~:text=Ah%20sì?%20E%20poi?%20—%20Да?%20И%20что%20потом"
   },
   {
    "id": "reply-003",
@@ -148,7 +156,8 @@
    "a": [
     "Allora, vediamo…"
    ],
-   "why": "Allora, vediamo — «так, посмотрим»."
+   "why": "Allora, vediamo — «так, посмотрим».",
+   "ref": "51.html#выиграть-время:~:text=Allora%2C%20vediamo…%20—%20Так%2C%20посмотрим"
   },
   {
    "id": "reply-004",
@@ -162,7 +171,8 @@
    "a": [
     "Allora ci sentiamo!"
    ],
-   "why": "Ci sentiamo — «созвонимся»."
+   "why": "Ci sentiamo — «созвонимся».",
+   "ref": "51.html#закончить-разговор:~:text=Allora%20ci%20sentiamo.%20—%20Ну%2C%20созвонимся"
   },
   {
    "id": "reply-005",
@@ -176,7 +186,8 @@
    "a": [
     "Pazienza!"
    ],
-   "why": "Pazienza! — «ну что ж»; neanche per sogno — «ни за что»."
+   "why": "Pazienza! — «ну что ж»; neanche per sogno — «ни за что».",
+   "ref": "49.html#смириться"
   },
   {
    "id": "reply-006",
@@ -190,7 +201,8 @@
    "a": [
     "Preferisco non parlarne."
    ],
-   "why": "Non sono affari tuoi — «не твоё дело», это грубо."
+   "why": "Non sono affari tuoi — «не твоё дело», это грубо.",
+   "ref": "51.html#сменить-тему:~:text=Non%20sono%20affari%20tuoi.%20—%20Не%20твоё%20дело%20(грубо"
   }
  ]
 }

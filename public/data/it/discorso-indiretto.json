@@ -31,7 +31,8 @@
     "era"
    ],
    "ru": "Анна сказала, что устала. Сказано было: «Sono stanca.»",
-   "why": "После ha detto настоящее обычно становится imperfetto."
+   "why": "После ha detto настоящее обычно становится imperfetto.",
+   "ref": "10.html#косвенная-речь-indicativo:~:text=Ha%20detto%20che%20era%20stanco"
   },
   {
    "id": "choose-002",
@@ -46,7 +47,8 @@
     "sarebbe venuto"
    ],
    "ru": "Он сказал, что придёт на следующий день. Сказано было: «Verrò domani.»",
-   "why": "Будущее в прошлом — condizionale composto."
+   "why": "Будущее в прошлом — condizionale composto.",
+   "ref": "10.html#типичные-ошибки-русскоязычных:~:text=Не%20использовать%20condizionale,sarebbe%20venuto"
   },
   {
    "id": "choose-003",
@@ -61,7 +63,8 @@
     "di"
    ],
    "ru": "Он попросил меня помочь ему. Сказано было: «Aiutami!»",
-   "why": "Просьба: chiedere a qualcuno di + инфинитив."
+   "why": "Просьба: chiedere a qualcuno di + инфинитив.",
+   "ref": "10.html#вопросы-и-приказы-в-косвенной-речи:~:text=Просьба:%20Mi%20ha%20chiesto%20di%20aiutarlo.,меня%20помочь%20ему"
   },
   {
    "id": "choose-004",
@@ -76,7 +79,8 @@
     "se"
    ],
    "ru": "Он спросил, голоден ли я. Сказано было: «Hai fame?»",
-   "why": "Вопрос без вопросительного слова вводит se."
+   "why": "Вопрос без вопросительного слова вводит se.",
+   "ref": "10.html#косвенная-речь-полные-примеры:~:text=Hai%20fame?»%20—%20«Ты%20голоден?»,голоден%20ли%20я"
   },
   {
    "id": "choose-005",
@@ -91,7 +95,8 @@
     "aveva"
    ],
    "ru": "Он сказал, что уже видел это. Сказано было: «L'ho già visto.»",
-   "why": "Passato prossimo становится trapassato prossimo."
+   "why": "Passato prossimo становится trapassato prossimo.",
+   "ref": "10.html#косвенная-речь-indicativo:~:text=Ha%20detto%20che%20aveva%20mangiato"
   },
   {
    "id": "choose-006",
@@ -106,7 +111,8 @@
     "di"
    ],
    "ru": "Врач сказал мне меньше курить. Сказано было: «Fumi meno.»",
-   "why": "Приказ и совет: dire di + инфинитив."
+   "why": "Приказ и совет: dire di + инфинитив.",
+   "ref": "10.html#вопросы-и-приказы-в-косвенной-речи:~:text=Приказ:%20di%20+%20infinito:%20Mi%20ha,сказал%20мне%20прийти"
   },
   {
    "id": "choose-007",
@@ -121,7 +127,8 @@
     "ha"
    ],
    "ru": "Марта говорит, что хочет спать. Сказано было: «Ho sonno.»",
-   "why": "После dice время не меняется, меняется лицо."
+   "why": "После dice время не меняется, меняется лицо.",
+   "ref": "10.html#главная-часть-в-presente-ничего-не-меняется:~:text=Dice%20che%20ha%20mangiato"
   },
   {
    "id": "transform-001",
@@ -132,7 +139,8 @@
    ],
    "ru": "Я дома.",
    "task": "Начните: Luca ha detto che…",
-   "why": "Sono → era."
+   "why": "Sono → era.",
+   "ref": "10.html#косвенная-речь-полные-примеры:~:text=Sono%20stanco.»%20—%20«Я%20устал.»,che%20era%20stanco"
   },
   {
    "id": "transform-002",
@@ -143,7 +151,8 @@
    ],
    "ru": "У меня нет денег.",
    "task": "Начните: Luca ha detto che…",
-   "why": "Ho → aveva."
+   "why": "Ho → aveva.",
+   "ref": "10.html#косвенная-речь-полные-примеры:~:text=Ho%20mangiato.»%20—%20«Я%20поел.»,aveva%20mangiato"
   },
   {
    "id": "transform-003",
@@ -154,7 +163,8 @@
    ],
    "ru": "Я потерял ключи.",
    "task": "Начните: Luca ha detto che…",
-   "why": "Ho perso → aveva perso."
+   "why": "Ho perso → aveva perso.",
+   "ref": "10.html#косвенная-речь-полные-примеры:~:text=Ho%20mangiato.»%20—%20«Я%20поел.»,aveva%20mangiato"
   },
   {
    "id": "transform-004",
@@ -165,7 +175,8 @@
    ],
    "ru": "Я приду.",
    "task": "Начните: Luca ha detto che…",
-   "why": "Verrò → sarebbe venuto."
+   "why": "Verrò → sarebbe venuto.",
+   "ref": "10.html#косвенная-речь-полные-примеры:~:text=Verrò.»%20—%20«Приду.»,sarebbe%20venuto"
   },
   {
    "id": "transform-005",
@@ -176,7 +187,8 @@
    ],
    "ru": "Хочешь кофе?",
    "task": "Начните: Luca mi ha chiesto…",
-   "why": "Вопрос без вопросительного слова: se."
+   "why": "Вопрос без вопросительного слова: se.",
+   "ref": "10.html#вопросы-и-приказы-в-косвенной-речи:~:text=Общий%20вопрос:%20se%20+%20indicativo,меня%2C%20приду%20ли%20я"
   },
   {
    "id": "transform-006",
@@ -187,7 +199,8 @@
    ],
    "ru": "Закрой дверь.",
    "task": "Начните: Luca mi ha detto di…",
-   "why": "Приказ: di + инфинитив."
+   "why": "Приказ: di + инфинитив.",
+   "ref": "10.html#вопросы-и-приказы-в-косвенной-речи:~:text=Приказ:%20di%20+%20infinito:%20Mi%20ha,сказал%20мне%20прийти"
   },
   {
    "id": "transform-007",
@@ -199,7 +212,8 @@
    ],
    "ru": "Не беспокойся.",
    "task": "Начните: Luca mi ha detto di…",
-   "why": "Запрет: di non + инфинитив; ti → mi."
+   "why": "Запрет: di non + инфинитив; ti → mi.",
+   "ref": "10.html#косвенная-речь-полные-примеры:~:text=Non%20venire!»%20—%20«Не%20приходи!»,не%20приходить"
   }
  ]
 }

@@ -30,7 +30,8 @@
     "Onkel"
    ],
    "ru": "Брат моей мамы — мой дядя.",
-   "why": "Der Onkel."
+   "why": "Der Onkel.",
+   "ref": "55.html#кровные-родственники:~:text=Onkel%20/%20Tante,дядя%20/%20тётя"
   },
   {
    "id": "choose-002",
@@ -45,7 +46,8 @@
     "Cousine"
    ],
    "ru": "Дочь моего дяди — моя двоюродная сестра.",
-   "why": "Die Cousine (также Kusine)."
+   "why": "Die Cousine (также Kusine).",
+   "ref": "55.html#кровные-родственники:~:text=Cousin%20/%20Cousine,брат%20или%20сестра"
   },
   {
    "id": "choose-003",
@@ -60,7 +62,8 @@
     "Neffe"
    ],
    "ru": "Сын моей сестры — мой племянник.",
-   "why": "Der Neffe; внук — der Enkel."
+   "why": "Der Neffe; внук — der Enkel.",
+   "ref": "55.html#кровные-родственники:~:text=Neffe%20/%20Nichte,/%20племянница"
   },
   {
    "id": "choose-004",
@@ -75,7 +78,8 @@
     "Schwiegermutter"
    ],
    "ru": "Мать моей жены — моя тёща.",
-   "why": "Schwieger- — родство через брак; Stief- — «сводный»."
+   "why": "Schwieger- — родство через брак; Stief- — «сводный».",
+   "ref": "55.html#родство-через-брак:~:text=Schwiegervater%20/%20Schwiegermutter,мать%20супруга"
   },
   {
    "id": "choose-005",
@@ -90,7 +94,8 @@
     "Schwiegersohn"
    ],
    "ru": "Муж моей дочери — мой зять.",
-   "why": "Der Schwiegersohn."
+   "why": "Der Schwiegersohn.",
+   "ref": "55.html#родство-через-брак:~:text=Schwiegersohn,дочери%2C%20зять"
   },
   {
    "id": "choose-006",
@@ -105,7 +110,8 @@
     "Schwager"
    ],
    "ru": "Брат моего мужа — мой деверь.",
-   "why": "Der Schwager."
+   "why": "Der Schwager.",
+   "ref": "55.html#родство-через-брак:~:text=Schwager,или%20муж%20сестры"
   },
   {
    "id": "choose-007",
@@ -120,7 +126,8 @@
     "Geschwister"
    ],
    "ru": "У меня есть брат и сестра: Пауль и Яна.",
-   "why": "Geschwister — братья и сёстры вместе."
+   "why": "Geschwister — братья и сёстры вместе.",
+   "ref": "55.html#family:~:text=Hast%20du%20Geschwister?%20—%20У%20тебя%20есть%20братья%20или%20сёстры"
   },
   {
    "id": "choose-008",
@@ -135,7 +142,8 @@
     "Eltern"
    ],
    "ru": "Мои родители, мама и папа, уже на пенсии.",
-   "why": "Die Eltern — только во множественном числе."
+   "why": "Die Eltern — только во множественном числе.",
+   "ref": "55.html#family:~:text=Meine%20Eltern%20—%20мои%20родители%2C,родственники"
   },
   {
    "id": "form-001",
@@ -146,7 +154,8 @@
     "Opa"
    ],
    "ru": "Отец моего отца — мой дедушка.",
-   "why": "Der Großvater, разговорно Opa."
+   "why": "Der Großvater, разговорно Opa.",
+   "ref": "55.html#кровные-родственники:~:text=Großvater%20/%20Großmutter,дедушка%20/%20бабушка"
   },
   {
    "id": "form-002",
@@ -156,7 +165,8 @@
     "Tante"
    ],
    "ru": "Сестра моего отца — моя тётя.",
-   "why": "Die Tante."
+   "why": "Die Tante.",
+   "ref": "55.html#кровные-родственники:~:text=Onkel%20/%20Tante,дядя%20/%20тётя"
   },
   {
    "id": "form-003",
@@ -166,7 +176,8 @@
     "Nichte"
    ],
    "ru": "Дочь моего брата — моя племянница.",
-   "why": "Die Nichte."
+   "why": "Die Nichte.",
+   "ref": "55.html#кровные-родственники:~:text=Neffe%20/%20Nichte,/%20племянница"
   },
   {
    "id": "form-004",
@@ -178,7 +189,8 @@
     "Enkelkind"
    ],
    "ru": "Сын моей дочери — мой внук.",
-   "why": "Der Enkel; внучка — die Enkelin."
+   "why": "Der Enkel; внучка — die Enkelin.",
+   "ref": "55.html#кровные-родственники:~:text=Enkel%20/%20Enkelin,внук%20/%20внучка"
   }
  ]
 }

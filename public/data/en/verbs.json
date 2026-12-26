@@ -34,7 +34,8 @@
     "tell"
    ],
    "ru": "Не подскажете, который час?",
-   "why": "Tell + кому + что."
+   "why": "Tell + кому + что.",
+   "ref": "19.html#say-tell-speak-talk:~:text=again.%20—%20Повтори.-,tell,сказать%20который%20час"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "said"
    ],
    "ru": "Она попрощалась и ушла.",
-   "why": "Say goodbye — устойчиво."
+   "why": "Say goodbye — устойчиво.",
+   "ref": "19.html#say-tell-speak-talk:~:text=Пример%20и%20перевод-,say,again.%20—%20Повтори"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "speak"
    ],
    "ru": "Вы говорите по-английски?",
-   "why": "Язык — speak."
+   "why": "Язык — speak.",
+   "ref": "19.html#say-tell-speak-talk:~:text=сказать%20который%20час-,speak,мистером%20Брауном"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "talk"
    ],
    "ru": "Нам нужно поговорить о наших планах.",
-   "why": "Разговор — talk about."
+   "why": "Разговор — talk about.",
+   "ref": "19.html#say-tell-speak-talk:~:text=мистером%20Брауном?-,talk,with%20someone"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "borrow"
    ],
    "ru": "Можно взять твою ручку?",
-   "why": "Взять на время — borrow."
+   "why": "Взять на время — borrow.",
+   "ref": "19.html#borrow-lend-rent-hire-let:~:text=Пример%20и%20перевод-,borrow,одолжить%20твою%20ручку"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "lend"
    ],
    "ru": "Можешь одолжить мне денег?",
-   "why": "Дать на время — lend."
+   "why": "Дать на время — lend.",
+   "ref": "19.html#borrow-lend-rent-hire-let:~:text=одолжить%20твою%20ручку?-,lend,десять%20фунтов"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "Take"
    ],
    "ru": "Возьми зонт, когда пойдёшь.",
-   "why": "Унести отсюда — take."
+   "why": "Унести отсюда — take.",
+   "ref": "19.html#go-come-bring-take-fetch:~:text=your%20passport.-,take,Отнеси%20это%20в%20офис"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "bring"
    ],
    "ru": "Принеси мне стакан воды.",
-   "why": "Принести сюда — bring."
+   "why": "Принести сюда — bring.",
+   "ref": "19.html#go-come-bring-take-fetch:~:text=на%20вечеринку?-,bring,your%20passport"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "rises"
    ],
    "ru": "Солнце встаёт на востоке.",
-   "why": "Rise — подниматься (сам)."
+   "why": "Rise — подниматься (сам).",
+   "ref": "19.html#rise-raise-arise-lie-lay:~:text=Пример%20и%20перевод-,rise,Цены%20выросли"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "Raise"
    ],
    "ru": "Поднимите руку, если есть вопрос.",
-   "why": "Raise — поднимать что-то."
+   "why": "Raise — поднимать что-то.",
+   "ref": "19.html#rise-raise-arise-lie-lay:~:text=Цены%20выросли.-,raise,money%20/%20prices"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "lie"
    ],
    "ru": "Пойду полежу часок.",
-   "why": "Lie — лежать."
+   "why": "Lie — лежать.",
+   "ref": "19.html#rise-raise-arise-lie-lay:~:text=Возникла%20проблема.-,lie,лежал%20в%20постели"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "lay"
    ],
    "ru": "Накрой, пожалуйста, на стол.",
-   "why": "Lay — класть, накрывать."
+   "why": "Lay — класть, накрывать.",
+   "ref": "19.html#rise-raise-arise-lie-lay:~:text=лежал%20в%20постели.-,lay,Накрой%20на%20стол"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "watch"
    ],
    "ru": "Я смотрю телевизор каждый вечер.",
-   "why": "Watch — следить за движущимся."
+   "why": "Watch — следить за движущимся.",
+   "ref": "20.html#see-look-watch-notice-glance-stare:~:text=Look!%20—%20Смотри!-,watch,out!%20—%20Осторожно"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "Look"
    ],
    "ru": "Посмотри на это фото!",
-   "why": "Look at — направить взгляд."
+   "why": "Look at — направить взгляд.",
+   "ref": "20.html#see-look-watch-notice-glance-stare:~:text=look%20(at),Look!%20—%20Смотри"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "see"
    ],
    "ru": "Без очков я ничего не вижу.",
-   "why": "See — видеть."
+   "why": "See — видеть.",
+   "ref": "20.html#see-look-watch-notice-glance-stare:~:text=Пример%20и%20перевод-,see,Показаться%20врачу"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "Remind"
    ],
    "ru": "Напомни мне позвонить маме.",
-   "why": "Remind — напомнить кому-то."
+   "why": "Remind — напомнить кому-то.",
+   "ref": "20.html#remember-remind-recall-forget-miss:~:text=remind%20—%20напомнить%20(кому%2Dто):,напоминает%20мне%20дом"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "remember"
    ],
    "ru": "Не могу вспомнить его имя.",
-   "why": "Remember — помнить самому."
+   "why": "Remember — помнить самому.",
+   "ref": "20.html#remember-remind-recall-forget-miss:~:text=remember%20—%20помнить%2C%20вспомнить:,me.%20(раздел%2014"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "won"
    ],
    "ru": "Наша команда выиграла матч.",
-   "why": "Win — матч, приз."
+   "why": "Win — матч, приз.",
+   "ref": "20.html#win-beat-earn-gain:~:text=win%20—%20выиграть%20(игру%2C%20приз):,приз.%20win%20a%20race"
   },
   {
    "id": "choose-019",
@@ -304,7 +322,8 @@
     "beat"
    ],
    "ru": "Мы обыграли их 3:0.",
-   "why": "Beat — соперника."
+   "why": "Beat — соперника.",
+   "ref": "20.html#win-beat-earn-gain:~:text=beat%20—%20обыграть%20(противника):,(не%20win%20them"
   },
   {
    "id": "choose-020",
@@ -319,7 +338,8 @@
     "earn"
    ],
    "ru": "Сколько ты зарабатываешь в месяц?",
-   "why": "Earn — зарабатывать."
+   "why": "Earn — зарабатывать.",
+   "ref": "20.html#win-beat-earn-gain:~:text=earn%20—%20зарабатывать:%20She%20earns,фунтов%20в%20месяц"
   },
   {
    "id": "choose-021",
@@ -334,7 +354,8 @@
     "wearing"
    ],
    "ru": "Она в красном платье.",
-   "why": "Wear — быть одетым."
+   "why": "Wear — быть одетым.",
+   "ref": "20.html#wear-carry-dress-put-on-fit-suit-match:~:text=wear%20—%20носить%20на%20себе%2C%20быть,Он%20носит%20очки"
   },
   {
    "id": "choose-022",
@@ -349,7 +370,8 @@
     "suits"
    ],
    "ru": "Этот цвет тебе очень идёт.",
-   "why": "Suit — идти, быть к лицу."
+   "why": "Suit — идти, быть к лицу.",
+   "ref": "20.html#wear-carry-dress-put-on-fit-suit-match:~:text=suit%20—%20идти%20(к%20лицу):%20The%20colour,мне%20подходит"
   },
   {
    "id": "choose-023",
@@ -364,7 +386,8 @@
     "fit"
    ],
    "ru": "Эти туфли не подходят: они малы.",
-   "why": "Fit — по размеру."
+   "why": "Fit — по размеру.",
+   "ref": "20.html#wear-carry-dress-put-on-fit-suit-match:~:text=fit%20—%20подходить%20по%20размеру:,Туфли%20мне%20впору"
   },
   {
    "id": "choose-024",
@@ -379,7 +402,8 @@
     "stole"
    ],
    "ru": "У меня украли велосипед.",
-   "why": "Steal — вещь."
+   "why": "Steal — вещь.",
+   "ref": "20.html#steal-rob-burgle:~:text=steal%20—%20украсть%20вещь:%20Someone,from%20someone"
   },
   {
    "id": "choose-025",
@@ -394,7 +418,8 @@
     "robbed"
    ],
    "ru": "Они ограбили банк.",
-   "why": "Rob — место или человека."
+   "why": "Rob — место или человека.",
+   "ref": "20.html#steal-rob-burgle:~:text=rob%20—%20ограбить%20человека%20/%20место:,of%20something"
   },
   {
    "id": "choose-026",
@@ -409,7 +434,8 @@
     "missed"
    ],
    "ru": "Я опоздал на автобус и пошёл пешком.",
-   "why": "Miss — не успеть."
+   "why": "Miss — не успеть.",
+   "ref": "20.html#remember-remind-recall-forget-miss:~:text=miss%20—%20пропустить%2C%20скучать%2C,промахнулась"
   },
   {
    "id": "choose-027",
@@ -424,7 +450,8 @@
     "lost"
    ],
    "ru": "Я потерял ключи.",
-   "why": "Lose — потерять."
+   "why": "Lose — потерять.",
+   "ref": "20.html#remember-remind-recall-forget-miss:~:text=lose%20—%20потерять:%20I%20lost%20my,вышел%20из%20себя"
   },
   {
    "id": "choose-028",
@@ -439,7 +466,8 @@
     "spend"
    ],
    "ru": "Сколько ты потратил на эту куртку?",
-   "why": "Spend on."
+   "why": "Spend on.",
+   "ref": "20.html#pay-spend-cost-waste:~:text=spend%20—%20тратить%20/%20проводить:,два%20часа%20читал"
   },
   {
    "id": "choose-029",
@@ -454,7 +482,8 @@
     "pay"
    ],
    "ru": "Сколько ты заплатил за эту куртку?",
-   "why": "Pay for."
+   "why": "Pay for.",
+   "ref": "20.html#pay-spend-cost-waste:~:text=pay%20—%20платить:%20pay%20the%20bill,pay%20for%20dinner"
   },
   {
    "id": "form-001",
@@ -464,7 +493,8 @@
     "raised"
    ],
    "ru": "Родители вырастили меня в маленьком городке.",
-   "why": "Raise — воспитывать."
+   "why": "Raise — воспитывать.",
+   "ref": "19.html#rise-raise-arise-lie-lay:~:text=Цены%20выросли.-,raise,money%20/%20prices"
   },
   {
    "id": "form-002",
@@ -474,7 +504,8 @@
     "risen"
    ],
    "ru": "Цены снова выросли.",
-   "why": "Rise — rose — risen."
+   "why": "Rise — rose — risen.",
+   "ref": "19.html#rise-raise-arise-lie-lay:~:text=risen"
   },
   {
    "id": "form-003",
@@ -484,7 +515,8 @@
     "lay"
    ],
    "ru": "Вчера он весь день пролежал в постели.",
-   "why": "Lie — lay — lain."
+   "why": "Lie — lay — lain.",
+   "ref": "19.html#rise-raise-arise-lie-lay:~:text=lie-,lay"
   },
   {
    "id": "form-004",
@@ -494,7 +526,8 @@
     "laid"
    ],
    "ru": "Она положила малыша на кровать.",
-   "why": "Lay — laid — laid."
+   "why": "Lay — laid — laid.",
+   "ref": "19.html#rise-raise-arise-lie-lay:~:text=лежал%20в%20постели.-,lay,Накрой%20на%20стол"
   },
   {
    "id": "translate-001",
@@ -503,7 +536,8 @@
    "a": [
     "Tell me the truth."
    ],
-   "why": "Tell + кому."
+   "why": "Tell + кому.",
+   "ref": "19.html#say-tell-speak-talk:~:text=again.%20—%20Повтори.-,tell,сказать%20который%20час"
   },
   {
    "id": "translate-002",
@@ -512,7 +546,8 @@
    "a": [
     "I miss you."
    ],
-   "why": "Miss — скучать."
+   "why": "Miss — скучать.",
+   "ref": "20.html#remember-remind-recall-forget-miss:~:text=miss%20—%20пропустить%2C%20скучать%2C,промахнулась"
   }
  ]
 }

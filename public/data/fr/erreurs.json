@@ -23,7 +23,8 @@
     "Hier, je suis allée au marché."
    ],
    "ru": "Вчера я ходил на рынок.",
-   "why": "Aller — с être."
+   "why": "Aller — с être.",
+   "ref": "65.html#ошибки-глагол:~:text=нельзя:%20раздел%C2%A01.-,2,être:%20раздел%C2%A07"
   },
   {
    "id": "error-002",
@@ -33,7 +34,8 @@
     "Marie est partie ce matin."
    ],
    "ru": "Мари уехала сегодня утром.",
-   "why": "С être причастие согласуется."
+   "why": "С être причастие согласуется.",
+   "ref": "65.html#ошибки-глагол:~:text=être:%20раздел%C2%A07.-,3,согласуется:%20раздел%C2%A08"
   },
   {
    "id": "error-003",
@@ -43,7 +45,8 @@
     "J'ai trente ans."
    ],
    "ru": "Мне тридцать лет.",
-   "why": "Возраст — avoir."
+   "why": "Возраст — avoir.",
+   "ref": "65.html#ошибки-глагол:~:text=être:%20раздел%C2%A07.-,5,avoir:%20раздел%C2%A048"
   },
   {
    "id": "error-004",
@@ -53,7 +56,8 @@
     "Ma sœur me manque."
    ],
    "ru": "Я скучаю по сестре.",
-   "why": "Скучают «наоборот»: ma sœur me manque."
+   "why": "Скучают «наоборот»: ma sœur me manque.",
+   "ref": "65.html#ошибки-глагол:~:text=avoir:%20раздел%C2%A015.-,7,«наоборот»:%20раздел%C2%A015"
   },
   {
    "id": "error-005",
@@ -63,7 +67,8 @@
     "Si j'avais le temps, je viendrais."
    ],
    "ru": "Если бы у меня было время, я бы пришёл.",
-   "why": "После si не ставят conditionnel."
+   "why": "После si не ставят conditionnel.",
+   "ref": "65.html#ошибки-глагол:~:text=«наоборот»:%20раздел%C2%A015.-,8,conditionnel:%20раздел%C2%A012"
   },
   {
    "id": "error-006",
@@ -73,7 +78,8 @@
     "Je veux que tu viennes avec moi."
    ],
    "ru": "Хочу, чтобы ты пошёл со мной.",
-   "why": "Vouloir que + subjonctif."
+   "why": "Vouloir que + subjonctif.",
+   "ref": "65.html#ошибки-глагол:~:text=futur:%20раздел%C2%A012.-,10,subjonctif:%20раздел%C2%A010"
   },
   {
    "id": "error-007",
@@ -84,7 +90,8 @@
     "J'espère que tu viens demain."
    ],
    "ru": "Надеюсь, ты завтра придёшь.",
-   "why": "Espérer que + indicatif."
+   "why": "Espérer que + indicatif.",
+   "ref": "65.html#ошибки-глагол:~:text=subjonctif:%20раздел%C2%A010.-,11,indicatif:%20раздел%C2%A010"
   },
   {
    "id": "error-008",
@@ -94,7 +101,8 @@
     "J'habite ici depuis cinq ans et je ne veux pas partir."
    ],
    "ru": "Живу здесь пять лет и не хочу уезжать.",
-   "why": "Действие продолжается — depuis."
+   "why": "Действие продолжается — depuis.",
+   "ref": "65.html#ошибки-глагол:~:text=инфинитив:%20раздел%C2%A010.-,13,depuis:%20раздел%C2%A036"
   },
   {
    "id": "error-009",
@@ -104,7 +112,8 @@
     "J'aime la musique française."
    ],
    "ru": "Я люблю французскую музыку.",
-   "why": "Предмет в целом — с артиклем."
+   "why": "Предмет в целом — с артиклем.",
+   "ref": "65.html#ошибки-артикли:~:text=Почему-,21,les:%20раздел%C2%A024"
   },
   {
    "id": "error-010",
@@ -114,7 +123,8 @@
     "Je n'ai pas de voiture."
    ],
    "ru": "У меня нет машины.",
-   "why": "После отрицания — de."
+   "why": "После отрицания — de.",
+   "ref": "65.html#ошибки-артикли:~:text=la:%20раздел%C2%A024.-,23,de:%20раздел%C2%A024"
   },
   {
    "id": "error-011",
@@ -124,7 +134,8 @@
     "Il y a beaucoup de gens dans la rue."
    ],
    "ru": "На улице много людей.",
-   "why": "Beaucoup de."
+   "why": "Beaucoup de.",
+   "ref": "65.html#ошибки-артикли:~:text=de:%20раздел%C2%A024.-,24,de:%20раздел%C2%A024"
   },
   {
    "id": "error-012",
@@ -134,7 +145,8 @@
     "Je me lave les mains."
    ],
    "ru": "Я мою руки.",
-   "why": "Чьи руки, показывает me."
+   "why": "Чьи руки, показывает me.",
+   "ref": "65.html#ошибки-артикли:~:text=артикля:%20раздел%C2%A024.-,26,me:%20раздел%C2%A027"
   },
   {
    "id": "error-013",
@@ -144,7 +156,8 @@
     "Je l'aide souvent."
    ],
    "ru": "Я часто ему помогаю.",
-   "why": "Aider quelqu'un — прямое дополнение."
+   "why": "Aider quelqu'un — прямое дополнение.",
+   "ref": "65.html#ошибки-артикли:~:text=глаголом:%20раздел%C2%A025.-,29,дополнение:%20раздел%C2%A034"
   },
   {
    "id": "error-014",
@@ -154,7 +167,8 @@
     "Combien de frères as-tu ? — J'en ai deux."
    ],
    "ru": "Сколько у тебя братьев? — Двое.",
-   "why": "Количество без существительного — en."
+   "why": "Количество без существительного — en.",
+   "ref": "65.html#ошибки-артикли:~:text=moi:%20раздел%C2%A025.-,32,en:%20раздел%C2%A026"
   },
   {
    "id": "error-015",
@@ -164,7 +178,8 @@
     "C'est le livre dont j'ai besoin."
    ],
    "ru": "Это книга, которая мне нужна.",
-   "why": "Avoir besoin de → dont."
+   "why": "Avoir besoin de → dont.",
+   "ref": "65.html#ошибки-артикли:~:text=en:%20раздел%C2%A026.-,33,dont:%20раздел%C2%A028"
   },
   {
    "id": "error-016",
@@ -175,7 +190,8 @@
     "Il parle mieux français que moi."
    ],
    "ru": "Он говорит по-французски лучше меня.",
-   "why": "К глаголу — mieux."
+   "why": "К глаголу — mieux.",
+   "ref": "65.html#ошибки-род:~:text=форма:%20раздел%C2%A030.-,38,mieux:%20раздел%C2%A030"
   },
   {
    "id": "error-017",
@@ -185,7 +201,8 @@
     "J'attends le bus."
    ],
    "ru": "Жду автобус.",
-   "why": "Attendre — без предлога."
+   "why": "Attendre — без предлога.",
+   "ref": "65.html#ошибки-предлоги:~:text=Почему-,41,предлога:%20раздел%C2%A034"
   },
   {
    "id": "error-018",
@@ -195,7 +212,8 @@
     "Demain, je vais chez le médecin."
    ],
    "ru": "Завтра иду к врачу.",
-   "why": "К человеку — chez."
+   "why": "К человеку — chez.",
+   "ref": "65.html#ошибки-предлоги:~:text=au:%20раздел%C2%A033.-,44,chez:%20раздел%C2%A033"
   },
   {
    "id": "error-019",
@@ -205,7 +223,8 @@
     "Personne ne vient ce soir."
    ],
    "ru": "Сегодня вечером никто не придёт.",
-   "why": "Со словом personne нужно ne."
+   "why": "Со словом personne нужно ne.",
+   "ref": "65.html#ошибки-предлоги:~:text=en:%20раздел%C2%A033.-,46,ne:%20раздел%C2%A031"
   }
  ]
 }

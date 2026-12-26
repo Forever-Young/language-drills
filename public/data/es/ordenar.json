@@ -21,7 +21,8 @@
     "Nunca me lo has dicho."
    ],
    "ru": "Ты мне никогда этого не говорил.",
-   "why": "Nunca стоит перед глаголом, поэтому no не нужно; местоимения — перед has."
+   "why": "Nunca стоит перед глаголом, поэтому no не нужно; местоимения — перед has.",
+   "ref": "27.html#отрицание-no-nada-nadie-nunca-и-парные-слова:~:text=Если%20отрицательное%20слово%20стоит,меня%20не%20убеждает"
   },
   {
    "id": "build-002",
@@ -30,7 +31,8 @@
     "No se lo digas a nadie."
    ],
    "ru": "Никому этого не говори.",
-   "why": "В запрете местоимения стоят перед глаголом: no se lo digas."
+   "why": "В запрете местоимения стоят перед глаголом: no se lo digas.",
+   "ref": "27.html#отрицание-no-nada-nadie-nunca-и-парные-слова:~:text=Местоимения%20стоят%20после%20no,в%20разделе%2021"
   },
   {
    "id": "build-003",
@@ -39,7 +41,8 @@
     "¿Cuánto tiempo llevas esperando?"
    ],
    "ru": "Сколько времени ты уже ждёшь?",
-   "why": "Llevar + gerundio: сколько уже длится действие."
+   "why": "Llevar + gerundio: сколько уже длится действие.",
+   "ref": "08.html#sec-8:~:text=Llevar%20+%20gerundio:%20говорим%2C,ждём%20уже%20полчаса"
   },
   {
    "id": "build-004",
@@ -48,7 +51,8 @@
     "Me gustaría reservar una mesa para dos."
    ],
    "ru": "Я бы хотел забронировать столик на двоих.",
-   "why": "Me gustaría + инфинитив — вежливая просьба."
+   "why": "Me gustaría + инфинитив — вежливая просьба.",
+   "ref": "38.html#формулы-вежливости:~:text=Сослагательное%20вежливости:,столик%20на%20двоих"
   },
   {
    "id": "build-005",
@@ -58,7 +62,8 @@
     "En esa empresa ya no trabajo."
    ],
    "ru": "Я больше не работаю в той компании.",
-   "why": "Ya no — больше не."
+   "why": "Ya no — больше не.",
+   "ref": "32.html#четыре-основные-конструкции:~:text=ya%20no%20+%20глагол,здесь%20не%20живёт"
   },
   {
    "id": "build-006",
@@ -69,7 +74,8 @@
     "No he terminado el informe todavía."
    ],
    "ru": "Я ещё не закончил отчёт.",
-   "why": "Todavía no + Perfecto — «ещё не»."
+   "why": "Todavía no + Perfecto — «ещё не».",
+   "ref": "32.html#четыре-основные-конструкции:~:text=todavía%20no%20+%20глагол,не%20живёт%20здесь"
   },
   {
    "id": "build-007",
@@ -80,7 +86,8 @@
     "Le encantan los gatos a mi hermana."
    ],
    "ru": "Моя сестра обожает кошек.",
-   "why": "A mi hermana поясняет le; глагол согласуется с los gatos."
+   "why": "A mi hermana поясняет le; глагол согласуется с los gatos.",
+   "ref": "09.html#основные-глаголы-по-смыслу:~:text=encantar%20(очень%20сильно),muy%20me%20encanta"
   },
   {
    "id": "build-008",
@@ -89,7 +96,8 @@
     "El libro que me prestaste es buenísimo."
    ],
    "ru": "Книга, которую ты мне одолжил, замечательная.",
-   "why": "Que вводит придаточное сразу после el libro."
+   "why": "Que вводит придаточное сразу после el libro.",
+   "ref": "23.html#sec-23:~:text=использовать-,que,нейтральной%20конструкции"
   },
   {
    "id": "build-009",
@@ -99,7 +107,8 @@
     "Tu nombre se me ha olvidado."
    ],
    "ru": "Я забыл, как тебя зовут.",
-   "why": "Se me ha olvidado: «у меня само забылось»."
+   "why": "Se me ha olvidado: «у меня само забылось».",
+   "ref": "34.html#у-меня-вылетело-из-головы-я-упустил:~:text=Глагол%20согласуется%20с%20забытым:,/%20забыл%20имена"
   },
   {
    "id": "build-010",
@@ -110,7 +119,8 @@
     "Hoy no creo que venga."
    ],
    "ru": "Не думаю, что он сегодня придёт.",
-   "why": "No creo que + Subjuntivo."
+   "why": "No creo que + Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Отрицание%20мнения,пойдёт%20дождь"
   },
   {
    "id": "build-011",
@@ -119,7 +129,8 @@
     "¿Podrías decirme dónde está la salida?"
    ],
    "ru": "Не мог бы ты сказать, где выход?",
-   "why": "В косвенном вопросе dónde сохраняет ударение, глагол идёт сразу после него."
+   "why": "В косвенном вопросе dónde сохраняет ударение, глагол идёт сразу после него.",
+   "ref": "24.html#косвенный-вопрос-сохраняет-ударение:~:text=Вложенный%20вопрос%20не%20обязательно,остаются%20с%20ударением"
   },
   {
    "id": "build-012",
@@ -129,7 +140,8 @@
     "No habría venido si lo hubiera sabido."
    ],
    "ru": "Если бы я это знал, я бы не пришёл.",
-   "why": "Упущенное условие: hubiera sabido + habría venido."
+   "why": "Упущенное условие: hubiera sabido + habría venido.",
+   "ref": "16.html#выбор-по-тому-как-представляете-условие:~:text=Несбывшееся%20прошлое,раньше%2C%20успел%20бы"
   },
   {
    "id": "build-013",
@@ -138,7 +150,8 @@
     "Acabo de hablar con ella."
    ],
    "ru": "Я только что с ней говорил.",
-   "why": "Acabar de + инфинитив — только что."
+   "why": "Acabar de + инфинитив — только что.",
+   "ref": "07.html#начало-продолжение-конец:~:text=Только%20что,только%20что%20приехал"
   },
   {
    "id": "build-014",
@@ -147,7 +160,8 @@
     "Es la mejor película que he visto."
    ],
    "ru": "Это лучший фильм, который я видел.",
-   "why": "La mejor стоит перед существительным."
+   "why": "La mejor стоит перед существительным.",
+   "ref": "26.html#самый-среди-какой-группы:~:text=Es%20mi%20mejor%20amiga%20—%20моя%20лучшая,дополнительного%20la"
   },
   {
    "id": "build-015",
@@ -157,7 +171,8 @@
     "Más cansado estoy cuanto más duermo."
    ],
    "ru": "Чем больше я сплю, тем больше устаю.",
-   "why": "Cuanto más…, más…"
+   "why": "Cuanto más…, más…",
+   "ref": "26.html#чем-больше:~:text=cuanto%20más%20/%20menos…%2C%20más%20/,меньше%20ошибаюсь"
   },
   {
    "id": "build-016",
@@ -166,7 +181,8 @@
     "Hace mucho que no nos vemos."
    ],
    "ru": "Мы давно не виделись.",
-   "why": "Hace mucho que no + Presente."
+   "why": "Hace mucho que no + Presente.",
+   "ref": "32.html#время-и-срок:~:text=Hace%20un%20mes%20que%20no%20lo%20veo.,desde%20hace%20un%20mes"
   },
   {
    "id": "build-017",
@@ -176,7 +192,8 @@
     "Quiero que otra vez me lo expliques."
    ],
    "ru": "Хочу, чтобы ты мне ещё раз это объяснил.",
-   "why": "Querer que + Subjuntivo; me lo — перед глаголом."
+   "why": "Querer que + Subjuntivo; me lo — перед глаголом.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Желание,тебе%20понравится"
   },
   {
    "id": "build-018",
@@ -185,7 +202,8 @@
     "No tengo ni idea de qué hacer."
    ],
    "ru": "Понятия не имею, что делать.",
-   "why": "No tener ni idea de + вопрос с инфинитивом."
+   "why": "No tener ni idea de + вопрос с инфинитивом.",
+   "ref": "27.html#отрицание-no-nada-nadie-nunca-и-парные-слова:~:text=В%20разговоре%20siquiera%20часто,Понятия%20не%20имею"
   }
  ]
 }

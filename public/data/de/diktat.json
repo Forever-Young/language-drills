@@ -21,7 +21,8 @@
     "Ich habe meine Schlüssel verloren."
    ],
    "ru": "Я потерял ключи.",
-   "why": "Schlüssel — ü и ss; существительные — с большой буквы."
+   "why": "Schlüssel — ü и ss; существительные — с большой буквы.",
+   "ref": "38.html#по-буквам:~:text=A%2DUmlaut%2C%20O%2DUmlaut%2C%20U%2DUmlaut,ae%2C%20oe%2C%20ue%2C%20ss"
   },
   {
    "id": "dictation-002",
@@ -30,7 +31,8 @@
     "Die Straße ist sehr lang."
    ],
    "ru": "Улица очень длинная.",
-   "why": "Straße — ß после долгой гласной."
+   "why": "Straße — ß после долгой гласной.",
+   "ref": "39.html#ß-или-ss:~:text=ß%20—%20после%20долгой%20гласной%20и,draußen%2C%20weiß%2C%20Maß"
   },
   {
    "id": "dictation-003",
@@ -39,7 +41,8 @@
     "Meine Schwester wohnt in München."
    ],
    "ru": "Моя сестра живёт в Мюнхене.",
-   "why": "Wohnt — немая h; München — ü."
+   "why": "Wohnt — немая h; München — ü.",
+   "ref": "38.html#гласные:~:text=[kœln]%20—%20Кёльн-,ü,[ˈmʏtsə]%20—%20шапка"
   },
   {
    "id": "dictation-004",
@@ -48,7 +51,8 @@
     "Heute ist es zu heiß."
    ],
    "ru": "Сегодня слишком жарко.",
-   "why": "Heiß — ß после дифтонга; ei читается «ай»."
+   "why": "Heiß — ß после дифтонга; ei читается «ай».",
+   "ref": "38.html#дифтонги:~:text=ei%2C%20ai,Mai%20[maɪ]%20—%20май"
   },
   {
    "id": "dictation-005",
@@ -57,7 +61,8 @@
     "Wir fahren nächste Woche ans Meer."
    ],
    "ru": "На следующей неделе едем на море.",
-   "why": "Nächste — ä и ch; Meer — ee, mehr — «больше»."
+   "why": "Nächste — ä и ch; Meer — ee, mehr — «больше».",
+   "ref": "39.html#das-и-dass-seit-и-seid-wider-и-wieder:~:text=mehr%20/%20Meer,—%20Море%20синее"
   },
   {
    "id": "dictation-006",
@@ -66,7 +71,8 @@
     "Können Sie mir bitte helfen?"
    ],
    "ru": "Не могли бы вы мне помочь?",
-   "why": "Können — ö и nn; Sie — с большой буквы."
+   "why": "Können — ö и nn; Sie — с большой буквы.",
+   "ref": "03.html#где-нужен-konjunktiv-ii:~:text=Können%20Sie%20mir%20helfen?%20—%20Вы,вы%20мне%20помочь"
   },
   {
    "id": "dictation-007",
@@ -75,7 +81,8 @@
     "Ich weiß nicht, ob er kommt."
    ],
    "ru": "Не знаю, придёт ли он.",
-   "why": "Weiß — ß; перед ob — запятая."
+   "why": "Weiß — ß; перед ob — запятая.",
+   "ref": "15.html#основные-подчинительные-союзы:~:text=я%20жил%20в%20Вене.-,ob,придёт%20ли%20он"
   },
   {
    "id": "dictation-008",
@@ -84,7 +91,8 @@
     "Das Kind isst einen Apfel."
    ],
    "ru": "Ребёнок ест яблоко.",
-   "why": "Isst — от essen; ist — «есть, является»."
+   "why": "Isst — от essen; ist — «есть, является».",
+   "ref": "02.html#частые-сильные-и-неправильные-глаголы-алфавитный-список:~:text=решать-,essen%20(isst),есть"
   },
   {
    "id": "dictation-009",
@@ -93,7 +101,8 @@
     "Es hat die ganze Nacht geregnet."
    ],
    "ru": "Всю ночь шёл дождь.",
-   "why": "Ganze — z читается «ц»."
+   "why": "Ganze — z читается «ц».",
+   "ref": "38.html#особые-согласные:~:text=z%2C%20tz,Katze%20—%20кошка"
   },
   {
    "id": "dictation-010",
@@ -102,7 +111,8 @@
     "Vielleicht bleiben wir zu Hause."
    ],
    "ru": "Может быть, мы останемся дома.",
-   "why": "Vielleicht — v читается «ф», два l; zu Hause — с большой буквы."
+   "why": "Vielleicht — v читается «ф», два l; zu Hause — с большой буквы.",
+   "ref": "38.html#особые-согласные:~:text=[ˈvasɐ]%2C%20wir%20[viːɐ]-,v,[fiːl]%2C%20von%20[fɔn"
   },
   {
    "id": "dictation-011",
@@ -111,7 +121,8 @@
     "Der Zug hat fünfzehn Minuten Verspätung."
    ],
    "ru": "Поезд опаздывает на пятнадцать минут.",
-   "why": "Fünfzehn — ü; Verspätung — ä."
+   "why": "Fünfzehn — ü; Verspätung — ä.",
+   "ref": "38.html#гласные:~:text=[kœln]%20—%20Кёльн-,ü,[ˈmʏtsə]%20—%20шапка"
   },
   {
    "id": "dictation-012",
@@ -120,7 +131,8 @@
     "Ich möchte ein Glas Wasser."
    ],
    "ru": "Я хотел бы стакан воды.",
-   "why": "Glas — одна s, Wasser — ss после краткой гласной."
+   "why": "Glas — одна s, Wasser — ss после краткой гласной.",
+   "ref": "39.html#ß-или-ss:~:text=ss%20—%20после%20краткой%20гласной,Schloss%2C%20Fass"
   },
   {
    "id": "dictation-013",
@@ -129,7 +141,8 @@
     "Gestern waren wir im Theater."
    ],
    "ru": "Вчера мы были в театре.",
-   "why": "Waren — без h; Theater — th."
+   "why": "Waren — без h; Theater — th.",
+   "ref": "38.html#особые-согласные:~:text=th,в%20англ.%20think"
   },
   {
    "id": "dictation-014",
@@ -138,7 +151,8 @@
     "Seid ihr schon fertig?"
    ],
    "ru": "Вы уже готовы?",
-   "why": "Seid — от sein; seit — «с тех пор»."
+   "why": "Seid — от sein; seit — «с тех пор».",
+   "ref": "39.html#das-и-dass-seit-и-seid-wider-и-wieder:~:text=с%20…%20времени»-,seid,«вы%20(мн.)%20есть"
   },
   {
    "id": "dictation-015",
@@ -147,7 +161,8 @@
     "Er spricht gut Deutsch."
    ],
    "ru": "Он хорошо говорит по-немецки.",
-   "why": "Sp в начале — «шп»; Deutsch — с большой буквы."
+   "why": "Sp в начале — «шп»; Deutsch — с большой буквы.",
+   "ref": "38.html#особые-согласные:~:text=sp%2D%2C%20st%2D%20в%20начале%20слова/корня,verstehen%20[fɛɐˈʃteːən"
   }
  ]
 }

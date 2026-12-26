@@ -34,7 +34,8 @@
     "was having"
    ],
    "ru": "Я ужинал, когда зазвонил телефон.",
-   "why": "Фон, прерванный событием — Past Continuous."
+   "why": "Фон, прерванный событием — Past Continuous.",
+   "ref": "05.html#событие-и-фон:~:text=When%20the%20phone%20rang%2C%20I%20was,звонок%20его%20прервал"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "answered"
    ],
    "ru": "Когда зазвонил телефон, я ответил.",
-   "why": "Одно за другим — Past Simple."
+   "why": "Одно за другим — Past Simple.",
+   "ref": "05.html#событие-и-фон:~:text=When%20the%20phone%20rang%2C%20I%20answered,следует%20за%20другим"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "had already started"
    ],
    "ru": "Когда я пришёл, фильм уже начался.",
-   "why": "Раньше другого прошлого — Past Perfect."
+   "why": "Раньше другого прошлого — Past Perfect.",
+   "ref": "05.html#past-perfect-что-было-раньше:~:text=By%20the%20time%20we%20arrived%2C%20the,фильм%20уже%20начался"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "were having"
    ],
    "ru": "Когда я пришёл, они ужинали.",
-   "why": "Процесс в тот момент — Past Continuous."
+   "why": "Процесс в тот момент — Past Continuous.",
+   "ref": "05.html#событие-и-фон:~:text=увидел%20незнакомца.-,Past%20Continuous,когда%20я%20вышел"
   },
   {
    "id": "choose-005",
@@ -95,7 +99,8 @@
     "was living"
    ],
    "ru": "Когда я был студентом, я жил в Лондоне.",
-   "why": "Обычно Past Simple; Continuous подчёркивает временность."
+   "why": "Обычно Past Simple; Continuous подчёркивает временность.",
+   "ref": "05.html#фон-или-событие:~:text=Срок,Лидсе%20три%20года"
   },
   {
    "id": "choose-006",
@@ -110,7 +115,8 @@
     "used to"
    ],
    "ru": "В детстве я играл в футбол.",
-   "why": "Прошлая привычка — used to."
+   "why": "Прошлая привычка — used to.",
+   "ref": "05.html#used-to-would-и-be-used-to-get-used-to:~:text=used%20to%20+%20V,раньше%20жили%20в%20Риме"
   },
   {
    "id": "choose-007",
@@ -125,7 +131,8 @@
     "use to"
    ],
    "ru": "Ты раньше жил здесь?",
-   "why": "После did — use to без -d."
+   "why": "После did — use to без -d.",
+   "ref": "05.html#used-to-would-и-be-used-to-get-used-to:~:text=Вопросы%20и%20отрицания:%20Did%20you%20use%20to%20play?%20—%20Ты%20раньше%20играл"
   },
   {
    "id": "choose-008",
@@ -140,7 +147,8 @@
     "was sleeping"
    ],
    "ru": "Вчера в восемь я спал.",
-   "why": "Процесс в момент прошлого — Continuous."
+   "why": "Процесс в момент прошлого — Continuous.",
+   "ref": "05.html#событие-и-фон:~:text=At%20eight%20last%20night%20I%20was%20watching,заданный%20момент"
   },
   {
    "id": "choose-009",
@@ -155,7 +163,8 @@
     "opened"
    ],
    "ru": "Она открыла дверь, включила свет и села.",
-   "why": "Цепочка событий — Past Simple."
+   "why": "Цепочка событий — Past Simple.",
+   "ref": "05.html#событие-и-фон:~:text=Пример%20и%20перевод-,Past%20Simple,увидел%20незнакомца"
   },
   {
    "id": "choose-010",
@@ -170,7 +179,8 @@
     "was cooking"
    ],
    "ru": "Пока я готовил, я порезал палец.",
-   "why": "While + процесс — Continuous."
+   "why": "While + процесс — Continuous.",
+   "ref": "05.html#событие-и-фон:~:text=When%20the%20phone%20rang%2C%20I%20was,звонок%20его%20прервал"
   },
   {
    "id": "choose-011",
@@ -185,7 +195,8 @@
     "had changed"
    ],
    "ru": "Я его не узнал: он сильно изменился.",
-   "why": "Изменился раньше момента узнавания — Past Perfect."
+   "why": "Изменился раньше момента узнавания — Past Perfect.",
+   "ref": "05.html#past-perfect-что-было-раньше:~:text=I%20didn’t%20buy%20the%20book%20because,уже%20читал%20её"
   },
   {
    "id": "choose-012",
@@ -200,7 +211,8 @@
     "had"
    ],
    "ru": "До переезда в Канаду я никогда не видел снега.",
-   "why": "Опыт до момента в прошлом — Past Perfect."
+   "why": "Опыт до момента в прошлом — Past Perfect.",
+   "ref": "05.html#past-perfect-в-особых-контекстах:~:text=С%20just%20/%20already%20/%20never%20/,не%20видел%20моря"
   },
   {
    "id": "choose-013",
@@ -215,7 +227,8 @@
     "had been raining"
    ],
    "ru": "Всю ночь шёл дождь, и улицы были мокрые.",
-   "why": "Длительность до момента в прошлом — Past Perfect Continuous."
+   "why": "Длительность до момента в прошлом — Past Perfect Continuous.",
+   "ref": "05.html#событие-и-фон:~:text=Past%20Perfect%20Continuous,она%20позвонила"
   },
   {
    "id": "choose-014",
@@ -230,7 +243,8 @@
     "would"
    ],
    "ru": "В детстве мы проводили каждое лето на море.",
-   "why": "Повторяющееся действие в прошлом — would."
+   "why": "Повторяющееся действие в прошлом — would.",
+   "ref": "05.html#used-to-would-и-be-used-to-get-used-to:~:text=would%20+%20V,ездили%20к%20морю"
   },
   {
    "id": "choose-015",
@@ -245,7 +259,8 @@
     "used to"
    ],
    "ru": "Раньше у меня были длинные волосы.",
-   "why": "Состояние в прошлом — только used to, не would."
+   "why": "Состояние в прошлом — только used to, не would.",
+   "ref": "05.html#used-to-would-и-be-used-to-get-used-to:~:text=Отличия.%20Used%20to%20подходит%20и,would%20have%20long%20hair"
   },
   {
    "id": "choose-016",
@@ -260,7 +275,8 @@
     "were"
    ],
    "ru": "Что ты делал вчера в десять вечера?",
-   "why": "Past Continuous: were you doing."
+   "why": "Past Continuous: were you doing.",
+   "ref": "05.html#событие-и-фон:~:text=At%20eight%20last%20night%20I%20was%20watching,заданный%20момент"
   },
   {
    "id": "choose-017",
@@ -275,7 +291,8 @@
     "had left"
    ],
    "ru": "Когда мы добрались до вокзала, поезд уже ушёл.",
-   "why": "Ушёл раньше — Past Perfect."
+   "why": "Ушёл раньше — Past Perfect.",
+   "ref": "05.html#past-perfect-что-было-раньше:~:text=When%20I%20got%20to%20the%20station%2C,поезд%20уже%20ушёл"
   },
   {
    "id": "choose-018",
@@ -290,7 +307,8 @@
     "left"
    ],
    "ru": "Поезд ушёл как раз, когда мы подошли.",
-   "why": "Одновременно — Past Simple."
+   "why": "Одновременно — Past Simple.",
+   "ref": "05.html#past-perfect-что-было-раньше:~:text=When%20I%20got%20to%20the%20station%2C,поезд%20уже%20ушёл"
   },
   {
    "id": "choose-019",
@@ -305,7 +323,8 @@
     "was"
    ],
    "ru": "Когда мне было десять, мы переехали в Лидс.",
-   "why": "Возраст — глагол be."
+   "why": "Возраст — глагол be.",
+   "ref": "05.html#фон-или-событие:~:text=Возраст%20—%20глагол%20be%2C%20не%20have:,мы%20переехали"
   },
   {
    "id": "choose-020",
@@ -320,7 +339,8 @@
     "turned"
    ],
    "ru": "Вчера моей дочери исполнилось десять.",
-   "why": "«Исполнилось» — turn + число."
+   "why": "«Исполнилось» — turn + число.",
+   "ref": "05.html#фон-или-событие:~:text=Возраст,исполнилось%20десять%20лет"
   },
   {
    "id": "choose-021",
@@ -335,7 +355,8 @@
     "found"
    ],
    "ru": "Вчера я узнал правду.",
-   "why": "«Узнал» — find out, «знал» — know."
+   "why": "«Узнал» — find out, «знал» — know.",
+   "ref": "05.html#фон-или-событие:~:text=Знал%20/%20узнал,узнал%20правду"
   },
   {
    "id": "form-001",
@@ -345,7 +366,8 @@
     "was walking"
    ],
    "ru": "Я шёл домой, когда начался дождь.",
-   "why": "Фон — Continuous."
+   "why": "Фон — Continuous.",
+   "ref": "05.html#событие-и-фон:~:text=увидел%20незнакомца.-,Past%20Continuous,когда%20я%20вышел"
   },
   {
    "id": "form-002",
@@ -356,7 +378,8 @@
     "finished"
    ],
    "ru": "Она закончила работу до прихода начальника.",
-   "why": "Раньше — Past Perfect; при before возможен и Past Simple."
+   "why": "Раньше — Past Perfect; при before возможен и Past Simple.",
+   "ref": "05.html#past-perfect-что-было-раньше:~:text=Before%20she%20left%2C%20she%20turned,понятен%20из%20before"
   },
   {
    "id": "form-003",
@@ -367,7 +390,8 @@
     "did not go"
    ],
    "ru": "Мы не пошли гулять, потому что было холодно.",
-   "why": "Past Simple."
+   "why": "Past Simple.",
+   "ref": "05.html#типичные-ошибки:~:text=I%20didn’t%20went.%20→%20I%20didn’t%20go"
   },
   {
    "id": "form-004",
@@ -377,7 +401,8 @@
     "Were you sleeping"
    ],
    "ru": "Ты спал, когда я звонил?",
-   "why": "Процесс — Continuous."
+   "why": "Процесс — Continuous.",
+   "ref": "05.html#событие-и-фон:~:text=While%20I%20was%20reading%2C%20Ann%20was,параллельных%20процесса"
   },
   {
    "id": "form-005",
@@ -388,7 +413,8 @@
     "lost"
    ],
    "ru": "Он потерял ключи и не мог войти.",
-   "why": "Раньше — Past Perfect; порядок ясен и так, поэтому Past Simple тоже возможен."
+   "why": "Раньше — Past Perfect; порядок ясен и так, поэтому Past Simple тоже возможен.",
+   "ref": "68.html#текст-прошлое:~:text=цепочка%20событий.-,had%20lost,раньше%2C%20чем%20пришла"
   },
   {
    "id": "form-006",
@@ -398,7 +424,8 @@
     "bought"
    ],
    "ru": "На прошлой неделе я купил новый телефон.",
-   "why": "Неправильный: buy — bought."
+   "why": "Неправильный: buy — bought.",
+   "ref": "05.html#событие-и-фон:~:text=Пример%20и%20перевод-,Past%20Simple,увидел%20незнакомца"
   },
   {
    "id": "form-007",
@@ -409,7 +436,8 @@
     "were"
    ],
    "ru": "Они много лет дружили, прежде чем поженились.",
-   "why": "Past Perfect; при before возможен и Past Simple."
+   "why": "Past Perfect; при before возможен и Past Simple.",
+   "ref": "05.html#событие-и-фон:~:text=когда%20я%20вышел.-,Past%20Perfect,того%2C%20как%20ушёл"
   },
   {
    "id": "translate-001",
@@ -421,7 +449,8 @@
     "I was sleeping when you rang.",
     "I was asleep when you rang."
    ],
-   "why": "Фон — Continuous, событие — Simple."
+   "why": "Фон — Continuous, событие — Simple.",
+   "ref": "05.html#событие-и-фон:~:text=увидел%20незнакомца.-,Past%20Continuous,когда%20я%20вышел"
   },
   {
    "id": "translate-002",
@@ -430,7 +459,8 @@
    "a": [
     "I used to smoke."
    ],
-   "why": "Прошлая привычка — used to."
+   "why": "Прошлая привычка — used to.",
+   "ref": "05.html#used-to-would-и-be-used-to-get-used-to:~:text=used%20to%20+%20V,раньше%20жили%20в%20Риме"
   },
   {
    "id": "translate-003",
@@ -444,7 +474,8 @@
     "When we came, everyone had already left.",
     "When we came, everybody had already left."
    ],
-   "why": "Past Perfect."
+   "why": "Past Perfect.",
+   "ref": "05.html#past-perfect-что-было-раньше:~:text=By%20the%20time%20we%20arrived%2C%20the,фильм%20уже%20начался"
   }
  ]
 }

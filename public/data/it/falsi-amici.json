@@ -30,7 +30,8 @@
     "camera"
    ],
    "ru": "Я бронирую двухместный номер в отеле.",
-   "why": "Camera — комната, номер; фотоаппарат — macchina fotografica."
+   "why": "Camera — комната, номер; фотоаппарат — macchina fotografica.",
+   "ref": "37.html#одно-русское-слово-несколько-переводов:~:text=Комната.%20una%20camera%20d’albergo,soggiorno%20—%20гостиная"
   },
   {
    "id": "choose-002",
@@ -45,7 +46,8 @@
     "firma"
    ],
    "ru": "Поставь подпись здесь, внизу документа.",
-   "why": "Firma — подпись; фирма — ditta, azienda."
+   "why": "Firma — подпись; фирма — ditta, azienda.",
+   "ref": "37.html#русский-итальянский:~:text=firma,подпись"
   },
   {
    "id": "choose-003",
@@ -60,7 +62,8 @@
     "ditta"
    ],
    "ru": "Я работаю в IT-фирме.",
-   "why": "Фирма — ditta (azienda); firma — подпись."
+   "why": "Фирма — ditta (azienda); firma — подпись.",
+   "ref": "37.html#русский-итальянский:~:text=firma,подпись"
   },
   {
    "id": "choose-004",
@@ -75,7 +78,8 @@
     "magazzino"
    ],
    "ru": "Товар на складе.",
-   "why": "Magazzino — склад; магазин — negozio."
+   "why": "Magazzino — склад; магазин — negozio.",
+   "ref": "37.html#ложные-друзья-и-русский:~:text=камера%20→%20комната-,magazzino,магазин%20→%20склад"
   },
   {
    "id": "choose-005",
@@ -90,7 +94,8 @@
     "negozio"
    ],
    "ru": "Я покупаю хлеб в маленьком магазине.",
-   "why": "Магазин — negozio."
+   "why": "Магазин — negozio.",
+   "ref": "37.html#ложные-друзья-и-русский:~:text=negozio,—%20→%20магазин"
   },
   {
    "id": "choose-006",
@@ -105,7 +110,8 @@
     "educato"
    ],
    "ru": "Ребёнок очень вежливый: всегда здоровается.",
-   "why": "Educato — воспитанный, вежливый; образованный — istruito, colto."
+   "why": "Educato — воспитанный, вежливый; образованный — istruito, colto.",
+   "ref": "37.html#английский-итальянский:~:text=educato,вежливый"
   },
   {
    "id": "choose-007",
@@ -120,7 +126,8 @@
     "parenti"
    ],
    "ru": "На Рождество приезжают все родственники: дяди, двоюродные братья, бабушки и дедушки.",
-   "why": "Parenti — родственники; родители — genitori."
+   "why": "Parenti — родственники; родители — genitori.",
+   "ref": "37.html#английский-итальянский:~:text=parenti,родственники"
   },
   {
    "id": "choose-008",
@@ -135,7 +142,8 @@
     "libreria"
    ],
    "ru": "Я покупаю книги в книжном магазине.",
-   "why": "Libreria — книжный магазин (и книжный шкаф); библиотека — biblioteca."
+   "why": "Libreria — книжный магазин (и книжный шкаф); библиотека — biblioteca.",
+   "ref": "37.html#английский-итальянский:~:text=libreria,книжный%20магазин"
   },
   {
    "id": "choose-009",
@@ -150,7 +158,8 @@
     "biblioteca"
    ],
    "ru": "Я беру книги в библиотеке.",
-   "why": "Библиотека — biblioteca."
+   "why": "Библиотека — biblioteca.",
+   "ref": "37.html#английский-итальянский:~:text=libreria,книжный%20магазин"
   },
   {
    "id": "choose-010",
@@ -165,7 +174,8 @@
     "morbido"
    ],
    "ru": "Эта подушка очень мягкая.",
-   "why": "Morbido — мягкий; морбидный, болезненный — morboso."
+   "why": "Morbido — мягкий; морбидный, болезненный — morboso.",
+   "ref": "37.html#английский-итальянский:~:text=morbido,мягкий"
   },
   {
    "id": "choose-011",
@@ -180,7 +190,8 @@
     "pretende"
    ],
    "ru": "Клиент требует скидку.",
-   "why": "Pretendere — требовать; притворяться — fingere."
+   "why": "Pretendere — требовать; притворяться — fingere.",
+   "ref": "37.html#английский-итальянский:~:text=pretendere,требовать"
   },
   {
    "id": "choose-012",
@@ -195,7 +206,8 @@
     "fingere"
    ],
    "ru": "Не притворяйся, что спишь, я тебя вижу!",
-   "why": "Притворяться — fingere."
+   "why": "Притворяться — fingere.",
+   "ref": "37.html#английский-итальянский:~:text=pretendere,требовать"
   },
   {
    "id": "choose-013",
@@ -210,7 +222,8 @@
     "Attualmente"
    ],
    "ru": "В настоящее время я работаю в Риме.",
-   "why": "Attualmente — сейчас, а не «на самом деле» (in realtà)."
+   "why": "Attualmente — сейчас, а не «на самом деле» (in realtà).",
+   "ref": "37.html#английский-итальянский:~:text=attualmente,настоящее%20время"
   },
   {
    "id": "choose-014",
@@ -225,7 +238,8 @@
     "Eventualmente"
    ],
    "ru": "Если что, позвоню тебе завтра.",
-   "why": "Eventualmente — при случае, возможно; «в конце концов» — alla fine."
+   "why": "Eventualmente — при случае, возможно; «в конце концов» — alla fine.",
+   "ref": "37.html#английский-итальянский:~:text=eventualmente,возможно%2C%20при%20случае"
   },
   {
    "id": "choose-015",
@@ -240,7 +254,8 @@
     "sensibile"
    ],
    "ru": "Ты очень чувствительный человек.",
-   "why": "Sensibile — чувствительный; разумный — sensato, ragionevole."
+   "why": "Sensibile — чувствительный; разумный — sensato, ragionevole.",
+   "ref": "37.html#английский-итальянский:~:text=sensibile,чувствительный"
   },
   {
    "id": "choose-016",
@@ -255,7 +270,8 @@
     "conferenza"
    ],
    "ru": "На лекции я рассказал о своей книге.",
-   "why": "Conferenza — доклад, лекция; конференция — convegno, congresso."
+   "why": "Conferenza — доклад, лекция; конференция — convegno, congresso.",
+   "ref": "37.html#английский-итальянский:~:text=conferenza,лекция"
   },
   {
    "id": "choose-017",
@@ -270,7 +286,8 @@
     "ritirato"
    ],
    "ru": "Я забрал посылку на почте.",
-   "why": "Ritirare — забрать; выйти на пенсию — andare in pensione."
+   "why": "Ritirare — забрать; выйти на пенсию — andare in pensione.",
+   "ref": "37.html#английский-итальянский:~:text=ritirare,забрать"
   },
   {
    "id": "choose-018",
@@ -285,7 +302,8 @@
     "rumore"
    ],
    "ru": "В заведении было слишком шумно.",
-   "why": "Rumore — шум; слух (сплетня) — voce, diceria."
+   "why": "Rumore — шум; слух (сплетня) — voce, diceria.",
+   "ref": "37.html#английский-итальянский:~:text=rumore,шум"
   },
   {
    "id": "choose-019",
@@ -300,7 +318,8 @@
     "burro"
    ],
    "ru": "Я мажу хлеб сливочным маслом.",
-   "why": "Burro — сливочное масло; растительное — olio."
+   "why": "Burro — сливочное масло; растительное — olio.",
+   "ref": "37.html#испанский-итальянский:~:text=burro,масло"
   },
   {
    "id": "choose-020",
@@ -315,7 +334,8 @@
     "fattoria"
    ],
    "ru": "Я живу на ферме за городом.",
-   "why": "Fattoria — ферма; фабрика — fabbrica."
+   "why": "Fattoria — ферма; фабрика — fabbrica.",
+   "ref": "37.html#английский-итальянский:~:text=печать-,fattoria,ферма"
   },
   {
    "id": "choose-021",
@@ -330,7 +350,8 @@
     "fabbrica"
    ],
    "ru": "Он работает на автомобильном заводе.",
-   "why": "Фабрика, завод — fabbrica."
+   "why": "Фабрика, завод — fabbrica.",
+   "ref": "37.html#английский-итальянский:~:text=fabbrica,фабрика"
   },
   {
    "id": "choose-022",
@@ -345,7 +366,8 @@
     "lista"
    ],
    "ru": "Я составил список покупок.",
-   "why": "Lista — список; лист бумаги — foglio."
+   "why": "Lista — список; лист бумаги — foglio.",
+   "ref": "37.html#ложные-друзья-и-русский:~:text=фирма-,lista,лист%20→%20список"
   },
   {
    "id": "choose-023",
@@ -360,7 +382,8 @@
     "foglio"
    ],
    "ru": "Дашь мне лист бумаги?",
-   "why": "Foglio — лист."
+   "why": "Foglio — лист.",
+   "ref": "37.html#ложные-друзья-и-русский:~:text=лист%20→%20список-,foglio,—%20→%20лист"
   },
   {
    "id": "choose-024",
@@ -375,7 +398,8 @@
     "argomento"
    ],
    "ru": "Какая тема урока?",
-   "why": "Argomento — тема; довод — argomentazione."
+   "why": "Argomento — тема; довод — argomentazione.",
+   "ref": "37.html#русский-итальянский:~:text=argomento,тема"
   },
   {
    "id": "choose-025",
@@ -390,7 +414,8 @@
     "cantina"
    ],
    "ru": "Вино в погребе.",
-   "why": "Cantina — погреб, подвал; столовая — mensa."
+   "why": "Cantina — погреб, подвал; столовая — mensa.",
+   "ref": "37.html#русский-итальянский:~:text=cantina,подвал%2C%20погреб"
   },
   {
    "id": "choose-026",
@@ -405,7 +430,8 @@
     "regalato"
    ],
    "ru": "Он подарил мне очень элегантное платье.",
-   "why": "«Дарить» — regalare; presentare — представить, познакомить."
+   "why": "«Дарить» — regalare; presentare — представить, познакомить.",
+   "ref": "22.html#глаголы-с-косвенным-и-с-прямым-дополнением:~:text=chiedere%2C%20dire%2C%20dare%2C%20regalare%2C,говорю%20ему%20правду"
   },
   {
    "id": "translate-001",
@@ -415,7 +441,8 @@
     "I miei genitori abitano a Napoli.",
     "I miei genitori vivono a Napoli."
    ],
-   "why": "Родители — genitori, не parenti."
+   "why": "Родители — genitori, не parenti.",
+   "ref": "37.html#английский-итальянский:~:text=parenti,родственники"
   },
   {
    "id": "translate-002",
@@ -425,7 +452,8 @@
     "Questa è la mia macchina fotografica.",
     "È la mia macchina fotografica."
    ],
-   "why": "Фотоаппарат — macchina fotografica, не camera."
+   "why": "Фотоаппарат — macchina fotografica, не camera.",
+   "ref": "37.html#ложные-друзья-и-русский:~:text=путать%20с%20русским-,camera,камера%20→%20комната"
   }
  ]
 }

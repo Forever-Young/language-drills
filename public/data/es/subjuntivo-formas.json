@@ -29,7 +29,8 @@
     "vengas"
    ],
    "ru": "Я хочу, чтобы ты пришёл.",
-   "why": "Presente de Subjuntivo строится от формы «я» настоящего: vengo → venga, vengas…"
+   "why": "Presente de Subjuntivo строится от формы «я» настоящего: vengo → venga, vengas…",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=Правило%20образования:%20основа,%2Dir%20получают%20%2Da"
   },
   {
    "id": "form-002",
@@ -39,7 +40,8 @@
     "estéis"
    ],
    "ru": "Надеюсь, у вас всё хорошо.",
-   "why": "Estar: esté, estés, esté, estemos, estéis, estén."
+   "why": "Estar: esté, estés, esté, estemos, estéis, estén.",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=Главные%20исключения:%20Dar%20(dé%2C,(vaya%2C%20vayas"
   },
   {
    "id": "form-003",
@@ -49,7 +51,8 @@
     "sepan"
    ],
    "ru": "Важно, чтобы они знали правду.",
-   "why": "Saber — неправильная основа sep-: sepa, sepas, sepan."
+   "why": "Saber — неправильная основа sep-: sepa, sepas, sepan.",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=Главные%20исключения:%20Dar%20(dé%2C,(vaya%2C%20vayas"
   },
   {
    "id": "form-004",
@@ -59,7 +62,8 @@
     "haga"
    ],
    "ru": "Хоть бы была хорошая погода.",
-   "why": "Hacer: hago → haga."
+   "why": "Hacer: hago → haga.",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=Правило%20образования:%20основа,%2Dir%20получают%20%2Da"
   },
   {
    "id": "form-005",
@@ -69,7 +73,8 @@
     "sea"
    ],
    "ru": "Не думаю, что это правда.",
-   "why": "Ser: sea, seas, sea, seamos, seáis, sean."
+   "why": "Ser: sea, seas, sea, seamos, seáis, sean.",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=Главные%20исключения:%20Dar%20(dé%2C,(vaya%2C%20vayas"
   },
   {
    "id": "form-006",
@@ -79,7 +84,8 @@
     "hagas"
    ],
    "ru": "Прошу тебя сделать это сегодня.",
-   "why": "Hacer: haga, hagas…"
+   "why": "Hacer: haga, hagas…",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=Правило%20образования:%20основа,%2Dir%20получают%20%2Da"
   },
   {
    "id": "form-007",
@@ -89,7 +95,8 @@
     "tenga"
    ],
    "ru": "Когда у меня будет время, я тебе позвоню.",
-   "why": "Tener: tengo → tenga. После cuando о будущем — Subjuntivo."
+   "why": "Tener: tengo → tenga. После cuando о будущем — Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Ещё%20не%20наступившее%20событие,приедешь%2C%20дай%20знать"
   },
   {
    "id": "form-008",
@@ -99,7 +106,8 @@
     "vayan"
    ],
    "ru": "Сомневаюсь, что они пойдут на вечеринку.",
-   "why": "Ir: vaya, vayas, vaya, vayamos, vayáis, vayan."
+   "why": "Ir: vaya, vayas, vaya, vayamos, vayáis, vayan.",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=Главные%20исключения:%20Dar%20(dé%2C,(vaya%2C%20vayas"
   },
   {
    "id": "form-009",
@@ -109,7 +117,8 @@
     "hable"
    ],
    "ru": "Ищу человека, который говорит по-китайски.",
-   "why": "У глаголов на -ar в Subjuntivo гласная окончания меняется на -e: hable."
+   "why": "У глаголов на -ar в Subjuntivo гласная окончания меняется на -e: hable.",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=ella%20/%20usted-,hable"
   },
   {
    "id": "form-010",
@@ -119,7 +128,8 @@
     "duermas"
    ],
    "ru": "Лучше тебе немного поспать.",
-   "why": "Dormir: duerma, duermas… (а в nosotros — durmamos)."
+   "why": "Dormir: duerma, duermas… (а в nosotros — durmamos).",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=Корневые%20изменения%20(%2Dar%2C%20%2Der):,pienses%2C%20но%20pensemos"
   },
   {
    "id": "form-011",
@@ -129,7 +139,8 @@
     "vuelva"
    ],
    "ru": "Родители хотят, чтобы я скоро вернулся.",
-   "why": "Volver: vuelva — та же смена o→ue, что в настоящем."
+   "why": "Volver: vuelva — та же смена o→ue, что в настоящем.",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=Корневые%20изменения%20(%2Dar%2C%20%2Der):,pienses%2C%20но%20pensemos"
   },
   {
    "id": "form-012",
@@ -139,7 +150,8 @@
     "entendáis"
    ],
    "ru": "Повторяю, чтобы вы поняли.",
-   "why": "Entender: entienda… но entendamos, entendáis. У глаголов на -er окончание -a."
+   "why": "Entender: entienda… но entendamos, entendáis. У глаголов на -er окончание -a.",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=Корневые%20изменения%20(%2Dar%2C%20%2Der):,pienses%2C%20но%20pensemos"
   },
   {
    "id": "form-013",
@@ -149,7 +161,8 @@
     "haya"
    ],
    "ru": "Хоть бы было место.",
-   "why": "Hay в Subjuntivo — haya."
+   "why": "Hay в Subjuntivo — haya.",
+   "ref": "03.html#pretérito-perfecto-de-subjuntivo-прошедшее-завершенное-субхунтива:~:text=Образование:%20Haber%20в%20Presente,hayan%20+%20Participio"
   },
   {
    "id": "form-014",
@@ -159,7 +172,8 @@
     "pidas"
    ],
    "ru": "Не нужно спрашивать разрешения.",
-   "why": "Pedir: pida, pidas…"
+   "why": "Pedir: pida, pidas…",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=Глаголы%20на%20%2Dir%20с%20корневыми,(e%20→%20i%2C%20o%20→%20u"
   },
   {
    "id": "form-015",
@@ -170,7 +184,8 @@
     "vinieses"
    ],
    "ru": "Я хотел, чтобы ты пришёл раньше.",
-   "why": "Imperfecto de Subjuntivo строится от Indefinido «они» (vinieron → viniera / viniese)."
+   "why": "Imperfecto de Subjuntivo строится от Indefinido «они» (vinieron → viniera / viniese).",
+   "ref": "03.html#pretérito-imperfecto-de-subjuntivo-прошедшее-несовершенное-субхунтива:~:text=Правило%20образования:%20от%203%2Dго,личные%20окончания"
   },
   {
    "id": "form-016",
@@ -181,7 +196,8 @@
     "tuviese"
    ],
    "ru": "Если бы у меня были деньги, я бы больше путешествовал.",
-   "why": "Tuvieron → tuviera / tuviese."
+   "why": "Tuvieron → tuviera / tuviese.",
+   "ref": "03.html#исключения-наследуют-корни-из-indefinido:~:text=tuviera%20/%20tuvieras"
   },
   {
    "id": "form-017",
@@ -192,7 +208,8 @@
     "ayudase"
    ],
    "ru": "Он попросил, чтобы я ему помог.",
-   "why": "Ayudaron → ayudara / ayudase."
+   "why": "Ayudaron → ayudara / ayudase.",
+   "ref": "03.html#pretérito-imperfecto-de-subjuntivo-прошедшее-несовершенное-субхунтива:~:text=Правило%20образования:%20от%203%2Dго,личные%20окончания"
   },
   {
    "id": "form-018",
@@ -203,7 +220,8 @@
     "estuvieses"
    ],
    "ru": "Жаль, что тебя здесь нет (вот бы ты был здесь).",
-   "why": "Estuvieron → estuviera. Ojalá + Imperfecto — нереальное желание."
+   "why": "Estuvieron → estuviera. Ojalá + Imperfecto — нереальное желание.",
+   "ref": "03.html#исключения-наследуют-корни-из-indefinido:~:text=estar%2C%20andar,как%20tener:%20%2Duv"
   },
   {
    "id": "form-019",
@@ -214,7 +232,8 @@
     "fuese"
    ],
    "ru": "Если бы я был тобой, я бы этого не делал.",
-   "why": "Ser и ir: fueron → fuera / fuese."
+   "why": "Ser и ir: fueron → fuera / fuese.",
+   "ref": "03.html#исключения-наследуют-корни-из-indefinido:~:text=fuera%20/%20fuéramos%20/%20fueran"
   },
   {
    "id": "form-020",
@@ -225,7 +244,8 @@
     "dijesen"
    ],
    "ru": "Нужно было, чтобы они что-нибудь сказали.",
-   "why": "Dijeron → dijeran (без i после j)."
+   "why": "Dijeron → dijeran (без i после j).",
+   "ref": "03.html#исключения-наследуют-корни-из-indefinido:~:text=dijera;%20dijeran"
   },
   {
    "id": "form-021",
@@ -236,7 +256,8 @@
     "pasase"
    ],
    "ru": "Он ведёт себя так, будто ничего не происходит.",
-   "why": "После como si — Imperfecto de Subjuntivo, а о том, что уже случилось, — Pluscuamperfecto: como si no hubiera pasado nada."
+   "why": "После como si — Imperfecto de Subjuntivo, а о том, что уже случилось, — Pluscuamperfecto: como si no hubiera pasado nada.",
+   "ref": "13.html#кто-бы-ни:~:text=como%20si%20+%20Imperfecto%20/%20Pluscuamperfecto,будто%20там%20был"
   },
   {
    "id": "choose-001",
@@ -251,7 +272,8 @@
     "tengas"
    ],
    "ru": "Надеюсь, у тебя будет хорошая поездка.",
-   "why": "Esperar que + Subjuntivo."
+   "why": "Esperar que + Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Желание,тебе%20понравится"
   },
   {
    "id": "choose-002",
@@ -266,7 +288,8 @@
     "llueva"
    ],
    "ru": "Хоть бы завтра пошёл дождь.",
-   "why": "Ojalá всегда требует Subjuntivo."
+   "why": "Ojalá всегда требует Subjuntivo.",
+   "ref": "13.html#aunque-quizá-и-ojalá-небольшая-смена-подачи:~:text=Ojalá%20venga.%20—%20Хоть%20бы%20пришёл"
   },
   {
    "id": "choose-003",
@@ -281,7 +304,8 @@
     "sea"
    ],
    "ru": "Не думаю, что это так сложно.",
-   "why": "Отрицание мнения (no pienso que, no creo que) — Subjuntivo."
+   "why": "Отрицание мнения (no pienso que, no creo que) — Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Отрицание%20мнения,пойдёт%20дождь"
   },
   {
    "id": "choose-004",
@@ -296,7 +320,8 @@
     "tuviera"
    ],
    "ru": "Если бы у меня было больше времени, я бы выучил немецкий.",
-   "why": "Si + Imperfecto de Subjuntivo → Condicional. Presente de Subjuntivo после si не бывает."
+   "why": "Si + Imperfecto de Subjuntivo → Condicional. Presente de Subjuntivo после si не бывает.",
+   "ref": "16.html#выбор-по-тому-как-представляете-условие:~:text=Воображаемое%20настоящее%20/%20будущее,пошёл%20бы%20завтра"
   },
   {
    "id": "choose-005",
@@ -311,7 +336,8 @@
     "te vayas"
    ],
    "ru": "Позвони мне, прежде чем уйдёшь.",
-   "why": "Antes de que — всегда Subjuntivo."
+   "why": "Antes de que — всегда Subjuntivo.",
+   "ref": "62.html#шпаргалка-subjuntivo:~:text=antes%20de%20que%2C%20sin%20que%2C%20a%20menos,не%20пошёл%20дождь"
   },
   {
    "id": "translate-001",
@@ -322,7 +348,8 @@
     "Yo quiero que vengas.",
     "Quiero que tú vengas."
    ],
-   "why": "Querer que + Subjuntivo: vengas."
+   "why": "Querer que + Subjuntivo: vengas.",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=Пример:%20Quiero%20que%20vengas%20mañana.,в%20разделе%2013"
   },
   {
    "id": "translate-002",
@@ -335,7 +362,8 @@
     "Ojalá todo salga bien.",
     "Espero que todo esté bien."
    ],
-   "why": "Esperar que / ojalá + Subjuntivo."
+   "why": "Esperar que / ojalá + Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Желание,тебе%20понравится"
   },
   {
    "id": "translate-003",
@@ -349,7 +377,8 @@
     "¡Ojalá llamase!",
     "¡Ojalá me llamase!"
    ],
-   "why": "Ojalá + Subjuntivo: llame (ещё может позвонить) или llamara (надежды мало)."
+   "why": "Ojalá + Subjuntivo: llame (ещё может позвонить) или llamara (надежды мало).",
+   "ref": "13.html#aunque-quizá-и-ojalá-небольшая-смена-подачи:~:text=Ojalá%20venga.%20—%20Хоть%20бы%20пришёл"
   },
   {
    "id": "form-022",
@@ -359,7 +388,8 @@
     "empecemos"
    ],
    "ru": "Нам пора начинать.",
-   "why": "Z → c перед e; в nosotros корень без чередования: empiece, но empecemos."
+   "why": "Z → c перед e; в nosotros корень без чередования: empiece, но empecemos.",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=Es%20hora%20de%20que%20empecemos.%20—%20Нам%20пора%20начинать"
   },
   {
    "id": "form-023",
@@ -369,7 +399,8 @@
     "esfuerces"
    ],
    "ru": "Я хочу, чтобы ты постарался ещё немного.",
-   "why": "Два изменения сразу: o→ue и z → c."
+   "why": "Два изменения сразу: o→ue и z → c.",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=Quiero%20que%20te%20esfuerces%20un,постарался%20ещё%20немного"
   },
   {
    "id": "form-024",
@@ -379,7 +410,8 @@
     "durmamos"
    ],
    "ru": "Нам лучше немного поспать.",
-   "why": "У глаголов на -ir в nosotros o→u: durmamos."
+   "why": "У глаголов на -ir в nosotros o→u: durmamos.",
+   "ref": "03.html#presente-de-subjuntivo-настоящее-время-субхунтива:~:text=Глаголы%20на%20%2Dir%20с%20корневыми,(e%20→%20i%2C%20o%20→%20u"
   }
  ]
 }

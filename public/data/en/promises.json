@@ -31,7 +31,8 @@
     "turning"
    ],
    "ru": "Вас не затруднит сделать музыку потише?",
-   "why": "Would you mind + -ing."
+   "why": "Would you mind + -ing.",
+   "ref": "59.html#попросить:~:text=осторожная%20просьба,музыку%20потише"
   },
   {
    "id": "choose-002",
@@ -46,7 +47,8 @@
     "open"
    ],
    "ru": "Вы не против, если я открою окно?",
-   "why": "Do you mind if I + Present Simple."
+   "why": "Do you mind if I + Present Simple.",
+   "ref": "13.html#типичные-ошибки:~:text=Do%20you%20mind%20if%20I%20will%20open,open%20the%20window"
   },
   {
    "id": "choose-003",
@@ -61,7 +63,8 @@
     "were"
    ],
    "ru": "На твоём месте я бы это не подписывал.",
-   "why": "If I were you + would."
+   "why": "If I were you + would.",
+   "ref": "59.html#попросить:~:text=совет%20на%20своём%20примере,не%20подписывал"
   },
   {
    "id": "choose-004",
@@ -76,7 +79,8 @@
     "take"
    ],
    "ru": "Может, поедем поездом?",
-   "why": "Why don't we + глагол."
+   "why": "Why don't we + глагол.",
+   "ref": "59.html#попросить:~:text=Why%20don’t%20we%20take%20the%20train"
   },
   {
    "id": "choose-005",
@@ -91,7 +95,8 @@
     "won't"
    ],
    "ru": "Обещаю, никому не скажу.",
-   "why": "Обещание о будущем — will / won't."
+   "why": "Обещание о будущем — will / won't.",
+   "ref": "59.html#обещания:~:text=I%20promise%20it%20won’t%20happen%20again.,не%20повторится"
   },
   {
    "id": "choose-006",
@@ -106,7 +111,8 @@
     "could"
    ],
    "ru": "Мог бы и сказать!",
-   "why": "Could have + V3 — упрёк."
+   "why": "Could have + V3 — упрёк.",
+   "ref": "59.html#упрёки:~:text=You%20could%20have%20told%20me!%20—%20Мог%20бы%20и%20сказать"
   },
   {
    "id": "choose-007",
@@ -121,7 +127,8 @@
     "go"
    ],
    "ru": "Лучше иди сейчас.",
-   "why": "Had better + глагол без to."
+   "why": "Had better + глагол без to.",
+   "ref": "11.html#обязанность-must-have-to-have-got-to-should:~:text=had%20better,лучше%20уйти%20сейчас"
   },
   {
    "id": "reply-001",
@@ -135,7 +142,8 @@
    "a": [
     "Excuse me, could you take a photo of us?"
    ],
-   "why": "Незнакомому — could you. В третьем варианте фотографируете вы."
+   "why": "Незнакомому — could you. В третьем варианте фотографируете вы.",
+   "ref": "59.html#попросить:~:text=вежливая%20просьба,вы%20повторить"
   },
   {
    "id": "reply-002",
@@ -149,7 +157,8 @@
    "a": [
     "It could happen to anyone."
    ],
-   "why": "«С каждым может случиться». Serves you right — «так тебе и надо»."
+   "why": "«С каждым может случиться». Serves you right — «так тебе и надо».",
+   "ref": "59.html#утешить:~:text=It%20could%20happen%20to%20anyone.%20—%20С%20каждым%20может%20случиться"
   },
   {
    "id": "reply-003",
@@ -163,7 +172,8 @@
    "a": [
     "Sure, you can count on me!"
    ],
-   "why": "«Можешь на меня рассчитывать»."
+   "why": "«Можешь на меня рассчитывать».",
+   "ref": "59.html#обещания:~:text=You%20can%20count%20on%20me.%20—%20Можешь%20на%20меня%20рассчитывать"
   },
   {
    "id": "reply-004",
@@ -177,7 +187,8 @@
    "a": [
     "Leave it to me."
    ],
-   "why": "Leave it to me — «предоставь мне», leave me alone — «оставь меня в покое»."
+   "why": "Leave it to me — «предоставь мне», leave me alone — «оставь меня в покое».",
+   "ref": "59.html#обещания:~:text=Leave%20it%20to%20me.%20—%20Предоставь%20это%20мне"
   }
  ]
 }

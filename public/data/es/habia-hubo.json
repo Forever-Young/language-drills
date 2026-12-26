@@ -34,7 +34,8 @@
     "había"
    ],
    "ru": "Когда я вошёл, в зале было три человека.",
-   "why": "Безличное haber всегда в единственном числе: había."
+   "why": "Безличное haber всегда в единственном числе: había.",
+   "ref": "14.html#безличное-haber:~:text=Не%20habían%20и%20не%20hubieron:%20Había,много%20изменений"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "hubo"
    ],
    "ru": "Вчера вечером на трассе произошла авария.",
-   "why": "Событие случилось — hubo."
+   "why": "Событие случилось — hubo.",
+   "ref": "14.html#безличное-haber:~:text=Hubo%20un%20accidente.%20—%20Произошла%20авария"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "hubo"
    ],
    "ru": "В прошлом году в компании было много изменений.",
-   "why": "Даже с множественным числом — hubo."
+   "why": "Даже с множественным числом — hubo.",
+   "ref": "14.html#безличное-haber:~:text=Не%20habían%20и%20не%20hubieron:%20Había,много%20изменений"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "habrá"
    ],
    "ru": "Завтра занятий не будет.",
-   "why": "Futuro от hay — habrá, только единственное число."
+   "why": "Futuro от hay — habrá, только единственное число.",
+   "ref": "14.html#безличное-haber:~:text=habrá%20/%20va%20a%20haber"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "ha habido"
    ],
    "ru": "Сегодня было две задержки.",
-   "why": "Perfecto от hay — ha habido."
+   "why": "Perfecto от hay — ha habido.",
+   "ref": "14.html#безличное-haber:~:text=ha%20habido"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "haber"
    ],
    "ru": "Будут проблемы.",
-   "why": "Ir a + haber: va a haber."
+   "why": "Ir a + haber: va a haber.",
+   "ref": "14.html#безличное-haber:~:text=habrá%20/%20va%20a%20haber"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "haya"
    ],
    "ru": "Надеюсь, место есть.",
-   "why": "После espero que — Subjuntivo: haya."
+   "why": "После espero que — Subjuntivo: haya.",
+   "ref": "14.html#безличное-haber:~:text=haya%20/%20hubiera"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "hubiera"
    ],
    "ru": "Если бы было время, мы бы пошли в музей.",
-   "why": "Нереальное условие: si + Imperfecto de Subjuntivo."
+   "why": "Нереальное условие: si + Imperfecto de Subjuntivo.",
+   "ref": "14.html#безличное-haber:~:text=haya%20/%20hubiera"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "hubo"
    ],
    "ru": "Лифт не работал, и пришлось подниматься пешком.",
-   "why": "Hay que в прошедшем: hubo que — «пришлось»."
+   "why": "Hay que в прошедшем: hubo que — «пришлось».",
+   "ref": "14.html#безличное-haber:~:text=Hay%20que%20меняется%20так%20же:%20Había,будет%20позвонить"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "había"
    ],
    "ru": "У входа стояла красная машина; не знаю чья.",
-   "why": "Обстановка — había."
+   "why": "Обстановка — había.",
+   "ref": "14.html#безличное-haber:~:text=обстановка%2C%20фон-,había"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "Tengo"
    ],
    "ru": "Мне очень холодно; закрой окно, пожалуйста.",
-   "why": "«Мне холодно» — tener frío."
+   "why": "«Мне холодно» — tener frío.",
+   "ref": "14.html#tener-состояния:~:text=tener%20frío%20/%20calor,Тебе%20не%20жарко"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "hace"
    ],
    "ru": "В январе в Бургосе очень холодно.",
-   "why": "О погоде — hace frío."
+   "why": "О погоде — hace frío.",
+   "ref": "14.html#tener-состояния:~:text=Три%20разных%20«холодно»:%20Tengo,суп%20холодный"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "está"
    ],
    "ru": "Осторожно, суп очень горячий.",
-   "why": "О предмете — estar + прилагательное."
+   "why": "О предмете — estar + прилагательное.",
+   "ref": "14.html#три-разных-вопроса:~:text=Temperatura%20и%20физическое%20состояние,холодный.%20Я%20болен"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "mucha"
    ],
    "ru": "Я очень голоден.",
-   "why": "После tener — существительное, поэтому mucha, а не muy."
+   "why": "После tener — существительное, поэтому mucha, а не muy.",
+   "ref": "14.html#tener-состояния:~:text=Очень»%20—%20mucho%2C%20а%20не%20muy:%20после,я%20очень%20спешу"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "tengo"
    ],
    "ru": "Извини, я спешу.",
-   "why": "«Спешить» — tener prisa."
+   "why": "«Спешить» — tener prisa.",
+   "ref": "14.html#tener-состояния:~:text=tener%20prisa,Извини%2C%20я%20спешу"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "razón"
    ],
    "ru": "Ты прав: я ошибся.",
-   "why": "«Быть правым» — tener razón."
+   "why": "«Быть правым» — tener razón.",
+   "ref": "14.html#tener-состояния:~:text=tener%20razón,razón.%20—%20Ты%20прав"
   },
   {
    "id": "form-001",
@@ -269,7 +285,8 @@
     "había"
    ],
    "ru": "На празднике было много народу, и все танцевали.",
-   "why": "Фон рассказа — Imperfecto: había."
+   "why": "Фон рассказа — Imperfecto: había.",
+   "ref": "14.html#безличное-haber:~:text=обстановка%2C%20фон-,había"
   },
   {
    "id": "form-002",
@@ -279,7 +296,8 @@
     "hubo"
    ],
    "ru": "Во вторник вдруг отключилось электричество.",
-   "why": "Событие — Indefinido: hubo."
+   "why": "Событие — Indefinido: hubo.",
+   "ref": "14.html#безличное-haber:~:text=событие%20произошло-,hubo"
   },
   {
    "id": "form-003",
@@ -289,7 +307,8 @@
     "tienen"
    ],
    "ru": "Дети хотят пить; дай им воды.",
-   "why": "Tener sed — «хотеть пить»."
+   "why": "Tener sed — «хотеть пить».",
+   "ref": "14.html#tener-состояния:~:text=tener%20hambre%20/%20sed%20/%20sueño,Я%20хочу%20спать"
   },
   {
    "id": "translate-001",
@@ -299,7 +318,8 @@
     "Tengo calor.",
     "Yo tengo calor."
    ],
-   "why": "«Мне жарко» — tener calor."
+   "why": "«Мне жарко» — tener calor.",
+   "ref": "14.html#tener-состояния:~:text=tener%20frío%20/%20calor,Тебе%20не%20жарко"
   },
   {
    "id": "translate-002",
@@ -309,7 +329,8 @@
     "Tienes razón.",
     "Tú tienes razón."
    ],
-   "why": "«Быть правым» — tener razón."
+   "why": "«Быть правым» — tener razón.",
+   "ref": "14.html#tener-состояния:~:text=tener%20razón,razón.%20—%20Ты%20прав"
   },
   {
    "id": "translate-003",
@@ -322,7 +343,8 @@
     "Ahí había tres personas.",
     "Había tres personas ahí."
    ],
-   "why": "Había не меняется по числу."
+   "why": "Había не меняется по числу.",
+   "ref": "14.html#безличное-haber:~:text=Не%20habían%20и%20не%20hubieron:%20Había,много%20изменений"
   }
  ]
 }

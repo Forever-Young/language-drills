@@ -31,7 +31,8 @@
     "Dis"
    ],
    "ru": "Слушай, Клер, есть минутка?",
-   "why": "Другу — dis, на vous — dites."
+   "why": "Другу — dis, на vous — dites.",
+   "ref": "57.html#разговор-целиком:~:text=Dis%2C%20Claire%2C%20tu%20as%20une%20minute?%20—%20Слушай%2C%20Клер%2C%20есть%20минутка"
   },
   {
    "id": "choose-002",
@@ -46,7 +47,8 @@
     "fait"
    ],
    "ru": "Кстати, как твоя мама?",
-   "why": "Au fait — кстати; en fait — на самом деле."
+   "why": "Au fait — кстати; en fait — на самом деле.",
+   "ref": "57.html#сменить-тему:~:text=Au%20fait%2C%20comment%20va%20ta%20mère?%20—%20Кстати%2C%20как%20твоя%20мама"
   },
   {
    "id": "choose-003",
@@ -61,7 +63,8 @@
     "dire"
    ],
    "ru": "Понимаешь, о чём я?",
-   "why": "Vouloir dire — иметь в виду."
+   "why": "Vouloir dire — иметь в виду.",
+   "ref": "57.html#понимание:~:text=Qu’est%2Dce%20que%20tu%20veux%20dire%20par%20là?%20—%20Что%20ты%20имеешь%20в%20виду"
   },
   {
    "id": "choose-004",
@@ -76,7 +79,8 @@
     "couper"
    ],
    "ru": "Извини, что перебиваю, но есть проблема.",
-   "why": "Désolé de + инфинитив."
+   "why": "Désolé de + инфинитив.",
+   "ref": "57.html#перебить:~:text=Désolé%20de%20te%20couper%2C%20mais…%20—%20Извини%2C%20что%20перебиваю%2C%20но"
   },
   {
    "id": "choose-005",
@@ -91,7 +95,8 @@
     "langue"
    ],
    "ru": "Вертится на языке.",
-   "why": "Sur le bout de la langue."
+   "why": "Sur le bout de la langue.",
+   "ref": "57.html#выиграть-время:~:text=Je%20l’ai%20sur%20le%20bout%20de%20la%20langue.%20—%20Вертится%20на%20языке"
   },
   {
    "id": "choose-006",
@@ -106,7 +111,8 @@
     "aille"
    ],
    "ru": "Ладно, мне пора.",
-   "why": "Il faut que + subjonctif."
+   "why": "Il faut que + subjonctif.",
+   "ref": "57.html#закончить-разговор:~:text=Bon%2C%20il%20faut%20que%20j’y%20aille.%20—%20Ладно%2C%20мне%20пора"
   },
   {
    "id": "reply-001",
@@ -120,7 +126,8 @@
    "a": [
     "Pardon ? Vous pouvez répéter ?"
    ],
-   "why": "Pardon? — «как, простите?»."
+   "why": "Pardon? — «как, простите?».",
+   "ref": "57.html#понимание:~:text=Pardon?%20Vous%20pouvez%20répéter?%20—%20Как?%20Повторите%2C%20пожалуйста"
   },
   {
    "id": "reply-002",
@@ -134,7 +141,8 @@
    "a": [
     "C'est vrai ? Et alors ?"
    ],
-   "why": "«Правда? И что?» Ça m'est égal — «мне всё равно»."
+   "why": "«Правда? И что?» Ça m'est égal — «мне всё равно».",
+   "ref": "57.html#слушать:~:text=C’est%20vrai?%20—%20Правда"
   },
   {
    "id": "reply-003",
@@ -148,7 +156,8 @@
    "a": [
     "Alors, voyons…"
    ],
-   "why": "Voyons — «посмотрим»."
+   "why": "Voyons — «посмотрим».",
+   "ref": "57.html#выиграть-время:~:text=Alors%2C%20voyons…%20—%20Так%2C%20посмотрим"
   },
   {
    "id": "reply-004",
@@ -162,7 +171,8 @@
    "a": [
     "Allez, on s'appelle !"
    ],
-   "why": "On s'appelle — «созвонимся»."
+   "why": "On s'appelle — «созвонимся».",
+   "ref": "57.html#закончить-разговор:~:text=On%20s’appelle!%20—%20Созвонимся"
   },
   {
    "id": "reply-005",
@@ -176,7 +186,8 @@
    "a": [
     "On n'y peut rien."
    ],
-   "why": "On n'y peut rien — «ничего не поделаешь»; pas question — «и речи быть не может»."
+   "why": "On n'y peut rien — «ничего не поделаешь»; pas question — «и речи быть не может».",
+   "ref": "55.html#смириться:~:text=On%20n’y%20peut%20rien.%20—%20Тут%20ничего%20не%20поделаешь"
   },
   {
    "id": "reply-006",
@@ -190,7 +201,8 @@
    "a": [
     "Je préfère ne pas en parler."
    ],
-   "why": "Ça ne te regarde pas — «тебя это не касается», это резко."
+   "why": "Ça ne te regarde pas — «тебя это не касается», это резко.",
+   "ref": "57.html#сменить-тему:~:text=Je%20préfère%20ne%20pas%20en%20parler.,этом%20не%20говорить"
   }
  ]
 }

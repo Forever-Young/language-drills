@@ -34,7 +34,8 @@
     "stelle"
    ],
    "ru": "Я ставлю бутылку на стол.",
-   "why": "Действие «поставить» — stellen + Akkusativ."
+   "why": "Действие «поставить» — stellen + Akkusativ.",
+   "ref": "12.html#положение-stehen-stellen-liegen-legen-sitzen-setzen-hängen-hängen:~:text=Ich%20stelle%20die%20Flasche%20auf,(куда?%20—%20Akkusativ"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "steht"
    ],
    "ru": "Бутылка стоит на столе.",
-   "why": "Положение «стоять» — stehen + Dativ."
+   "why": "Положение «стоять» — stehen + Dativ.",
+   "ref": "12.html#положение-stehen-stellen-liegen-legen-sitzen-setzen-hängen-hängen:~:text=Die%20Flasche%20steht%20auf%20dem%20Tisch.,(где?%20—%20Dativ"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "lege"
    ],
    "ru": "Я кладу книгу на полку.",
-   "why": "«Класть» — legen."
+   "why": "«Класть» — legen.",
+   "ref": "12.html#положение-stehen-stellen-liegen-legen-sitzen-setzen-hängen-hängen:~:text=Ich%20lege%20das%20Buch%20ins%20Regal.%20—%20Я%20кладу%20книгу%20на%20полку"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "liegt"
    ],
    "ru": "Книга лежит на полке.",
-   "why": "«Лежать» — liegen."
+   "why": "«Лежать» — liegen.",
+   "ref": "12.html#положение-stehen-stellen-liegen-legen-sitzen-setzen-hängen-hängen:~:text=Das%20Buch%20liegt%20im%20Regal.%20—%20Книга%20лежит%20на%20полке"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "sitzt"
    ],
    "ru": "Ребёнок сидит на стуле.",
-   "why": "«Сидеть» — sitzen."
+   "why": "«Сидеть» — sitzen.",
+   "ref": "12.html#положение-stehen-stellen-liegen-legen-sitzen-setzen-hängen-hängen:~:text=Er%20sitzt%20auf%20dem%20Stuhl.%20—%20Он,стул%20(возвратное"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "setze"
    ],
    "ru": "Я сажусь на диван.",
-   "why": "«Садиться» — sich setzen."
+   "why": "«Садиться» — sich setzen.",
+   "ref": "12.html#положение-stehen-stellen-liegen-legen-sitzen-setzen-hängen-hängen:~:text=Er%20sitzt%20auf%20dem%20Stuhl.%20—%20Он,стул%20(возвратное"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "Weißt"
    ],
    "ru": "Ты знаешь, где он живёт?",
-   "why": "Знать факт — wissen."
+   "why": "Знать факт — wissen.",
+   "ref": "13.html#знать-wissen-kennen-können:~:text=Пример-,wissen,nicht.%20—%20Не%20знаю"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "Kennst"
    ],
    "ru": "Ты знаешь моего брата?",
-   "why": "Знать человека или место — kennen."
+   "why": "Знать человека или место — kennen.",
+   "ref": "13.html#знать-wissen-kennen-können:~:text=nicht.%20—%20Не%20знаю.-,kennen,Берлин%20(бывал"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "kann"
    ],
    "ru": "Он хорошо знает английский.",
-   "why": "Владеть языком — können."
+   "why": "Владеть языком — können.",
+   "ref": "13.html#знать-wissen-kennen-können:~:text=Берлин%20(бывал)?-,können,умеет%20плавать"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "lerne"
    ],
    "ru": "Я учу немецкий на курсах.",
-   "why": "Учить что-то самому — lernen."
+   "why": "Учить что-то самому — lernen.",
+   "ref": "13.html#учить-учиться-изучать:~:text=Пример-,lernen,быстро%20учится"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "unterrichtet"
    ],
    "ru": "Она преподаёт математику в школе.",
-   "why": "Преподавать — unterrichten (книжно lehren)."
+   "why": "Преподавать — unterrichten (книжно lehren).",
+   "ref": "13.html#учить-учиться-изучать:~:text=Преподаёт%20математику.-,unterrichten,преподаёт%20немецкий"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "studiert"
    ],
    "ru": "Он изучает медицину в Вене.",
-   "why": "Учиться в вузе — studieren."
+   "why": "Учиться в вузе — studieren.",
+   "ref": "13.html#учить-учиться-изучать:~:text=быстро%20учится.-,studieren,университете"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "gesagt"
    ],
    "ru": "Он сказал, что придёт завтра.",
-   "why": "Сказать что-то — sagen."
+   "why": "Сказать что-то — sagen.",
+   "ref": "13.html#говорить-sagen-sprechen-reden-erzählen-mitteilen:~:text=Пример-,sagen,Скажи%20мне%20правду"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "gesprochen"
    ],
    "ru": "Мы долго разговаривали.",
-   "why": "Говорить, разговаривать — sprechen."
+   "why": "Говорить, разговаривать — sprechen.",
+   "ref": "13.html#говорить-sagen-sprechen-reden-erzählen-mitteilen:~:text=Скажи%20мне%20правду!-,sprechen,с%20начальником"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "erzählt"
    ],
    "ru": "Он рассказал мне историю.",
-   "why": "Рассказывать — erzählen."
+   "why": "Рассказывать — erzählen.",
+   "ref": "13.html#говорить-sagen-sprechen-reden-erzählen-mitteilen:~:text=говори%20так%20громко!-,erzählen,своей%20поездке"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "fragen"
    ],
    "ru": "Можно тебя кое о чём спросить?",
-   "why": "Спросить — fragen."
+   "why": "Спросить — fragen.",
+   "ref": "13.html#говорить-sagen-sprechen-reden-erzählen-mitteilen:~:text=fragen,чём%20спросить"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "bitte"
    ],
    "ru": "Я прошу тебя о помощи.",
-   "why": "Просить — bitten um."
+   "why": "Просить — bitten um.",
+   "ref": "13.html#просить-спрашивать-требовать:~:text=bitten%20um,Прошу%20о%20помощи"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "hänge"
    ],
    "ru": "Я вешаю картину на стену.",
-   "why": "Hängen — и «вешать», и «висеть»; различаются формы прошедшего (hängte / hing)."
+   "why": "Hängen — и «вешать», и «висеть»; различаются формы прошедшего (hängte / hing).",
+   "ref": "12.html#положение-stehen-stellen-liegen-legen-sitzen-setzen-hängen-hängen:~:text=hängen%20—%20hing%20—%20gehangen,висеть%20/%20вешать"
   },
   {
    "id": "choose-019",
@@ -304,7 +322,8 @@
     "verloren"
    ],
    "ru": "Я потерял ключи.",
-   "why": "Потерять — verlieren."
+   "why": "Потерять — verlieren.",
+   "ref": "13.html#попытка-ожидание-и-результат:~:text=Потеря.%20einen%20Schlüssel%20verlieren,скучать%20по%20дому"
   },
   {
    "id": "choose-020",
@@ -319,7 +338,8 @@
     "verpasst"
    ],
    "ru": "Я опоздал на поезд.",
-   "why": "Пропустить, не успеть — verpassen."
+   "why": "Пропустить, не успеть — verpassen.",
+   "ref": "13.html#попытка-ожидание-и-результат:~:text=Потеря.%20einen%20Schlüssel%20verlieren,скучать%20по%20дому"
   },
   {
    "id": "choose-021",
@@ -334,7 +354,8 @@
     "vermisse"
    ],
    "ru": "Я скучаю по тебе.",
-   "why": "Скучать по кому-то — vermissen."
+   "why": "Скучать по кому-то — vermissen.",
+   "ref": "11.html#глаголы-с-akkusativ-в-отличие-от-русского:~:text=Ich%20vermisse%20dich"
   },
   {
    "id": "choose-022",
@@ -349,7 +370,8 @@
     "treffen"
    ],
    "ru": "Встречаемся в восемь.",
-   "why": "Встречаться по договорённости — sich treffen."
+   "why": "Встречаться по договорённости — sich treffen.",
+   "ref": "12.html#звонить-встречать-знакомиться:~:text=treffen,Анной%20в%20кафе"
   },
   {
    "id": "form-001",
@@ -359,7 +381,8 @@
     "hing"
    ],
    "ru": "Куртка висела на двери.",
-   "why": "Висеть: hängen — hing — gehangen."
+   "why": "Висеть: hängen — hing — gehangen.",
+   "ref": "12.html#положение-stehen-stellen-liegen-legen-sitzen-setzen-hängen-hängen:~:text=hängen%20—%20hing%20—%20gehangen,висеть%20/%20вешать"
   },
   {
    "id": "form-002",
@@ -369,7 +392,8 @@
     "gehängt"
    ],
    "ru": "Я повесил куртку на дверь.",
-   "why": "Повесить: hängen — hängte — gehängt."
+   "why": "Повесить: hängen — hängte — gehängt.",
+   "ref": "12.html#положение-stehen-stellen-liegen-legen-sitzen-setzen-hängen-hängen:~:text=hängen%20—%20hängte%20—%20gehängt"
   },
   {
    "id": "form-003",
@@ -379,7 +403,8 @@
     "gestanden"
    ],
    "ru": "Стакан стоял на столе.",
-   "why": "Stehen — gestanden."
+   "why": "Stehen — gestanden.",
+   "ref": "12.html#положение-stehen-stellen-liegen-legen-sitzen-setzen-hängen-hängen:~:text=stehen%20—%20stand%20—%20gestanden,стоять%20/%20ставить"
   },
   {
    "id": "form-004",
@@ -389,7 +414,8 @@
     "gelegt"
    ],
    "ru": "Куда ты положил мой телефон?",
-   "why": "Legen — gelegt."
+   "why": "Legen — gelegt.",
+   "ref": "12.html#положение-stehen-stellen-liegen-legen-sitzen-setzen-hängen-hängen:~:text=legen%20—%20legte%20—%20gelegt"
   },
   {
    "id": "form-005",
@@ -399,7 +425,8 @@
     "weiß"
    ],
    "ru": "Я не знаю.",
-   "why": "Wissen: ich weiß."
+   "why": "Wissen: ich weiß.",
+   "ref": "13.html#знать-wissen-kennen-können:~:text=Пример-,wissen,nicht.%20—%20Не%20знаю"
   },
   {
    "id": "translate-001",
@@ -408,7 +435,8 @@
    "a": [
     "Ich kenne ihn nicht."
    ],
-   "why": "Человек — kennen."
+   "why": "Человек — kennen.",
+   "ref": "13.html#знать-wissen-kennen-können:~:text=nicht.%20—%20Не%20знаю.-,kennen,Берлин%20(бывал"
   },
   {
    "id": "translate-002",
@@ -417,7 +445,8 @@
    "a": [
     "Ich weiß nicht, wo er ist."
    ],
-   "why": "Факт — wissen."
+   "why": "Факт — wissen.",
+   "ref": "13.html#знать-wissen-kennen-können:~:text=Пример-,wissen,nicht.%20—%20Не%20знаю"
   }
  ]
 }

@@ -34,7 +34,8 @@
     "que"
    ],
    "ru": "Книга, которую я читаю, интересная.",
-   "why": "Прямое дополнение — que."
+   "why": "Прямое дополнение — que.",
+   "ref": "28.html#qui-que-dont-où-главная-схема:~:text=que%20(qu"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "qui"
    ],
    "ru": "Человек, который говорит, — мой отец.",
-   "why": "Подлежащее — qui."
+   "why": "Подлежащее — qui.",
+   "ref": "28.html#qui-и-que-подлежащее-и-дополнение:~:text=L’homme%20qui%20parle%20—%20Человек%2C,=%20подлежащее"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "dont"
    ],
    "ru": "Фильм, о котором я говорю, вышел вчера.",
-   "why": "Parler de → dont."
+   "why": "Parler de → dont.",
+   "ref": "28.html#dont-самое-трудное:~:text=о%20ком%20/%20о%20чём%20(parler%20de),я%20тебе%20говорю"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "où"
    ],
    "ru": "Город, в котором я живу, маленький.",
-   "why": "Место — où."
+   "why": "Место — où.",
+   "ref": "28.html#qui-que-dont-où-главная-схема:~:text=место%2C%20время-,où"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "où"
    ],
    "ru": "В тот день, когда я тебя встретил, шёл дождь.",
-   "why": "После слов времени — où, а не quand."
+   "why": "После слов времени — où, а не quand.",
+   "ref": "28.html#qui-que-dont-où-главная-схема:~:text=место%2C%20время-,où"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "sur qui"
    ],
    "ru": "Это друг, на которого я могу рассчитывать.",
-   "why": "Compter sur + человек → sur qui."
+   "why": "Compter sur + человек → sur qui.",
+   "ref": "28.html#qui-que-dont-où-главная-схема:~:text=дополнение%20с%20другим%20предлогом,которым%20я%20работаю"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "à qui"
    ],
    "ru": "Человек, которому я написал, не ответил.",
-   "why": "Écrire à + человек → à qui."
+   "why": "Écrire à + человек → à qui.",
+   "ref": "28.html#qui-que-dont-où-главная-схема:~:text=дополнение%20с%20другим%20предлогом,которым%20я%20работаю"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "laquelle"
    ],
    "ru": "Причина, по которой я пришёл, проста.",
-   "why": "Raison — женского рода: pour laquelle."
+   "why": "Raison — женского рода: pour laquelle.",
+   "ref": "28.html#lequel-laquelle-lesquels-lesquelles:~:text=Используются%20после%20предлога%2C,laquelle%20je%20mange"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "lequel"
    ],
    "ru": "Ручка, которой я пишу, сломана.",
-   "why": "Предлог + вещь — lequel (stylo — м. р.)."
+   "why": "Предлог + вещь — lequel (stylo — м. р.).",
+   "ref": "28.html#qui-que-dont-où-главная-схема:~:text=дополнение%20с%20другим%20предлогом,которым%20я%20работаю"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "ce que"
    ],
    "ru": "Я не понимаю, что ты говоришь.",
-   "why": "«То, что» в роли дополнения — ce que."
+   "why": "«То, что» в роли дополнения — ce que.",
+   "ref": "28.html#ce-qui-ce-que-ce-dont-ce-à-quoi:~:text=прямое%20дополнение-,ce%20que"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "Ce qui"
    ],
    "ru": "Меня интересует история.",
-   "why": "«То, что» в роли подлежащего — ce qui."
+   "why": "«То, что» в роли подлежащего — ce qui.",
+   "ref": "28.html#ce-qui-ce-que-ce-dont-ce-à-quoi:~:text=подлежащее-,ce%20qui"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "ce dont"
    ],
    "ru": "Скажи мне, что тебе нужно.",
-   "why": "Avoir besoin de → ce dont."
+   "why": "Avoir besoin de → ce dont.",
+   "ref": "28.html#ce-qui-ce-que-ce-dont-ce-à-quoi:~:text=с%20de-,ce%20dont"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "dont"
    ],
    "ru": "Это женщина, сын которой врач.",
-   "why": "«Чей» — dont."
+   "why": "«Чей» — dont.",
+   "ref": "28.html#сводная-таблица:~:text=avec%20qui%20je%20vais-,человек%2C%20чей%20сын%20врач,fils%20est%20médecin"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "lequel"
    ],
    "ru": "Кабинет, в котором я работаю, большой.",
-   "why": "Dans + lequel (bureau — м. р.); можно и просто où."
+   "why": "Dans + lequel (bureau — м. р.); можно и просто où.",
+   "ref": "28.html#сводная-таблица:~:text=дом%2C%20в%20котором%20я%20живу,laquelle%20j’habite"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "qui"
    ],
    "ru": "Друзья, с которыми я еду, приятные.",
-   "why": "Предлог + люди — qui (или lesquels)."
+   "why": "Предлог + люди — qui (или lesquels).",
+   "ref": "28.html#сводная-таблица:~:text=человек%2C%20с%20которым%20я%20иду,avec%20qui%20je%20vais"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "où"
    ],
    "ru": "Это ресторан, где мы ели.",
-   "why": "Место — où."
+   "why": "Место — où.",
+   "ref": "28.html#qui-que-dont-où-главная-схема:~:text=место%2C%20время-,où"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "qui"
    ],
    "ru": "Это я прав.",
-   "why": "C'est moi qui + глагол в форме «я»: ai."
+   "why": "C'est moi qui + глагол в форме «я»: ai.",
+   "ref": "28.html#согласование-cest-moi-qui:~:text=C’est%20moi%20qui%20ai%20raison%20(с,raison%20тоже%20слышно"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "ce qui"
    ],
    "ru": "Не всё то золото, что блестит.",
-   "why": "Tout ce qui — подлежащее."
+   "why": "Tout ce qui — подлежащее.",
+   "ref": "28.html#ce-qui-ce-que-ce-dont-ce-à-quoi:~:text=подлежащее-,ce%20qui"
   },
   {
    "id": "form-001",
@@ -299,7 +317,8 @@
     "que"
    ],
    "ru": "Кофе, который я пью, хороший.",
-   "why": "Прямое дополнение — que."
+   "why": "Прямое дополнение — que.",
+   "ref": "28.html#qui-que-dont-où-главная-схема:~:text=que%20(qu"
   },
   {
    "id": "form-002",
@@ -309,7 +328,8 @@
     "qui"
    ],
    "ru": "Девушка, которая поёт, — моя сестра.",
-   "why": "Подлежащее — qui."
+   "why": "Подлежащее — qui.",
+   "ref": "28.html#qui-que-dont-où-главная-схема:~:text=подлежащее-,qui"
   },
   {
    "id": "form-003",
@@ -319,7 +339,8 @@
     "dont"
    ],
    "ru": "Это книга, о которой много говорят.",
-   "why": "Parler de → dont."
+   "why": "Parler de → dont.",
+   "ref": "28.html#dont-самое-трудное:~:text=о%20ком%20/%20о%20чём%20(parler%20de),я%20тебе%20говорю"
   },
   {
    "id": "form-004",
@@ -329,7 +350,8 @@
     "où"
    ],
    "ru": "Страна, где я родился, далеко.",
-   "why": "Место — où."
+   "why": "Место — où.",
+   "ref": "28.html#qui-que-dont-où-главная-схема:~:text=место%2C%20время-,où"
   },
   {
    "id": "form-005",
@@ -339,7 +361,8 @@
     "ce que"
    ],
    "ru": "Делай что хочешь.",
-   "why": "Дополнение — ce que."
+   "why": "Дополнение — ce que.",
+   "ref": "28.html#ce-qui-ce-que-ce-dont-ce-à-quoi:~:text=прямое%20дополнение-,ce%20que"
   },
   {
    "id": "form-006",
@@ -349,7 +372,8 @@
     "Ce qui"
    ],
    "ru": "Важно здоровье.",
-   "why": "Подлежащее — ce qui."
+   "why": "Подлежащее — ce qui.",
+   "ref": "28.html#ce-qui-ce-que-ce-dont-ce-à-quoi:~:text=подлежащее-,ce%20qui"
   },
   {
    "id": "translate-001",
@@ -359,7 +383,8 @@
     "La personne que j'attends est en retard.",
     "L'homme que j'attends est en retard."
    ],
-   "why": "Прямое дополнение — que."
+   "why": "Прямое дополнение — que.",
+   "ref": "28.html#qui-que-dont-où-главная-схема:~:text=прямое%20дополнение,которую%20я%20читаю"
   },
   {
    "id": "translate-002",
@@ -369,7 +394,8 @@
     "C'est ce dont j'ai besoin.",
     "C'est ce qu'il me faut."
    ],
-   "why": "Avoir besoin de → ce dont."
+   "why": "Avoir besoin de → ce dont.",
+   "ref": "28.html#ce-qui-ce-que-ce-dont-ce-à-quoi:~:text=говоришь%2C%20правда.-,с%20de,нужно%20—%20отдых"
   },
   {
    "id": "translate-003",
@@ -379,7 +405,8 @@
     "C'est la maison où j'habite.",
     "C'est la maison où je vis."
    ],
-   "why": "Место — où."
+   "why": "Место — où.",
+   "ref": "28.html#сводная-таблица:~:text=дом%2C%20в%20котором%20я%20живу,laquelle%20j’habite"
   }
  ]
 }

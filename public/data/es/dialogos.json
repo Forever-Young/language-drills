@@ -37,7 +37,8 @@
     "Un café con leche, por favor."
    ],
    "ru": "Официант: Что вам принести?",
-   "why": "¿Qué le pongo? — «что вам подать». Достаточно назвать заказ."
+   "why": "¿Qué le pongo? — «что вам подать». Достаточно назвать заказ.",
+   "ref": "48.html#в-кафе:~:text=Qué%20te%20pongo?%20/%20¿Qué%20va%20a%20ser?,желаете?%20(формально"
   },
   {
    "id": "cafe-002",
@@ -52,7 +53,8 @@
     "Nada más, gracias."
    ],
    "ru": "Официант: Что-нибудь ещё?",
-   "why": "Nada más — «больше ничего»."
+   "why": "Nada más — «больше ничего».",
+   "ref": "48.html#покупки-и-деньги:~:text=Algo%20más?%20—%20Nada%20más%2C%20gracias.,Нет%2C%20это%20всё"
   },
   {
    "id": "cafe-003",
@@ -66,7 +68,8 @@
    "a": [
     "¿Me trae la cuenta, por favor?"
    ],
-   "why": "Счёт в кафе — la cuenta."
+   "why": "Счёт в кафе — la cuenta.",
+   "ref": "48.html#в-кафе:~:text=Me%20cobras%2C%20por%20favor?%20—%20Можно,Счёт%2C%20пожалуйста"
   },
   {
    "id": "cafe-004",
@@ -81,7 +84,8 @@
     "No, gracias, solo estoy mirando."
    ],
    "ru": "Продавщица: Вам помочь?",
-   "why": "Estoy mirando — «я просто смотрю»."
+   "why": "Estoy mirando — «я просто смотрю».",
+   "ref": "48.html#покупки-и-деньги"
   },
   {
    "id": "cafe-005",
@@ -95,7 +99,8 @@
    "a": [
     "¿Tiene una talla más?"
    ],
-   "why": "Talla — размер одежды, número — размер обуви."
+   "why": "Talla — размер одежды, número — размер обуви.",
+   "ref": "48.html#одежда-размер-примерка-возврат:~:text=Размер%20одежды%20—%20la%20talla%2C%20размер%20обуви%20—%20el%20número"
   },
   {
    "id": "cafe-006",
@@ -110,7 +115,8 @@
     "Con tarjeta, por favor."
    ],
    "ru": "Кассир: Наличными или картой?",
-   "why": "Pagar con tarjeta, но en efectivo."
+   "why": "Pagar con tarjeta, но en efectivo.",
+   "ref": "48.html#покупки-и-деньги:~:text=pagar%20con%20tarjeta%20/%20en%20efectivo,или%20наличными"
   },
   {
    "id": "medico-001",
@@ -125,7 +131,8 @@
     "Me duele la garganta desde ayer."
    ],
    "ru": "Врач: Что вас беспокоит?",
-   "why": "Me duele + часть тела с артиклем."
+   "why": "Me duele + часть тела с артиклем.",
+   "ref": "48.html#у-врача-и-в-аптеке:~:text=Me%20duele%20la%20garganta%20/%20la%20cabeza,gustar:%20раздел%209"
   },
   {
    "id": "medico-002",
@@ -140,7 +147,8 @@
     "Sí, a la penicilina."
    ],
    "ru": "Врач: У вас есть на что-нибудь аллергия?",
-   "why": "Alérgico a."
+   "why": "Alérgico a.",
+   "ref": "48.html#у-врача-и-в-аптеке:~:text=Soy%20alérgico%20a%20la%20penicilina.,на%20пенициллин"
   },
   {
    "id": "medico-003",
@@ -155,7 +163,8 @@
     "Sí, a las diez y media."
    ],
    "ru": "Служащий: Вы записаны?",
-   "why": "Cita previa — предварительная запись."
+   "why": "Cita previa — предварительная запись.",
+   "ref": "48.html#учреждения-и-документы:~:text=Исп.)%20—%20Я%20хотел%20бы%20записаться%20заранее%20на%20регистрацию,учреждения%20не%20попасть"
   },
   {
    "id": "medico-004",
@@ -170,7 +179,8 @@
     "¿Dónde puedo hacerla?"
    ],
    "ru": "Служащая: У вас не хватает копии.",
-   "why": "Le falta — «вам не хватает»; hacer una fotocopia — сделать копию."
+   "why": "Le falta — «вам не хватает»; hacer una fotocopia — сделать копию.",
+   "ref": "48.html#учреждения-и-документы:~:text=Me%20falta%20el%20original%20/%20una,оригинала%20/%20копии"
   },
   {
    "id": "medico-005",
@@ -185,7 +195,8 @@
     "Sí, la calefacción no funciona."
    ],
    "ru": "Хозяин: Какие-то проблемы с квартирой?",
-   "why": "О технике — funcionar, а trabajar — о людях."
+   "why": "О технике — funcionar, а trabajar — о людях.",
+   "ref": "48.html#жильё-и-гостиница:~:text=No%20funciona%20el%20aire%20acondicionado,кондиционер%20/%20отопление"
   },
   {
    "id": "amigos-001",
@@ -200,7 +211,8 @@
     "No, ha salido. ¿Quiere dejar un recado?"
    ],
    "ru": "(по телефону) Марта дома?",
-   "why": "Dejar un recado — оставить сообщение."
+   "why": "Dejar un recado — оставить сообщение.",
+   "ref": "48.html#телефон-и-сообщения"
   },
   {
    "id": "amigos-002",
@@ -215,7 +227,8 @@
     "De Pavel, un compañero."
    ],
    "ru": "(по телефону) Кто её спрашивает?",
-   "why": "¿De parte de quién? — «как вас представить»."
+   "why": "¿De parte de quién? — «как вас представить».",
+   "ref": "48.html#телефон-и-сообщения:~:text=De%20parte%20de%20quién?%20—%20Кто%20его,вас%20представить"
   },
   {
    "id": "amigos-003",
@@ -230,7 +243,8 @@
     "El sábado no puedo. ¿Te viene bien el domingo?"
    ],
    "ru": "Встретимся в субботу?",
-   "why": "¿Te viene bien…? — «тебе удобно?»."
+   "why": "¿Te viene bien…? — «тебе удобно?».",
+   "ref": "48.html#договориться-о-встрече:~:text=Qué%20día%20te%20viene%20mejor?%20/%20¿Qué,тебе%20удобнее"
   },
   {
    "id": "amigos-004",
@@ -245,7 +259,8 @@
     "¡Ya ves! ¿Qué es de tu vida?"
    ],
    "ru": "Ну надо же, сколько лет!",
-   "why": "Это приветствие, а не вопрос о времени. ¿Qué es de tu vida? — «как ты поживаешь?»."
+   "why": "Это приветствие, а не вопрос о времени. ¿Qué es de tu vida? — «как ты поживаешь?».",
+   "ref": "48.html#как-дела:~:text=Qué%20es%20de%20tu%20vida?%20—%20Что%20с,давно%20не%20виделись"
   },
   {
    "id": "amigos-005",
@@ -260,7 +275,8 @@
     "Vale, ¿a qué hora?"
    ],
    "ru": "Не хочешь сходить в кино?",
-   "why": "Apetecer работает как gustar: me apetece."
+   "why": "Apetecer работает как gustar: me apetece.",
+   "ref": "48.html#договориться-о-встрече:~:text=Te%20apetece%20+%20inf.%20/%20сущ.?%20—,—%20Хочешь%20кофе"
   },
   {
    "id": "amigos-006",
@@ -275,7 +291,8 @@
     "De nada, para eso estamos."
    ],
    "ru": "Большое спасибо за всё.",
-   "why": "На gracias отвечают de nada; por favor — это «пожалуйста» в просьбе."
+   "why": "На gracias отвечают de nada; por favor — это «пожалуйста» в просьбе.",
+   "ref": "48.html#вежливые-формулы:~:text=De%20nada.%20—%20Не%20за%20что"
   }
  ]
 }

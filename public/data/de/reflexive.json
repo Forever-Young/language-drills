@@ -30,7 +30,8 @@
     "mir"
    ],
    "ru": "Я мою руки.",
-   "why": "Есть дополнение die Hände, значит «себе» — Dativ."
+   "why": "Есть дополнение die Hände, значит «себе» — Dativ.",
+   "ref": "07.html#возвратное-местоимение:~:text=Akk.)%20Ich%20wasche%20mir%20die%20Hände.%20—%20Я%20мою%20руки%20(себе"
   },
   {
    "id": "choose-002",
@@ -45,7 +46,8 @@
     "mich"
    ],
    "ru": "Я умываюсь каждое утро.",
-   "why": "Другого дополнения нет — Akkusativ."
+   "why": "Другого дополнения нет — Akkusativ.",
+   "ref": "07.html#возвратное-местоимение:~:text=mich"
   },
   {
    "id": "choose-003",
@@ -60,7 +62,8 @@
     "mich"
    ],
    "ru": "Я опоздал.",
-   "why": "Sich verspäten — с Akkusativ и haben."
+   "why": "Sich verspäten — с Akkusativ и haben.",
+   "ref": "07.html#перфект-возвратных:~:text=Всегда%20с%20haben:%20Ich%20habe%20mich,обрадовались"
   },
   {
    "id": "choose-004",
@@ -75,7 +78,8 @@
     "treffen uns"
    ],
    "ru": "Мы встречаемся в восемь у кино.",
-   "why": "Sich treffen — «встретиться» друг с другом."
+   "why": "Sich treffen — «встретиться» друг с другом.",
+   "ref": "07.html#типы-возвратных-глаголов:~:text=3.%20Взаимность%20(reziproker%20Gebrauch):,встречаемся%20завтра"
   },
   {
    "id": "choose-005",
@@ -90,7 +94,8 @@
     "habe"
    ],
    "ru": "Я очень обрадовался.",
-   "why": "Возвратные глаголы — всегда с haben."
+   "why": "Возвратные глаголы — всегда с haben.",
+   "ref": "07.html#перфект-возвратных:~:text=Всегда%20с%20haben:%20Ich%20habe%20mich,обрадовались"
   },
   {
    "id": "choose-006",
@@ -105,7 +110,8 @@
     "dir"
    ],
    "ru": "Можешь себе это представить?",
-   "why": "Sich etwas vorstellen — Dativ."
+   "why": "Sich etwas vorstellen — Dativ.",
+   "ref": "07.html#типы-возвратных-глаголов:~:text=sich%20vorstellen,себе%20представить"
   },
   {
    "id": "choose-007",
@@ -120,7 +126,8 @@
     "öffnet sich"
    ],
    "ru": "Дверь открывается автоматически.",
-   "why": "«-ся» здесь — sich."
+   "why": "«-ся» здесь — sich.",
+   "ref": "07.html#русские--ся-и-немецкие-эквиваленты:~:text=Дверь%20открылась.,sich%20geöffnet"
   },
   {
    "id": "choose-008",
@@ -135,7 +142,8 @@
     "beginnt"
    ],
    "ru": "Фильм начинается в восемь.",
-   "why": "«Начинаться» — beginnen без sich."
+   "why": "«Начинаться» — beginnen без sich.",
+   "ref": "42.html#часы-и-минуты-в-вопросах-и-ответах:~:text=Um%20wie%20viel%20Uhr%20beginnt%20der,фильм?%20—%20Um%20acht"
   },
   {
    "id": "choose-009",
@@ -150,7 +158,8 @@
     "passiert"
    ],
    "ru": "Что случилось?",
-   "why": "Passieren — без sich, причастие без ge-."
+   "why": "Passieren — без sich, причастие без ge-.",
+   "ref": "01.html#perfekt:~:text=Без%20ge%2D:%20глаголы%20на%20%2Dieren,passieren%20→%20passiert"
   },
   {
    "id": "form-001",
@@ -160,7 +169,8 @@
     "sich"
    ],
    "ru": "Садитесь, пожалуйста!",
-   "why": "Sie → sich."
+   "why": "Sie → sich.",
+   "ref": "07.html#типы-возвратных-глаголов:~:text=setzen%20—%20сажать,setzen%20—%20садиться"
   },
   {
    "id": "form-002",
@@ -170,7 +180,8 @@
     "dich"
    ],
    "ru": "Поторопись!",
-   "why": "Du → dich."
+   "why": "Du → dich.",
+   "ref": "07.html#типы-возвратных-глаголов:~:text=Beeil%20dich!%20—%20Поторопись"
   },
   {
    "id": "form-003",
@@ -180,7 +191,8 @@
     "mich"
    ],
    "ru": "Я интересуюсь музыкой.",
-   "why": "Sich interessieren für."
+   "why": "Sich interessieren für.",
+   "ref": "07.html#типы-возвратных-глаголов:~:text=interessieren%20—%20интересовать,интересоваться"
   },
   {
    "id": "form-004",
@@ -190,7 +202,8 @@
     "euch"
    ],
    "ru": "Вы хорошо отдохнули?",
-   "why": "Ihr → euch."
+   "why": "Ihr → euch.",
+   "ref": "07.html#возвратное-местоимение:~:text=ihr"
   },
   {
    "id": "form-005",
@@ -200,7 +213,8 @@
     "uns"
    ],
    "ru": "Мы знакомы пять лет.",
-   "why": "«Друг друга» — uns."
+   "why": "«Друг друга» — uns.",
+   "ref": "07.html#типы-возвратных-глаголов:~:text=3.%20Взаимность%20(reziproker%20Gebrauch):,встречаемся%20завтра"
   },
   {
    "id": "form-006",
@@ -210,7 +224,8 @@
     "mir"
    ],
    "ru": "Я чищу зубы.",
-   "why": "Есть дополнение die Zähne — Dativ."
+   "why": "Есть дополнение die Zähne — Dativ.",
+   "ref": "07.html#возвратное-местоимение:~:text=Dat.%20+%20Akk.)%20Ich%20putze%20mir%20die%20Zähne.%20—%20Я%20чищу%20зубы"
   }
  ]
 }

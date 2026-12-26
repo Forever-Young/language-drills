@@ -34,7 +34,8 @@
     "Kannst"
    ],
    "ru": "Ты умеешь плавать?",
-   "why": "Können: ich kann, du kannst, er kann — без -t в 1-м и 3-м лице."
+   "why": "Können: ich kann, du kannst, er kann — без -t в 1-м и 3-м лице.",
+   "ref": "05.html#формы-präsens-и-präteritum:~:text=kannst"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "muss"
    ],
    "ru": "Ему сегодня нужно работать.",
-   "why": "Müssen: ich muss, du musst, er muss."
+   "why": "Müssen: ich muss, du musst, er muss.",
+   "ref": "05.html#формы-präsens-и-präteritum:~:text=er%20/%20sie%20/%20es,möchte"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "darf"
    ],
    "ru": "Здесь нельзя курить.",
-   "why": "Запрет — nicht dürfen."
+   "why": "Запрет — nicht dürfen.",
+   "ref": "05.html#dürfen:~:text=запрет%20(с%20nicht),нельзя%20курить"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "musst"
    ],
    "ru": "Тебе не обязательно приходить, если нет времени.",
-   "why": "Nicht müssen — «не обязательно»; nicht dürfen — «нельзя»."
+   "why": "Nicht müssen — «не обязательно»; nicht dürfen — «нельзя».",
+   "ref": "05.html#müssen:~:text=Du%20musst%20nicht%20kommen.%20—%20Тебе,не%20приходить"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "möchte"
    ],
    "ru": "Мне кофе, пожалуйста.",
-   "why": "Вежливое желание — möchte."
+   "why": "Вежливое желание — möchte.",
+   "ref": "05.html#типичные-ошибки:~:text=Ich%20will%20einen%20Kaffee%20вежливо,hätte%20gern%20einen%20Kaffee"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "mag"
    ],
    "ru": "Я не люблю кофе.",
-   "why": "Mögen + существительное — «любить, нравиться»."
+   "why": "Mögen + существительное — «любить, нравиться».",
+   "ref": "05.html#mögen-и-möchten:~:text=Пример-,mögen,(мне%20не%20хочется"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "soll"
    ],
    "ru": "Врач говорит, что мне надо больше спать.",
-   "why": "Sollen — чужое требование или совет."
+   "why": "Sollen — чужое требование или совет.",
+   "ref": "05.html#sollen:~:text=долг%2C%20указание%20от%20другого%20лица,просили%2C%20велели"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "willst"
    ],
    "ru": "Кем ты хочешь стать?",
-   "why": "Wollen — собственное желание, намерение."
+   "why": "Wollen — собственное желание, намерение.",
+   "ref": "05.html#wollen:~:text=желание%2C%20намерение,стать%20врачом"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "konnte"
    ],
    "ru": "Вчера я не смог прийти.",
-   "why": "Präteritum: konnte — без умлаута."
+   "why": "Präteritum: konnte — без умлаута.",
+   "ref": "05.html#модальные-глаголы-в-прошедшем-времени:~:text=Präteritum%20—%20обычная%20форма.,не%20мог%20прийти"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "mussten"
    ],
    "ru": "Нам пришлось долго ждать.",
-   "why": "Präteritum: mussten."
+   "why": "Präteritum: mussten.",
+   "ref": "05.html#müssen:~:text=неприятная%20необходимость,пришлось%20долго%20ждать"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "müssen"
    ],
    "ru": "Вчера мне пришлось работать.",
-   "why": "Perfekt с инфинитивом: haben … arbeiten müssen (двойной инфинитив)."
+   "why": "Perfekt с инфинитивом: haben … arbeiten müssen (двойной инфинитив).",
+   "ref": "05.html#модальные-глаголы-в-прошедшем-времени:~:text=Perfekt%20—%20двойной%20инфинитив:,пришлось%20уйти"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "kann"
    ],
    "ru": "Я знаю, что он умеет говорить по-немецки.",
-   "why": "В придаточном модальный глагол — в конце."
+   "why": "В придаточном модальный глагол — в конце.",
+   "ref": "05.html#порядок-слов-с-модальными-глаголами:~:text=Придаточное:%20в%20конце%20стоят,Berlin%20fahren%20will"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "will"
    ],
    "ru": "Он хочет прийти завтра.",
-   "why": "Wollen: ich will, du willst, er will."
+   "why": "Wollen: ich will, du willst, er will.",
+   "ref": "05.html#wollen:~:text=желание%2C%20намерение,стать%20врачом"
   },
   {
    "id": "choose-014",
@@ -230,7 +243,8 @@
     "Soll"
    ],
    "ru": "Можно мне открыть окно? / Мне открыть окно?",
-   "why": "Darf ich — просьба о разрешении; soll ich — предложение сделать что-то."
+   "why": "Darf ich — просьба о разрешении; soll ich — предложение сделать что-то.",
+   "ref": "05.html#dürfen:~:text=Пример-,разрешение,можно%20парковаться"
   },
   {
    "id": "choose-015",
@@ -245,7 +259,8 @@
     "kann"
    ],
    "ru": "Не может быть!",
-   "why": "Das kann nicht sein — невозможно."
+   "why": "Das kann nicht sein — невозможно.",
+   "ref": "05.html#модальные-глаголы-в-выводах:~:text=kann%20nicht%20(исключено),быть%20правдой"
   },
   {
    "id": "choose-016",
@@ -260,7 +275,8 @@
     "muss"
    ],
    "ru": "Он, должно быть, болен — кашляет.",
-   "why": "Müssen — уверенное предположение."
+   "why": "Müssen — уверенное предположение.",
+   "ref": "05.html#müssen:~:text=внутренняя%20необходимость%2C%20уверенность,болен.%20(вывод"
   },
   {
    "id": "form-001",
@@ -270,7 +286,8 @@
     "musst"
    ],
    "ru": "Тебе нужно больше пить.",
-   "why": "Müssen: du musst."
+   "why": "Müssen: du musst.",
+   "ref": "05.html#müssen:~:text=Du%20musst%20nicht%20kommen.%20—%20Тебе,не%20приходить"
   },
   {
    "id": "form-002",
@@ -280,7 +297,8 @@
     "Können"
    ],
    "ru": "Вы можете мне помочь?",
-   "why": "Können: Sie können."
+   "why": "Können: Sie können.",
+   "ref": "05.html#формы-präsens-и-präteritum:~:text=sie%20/%20Sie-,können"
   },
   {
    "id": "form-003",
@@ -290,7 +308,8 @@
     "dürft"
    ],
    "ru": "Вам здесь нельзя парковаться.",
-   "why": "Dürfen: ihr dürft."
+   "why": "Dürfen: ihr dürft.",
+   "ref": "05.html#формы-präsens-и-präteritum:~:text=dürft"
   },
   {
    "id": "form-004",
@@ -301,7 +320,8 @@
     "wollen"
    ],
    "ru": "Она хочет (они хотят) поехать в Испанию.",
-   "why": "Wollen: sie will (она), sie wollen (они)."
+   "why": "Wollen: sie will (она), sie wollen (они).",
+   "ref": "05.html#формы-präsens-и-präteritum:~:text=er%20/%20sie%20/%20es,möchte"
   },
   {
    "id": "form-005",
@@ -311,7 +331,8 @@
     "durfte"
    ],
    "ru": "В детстве мне не разрешали смотреть телевизор.",
-   "why": "Präteritum: durfte."
+   "why": "Präteritum: durfte.",
+   "ref": "05.html#формы-präsens-и-präteritum:~:text=durfte"
   },
   {
    "id": "form-006",
@@ -321,7 +342,8 @@
     "Soll"
    ],
    "ru": "Тебе помочь?",
-   "why": "Предложение помощи — soll ich."
+   "why": "Предложение помощи — soll ich.",
+   "ref": "05.html#sollen:~:text=вопрос%20об%20указании,помощи%2C%20«Открыть"
   },
   {
    "id": "form-007",
@@ -331,7 +353,8 @@
     "mag"
    ],
    "ru": "Я не люблю кошек.",
-   "why": "Mögen: ich mag."
+   "why": "Mögen: ich mag.",
+   "ref": "05.html#mögen-и-möchten:~:text=Пример-,mögen,(мне%20не%20хочется"
   },
   {
    "id": "form-008",
@@ -341,7 +364,8 @@
     "wollten"
    ],
    "ru": "Вчера мы хотели в кино, но было слишком поздно.",
-   "why": "Präteritum: wollten."
+   "why": "Präteritum: wollten.",
+   "ref": "01.html#präteritum:~:text=wollten"
   },
   {
    "id": "translate-001",
@@ -351,7 +375,8 @@
     "Ich muss gehen.",
     "Ich muss los."
    ],
-   "why": "Müssen; разговорно — ich muss los."
+   "why": "Müssen; разговорно — ich muss los.",
+   "ref": "05.html#формы-präsens-и-präteritum:~:text=möchten-,ich,möchte"
   },
   {
    "id": "translate-002",
@@ -362,7 +387,8 @@
     "Man darf hier nicht fotografieren.",
     "Fotografieren ist hier verboten."
    ],
-   "why": "Запрет — nicht dürfen."
+   "why": "Запрет — nicht dürfen.",
+   "ref": "05.html#dürfen:~:text=запрет%20(с%20nicht),нельзя%20курить"
   },
   {
    "id": "translate-003",
@@ -375,7 +401,8 @@
     "Du brauchst das nicht zu machen.",
     "Du brauchst das nicht zu tun."
    ],
-   "why": "Nicht müssen или nicht brauchen zu."
+   "why": "Nicht müssen или nicht brauchen zu.",
+   "ref": "05.html#заменители-модальных-глаголов:~:text=Du%20brauchst%20nicht%20zu%20kommen%20(=%20Du%20musst%20nicht,него%20много%20дел"
   }
  ]
 }

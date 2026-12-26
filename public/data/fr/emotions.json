@@ -31,7 +31,8 @@
     "sois"
    ],
    "ru": "Рад, что ты здесь.",
-   "why": "Чувство о другом — subjonctif."
+   "why": "Чувство о другом — subjonctif.",
+   "ref": "56.html#радость:~:text=Чувство%20о%20другом%20человеке%20требует,j’ai%20peur%20que"
   },
   {
    "id": "choose-002",
@@ -46,7 +47,8 @@
     "d'être"
    ],
    "ru": "Рад, что я здесь.",
-   "why": "Одно подлежащее — de + инфинитив."
+   "why": "Одно подлежащее — de + инфинитив.",
+   "ref": "56.html#радость:~:text=Если%20чувствует%20и%20действует,Рад%2C%20что%20я%20здесь"
   },
   {
    "id": "choose-003",
@@ -61,7 +63,8 @@
     "assez"
    ],
    "ru": "Мне надоело ждать.",
-   "why": "En avoir assez de."
+   "why": "En avoir assez de.",
+   "ref": "56.html#надоело:~:text=J’en%20ai%20assez%20d’attendre.%20—%20Мне%20надоело%20ждать"
   },
   {
    "id": "choose-004",
@@ -76,7 +79,8 @@
     "manques"
    ],
    "ru": "Я скучаю по тебе, Клер! Когда вернёшься?",
-   "why": "«Ты мне недостаёшь»: подлежащее — tu."
+   "why": "«Ты мне недостаёшь»: подлежащее — tu.",
+   "ref": "56.html#грусть:~:text=Tu%20me%20manques.%20—%20Я%20по%20тебе%20скучаю"
   },
   {
    "id": "choose-005",
@@ -91,7 +95,8 @@
     "des"
    ],
    "ru": "Я боюсь собак.",
-   "why": "Avoir peur de + les = des."
+   "why": "Avoir peur de + les = des.",
+   "ref": "56.html#страх:~:text=J’ai%20peur%20des%20chiens.%20—%20Я%20боюсь%20собак"
   },
   {
    "id": "choose-006",
@@ -106,7 +111,8 @@
     "soit"
    ],
    "ru": "Боюсь, что уже слишком поздно.",
-   "why": "Avoir peur que + subjonctif."
+   "why": "Avoir peur que + subjonctif.",
+   "ref": "56.html#страх:~:text=J’ai%20peur%20qu’il%20soit%20trop%20tard.,слишком%20поздно"
   },
   {
    "id": "choose-007",
@@ -121,7 +127,8 @@
     "hâte"
    ],
    "ru": "Не могу дождаться отъезда!",
-   "why": "Avoir hâte de."
+   "why": "Avoir hâte de.",
+   "ref": "56.html#радость:~:text=J’ai%20hâte%20de%20partir.%20—%20Не%20могу%20дождаться%20отъезда"
   },
   {
    "id": "choose-008",
@@ -136,7 +143,8 @@
     "contre"
    ],
    "ru": "Я на тебя сержусь.",
-   "why": "Fâché contre + человек."
+   "why": "Fâché contre + человек.",
+   "ref": "56.html#злость:~:text=Je%20suis%20fâché%20contre%20toi.%20—%20Я%20на%20тебя%20сержусь"
   },
   {
    "id": "reply-001",
@@ -150,7 +158,8 @@
    "a": [
     "Génial, je suis content pour toi !"
    ],
-   "why": "Quel dommage — «как жаль», ça m'énerve — «меня это бесит»."
+   "why": "Quel dommage — «как жаль», ça m'énerve — «меня это бесит».",
+   "ref": "56.html#радость:~:text=Je%20suis%20content%20que%20tu%20sois%20là.%20—%20Рад%2C%20что%20ты%20здесь"
   },
   {
    "id": "reply-002",
@@ -164,7 +173,8 @@
    "a": [
     "Quel soulagement !"
    ],
-   "why": "«Какое облегчение!»"
+   "why": "«Какое облегчение!»",
+   "ref": "56.html#облегчение:~:text=Quel%20soulagement!%20—%20Какое%20облегчение"
   },
   {
    "id": "reply-003",
@@ -178,7 +188,8 @@
    "a": [
     "Qu'est-ce que tu as ?"
    ],
-   "why": "Qu'est-ce que tu as? — «что с тобой?»."
+   "why": "Qu'est-ce que tu as? — «что с тобой?».",
+   "ref": "56.html#о-настроении:~:text=Qu’est%2Dce%20que%20tu%20as?%20—%20Что%20с%20тобой"
   }
  ]
 }

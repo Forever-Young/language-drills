@@ -26,7 +26,8 @@
     "vengo"
    ],
    "ru": "Завтра приду к тебе в пять.",
-   "why": "Движение к собеседнику — venire."
+   "why": "Движение к собеседнику — venire.",
+   "ref": "17.html#andare-venire:~:text=В%20итальянском%2C%20как%20и%20в%20русском%2C,—%20собеседник"
   },
   {
    "id": "choose-002",
@@ -41,7 +42,8 @@
     "vado"
    ],
    "ru": "Сегодня вечером иду в кино с Паоло.",
-   "why": "Движение не к собеседнику — andare."
+   "why": "Движение не к собеседнику — andare.",
+   "ref": "17.html#andare-venire:~:text=В%20итальянском%2C%20как%20и%20в%20русском%2C,—%20собеседник"
   },
   {
    "id": "choose-003",
@@ -56,7 +58,8 @@
     "Porti"
    ],
    "ru": "Ты принесёшь вино на праздник?",
-   "why": "Portare — нести или везти с собой."
+   "why": "Portare — нести или везти с собой.",
+   "ref": "17.html#portare-prendere:~:text=Пример-,portare,Он%20носит%20очки"
   },
   {
    "id": "choose-004",
@@ -71,7 +74,8 @@
     "Conosco"
    ],
    "ru": "Я знаю Анну пять лет.",
-   "why": "Человека, место — conoscere."
+   "why": "Человека, место — conoscere.",
+   "ref": "18.html#sapere-conoscere:~:text=Умею%20плавать.-,conoscere,Марко.%20Я%20знаю%20Рим"
   },
   {
    "id": "choose-005",
@@ -86,7 +90,8 @@
     "so"
    ],
    "ru": "Не знаю, где он живёт.",
-   "why": "Факт, придаточное — sapere."
+   "why": "Факт, придаточное — sapere.",
+   "ref": "18.html#больше-пар-по-речи-и-знанию:~:text=sapere%20/%20conoscere,что…%20Я%20знаю%20Анну"
   },
   {
    "id": "choose-006",
@@ -101,7 +106,8 @@
     "Ascolto"
    ],
    "ru": "Слушаю радио, пока готовлю.",
-   "why": "Намеренно слушать — ascoltare."
+   "why": "Намеренно слушать — ascoltare.",
+   "ref": "18.html#ascoltare-sentire:~:text=Пример-,ascoltare,Слушаю%20музыку"
   },
   {
    "id": "choose-007",
@@ -116,7 +122,8 @@
     "sentito"
    ],
    "ru": "Ты слышал этот шум?",
-   "why": "Услышать — sentire."
+   "why": "Услышать — sentire.",
+   "ref": "18.html#ascoltare-sentire:~:text=Слушаю%20музыку.-,sentire,шум.%20Мне%20холодно"
   },
   {
    "id": "choose-008",
@@ -131,7 +138,8 @@
     "farti"
    ],
    "ru": "Можно задать тебе вопрос?",
-   "why": "Fare una domanda — задать вопрос."
+   "why": "Fare una domanda — задать вопрос.",
+   "ref": "51.html#начать-разговор:~:text=Posso%20farti%20una%20domanda?%20—%20Можно%20вопрос"
   },
   {
    "id": "choose-009",
@@ -146,7 +154,8 @@
     "chiedere"
    ],
    "ru": "Я хотел бы кое-что узнать.",
-   "why": "Chiedere un'informazione — попросить сведения."
+   "why": "Chiedere un'informazione — попросить сведения.",
+   "ref": "18.html#dire-parlare-raccontare:~:text=chiedere%20/%20domandare,об%20одолжении"
   },
   {
    "id": "choose-010",
@@ -161,7 +170,8 @@
     "parte"
    ],
    "ru": "Поезд отправляется в восемь.",
-   "why": "Отправиться — partire."
+   "why": "Отправиться — partire.",
+   "ref": "17.html#uscire-partire-lasciare"
   },
   {
    "id": "choose-011",
@@ -176,7 +186,8 @@
     "uscito"
    ],
    "ru": "Вчера вечером я не выходил из дома.",
-   "why": "Выйти из помещения — uscire."
+   "why": "Выйти из помещения — uscire.",
+   "ref": "17.html#uscire-partire-lasciare:~:text=Пример-,uscire,вечером%20гулять"
   },
   {
    "id": "choose-012",
@@ -191,7 +202,8 @@
     "lasciato"
    ],
    "ru": "Я оставил ключи на работе.",
-   "why": "Оставить — lasciare."
+   "why": "Оставить — lasciare.",
+   "ref": "17.html#uscire-partire-lasciare:~:text=Уезжаю%20завтра.-,lasciare,меня%20в%20покое"
   },
   {
    "id": "choose-013",
@@ -206,7 +218,8 @@
     "detto"
    ],
    "ru": "Что сказал врач?",
-   "why": "Сказать что-то — dire."
+   "why": "Сказать что-то — dire.",
+   "ref": "18.html#dire-parlare-raccontare:~:text=Пример-,dire,сказал%20неправду"
   },
   {
    "id": "choose-014",
@@ -221,7 +234,8 @@
     "parlato"
    ],
    "ru": "Мы весь вечер говорили о тебе.",
-   "why": "Говорить о ком-то — parlare di."
+   "why": "Говорить о ком-то — parlare di.",
+   "ref": "18.html#dire-parlare-raccontare:~:text=сказал%20неправду.-,parlare,по%2Dитальянски"
   },
   {
    "id": "choose-015",
@@ -236,7 +250,8 @@
     "Metti"
    ],
    "ru": "Поставь стакан на стол.",
-   "why": "Поставить, положить — mettere."
+   "why": "Поставить, положить — mettere.",
+   "ref": "18.html#перевод-русских-взять-класть-ставить:~:text=Metti%20il%20libro%20sul%20tavolo.%20—%20Положи%20книгу%20на%20стол"
   }
  ]
 }

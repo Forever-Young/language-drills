@@ -37,7 +37,8 @@
     "Oui, je vais prendre le plat du jour."
    ],
    "ru": "Официантка: Вы выбрали?",
-   "why": "Je vais prendre — обычная формула заказа."
+   "why": "Je vais prendre — обычная формула заказа.",
+   "ref": "53.html#в-кафе-и-ресторане:~:text=Я%20хотел%20бы…,/%20Je%20prendrai"
   },
   {
    "id": "cafe-002",
@@ -52,7 +53,8 @@
     "Non merci, ce sera tout."
    ],
    "ru": "Официант: Что-нибудь ещё?",
-   "why": "Ce sera tout — «это всё». Ça suffit! — «хватит!», резко."
+   "why": "Ce sera tout — «это всё». Ça suffit! — «хватит!», резко.",
+   "ref": "53.html#в-кафе-и-ресторане"
   },
   {
    "id": "cafe-003",
@@ -66,7 +68,8 @@
    "a": [
     "L'addition, s'il vous plaît."
    ],
-   "why": "Счёт в ресторане — l'addition. Compte — счёт в банке."
+   "why": "Счёт в ресторане — l'addition. Compte — счёт в банке.",
+   "ref": "53.html#в-кафе-и-ресторане:~:text=Счёт%2C%20пожалуйста,le%20bill%20(разг"
   },
   {
    "id": "cafe-004",
@@ -81,7 +84,8 @@
     "Non merci, je regarde seulement."
    ],
    "ru": "Продавщица: Вам помочь?",
-   "why": "Je regarde seulement — «я просто смотрю»."
+   "why": "Je regarde seulement — «я просто смотрю».",
+   "ref": "53.html#в-магазине:~:text=Я%20только%20смотрю,jette%20un%20œil"
   },
   {
    "id": "cafe-005",
@@ -95,7 +99,8 @@
    "a": [
     "Vous l'avez en plus grand ?"
    ],
-   "why": "Pointure — размер обуви, taille — одежды."
+   "why": "Pointure — размер обуви, taille — одежды.",
+   "ref": "53.html#одежда-размер-примерка-возврат:~:text=Размер%20одежды%20—%20la%20taille%2C%20размер%20обуви%20—%20la%20pointure"
   },
   {
    "id": "medecin-001",
@@ -110,7 +115,8 @@
     "J'ai mal à la gorge depuis hier."
    ],
    "ru": "Врач: Что вас беспокоит?",
-   "why": "Avoir mal à + часть тела."
+   "why": "Avoir mal à + часть тела.",
+   "ref": "53.html#у-врача:~:text=У%20меня%20болит…,горло%20/%20спина"
   },
   {
    "id": "medecin-002",
@@ -125,7 +131,8 @@
     "Oui, à la pénicilline."
    ],
    "ru": "Врач: У вас есть на что-нибудь аллергия?",
-   "why": "Allergique à."
+   "why": "Allergique à.",
+   "ref": "53.html#у-врача:~:text=Я%20простужен.-,Аллергия,на%20пенициллин"
   },
   {
    "id": "medecin-003",
@@ -140,7 +147,8 @@
     "Oui, à dix heures et demie."
    ],
    "ru": "Служащий: Вы записаны?",
-   "why": "Rendez-vous — и приём, и свидание."
+   "why": "Rendez-vous — и приём, и свидание.",
+   "ref": "53.html#учреждения-и-документы:~:text=Записаться%20на%20приём,записаться%20на%20приём"
   },
   {
    "id": "medecin-004",
@@ -155,7 +163,8 @@
     "Oui, le chauffage ne marche pas."
    ],
    "ru": "Хозяин: Проблема с квартирой?",
-   "why": "О технике — marcher, fonctionner; travailler — о людях."
+   "why": "О технике — marcher, fonctionner; travailler — о людях.",
+   "ref": "53.html#гостиница-и-жильё:~:text=Не%20работает,problème%20avec"
   },
   {
    "id": "amis-001",
@@ -170,7 +179,8 @@
     "Allô, bonjour, c'est Pavel. Je peux parler à Claire ?"
    ],
    "ru": "Алло?",
-   "why": "По телефону представляются: c'est…"
+   "why": "По телефону представляются: c'est…",
+   "ref": "53.html#телефон-и-сообщения"
   },
   {
    "id": "amis-002",
@@ -185,7 +195,8 @@
     "Samedi, je ne peux pas. Dimanche, ça te va ?"
    ],
    "ru": "Увидимся в субботу?",
-   "why": "Ça te va? — «тебе подходит?»."
+   "why": "Ça te va? — «тебе подходит?».",
+   "ref": "59.html#договориться-о-встрече:~:text=À%20huit%20heures%2C%20ça%20te%20va?%20—%20В%20восемь%20тебе%20удобно"
   },
   {
    "id": "amis-003",
@@ -200,7 +211,8 @@
     "Avec plaisir ! À quelle heure ?"
    ],
    "ru": "Не хочешь сходить в кино?",
-   "why": "Ça te dit? — «хочешь?», буквально «это тебе говорит»."
+   "why": "Ça te dit? — «хочешь?», буквально «это тебе говорит».",
+   "ref": "59.html#договориться-о-встрече:~:text=À%20quelle%20heure?%20—%20Во%20сколько"
   },
   {
    "id": "amis-004",
@@ -215,7 +227,8 @@
     "Si, je viens !"
    ],
    "ru": "Ты сегодня не придёшь?",
-   "why": "Возразить на отрицание — si."
+   "why": "Возразить на отрицание — si.",
+   "ref": "29.html#ответ-да-и-нет:~:text=Tu%20ne%20viens%20pas?%20—%20Si%2C%20je%20viens.,—%20Нет%2C%20приду"
   },
   {
    "id": "amis-005",
@@ -230,7 +243,8 @@
     "Je t'en prie !"
    ],
    "ru": "Большое спасибо за всё!",
-   "why": "S'il te plaît — «пожалуйста» только в просьбе."
+   "why": "S'il te plaît — «пожалуйста» только в просьбе.",
+   "ref": "41.html#просьба-и-вежливость:~:text=Пожалуйста%20(в%20ответ%20на%20«спасибо»),/%20Pas%20de%20quoi"
   }
  ]
 }

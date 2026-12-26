@@ -29,7 +29,8 @@
     "tendré"
    ],
    "ru": "Завтра у меня будет больше времени.",
-   "why": "Tener в Futuro — основа tendr-: tendré, tendrás, tendrá…"
+   "why": "Tener в Futuro — основа tendr-: tendré, tendrás, tendrá…",
+   "ref": "02.html#исключения-сокращенная-основа-те-же-окончания:~:text=tendré"
   },
   {
    "id": "form-002",
@@ -39,7 +40,8 @@
     "harás"
    ],
    "ru": "Что ты будешь делать в субботу?",
-   "why": "Hacer — основа har-: haré, harás, hará…"
+   "why": "Hacer — основа har-: haré, harás, hará…",
+   "ref": "02.html#исключения-сокращенная-основа-те-же-окончания:~:text=hacer,приготовлю%20ужин"
   },
   {
    "id": "form-003",
@@ -49,7 +51,8 @@
     "saldremos"
    ],
    "ru": "Мы выйдем в девять.",
-   "why": "Salir — основа saldr-: saldré, saldremos…"
+   "why": "Salir — основа saldr-: saldré, saldremos…",
+   "ref": "02.html#исключения-сокращенная-основа-те-же-окончания:~:text=salir,выйду%20в%20восемь"
   },
   {
    "id": "form-004",
@@ -59,7 +62,8 @@
     "podrán"
    ],
    "ru": "Они не смогут прийти.",
-   "why": "Poder — основа podr-: podré, podrán…"
+   "why": "Poder — основа podr-: podré, podrán…",
+   "ref": "02.html#исключения-сокращенная-основа-те-же-окончания:~:text=poder,не%20смогу%20пойти"
   },
   {
    "id": "form-005",
@@ -69,7 +73,8 @@
     "diré"
    ],
    "ru": "Я тебе скажу потом.",
-   "why": "Decir — основа dir-: diré, dirás, dirá…"
+   "why": "Decir — основа dir-: diré, dirás, dirá…",
+   "ref": "02.html#исключения-сокращенная-основа-те-же-окончания:~:text=diré"
   },
   {
    "id": "form-006",
@@ -79,7 +84,8 @@
     "pondremos"
    ],
    "ru": "Куда мы поставим диван?",
-   "why": "Poner — основа pondr-: pondré, pondremos…"
+   "why": "Poner — основа pondr-: pondré, pondremos…",
+   "ref": "02.html#исключения-сокращенная-основа-те-же-окончания:~:text=poner,накрою%20на%20стол"
   },
   {
    "id": "form-007",
@@ -89,7 +95,8 @@
     "habrá"
    ],
    "ru": "Наверняка там будет много народу.",
-   "why": "Hay в будущем — habrá, в единственном числе даже при множественном «gente/personas»."
+   "why": "Hay в будущем — habrá, в единственном числе даже при множественном «gente/personas».",
+   "ref": "02.html#исключения-сокращенная-основа-те-же-окончания:~:text=haber,только%20habrá"
   },
   {
    "id": "form-008",
@@ -99,7 +106,8 @@
     "vendréis"
    ],
    "ru": "Вы поедете со мной.",
-   "why": "Venir — основа vendr-: vendré, vendréis…"
+   "why": "Venir — основа vendr-: vendré, vendréis…",
+   "ref": "02.html#исключения-сокращенная-основа-те-же-окончания:~:text=venir,мои%20родители"
   },
   {
    "id": "form-009",
@@ -109,7 +117,8 @@
     "sabré"
    ],
    "ru": "Завтра я узнаю результаты.",
-   "why": "Saber — основа sabr-: sabré, sabrás…"
+   "why": "Saber — основа sabr-: sabré, sabrás…",
+   "ref": "02.html#исключения-сокращенная-основа-те-же-окончания:~:text=sabré"
   },
   {
    "id": "form-010",
@@ -119,7 +128,8 @@
     "lloverá"
    ],
    "ru": "По прогнозу, завтра будет дождь.",
-   "why": "Правильный глагол: инфинитив + -á."
+   "why": "Правильный глагол: инфинитив + -á.",
+   "ref": "02.html#futuro-simple-простое-будущее-время:~:text=Образование:%20целый%20инфинитив,(hablaré%2C%20hablarás"
   },
   {
    "id": "form-011",
@@ -129,7 +139,8 @@
     "haría"
    ],
    "ru": "Я бы на твоём месте этого не делал.",
-   "why": "Condicional: та же основа, что в Futuro (har-), + окончания -ía, -ías…"
+   "why": "Condicional: та же основа, что в Futuro (har-), + окончания -ía, -ías…",
+   "ref": "02.html#исключения-сокращенная-основа-те-же-окончания:~:text=hacer:%20Condicional-,yo,haría"
   },
   {
    "id": "form-012",
@@ -139,7 +150,8 @@
     "podrías"
    ],
    "ru": "Не мог бы ты закрыть окно?",
-   "why": "Вежливая просьба — Condicional: podrías."
+   "why": "Вежливая просьба — Condicional: podrías.",
+   "ref": "02.html#исключения-сокращенная-основа-те-же-окончания:~:text=poder,не%20смогу%20пойти"
   },
   {
    "id": "form-013",
@@ -149,7 +161,8 @@
     "gustaría"
    ],
    "ru": "Мне бы хотелось жить за городом.",
-   "why": "Желание «хотелось бы» — me gustaría."
+   "why": "Желание «хотелось бы» — me gustaría.",
+   "ref": "02.html#condicional-simple-условное-наклонение:~:text=Примеры:%20Me%20gustaría%20un%20café.%20—%20Я%20бы%20хотел%20кофе"
   },
   {
    "id": "form-014",
@@ -159,7 +172,8 @@
     "querríamos"
    ],
    "ru": "Мы бы хотели столик на двоих.",
-   "why": "Querer — основа querr- (два r): querría, querríamos."
+   "why": "Querer — основа querr- (два r): querría, querríamos.",
+   "ref": "02.html#исключения-сокращенная-основа-те-же-окончания:~:text=querer,захочешь%20вернуться"
   },
   {
    "id": "form-015",
@@ -169,7 +183,8 @@
     "vendría"
    ],
    "ru": "Он сказал, что придёт в восемь.",
-   "why": "Будущее с точки зрения прошлого — Condicional: dijo que vendría."
+   "why": "Будущее с точки зрения прошлого — Condicional: dijo que vendría.",
+   "ref": "02.html#condicional-simple-условное-наклонение:~:text=Dijo%20que%20vendría.%20—%20Он%20сказал%2C,момента%20в%20прошлом"
   },
   {
    "id": "form-016",
@@ -179,7 +194,8 @@
     "compraría"
    ],
    "ru": "Будь у меня больше денег, я купил бы дом.",
-   "why": "Правильный глагол: инфинитив + -ía."
+   "why": "Правильный глагол: инфинитив + -ía.",
+   "ref": "02.html#condicional-simple-условное-наклонение:~:text=Правило%20образования:%20та%20же,(comería%2C%20comerías"
   },
   {
    "id": "choose-001",
@@ -194,7 +210,8 @@
     "serán"
    ],
    "ru": "— Который час? — Не знаю, наверное, около десяти.",
-   "why": "Предположение о настоящем — Futuro: serán las diez = «наверное, сейчас десять»."
+   "why": "Предположение о настоящем — Futuro: serán las diez = «наверное, сейчас десять».",
+   "ref": "06.html#sec-6:~:text=Serán%20las%20ocho.%20—%20Наверное%2C,будущее%20действие"
   },
   {
    "id": "choose-002",
@@ -209,7 +226,8 @@
     "tendría"
    ],
    "ru": "Когда я с ним познакомился, ему было, наверное, лет двадцать.",
-   "why": "Предположение о прошлом — Condicional: tendría."
+   "why": "Предположение о прошлом — Condicional: tendría.",
+   "ref": "02.html#исключения-сокращенная-основа-те-же-окончания:~:text=tendría"
   },
   {
    "id": "choose-003",
@@ -224,7 +242,8 @@
     "Podría"
    ],
    "ru": "Не могли бы вы повторить?",
-   "why": "Самая вежливая просьба — Condicional: ¿Podría…?"
+   "why": "Самая вежливая просьба — Condicional: ¿Podría…?",
+   "ref": "38.html#формулы-вежливости:~:text=Просьба:%20¿Podría%20ayudarme?%20—%20Не%20могли%20бы%20вы%20мне%20помочь"
   },
   {
    "id": "choose-004",
@@ -239,7 +258,8 @@
     "llamaré"
    ],
    "ru": "Если будет время, я тебе позвоню.",
-   "why": "Реальное условие: si + Presente → Futuro (или Presente)."
+   "why": "Реальное условие: si + Presente → Futuro (или Presente).",
+   "ref": "16.html#выбор-по-тому-как-представляете-условие:~:text=Открытая%20возможность%20сейчас,подожди%20меня"
   },
   {
    "id": "choose-005",
@@ -254,7 +274,8 @@
     "llamaría"
    ],
    "ru": "Если бы у меня было время, я бы тебе позвонил.",
-   "why": "Нереальное условие: si + Imperfecto de Subjuntivo → Condicional."
+   "why": "Нереальное условие: si + Imperfecto de Subjuntivo → Condicional.",
+   "ref": "16.html#выбор-по-тому-как-представляете-условие:~:text=Воображаемое%20настоящее%20/%20будущее,пошёл%20бы%20завтра"
   },
   {
    "id": "choose-006",
@@ -269,7 +290,8 @@
     "llegaré"
    ],
    "ru": "Обещаю, что приду вовремя.",
-   "why": "Обещание о будущем — Futuro."
+   "why": "Обещание о будущем — Futuro.",
+   "ref": "02.html#futuro-simple-простое-будущее-время:~:text=Планы%2C%20обещания%20или%20предположения%20относительно%20будущего"
   },
   {
    "id": "choose-007",
@@ -284,7 +306,8 @@
     "iría"
    ],
    "ru": "Я бы на твоём месте сходил к врачу.",
-   "why": "Yo que tú = «я на твоём месте» — дальше Condicional."
+   "why": "Yo que tú = «я на твоём месте» — дальше Condicional.",
+   "ref": "50.html#посоветовать:~:text=Yo%20que%20tú%2C%20hablaría%20con%20ella.,ставят%20Condicional"
   },
   {
    "id": "translate-001",
@@ -296,7 +319,8 @@
     "Te llamo mañana.",
     "Mañana te llamo."
    ],
-   "why": "Futuro: llamaré. В разговоре часто хватает настоящего: te llamo mañana."
+   "why": "Futuro: llamaré. В разговоре часто хватает настоящего: te llamo mañana.",
+   "ref": "02.html#futuro-simple-простое-будущее-время:~:text=Te%20llamaré%20cuando%20llegue.%20—%20Я%20позвоню%20тебе%2C%20когда%20приеду"
   },
   {
    "id": "translate-002",
@@ -308,7 +332,8 @@
     "Yo tomaría un café.",
     "Yo me tomaría un café."
    ],
-   "why": "Condicional: tomaría. Me tomaría звучит разговорнее."
+   "why": "Condicional: tomaría. Me tomaría звучит разговорнее.",
+   "ref": "02.html#condicional-simple-условное-наклонение:~:text=Примеры:%20Me%20gustaría%20un%20café.%20—%20Я%20бы%20хотел%20кофе"
   },
   {
    "id": "translate-003",
@@ -318,7 +343,8 @@
     "¿Qué harás?",
     "¿Qué vas a hacer?"
    ],
-   "why": "Futuro (harás) или ir a + инфинитив (vas a hacer) — в разговоре второе частотнее."
+   "why": "Futuro (harás) или ir a + инфинитив (vas a hacer) — в разговоре второе частотнее.",
+   "ref": "07.html#намерение-и-ближайшее-будущее:~:text=ir%20a%20+%20inf.,будешь%20делать"
   },
   {
    "id": "translate-004",
@@ -331,7 +357,8 @@
     "Seguramente está en casa.",
     "Probablemente está en casa."
    ],
-   "why": "Предположение о настоящем — Futuro: estará en casa."
+   "why": "Предположение о настоящем — Futuro: estará en casa.",
+   "ref": "06.html#sec-6:~:text=Serán%20las%20ocho.%20—%20Наверное%2C,будущее%20действие"
   },
   {
    "id": "translate-005",
@@ -340,7 +367,8 @@
    "a": [
     "Me gustaría ir a México."
    ],
-   "why": "Me gustaría + инфинитив."
+   "why": "Me gustaría + инфинитив.",
+   "ref": "02.html#condicional-simple-условное-наклонение:~:text=Примеры:%20Me%20gustaría%20un%20café.%20—%20Я%20бы%20хотел%20кофе"
   },
   {
    "id": "translate-006",
@@ -350,7 +378,8 @@
     "¿Cuánto costará?",
     "¿Cuánto va a costar?"
    ],
-   "why": "Costar в Futuro — costará; в разговоре чаще va a costar."
+   "why": "Costar в Futuro — costará; в разговоре чаще va a costar.",
+   "ref": "02.html#futuro-simple-простое-будущее-время:~:text=Образование:%20целый%20инфинитив,(hablaré%2C%20hablarás"
   }
  ]
 }

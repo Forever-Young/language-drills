@@ -34,7 +34,8 @@
     "sais"
    ],
    "ru": "Ты умеешь плавать?",
-   "why": "Умение — savoir."
+   "why": "Умение — savoir.",
+   "ref": "09.html#savoir-и-pouvoir-уметь-и-мочь:~:text=Я%20умею%20плавать%20(навык),умею%20плавать"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "peux"
    ],
    "ru": "Сегодня я не могу плавать: болит спина.",
-   "why": "Возможность в данной ситуации — pouvoir."
+   "why": "Возможность в данной ситуации — pouvoir.",
+   "ref": "09.html#savoir-и-pouvoir-уметь-и-мочь:~:text=Я%20могу%20плавать%20(сейчас%20возможно),Je%20peux%20nager"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "connais"
    ],
    "ru": "Ты знаешь Париж?",
-   "why": "Знать место или человека — connaître."
+   "why": "Знать место или человека — connaître.",
+   "ref": "09.html#savoir-и-connaître:~:text=Человек%2C%20место%2C%20произведение,знаю%20этот%20фильм"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "sais"
    ],
    "ru": "Ты знаешь, где он живёт?",
-   "why": "Знать факт (où, que, si) — savoir."
+   "why": "Знать факт (où, que, si) — savoir.",
+   "ref": "09.html#savoir-и-connaître:~:text=Факт%2C%20информация,Я%20знаю%20ответ"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "connais"
    ],
    "ru": "Я знаю Мари десять лет.",
-   "why": "Знать человека — connaître."
+   "why": "Знать человека — connaître.",
+   "ref": "09.html#savoir-и-connaître:~:text=Человек%2C%20место%2C%20произведение,знаю%20этот%20фильм"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "Il faut"
    ],
    "ru": "Надо уходить сейчас.",
-   "why": "Обобщённое «надо» — il faut."
+   "why": "Обобщённое «надо» — il faut.",
+   "ref": "09.html#falloir-и-devoir-надо-по-французски:~:text=il%20faut%20+%20inf.,идти%20(вообще"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "doit"
    ],
    "ru": "Он, должно быть, устал после поездки.",
-   "why": "Devoir выражает и предположение."
+   "why": "Devoir выражает и предположение.",
+   "ref": "09.html#devoir:~:text=Мне%20надо%20уйти-,вероятность,наверное%2C%20здесь"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "dois"
    ],
    "ru": "Я должен ему сто евро.",
-   "why": "Devoir + сумма — «быть должным»."
+   "why": "Devoir + сумма — «быть должным».",
+   "ref": "09.html#devoir:~:text=долг%20(существительное),должен%20ему%20деньги"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "Puis"
    ],
    "ru": "Можно мне открыть окно?",
-   "why": "В инверсии с je — puis-je."
+   "why": "В инверсии с je — puis-je.",
+   "ref": "41.html#просьба-и-вежливость:~:text=Excusez%2Dmoi%2C%20puis%2Dje"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "veux"
    ],
    "ru": "Я бы не отказался от чая.",
-   "why": "Vouloir bien — «охотно, с удовольствием»."
+   "why": "Vouloir bien — «охотно, с удовольствием».",
+   "ref": "09.html#vouloir:~:text=vouloir%20bien,удовольствием%20(согласие"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "peux"
    ],
    "ru": "Можешь передать мне соль?",
-   "why": "Просьба — pouvoir."
+   "why": "Просьба — pouvoir.",
+   "ref": "09.html#pouvoir:~:text=просьба,вы%20мне%20помочь"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "faut"
    ],
    "ru": "Здесь нельзя курить.",
-   "why": "Il ne faut pas — «нельзя»."
+   "why": "Il ne faut pas — «нельзя».",
+   "ref": "09.html#falloir-и-devoir-надо-по-французски:~:text=il%20ne%20faut%20pas%20+%20inf.,Нельзя%20курить"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "n'es pas obligé de"
    ],
    "ru": "Ты не обязан приходить, если устал.",
-   "why": "«Не обязательно» — ne pas être obligé de; tu ne dois pas — «тебе нельзя»."
+   "why": "«Не обязательно» — ne pas être obligé de; tu ne dois pas — «тебе нельзя».",
+   "ref": "09.html#falloir-и-devoir-надо-по-французски:~:text=Il%20ne%20faut%20pas%20=%20«нельзя»%20(запрет)%2C,pas%20besoin%20de"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "dû"
    ],
    "ru": "Мне пришлось уйти раньше.",
-   "why": "Причастие от devoir — dû, с циркумфлексом."
+   "why": "Причастие от devoir — dû, с циркумфлексом.",
+   "ref": "09.html#devoir:~:text=J’ai%20dû%20partir%20—%20пришлось%20уйти,похоже%2C%20я%20устал"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "pu"
    ],
    "ru": "Вчера я не смог прийти.",
-   "why": "Причастие от pouvoir — pu."
+   "why": "Причастие от pouvoir — pu.",
+   "ref": "09.html#savoir-и-pouvoir-уметь-и-мочь:~:text=Я%20не%20умею%2C%20но%20смог,mais%20j’ai%20pu"
   },
   {
    "id": "form-001",
@@ -255,7 +270,8 @@
     "pourriez"
    ],
    "ru": "Можете повторить, пожалуйста?",
-   "why": "Pouvoir: vous pouvez; вежливее — pourriez."
+   "why": "Pouvoir: vous pouvez; вежливее — pourriez.",
+   "ref": "09.html#pouvoir:~:text=просьба,вы%20мне%20помочь"
   },
   {
    "id": "form-002",
@@ -265,7 +281,8 @@
     "veulent"
    ],
    "ru": "Они хотят уехать.",
-   "why": "Vouloir: ils veulent."
+   "why": "Vouloir: ils veulent.",
+   "ref": "05.html#третья-группа-по-семействам:~:text=pouvoir%2C%20vouloir%2C%20savoir,pu%2C%20voulu%2C%20su"
   },
   {
    "id": "form-003",
@@ -275,7 +292,8 @@
     "devons"
    ],
    "ru": "Завтра нам нужно работать.",
-   "why": "Devoir: nous devons."
+   "why": "Devoir: nous devons.",
+   "ref": "09.html#devoir:~:text=долженствование,Мне%20надо%20уйти"
   },
   {
    "id": "form-004",
@@ -285,7 +303,8 @@
     "sait"
    ],
    "ru": "Она говорит на трёх языках.",
-   "why": "Savoir + инфинитив — умение."
+   "why": "Savoir + инфинитив — умение.",
+   "ref": "09.html#savoir-и-connaître:~:text=Я%20знаю%20ответ.-,Навык,Я%20умею%20водить"
   },
   {
    "id": "form-005",
@@ -295,7 +314,8 @@
     "aurais dû"
    ],
    "ru": "Тебе следовало сказать мне раньше!",
-   "why": "Упрёк — conditionnel passé: tu aurais dû."
+   "why": "Упрёк — conditionnel passé: tu aurais dû.",
+   "ref": "09.html#devoir:~:text=упрёк%20(conditionnel),следовало%20мне%20сказать"
   },
   {
    "id": "form-006",
@@ -305,7 +325,8 @@
     "faut"
    ],
    "ru": "Нужно, чтобы ты пришёл.",
-   "why": "Il faut que + subjonctif."
+   "why": "Il faut que + subjonctif.",
+   "ref": "09.html#vouloir:~:text=vouloir%20+%20que,пришёл.%20(subjonctif"
   },
   {
    "id": "form-007",
@@ -315,7 +336,8 @@
     "voudrais"
    ],
    "ru": "Я хотел бы задать вам вопрос.",
-   "why": "Вежливо — conditionnel."
+   "why": "Вежливо — conditionnel.",
+   "ref": "09.html#vouloir:~:text=вежливое,Не%20хотите%20ли"
   },
   {
    "id": "form-008",
@@ -325,7 +347,8 @@
     "peux"
    ],
    "ru": "Можно войти?",
-   "why": "Pouvoir: je peux."
+   "why": "Pouvoir: je peux.",
+   "ref": "09.html#что-это-за-глаголы:~:text=Модальные%20глаголы%20(pouvoir%2C,Je%20peux%20venir"
   },
   {
    "id": "translate-001",
@@ -336,7 +359,8 @@
     "Est-ce que je peux entrer ?",
     "Puis-je entrer ?"
    ],
-   "why": "Разрешение — pouvoir."
+   "why": "Разрешение — pouvoir.",
+   "ref": "09.html#pouvoir:~:text=разрешение,Можешь%20выходить"
   },
   {
    "id": "translate-002",
@@ -347,7 +371,8 @@
     "Je sais pas cuisiner.",
     "Je ne sais pas faire la cuisine."
    ],
-   "why": "Умение — savoir."
+   "why": "Умение — savoir.",
+   "ref": "09.html#savoir-и-connaître:~:text=Я%20знаю%20ответ.-,Навык,Я%20умею%20водить"
   },
   {
    "id": "translate-003",
@@ -361,7 +386,8 @@
     "Je dois m'en aller.",
     "Il faut que je m'en aille."
    ],
-   "why": "Devoir или il faut que."
+   "why": "Devoir или il faut que.",
+   "ref": "09.html#сравнение-с-другими-языками:~:text=je%20le%20connais-,Мне%20надо,/%20il%20me%20faut"
   },
   {
    "id": "choose-016",
@@ -375,7 +401,8 @@
     "sais"
    ],
    "ru": "Я умею читать шрифт Брайля. Я научился этому в школе.",
-   "why": "Savoir подчёркивает освоенный навык."
+   "why": "Savoir подчёркивает освоенный навык.",
+   "ref": "09.html#savoir-и-connaître:~:text=Я%20знаю%20ответ.-,Навык,Я%20умею%20водить"
   },
   {
    "id": "choose-017",
@@ -389,7 +416,8 @@
     "peux"
    ],
    "ru": "Я умею водить, но сегодня не могу взять машину. Она в ремонте.",
-   "why": "Pouvoir передаёт возможность в данных условиях."
+   "why": "Pouvoir передаёт возможность в данных условиях.",
+   "ref": "09.html#savoir-и-pouvoir-уметь-и-мочь:~:text=Я%20могу%20плавать%20(сейчас%20возможно),Je%20peux%20nager"
   }
  ]
 }

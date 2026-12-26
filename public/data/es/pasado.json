@@ -37,7 +37,8 @@
     "fui"
    ],
    "ru": "Вчера я ходил к стоматологу.",
-   "why": "Законченное событие в названный момент (ayer) — Indefinido."
+   "why": "Законченное событие в названный момент (ayer) — Indefinido.",
+   "ref": "06.html#слова-маркеры-к-какому-времени-они-тянут:~:text=Pretérito%20Indefinido,ходили%20в%20кино"
   },
   {
    "id": "indef-imperf-002",
@@ -51,7 +52,8 @@
     "iba"
    ],
    "ru": "В детстве я каждое лето ездил в деревню.",
-   "why": "Повторявшееся в прошлом (cada verano, de niño) — Imperfecto."
+   "why": "Повторявшееся в прошлом (cada verano, de niño) — Imperfecto.",
+   "ref": "06.html#слова-маркеры-к-какому-времени-они-тянут:~:text=Pretérito%20Imperfecto,на%20побережье"
   },
   {
    "id": "indef-imperf-003",
@@ -65,7 +67,8 @@
     "preparaba"
    ],
    "ru": "Пока я готовил ужин, зазвонил телефон.",
-   "why": "Фон, на котором случилось другое событие, — Imperfecto."
+   "why": "Фон, на котором случилось другое событие, — Imperfecto.",
+   "ref": "06.html#sec-6:~:text=Mientras%20leía%2C%20sonó%20el%20teléfono.,sonó%20—%20событие"
   },
   {
    "id": "indef-imperf-004",
@@ -79,7 +82,8 @@
     "dormían"
    ],
    "ru": "Когда я пришёл домой, все спали.",
-   "why": "Что происходило в тот момент — Imperfecto."
+   "why": "Что происходило в тот момент — Imperfecto.",
+   "ref": "06.html#sec-6:~:text=Indefinido%20показывает%20событие,повторявшуюся%20привычку"
   },
   {
    "id": "indef-imperf-005",
@@ -93,7 +97,8 @@
     "empecé"
    ],
    "ru": "В 2019 году я начал работать в этой компании.",
-   "why": "Однократное событие с датой — Indefinido."
+   "why": "Однократное событие с датой — Indefinido.",
+   "ref": "06.html#sec-6:~:text=Indefinido%20показывает%20событие,повторявшуюся%20привычку"
   },
   {
    "id": "indef-imperf-006",
@@ -107,7 +112,8 @@
     "tenía"
    ],
    "ru": "У дома моих бабушки и дедушки был огромный сад.",
-   "why": "Описание в прошлом — Imperfecto."
+   "why": "Описание в прошлом — Imperfecto.",
+   "ref": "06.html#sec-6:~:text=Описание%20или%20цепочка%20событий,положил%20ключи%20и%20сел"
   },
   {
    "id": "indef-imperf-007",
@@ -121,7 +127,8 @@
     "empezó"
    ],
    "ru": "Вдруг пошёл дождь.",
-   "why": "De repente — новое событие, Indefinido."
+   "why": "De repente — новое событие, Indefinido.",
+   "ref": "06.html#слова-маркеры-к-какому-времени-они-тянут:~:text=Pretérito%20Indefinido,ходили%20в%20кино"
   },
   {
    "id": "indef-imperf-008",
@@ -135,7 +142,8 @@
     "Estuve"
    ],
    "ru": "Я три часа ждал автобус.",
-   "why": "Отрезок с названной длительностью, увиденный целиком, — Indefinido."
+   "why": "Отрезок с названной длительностью, увиденный целиком, — Indefinido.",
+   "ref": "06.html#sec-6:~:text=Indefinido%20показывает%20событие,повторявшуюся%20привычку"
   },
   {
    "id": "indef-imperf-009",
@@ -149,7 +157,8 @@
     "vivíamos"
    ],
    "ru": "Раньше мы жили в маленькой квартире, теперь живём в доме.",
-   "why": "Antes — как было раньше, — Imperfecto."
+   "why": "Antes — как было раньше, — Imperfecto.",
+   "ref": "06.html#слова-маркеры-к-какому-времени-они-тянут:~:text=Pretérito%20Imperfecto,на%20побережье"
   },
   {
    "id": "indef-imperf-010",
@@ -163,7 +172,8 @@
     "dormí"
    ],
    "ru": "Ночью я плохо спал.",
-   "why": "Одна конкретная ночь, подводим итог — Indefinido."
+   "why": "Одна конкретная ночь, подводим итог — Indefinido.",
+   "ref": "06.html#sec-6:~:text=Indefinido%20показывает%20событие,повторявшуюся%20привычку"
   },
   {
    "id": "indef-imperf-011",
@@ -177,7 +187,8 @@
     "Eran"
    ],
    "ru": "Было десять, когда наконец приехало такси.",
-   "why": "Время как фон — Imperfecto (eran las diez)."
+   "why": "Время как фон — Imperfecto (eran las diez).",
+   "ref": "06.html#sec-6:~:text=Eran%20las%20tres%20cuando%20me%20desperté.,когда%20я%20проснулся"
   },
   {
    "id": "indef-imperf-012",
@@ -191,7 +202,8 @@
     "era"
    ],
    "ru": "Когда мама была молодой, она играла на пианино.",
-   "why": "Период жизни как фон — Imperfecto."
+   "why": "Период жизни как фон — Imperfecto.",
+   "ref": "06.html#слова-маркеры-к-какому-времени-они-тянут:~:text=Pretérito%20Imperfecto,на%20побережье"
   },
   {
    "id": "indef-imperf-013",
@@ -205,7 +217,8 @@
     "Tenía"
    ],
    "ru": "Мне было двадцать лет, когда я переехал в Валенсию.",
-   "why": "Возраст как фон — Imperfecto."
+   "why": "Возраст как фон — Imperfecto.",
+   "ref": "06.html#sec-6:~:text=Tenía%20veinte%20años%20cuando%20llegué,приехал%20в%20Мадрид"
   },
   {
    "id": "indef-imperf-014",
@@ -219,7 +232,8 @@
     "cumplió"
    ],
    "ru": "На прошлой неделе дочери исполнилось пятнадцать, и мы отметили это за городом.",
-   "why": "Исполнилось — событие, Indefinido: cumplir años."
+   "why": "Исполнилось — событие, Indefinido: cumplir años.",
+   "ref": "06.html#sec-6:~:text=Возраст,исполнилось%20десять"
   },
   {
    "id": "indef-imperf-015",
@@ -234,7 +248,8 @@
     "Era"
    ],
    "ru": "Было полвторого, и никто не хотел уходить.",
-   "why": "Время на часах — Imperfecto; с la una — единственное число."
+   "why": "Время на часах — Imperfecto; с la una — единственное число.",
+   "ref": "06.html#sec-6:~:text=Время%20на%20часах,Пробило%20пять"
   },
   {
    "id": "perf-indef-001",
@@ -248,7 +263,8 @@
     "he tomado"
    ],
    "ru": "Сегодня утром я пил кофе с Лусией.",
-   "why": "В Испании для сегодняшнего дня обычно Perfecto. В Латинской Америке чаще tomé."
+   "why": "В Испании для сегодняшнего дня обычно Perfecto. В Латинской Америке чаще tomé.",
+   "ref": "06.html#sec-6:~:text=В%20распространённом%20употреблении,(hoy%2C%20esta%20semana"
   },
   {
    "id": "perf-indef-002",
@@ -262,7 +278,8 @@
     "viví"
    ],
    "ru": "В прошлом году я жил в Чили.",
-   "why": "Закончившийся период (el año pasado) — Indefinido."
+   "why": "Закончившийся период (el año pasado) — Indefinido.",
+   "ref": "06.html#sec-6:~:text=Indefinido%20(hablé)%20сообщает,el%20año%20pasado"
   },
   {
    "id": "perf-indef-003",
@@ -276,7 +293,8 @@
     "Has estado"
    ],
    "ru": "Ты когда-нибудь был в Японии?",
-   "why": "Опыт за всю жизнь до сих пор (alguna vez) — Perfecto."
+   "why": "Опыт за всю жизнь до сих пор (alguna vez) — Perfecto.",
+   "ref": "06.html#слова-маркеры-к-какому-времени-они-тянут:~:text=Pretérito%20Perfecto,много%20работал"
   },
   {
    "id": "perf-indef-004",
@@ -290,7 +308,8 @@
     "he terminado"
    ],
    "ru": "Я ещё не закончил отчёт.",
-   "why": "Todavía no — результат на сейчас, Perfecto."
+   "why": "Todavía no — результат на сейчас, Perfecto.",
+   "ref": "06.html#слова-маркеры-к-какому-времени-они-тянут:~:text=Pretérito%20Perfecto,много%20работал"
   },
   {
    "id": "perf-indef-005",
@@ -304,7 +323,8 @@
     "hemos ido"
    ],
    "ru": "В этом году мы два раза ездили в Италию.",
-   "why": "Период ещё не закончился (este año) — Perfecto."
+   "why": "Период ещё не закончился (este año) — Perfecto.",
+   "ref": "06.html#sec-6:~:text=Este%20año%20he%20viajado%20mucho%2C,прошлом%20—%20мало"
   },
   {
    "id": "perf-indef-006",
@@ -318,7 +338,8 @@
     "me he levantado"
    ],
    "ru": "Сегодня я встал рано, потому что у меня была встреча.",
-   "why": "Hoy в Испании — обычно Perfecto."
+   "why": "Hoy в Испании — обычно Perfecto.",
+   "ref": "06.html#sec-6:~:text=В%20распространённом%20употреблении,(hoy%2C%20esta%20semana"
   },
   {
    "id": "perf-indef-007",
@@ -332,7 +353,8 @@
     "pasé"
    ],
    "ru": "Вчера я провёл два часа в спортзале.",
-   "why": "Ayer — закончившийся день, Indefinido."
+   "why": "Ayer — закончившийся день, Indefinido.",
+   "ref": "06.html#слова-маркеры-к-какому-времени-они-тянут:~:text=Pretérito%20Indefinido,ходили%20в%20кино"
   },
   {
    "id": "perf-indef-008",
@@ -346,7 +368,8 @@
     "he visto"
    ],
    "ru": "Я уже видел этот фильм, не хочу смотреть ещё раз.",
-   "why": "Ya и результат, важный сейчас, — Perfecto."
+   "why": "Ya и результат, важный сейчас, — Perfecto.",
+   "ref": "06.html#слова-маркеры-к-какому-времени-они-тянут:~:text=Pretérito%20Perfecto,много%20работал"
   },
   {
    "id": "form-001",
@@ -356,7 +379,8 @@
     "hice"
    ],
    "ru": "Вчера я сделал покупки.",
-   "why": "Hacer в Indefinido: hice, hiciste, hizo…"
+   "why": "Hacer в Indefinido: hice, hiciste, hizo…",
+   "ref": "01.html#главные-исключения:~:text=sup%2D-,Hacer,пишется%20hizo"
   },
   {
    "id": "form-002",
@@ -366,7 +390,8 @@
     "vinieron"
    ],
    "ru": "Они пришли на праздник в субботу.",
-   "why": "Venir в Indefinido: vine, viniste, vino, vinimos, vinisteis, vinieron."
+   "why": "Venir в Indefinido: vine, viniste, vino, vinimos, vinisteis, vinieron.",
+   "ref": "01.html#главные-исключения:~:text=quis%2D-,Venir,vin"
   },
   {
    "id": "form-003",
@@ -376,7 +401,8 @@
     "dijiste"
    ],
    "ru": "Что ты вчера сказал на собрании?",
-   "why": "Decir в Indefinido: dije, dijiste, dijo, dijimos, dijisteis, dijeron."
+   "why": "Decir в Indefinido: dije, dijiste, dijo, dijimos, dijisteis, dijeron.",
+   "ref": "01.html#главные-исключения:~:text=cup%2D-,Decir,есть%20dijeron"
   },
   {
    "id": "form-004",
@@ -386,7 +412,8 @@
     "pudimos"
    ],
    "ru": "В итоге мы смогли закончить вовремя.",
-   "why": "Poder в Indefinido: pude, pudiste, pudo, pudimos…"
+   "why": "Poder в Indefinido: pude, pudiste, pudo, pudimos…",
+   "ref": "01.html#главные-исключения:~:text=estuv%2D%20(estuve…)-,Poder,pud"
   },
   {
    "id": "form-005",
@@ -396,7 +423,8 @@
     "tuvo"
    ],
    "ru": "На прошлой неделе мой брат попал в аварию.",
-   "why": "Tener в Indefinido: tuve, tuviste, tuvo…"
+   "why": "Tener в Indefinido: tuve, tuviste, tuvo…",
+   "ref": "01.html#главные-исключения:~:text=Примечание-,Tener,tuvisteis%2C%20tuvieron"
   },
   {
    "id": "form-006",
@@ -406,7 +434,8 @@
     "veía"
    ],
    "ru": "Когда я была маленькой, я каждое утро смотрела мультфильмы.",
-   "why": "Ver в Imperfecto сохраняет e: veía, veías, veía…"
+   "why": "Ver в Imperfecto сохраняет e: veía, veías, veía…",
+   "ref": "01.html#всего-3-исключения:~:text=íbamos%2C%20ibais%2C%20iban-,Ver,veíais%2C%20veían"
   },
   {
    "id": "form-007",
@@ -416,7 +445,8 @@
     "iban"
    ],
    "ru": "В детстве они ходили в школу вместе.",
-   "why": "Ir в Imperfecto: iba, ibas, iba, íbamos, ibais, iban."
+   "why": "Ir в Imperfecto: iba, ibas, iba, íbamos, ibais, iban.",
+   "ref": "01.html#всего-3-исключения:~:text=éramos%2C%20erais%2C%20eran-,Ir,íbamos%2C%20ibais%2C%20iban"
   },
   {
    "id": "form-008",
@@ -427,7 +457,8 @@
     "escribí"
    ],
    "ru": "На этой неделе я никому не писал.",
-   "why": "Неделя ещё не кончилась: в Испании Perfecto, he escrito (неправильное причастие). В Латинской Америке чаще escribí."
+   "why": "Неделя ещё не кончилась: в Испании Perfecto, he escrito (неправильное причастие). В Латинской Америке чаще escribí.",
+   "ref": "06.html#слова-маркеры-к-какому-времени-они-тянут:~:text=Pretérito%20Perfecto,много%20работал"
   },
   {
    "id": "form-009",
@@ -438,7 +469,8 @@
     "rompió"
    ],
    "ru": "Сегодня утром ребёнок разбил вазу.",
-   "why": "В Испании для сегодняшнего утра Perfecto: ha roto (неправильное причастие). В Латинской Америке чаще rompió."
+   "why": "В Испании для сегодняшнего утра Perfecto: ha roto (неправильное причастие). В Латинской Америке чаще rompió.",
+   "ref": "04.html#главные-исключения:~:text=resolver,roto"
   },
   {
    "id": "form-010",
@@ -448,7 +480,8 @@
     "trajo"
    ],
    "ru": "Вчера Елена принесла торт.",
-   "why": "Traer в Indefinido: traje, trajiste, trajo… (без i в trajeron)."
+   "why": "Traer в Indefinido: traje, trajiste, trajo… (без i в trajeron).",
+   "ref": "01.html#главные-исключения:~:text=Другие%20основы%20с%20j:%20traer%20→,conduje%2C%20condujeron"
   },
   {
    "id": "form-011",
@@ -458,7 +491,8 @@
     "conduje"
    ],
    "ru": "В прошлом году я объездил на машине всю страну.",
-   "why": "Глаголы на -ducir: conduje, condujiste, condujo…"
+   "why": "Глаголы на -ducir: conduje, condujiste, condujo…",
+   "ref": "01.html#главные-исключения:~:text=Другие%20основы%20с%20j:%20traer%20→,conduje%2C%20condujeron"
   },
   {
    "id": "form-012",
@@ -468,7 +502,8 @@
     "salíamos"
    ],
    "ru": "Раньше мы часто выходили куда-нибудь по пятницам.",
-   "why": "Привычка в прошлом — Imperfecto: salíamos."
+   "why": "Привычка в прошлом — Imperfecto: salíamos.",
+   "ref": "06.html#слова-маркеры-к-какому-времени-они-тянут:~:text=Pretérito%20Imperfecto,на%20побережье"
   },
   {
    "id": "form-013",
@@ -478,7 +513,8 @@
     "Durmieron"
    ],
    "ru": "Вы хорошо спали этой ночью?",
-   "why": "Dormir в 3-м лице Indefinido меняет o на u: durmió, durmieron."
+   "why": "Dormir в 3-м лице Indefinido меняет o на u: durmió, durmieron.",
+   "ref": "01.html#чередование-только-в-él-и-ellos-pidió-durmió:~:text=durmieron"
   },
   {
    "id": "form-014",
@@ -488,7 +524,8 @@
     "tenía"
    ],
    "ru": "Когда мне было шесть лет, я научился плавать.",
-   "why": "Возраст — Imperfecto, событие (aprendí) — Indefinido."
+   "why": "Возраст — Imperfecto, событие (aprendí) — Indefinido.",
+   "ref": "06.html#sec-6:~:text=Tenía%20veinte%20años%20cuando%20llegué,приехал%20в%20Мадрид"
   },
   {
    "id": "form-015",
@@ -498,7 +535,8 @@
     "Eran"
    ],
    "ru": "Было четыре часа утра, когда родился мой племянник.",
-   "why": "Время на часах — Imperfecto, с las cuatro — множественное число."
+   "why": "Время на часах — Imperfecto, с las cuatro — множественное число.",
+   "ref": "06.html#sec-6:~:text=Время%20на%20часах,Пробило%20пять"
   },
   {
    "id": "translate-001",
@@ -508,7 +546,8 @@
     "Ayer trabajé hasta las ocho.",
     "Ayer estuve trabajando hasta las ocho."
    ],
-   "why": "Закончившийся день и названный предел — Indefinido."
+   "why": "Закончившийся день и названный предел — Indefinido.",
+   "ref": "06.html#слова-маркеры-к-какому-времени-они-тянут:~:text=Pretérito%20Indefinido,ходили%20в%20кино"
   },
   {
    "id": "translate-002",
@@ -528,7 +567,8 @@
     "Cuando era pequeño, vivía cerca del mar.",
     "Cuando era pequeña, vivía cerca del mar."
    ],
-   "why": "Период жизни как фон — Imperfecto."
+   "why": "Период жизни как фон — Imperfecto.",
+   "ref": "06.html#слова-маркеры-к-какому-времени-они-тянут:~:text=Pretérito%20Imperfecto,на%20побережье"
   },
   {
    "id": "translate-003",
@@ -538,7 +578,8 @@
     "Ya he comido.",
     "Ya comí."
    ],
-   "why": "В Испании — Perfecto (ya he comido); в Латинской Америке чаще ya comí."
+   "why": "В Испании — Perfecto (ya he comido); в Латинской Америке чаще ya comí.",
+   "ref": "06.html#слова-маркеры-к-какому-времени-они-тянут:~:text=Маркер%20подсказывает%2C%20но%20не,закончившемся%20периоде"
   },
   {
    "id": "translate-004",
@@ -554,7 +595,8 @@
     "Dormía cuando llamó.",
     "Dormía cuando me llamó."
    ],
-   "why": "Звонок — событие (Indefinido), сон — фон (Imperfecto)."
+   "why": "Звонок — событие (Indefinido), сон — фон (Imperfecto).",
+   "ref": "06.html#sec-6:~:text=Mientras%20leía%2C%20sonó%20el%20teléfono.,sonó%20—%20событие"
   },
   {
    "id": "translate-005",
@@ -566,7 +608,8 @@
     "¿Has estado en México alguna vez?",
     "¿Has estado en México?"
    ],
-   "why": "Опыт до сих пор — Perfecto."
+   "why": "Опыт до сих пор — Perfecto.",
+   "ref": "06.html#слова-маркеры-к-какому-времени-они-тянут:~:text=Pretérito%20Perfecto,много%20работал"
   },
   {
    "id": "form-016",
@@ -576,7 +619,8 @@
     "durmió"
    ],
    "ru": "В субботу Лусия проспала десять часов.",
-   "why": "У dormir в él и ellos o→u: durmió, durmieron."
+   "why": "У dormir в él и ellos o→u: durmió, durmieron.",
+   "ref": "01.html#чередование-только-в-él-и-ellos-pidió-durmió:~:text=dormisteis-,ellos%20/%20ellas%20/%20ustedes,durmieron"
   },
   {
    "id": "form-017",
@@ -586,7 +630,8 @@
     "pidieron"
    ],
    "ru": "Вчера вечером они заказали рыбу.",
-   "why": "У pedir в él и ellos e→i: pidió, pidieron."
+   "why": "У pedir в él и ellos e→i: pidió, pidieron.",
+   "ref": "01.html#чередование-только-в-él-и-ellos-pidió-durmió:~:text=pidieron"
   },
   {
    "id": "form-018",
@@ -596,7 +641,8 @@
     "pagué"
    ],
    "ru": "Вчера я заплатил за ужин.",
-   "why": "Перед e пишется gu: pagué, но pagaste."
+   "why": "Перед e пишется gu: pagué, но pagaste.",
+   "ref": "01.html#написание-yo-llegué-busqué-empecé:~:text=llegue%2C%20pague%2C%20juegue"
   },
   {
    "id": "form-019",
@@ -606,7 +652,8 @@
     "busqué"
    ],
    "ru": "Вчера я искал ключи по всему дому.",
-   "why": "Перед e пишется qu: busqué, но buscaste."
+   "why": "Перед e пишется qu: busqué, но buscaste.",
+   "ref": "01.html#написание-yo-llegué-busqué-empecé:~:text=busque%2C%20saque%2C%20toque"
   },
   {
    "id": "form-020",
@@ -616,7 +663,8 @@
     "dormimos"
    ],
    "ru": "Прошлой ночью мы спали очень плохо.",
-   "why": "Гласная меняется только в él и ellos: dormimos, но durmieron."
+   "why": "Гласная меняется только в él и ellos: dormimos, но durmieron.",
+   "ref": "01.html#чередование-только-в-él-и-ellos-pidió-durmió:~:text=dormimos"
   },
   {
    "id": "form-021",
@@ -626,7 +674,8 @@
     "obtuvo"
    ],
    "ru": "Вчера Сара получила стипендию.",
-   "why": "Obtener идёт по образцу tener: tuvo → obtuvo."
+   "why": "Obtener идёт по образцу tener: tuvo → obtuvo.",
+   "ref": "01.html#главные-исключения:~:text=Sara%20obtuvo%20la%20beca.%20—%20Сара%20получила%20стипендию"
   }
  ]
 }

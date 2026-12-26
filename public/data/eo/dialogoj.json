@@ -37,7 +37,8 @@
     "Kafon, mi petas."
    ],
    "ru": "Что вы желаете?",
-   "why": "Дополнение с -n: «(хочу) кофе»."
+   "why": "Дополнение с -n: «(хочу) кофе».",
+   "ref": "29.html#в-магазине-и-кафе"
   },
   {
    "id": "kafejo-002",
@@ -52,7 +53,8 @@
     "Ne, tio estas ĉio, dankon."
    ],
    "ru": "Что-нибудь ещё?",
-   "why": "«Это всё»."
+   "why": "«Это всё».",
+   "ref": "29.html#в-магазине-и-кафе"
   },
   {
    "id": "kafejo-003",
@@ -66,7 +68,8 @@
    "a": [
     "La fakturon, mi petas."
    ],
-   "why": "Fakturo — счёт, kalkulilo — калькулятор."
+   "why": "Fakturo — счёт, kalkulilo — калькулятор.",
+   "ref": "29.html#в-магазине-и-кафе:~:text=La%20fakturon%2C%20mi%20petas.%20—%20Счёт%2C%20пожалуйста"
   },
   {
    "id": "kafejo-004",
@@ -81,7 +84,8 @@
     "Dankon, mi nur rigardas."
    ],
    "ru": "Могу вам помочь?",
-   "why": "Rigardi — смотреть, vidi — видеть."
+   "why": "Rigardi — смотреть, vidi — видеть.",
+   "ref": "29.html#в-магазине-и-кафе"
   },
   {
    "id": "kuracisto-001",
@@ -96,7 +100,8 @@
     "Mi havas dolorojn en la gorĝo ekde hieraŭ."
    ],
    "ru": "Что болит?",
-   "why": "Ekde — с какого момента."
+   "why": "Ekde — с какого момента.",
+   "ref": "29.html#у-врача-и-в-аптеке:~:text=Mia%20gorĝo%20doloras.,меня%20болит%20горло"
   },
   {
    "id": "kuracisto-002",
@@ -111,7 +116,8 @@
     "Jes, je la deka kaj duono."
    ],
    "ru": "Вы записаны?",
-   "why": "Время — je la."
+   "why": "Время — je la.",
+   "ref": "27.html#часы-и-расписание:~:text=В%20расписании%20время%20после%20полудня,kvardek%20—%20в%2017:40"
   },
   {
    "id": "kuracisto-003",
@@ -126,7 +132,8 @@
     "Jes, la hejtado ne funkcias."
    ],
    "ru": "Есть ли проблемы в номере?",
-   "why": "О технике — funkcii, а не labori."
+   "why": "О технике — funkcii, а не labori.",
+   "ref": "29.html#жильё-и-гостиница:~:text=La%20hejtado%20ne%20funkcias.%20—%20Не%20работает%20отопление"
   },
   {
    "id": "amikoj-001",
@@ -141,7 +148,8 @@
     "Saluton, parolas Pavel. Ĉu Klara estas hejme?"
    ],
    "ru": "Алло?",
-   "why": "По телефону представляются: parolas…"
+   "why": "По телефону представляются: parolas…",
+   "ref": "29.html#по-телефону-и-в-сообщениях:~:text=Saluton%2C%20ĉi%20tie%20parolas%20Ana.%20—%20Алло%2C%20это%20Ана"
   },
   {
    "id": "amikoj-002",
@@ -156,7 +164,8 @@
     "Sabate mi ne povas. Ĉu dimanĉe?"
    ],
    "ru": "Ты свободен в субботу?",
-   "why": "Sabate — в субботу."
+   "why": "Sabate — в субботу.",
+   "ref": "32.html#попросить:~:text=предложение,поедем%20поездом"
   },
   {
    "id": "amikoj-003",
@@ -171,7 +180,8 @@
     "Mi venas el Kazano."
    ],
    "ru": "Откуда вы?",
-   "why": "Из — el."
+   "why": "Из — el.",
+   "ref": "28.html#everyday-phrases:~:text=Спросить%2C%20откуда%20человек,venas?%20—%20Откуда%20вы"
   },
   {
    "id": "amikoj-004",
@@ -186,7 +196,8 @@
     "Jam du jarojn."
    ],
    "ru": "Как давно ты учишь эсперанто?",
-   "why": "Мера времени — с -n."
+   "why": "Мера времени — с -n.",
+   "ref": "08.html#когда-и-сколько:~:text=Ni%20atendis%20du%20horojn.%20—%20Мы,длительность"
   },
   {
    "id": "amikoj-005",
@@ -201,7 +212,8 @@
     "Tamen jes, mi venos!"
    ],
    "ru": "Ты сегодня не придёшь, да?",
-   "why": "Tamen jes снимает двусмысленность."
+   "why": "Tamen jes снимает двусмысленность.",
+   "ref": "12.html#как-отрицать:~:text=На%20отрицательный%20вопрос%20удобнее,—%20Я%20не%20приду"
   }
  ]
 }

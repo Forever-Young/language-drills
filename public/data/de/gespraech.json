@@ -31,7 +31,8 @@
     "Übrigens"
    ],
    "ru": "Кстати, как твоя мама?",
-   "why": "Übrigens — кстати."
+   "why": "Übrigens — кстати.",
+   "ref": "48.html#сменить-тему:~:text=Übrigens%2C%20wie%20geht’s%20deiner%20Mutter?%20—%20Кстати%2C%20как%20твоя%20мама"
   },
   {
    "id": "choose-002",
@@ -46,7 +47,8 @@
     "Zunge"
    ],
    "ru": "Вертится на языке.",
-   "why": "Auf der Zunge liegen."
+   "why": "Auf der Zunge liegen.",
+   "ref": "48.html#выиграть-время:~:text=Es%20liegt%20mir%20auf%20der%20Zunge.%20—%20Вертится%20на%20языке"
   },
   {
    "id": "choose-003",
@@ -61,7 +63,8 @@
     "meine"
    ],
    "ru": "Понимаешь, о чём я?",
-   "why": "Meinen — иметь в виду."
+   "why": "Meinen — иметь в виду.",
+   "ref": "48.html#понимание:~:text=Verstehst%20du%2C%20was%20ich%20meine?%20—%20Понимаешь%2C%20о%20чём%20я"
   },
   {
    "id": "choose-004",
@@ -76,7 +79,8 @@
     "ausreden"
    ],
    "ru": "Дай мне договорить!",
-   "why": "Lassen + инфинитив без zu."
+   "why": "Lassen + инфинитив без zu.",
+   "ref": "48.html#перебить:~:text=Lass%20mich%20bitte%20ausreden.%20—%20Дай%20мне%2C%20пожалуйста%2C%20договорить"
   },
   {
    "id": "choose-005",
@@ -91,7 +95,8 @@
     "los"
    ],
    "ru": "Ну, мне пора.",
-   "why": "Ich muss los — обычное начало прощания."
+   "why": "Ich muss los — обычное начало прощания.",
+   "ref": "48.html#закончить-разговор:~:text=So%2C%20ich%20muss%20los.%20—%20Ну%2C%20мне%20пора"
   },
   {
    "id": "choose-006",
@@ -106,7 +111,8 @@
     "stehen geblieben"
    ],
    "ru": "На чём мы остановились?",
-   "why": "Stehen bleiben → stehen geblieben."
+   "why": "Stehen bleiben → stehen geblieben.",
+   "ref": "48.html#сменить-тему:~:text=Wo%20waren%20wir%20stehen%20geblieben?%20—%20На%20чём%20мы%20остановились"
   },
   {
    "id": "reply-001",
@@ -120,7 +126,8 @@
    "a": [
     "Wie bitte?"
    ],
-   "why": "Wie bitte? — «простите, что?»."
+   "why": "Wie bitte? — «простите, что?».",
+   "ref": "45.html#просьба-повторить-непонимание:~:text=Wie%20bitte?%20—%20Простите?%20/%20Что"
   },
   {
    "id": "reply-002",
@@ -134,7 +141,8 @@
    "a": [
     "Ach so!"
    ],
-   "why": "Ach so — «а, понятно»; ach was — «да ну, ерунда»; ach je — «ой-ой»."
+   "why": "Ach so — «а, понятно»; ach was — «да ну, ерунда»; ach je — «ой-ой».",
+   "ref": "48.html#слушать:~:text=Ach%20so%20значит%2C%20что%20вы%20что%2Dто,«да%20ну%2C%20ерунда"
   },
   {
    "id": "reply-003",
@@ -148,7 +156,8 @@
    "a": [
     "Also, mal sehen …"
    ],
-   "why": "Mal sehen — «посмотрим»."
+   "why": "Mal sehen — «посмотрим».",
+   "ref": "48.html#выиграть-время:~:text=Also%2C%20mal%20sehen%20…%20—%20Так%2C%20посмотрим"
   },
   {
    "id": "reply-004",
@@ -162,7 +171,8 @@
    "a": [
     "Vielen Dank, auf Wiederhören!"
    ],
-   "why": "По телефону официально — auf Wiederhören."
+   "why": "По телефону официально — auf Wiederhören.",
+   "ref": "48.html#закончить-разговор:~:text=По%20телефону%20прощаются%20словами,следующего%20услышания"
   },
   {
    "id": "reply-005",
@@ -176,7 +186,8 @@
    "a": [
     "Da kann man nichts machen."
    ],
-   "why": "Da kann man nichts machen — «ничего не поделаешь»; auf keinen Fall — «ни в коем случае»."
+   "why": "Da kann man nichts machen — «ничего не поделаешь»; auf keinen Fall — «ни в коем случае».",
+   "ref": "46.html#смириться:~:text=Da%20kann%20man%20nichts%20machen.%20—%20Тут%20ничего%20не%20поделаешь"
   },
   {
    "id": "reply-006",
@@ -190,7 +201,8 @@
    "a": [
     "Darüber möchte ich nicht sprechen."
    ],
-   "why": "Das geht dich nichts an — «тебя это не касается», это резко."
+   "why": "Das geht dich nichts an — «тебя это не касается», это резко.",
+   "ref": "48.html#сменить-тему:~:text=Darüber%20möchte%20ich%20nicht%20sprechen.,этом%20говорить"
   }
  ]
 }

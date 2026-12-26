@@ -34,7 +34,8 @@
     "still"
    ],
    "ru": "Дождь всё ещё идёт?",
-   "why": "Продолжается — still."
+   "why": "Продолжается — still.",
+   "ref": "33.html#still-yet-already:~:text=Пример%20и%20перевод-,still,всё%20ещё%20идёт"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "yet"
    ],
    "ru": "Ты уже поел?",
-   "why": "Вопрос — yet."
+   "why": "Вопрос — yet.",
+   "ref": "33.html#типичные-ошибки:~:text=Did%20you%20already%20eat?%20нормально,—%20Ты%20уже%20поел"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "yet"
    ],
    "ru": "Он ещё не позвонил.",
-   "why": "Отрицание — yet в конце."
+   "why": "Отрицание — yet в конце.",
+   "ref": "33.html#still-yet-already:~:text=всё%20ещё%20идёт?-,yet,ещё%20не%20пришёл"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "still"
    ],
    "ru": "Он до сих пор не позвонил.",
-   "why": "Still перед отрицанием — раздражение."
+   "why": "Still перед отрицанием — раздражение.",
+   "ref": "33.html#still-yet-already:~:text=Still%20и%20yet%20в%20отрицании%20—%20разные,ожидание%20затянулось"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "already"
    ],
    "ru": "Я уже это сделал.",
-   "why": "Already — уже (раньше ожидаемого)."
+   "why": "Already — уже (раньше ожидаемого).",
+   "ref": "33.html#still-yet-already:~:text=ещё%20не%20пришёл.-,already,закончили?%20(удивление"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "anymore"
    ],
    "ru": "Я там больше не живу.",
-   "why": "Anymore — больше не."
+   "why": "Anymore — больше не.",
+   "ref": "33.html#типичные-ошибки:~:text=Not%20anymore%20I%20live%20there.%20→%20I%20don’t%20live%20there%20any%20more"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "no longer"
    ],
    "ru": "Я там больше не живу.",
-   "why": "No longer — перед глаголом."
+   "why": "No longer — перед глаголом.",
+   "ref": "33.html#still-yet-already:~:text=no%20longer,больше%20не%20работает"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "ago"
    ],
    "ru": "Я познакомился с ней три года назад.",
-   "why": "Назад от сейчас — ago."
+   "why": "Назад от сейчас — ago.",
+   "ref": "34.html#срок-и-момент-for-since-ago:~:text=/%20since%20then-,ago,два%20года%20назад"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "for"
    ],
    "ru": "Я знаю её три года.",
-   "why": "Период — for."
+   "why": "Период — for.",
+   "ref": "34.html#for-и-since:~:text=Время%20с%20Present%20Perfect%20(Continuous),her%20since%202015"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "since"
    ],
    "ru": "Я знаю её с 2020 года.",
-   "why": "Точка отсчёта — since."
+   "why": "Точка отсчёта — since.",
+   "ref": "34.html#срок-и-момент-for-since-ago:~:text=занималась%20два%20часа.-,since,/%20since%20then"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "during"
    ],
    "ru": "Я заснул во время фильма.",
-   "why": "During + существительное."
+   "why": "During + существительное.",
+   "ref": "34.html#during-и-while:~:text=He%20fell%20asleep%20during%20the%20film.,смотрели%20фильм"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "while"
    ],
    "ru": "Я заснул, пока смотрел фильм.",
-   "why": "While + предложение."
+   "why": "While + предложение.",
+   "ref": "34.html#during-и-while:~:text=He%20fell%20asleep%20during%20the%20film.,смотрели%20фильм"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "in"
    ],
    "ru": "Поезд уходит через десять минут.",
-   "why": "Через (от сейчас) — in."
+   "why": "Через (от сейчас) — in.",
+   "ref": "34.html#срок-и-момент-for-since-ago:~:text=два%20года%20назад.-,in,сделала%20это%20за%20час"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "within"
    ],
    "ru": "Ответьте, пожалуйста, в течение семи дней.",
-   "why": "Не позже чем — within."
+   "why": "Не позже чем — within.",
+   "ref": "34.html#срок-и-момент-for-since-ago:~:text=сделала%20это%20за%20час.-,within,течение%20суток"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "for"
    ],
    "ru": "Я уеду на две недели.",
-   "why": "Длительность — for."
+   "why": "Длительность — for.",
+   "ref": "34.html#for-и-since:~:text=For»%20в%20будущем%20и%20намерении:,не%20будет%20месяц"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "until"
    ],
    "ru": "Я подожду до шести.",
-   "why": "Действие длится до — until."
+   "why": "Действие длится до — until.",
+   "ref": "34.html#срок-и-момент-for-since-ago:~:text=until%20/%20till,Подожди%20до%20шести"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "by"
    ],
    "ru": "Закончи, пожалуйста, к пятнице.",
-   "why": "Не позже — by."
+   "why": "Не позже — by.",
+   "ref": "34.html#срок-и-момент-for-since-ago:~:text=течение%20суток.-,by,Закончи%20к%20пятнице"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "still"
    ],
    "ru": "Ты всё ещё работаешь в банке?",
-   "why": "Продолжается — still."
+   "why": "Продолжается — still.",
+   "ref": "33.html#схема-русских-ещё-и-уже:~:text=Он%20всё%20ещё%20спит.,still%20sleeping"
   },
   {
    "id": "choose-019",
@@ -304,7 +322,8 @@
     "already"
    ],
    "ru": "Он уже здесь? Ещё только восемь.",
-   "why": "Удивление, что рано — already."
+   "why": "Удивление, что рано — already.",
+   "ref": "33.html#still-yet-already:~:text=Already%20в%20вопросе%20выражает,yet?%20[US%20разг"
   },
   {
    "id": "choose-020",
@@ -319,7 +338,8 @@
     "since"
    ],
    "ru": "Сто лет тебя не видел.",
-   "why": "It's been … since."
+   "why": "It's been … since.",
+   "ref": "34.html#for-и-since:~:text=Since%20+%20Past%20Simple%20в%20придаточном:,как%20я%20его%20видел"
   },
   {
    "id": "choose-021",
@@ -334,7 +354,8 @@
     "for"
    ],
    "ru": "Мы прожили в Риме два года.",
-   "why": "For."
+   "why": "For.",
+   "ref": "34.html#типичные-ошибки:~:text=I%20lived%20here%20during%20five%20years.%20→%20for%20five%20years"
   },
   {
    "id": "choose-022",
@@ -349,7 +370,8 @@
     "yet"
    ],
    "ru": "Я ещё не закончил.",
-   "why": "Yet."
+   "why": "Yet.",
+   "ref": "33.html#типичные-ошибки:~:text=I%20have%20yet%20finished.%20→%20I%20haven’t,already%20finished"
   },
   {
    "id": "form-001",
@@ -359,7 +381,8 @@
     "ago"
    ],
    "ru": "Она ушла час назад.",
-   "why": "Ago."
+   "why": "Ago.",
+   "ref": "34.html#срок-и-момент-for-since-ago:~:text=/%20since%20then-,ago,два%20года%20назад"
   },
   {
    "id": "form-002",
@@ -369,7 +392,8 @@
     "since"
    ],
    "ru": "Я здесь с девяти утра.",
-   "why": "Since."
+   "why": "Since.",
+   "ref": "34.html#типичные-ошибки:~:text=I’m%20here%20since%20Monday.%20→%20I’ve%20been%20here%20since%20Monday"
   },
   {
    "id": "form-003",
@@ -379,7 +403,8 @@
     "for"
    ],
    "ru": "Мы ждали три часа.",
-   "why": "For."
+   "why": "For.",
+   "ref": "34.html#срок-и-момент-for-since-ago:~:text=Пример%20и%20перевод-,for,занималась%20два%20часа"
   },
   {
    "id": "form-004",
@@ -389,7 +414,8 @@
     "in"
    ],
    "ru": "Вернусь через минуту.",
-   "why": "In."
+   "why": "In.",
+   "ref": "34.html#срок-и-момент-for-since-ago:~:text=два%20года%20назад.-,in,сделала%20это%20за%20час"
   },
   {
    "id": "form-005",
@@ -399,7 +425,8 @@
     "still"
    ],
    "ru": "Ты всё ещё играешь в теннис?",
-   "why": "Still."
+   "why": "Still.",
+   "ref": "33.html#схема-русских-ещё-и-уже:~:text=Он%20всё%20ещё%20спит.,still%20sleeping"
   },
   {
    "id": "form-006",
@@ -409,7 +436,8 @@
     "during"
    ],
    "ru": "Это случилось ночью.",
-   "why": "During."
+   "why": "During.",
+   "ref": "34.html#during-и-while:~:text=He%20fell%20asleep%20during%20the%20film.,смотрели%20фильм"
   },
   {
    "id": "translate-001",
@@ -421,7 +449,8 @@
     "I'm still not ready.",
     "I am still not ready."
    ],
-   "why": "Yet в конце или still перед not."
+   "why": "Yet в конце или still перед not.",
+   "ref": "33.html#схема-русских-ещё-и-уже:~:text=Ещё%20нет.,Not%20yet"
   },
   {
    "id": "translate-002",
@@ -431,7 +460,8 @@
     "I've been waiting for you for an hour.",
     "I have been waiting for you for an hour."
    ],
-   "why": "For + Perfect Continuous."
+   "why": "For + Perfect Continuous.",
+   "ref": "04.html#for-и-since:~:text=for%20+%20срок,Я%20жду%20уже%20час"
   },
   {
    "id": "choose-023",
@@ -446,7 +476,8 @@
     "ago"
    ],
    "ru": "Я вступил в хор три года назад.",
-   "why": "Ago ставится после промежутка времени."
+   "why": "Ago ставится после промежутка времени.",
+   "ref": "34.html#срок-и-момент-for-since-ago:~:text=/%20since%20then-,ago,два%20года%20назад"
   },
   {
    "id": "choose-024",
@@ -461,7 +492,8 @@
     "for"
    ],
    "ru": "Я пою в хоре уже три года.",
-   "why": "For вводит длительность."
+   "why": "For вводит длительность.",
+   "ref": "34.html#for-и-since:~:text=Время%20с%20Present%20Perfect%20(Continuous),her%20since%202015"
   },
   {
    "id": "choose-025",
@@ -476,7 +508,8 @@
     "since"
    ],
    "ru": "Я пою в хоре с первого курса университета.",
-   "why": "Since вводит точку отсчёта."
+   "why": "Since вводит точку отсчёта.",
+   "ref": "34.html#срок-и-момент-for-since-ago:~:text=занималась%20два%20часа.-,since,/%20since%20then"
   }
  ]
 }

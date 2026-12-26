@@ -22,7 +22,8 @@
     "J'ai perdu mes clefs."
    ],
    "ru": "Я потерял ключи.",
-   "why": "J'ai — с апострофом; clés (пишут и clefs) — с é."
+   "why": "J'ai — с апострофом; clés (пишут и clefs) — с é.",
+   "ref": "43.html#акценты-и-диакритики:~:text=é,café%2C%20écouter"
   },
   {
    "id": "dictation-002",
@@ -31,7 +32,8 @@
     "Elle est allée au marché."
    ],
    "ru": "Она пошла на рынок.",
-   "why": "Allée согласуется с elle; marché — на -é."
+   "why": "Allée согласуется с elle; marché — на -é.",
+   "ref": "43.html#выбор-é-er-ez:~:text=J’ai%20mangé%20(mangé%20←%20vendu)%2C,основной%20инструмент"
   },
   {
    "id": "dictation-003",
@@ -40,7 +42,8 @@
     "Je voudrais un verre d'eau."
    ],
    "ru": "Я хотел бы стакан воды.",
-   "why": "Voudrais — немая -s; d'eau — с апострофом."
+   "why": "Voudrais — немая -s; d'eau — с апострофом.",
+   "ref": "43.html#апостроф-и-элизия:~:text=Je%2C%20me%2C%20te%2C%20se%2C%20le%2C%20la%2C%20ne%2C,s’il%20(si%20+%20il"
   },
   {
    "id": "dictation-004",
@@ -49,7 +52,8 @@
     "Il fait trop chaud aujourd'hui."
    ],
    "ru": "Сегодня слишком жарко.",
-   "why": "Trop, chaud — немые согласные на конце."
+   "why": "Trop, chaud — немые согласные на конце.",
+   "ref": "42.html#немые-буквы:~:text=Многие%20согласные%20в%20конце%20слов,gens%2C%20ils%2C%20chants"
   },
   {
    "id": "dictation-005",
@@ -58,7 +62,8 @@
     "Où est-ce que tu habites ?"
    ],
    "ru": "Где ты живёшь?",
-   "why": "Où — с акцентом (ou — «или»); habites — немая -s."
+   "why": "Où — с акцентом (ou — «или»); habites — немая -s.",
+   "ref": "43.html#акценты-и-диакритики:~:text=à%2C%20ù,/%20ou%2C%20là%20/%20la"
   },
   {
    "id": "dictation-006",
@@ -67,7 +72,8 @@
     "Mon frère a deux enfants."
    ],
    "ru": "У моего брата двое детей.",
-   "why": "Frère — è; a — без акцента; deux enfants звучит слитно, с «з»."
+   "why": "Frère — è; a — без акцента; deux enfants звучит слитно, с «з».",
+   "ref": "42.html#liaison-связывание:~:text=В%20конце%20слова%20«немая»%20согласная,следующего%20слова"
   },
   {
    "id": "dictation-007",
@@ -76,7 +82,8 @@
     "C'est la première fois."
    ],
    "ru": "Это в первый раз.",
-   "why": "Première — è; fois — с немой -s."
+   "why": "Première — è; fois — с немой -s.",
+   "ref": "43.html#акценты-и-диакритики:~:text=café%2C%20écouter-,è,père%2C%20mère%2C%20très"
   },
   {
    "id": "dictation-008",
@@ -85,7 +92,8 @@
     "Nous avons mangé des pâtes."
    ],
    "ru": "Мы ели макароны.",
-   "why": "Pâtes — с â."
+   "why": "Pâtes — с â.",
+   "ref": "43.html#акценты-и-диакритики:~:text=â%2C%20î%2C%20ô%2C%20û,/%20sur%2C%20jeûne"
   },
   {
    "id": "dictation-009",
@@ -94,7 +102,8 @@
     "Je ne sais pas où il est."
    ],
    "ru": "Я не знаю, где он.",
-   "why": "Sais — с -s; où — с акцентом."
+   "why": "Sais — с -s; où — с акцентом.",
+   "ref": "43.html#акценты-и-диакритики:~:text=à%2C%20ù,/%20ou%2C%20là%20/%20la"
   },
   {
    "id": "dictation-010",
@@ -103,7 +112,8 @@
     "Quelle belle journée !"
    ],
    "ru": "Какой чудесный день!",
-   "why": "Quelle belle — женский род, двойные l."
+   "why": "Quelle belle — женский род, двойные l.",
+   "ref": "29.html#восклицания-quel-que-comme-ce-que:~:text=Quel%20/%20quelle%20/%20quels%20/%20quelles,нейтральный"
   },
   {
    "id": "dictation-011",
@@ -112,7 +122,8 @@
     "Il pleut depuis hier soir."
    ],
    "ru": "Дождь идёт со вчерашнего вечера.",
-   "why": "Pleut, depuis — немые буквы на конце."
+   "why": "Pleut, depuis — немые буквы на конце.",
+   "ref": "42.html#немые-буквы:~:text=Многие%20согласные%20в%20конце%20слов,gens%2C%20ils%2C%20chants"
   },
   {
    "id": "dictation-012",
@@ -121,7 +132,8 @@
     "Cet été, on ira à la mer."
    ],
    "ru": "Летом мы поедем на море.",
-   "why": "Cet — перед гласной; à — с акцентом; mer — море, mère — мать."
+   "why": "Cet — перед гласной; à — с акцентом; mer — море, mère — мать.",
+   "ref": "44.html#парные-слова:~:text=mer%20/%20mère%20/%20maire,/%20мать%20/%20мэр"
   },
   {
    "id": "dictation-013",
@@ -130,7 +142,8 @@
     "Tu peux fermer la fenêtre ?"
    ],
    "ru": "Можешь закрыть окно?",
-   "why": "Fermer — инфинитив на -er; fenêtre — ê."
+   "why": "Fermer — инфинитив на -er; fenêtre — ê.",
+   "ref": "43.html#выбор-é-er-ez:~:text=J’ai%20mangé%20(mangé%20←%20vendu)%2C,основной%20инструмент"
   },
   {
    "id": "dictation-014",
@@ -139,7 +152,8 @@
     "Ma sœur travaille à l'hôpital."
    ],
    "ru": "Моя сестра работает в больнице.",
-   "why": "Sœur — œ; hôpital — ô."
+   "why": "Sœur — œ; hôpital — ô.",
+   "ref": "42.html#гласные:~:text=eu%2C%20œu,neveu%2C%20fleur%2C%20sœur"
   },
   {
    "id": "dictation-015",
@@ -148,7 +162,8 @@
     "Le café est déjà prêt."
    ],
    "ru": "Кофе уже готов.",
-   "why": "Déjà — é и à; prêt — ê и немая -t."
+   "why": "Déjà — é и à; prêt — ê и немая -t.",
+   "ref": "43.html#акценты-и-диакритики:~:text=é,café%2C%20écouter"
   }
  ]
 }

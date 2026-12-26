@@ -30,7 +30,8 @@
     "do"
    ],
    "ru": "Мне надо сделать домашнее задание.",
-   "why": "Работа и занятия — do."
+   "why": "Работа и занятия — do.",
+   "ref": "18.html#do:~:text=делать%20(деятельность),good%20/%20damage"
   },
   {
    "id": "choose-002",
@@ -45,7 +46,8 @@
     "makes"
    ],
    "ru": "Все ошибаются.",
-   "why": "Make a mistake."
+   "why": "Make a mistake.",
+   "ref": "18.html#make:~:text=результат%2C%20решение,a%20phone%20call"
   },
   {
    "id": "choose-003",
@@ -60,7 +62,8 @@
     "do"
    ],
    "ru": "Не окажешь мне услугу?",
-   "why": "Do a favour."
+   "why": "Do a favour.",
+   "ref": "18.html#do:~:text=делать%20(деятельность),good%20/%20damage"
   },
   {
    "id": "choose-004",
@@ -75,7 +78,8 @@
     "make"
    ],
    "ru": "Не шуми так!",
-   "why": "Make a noise."
+   "why": "Make a noise.",
+   "ref": "18.html#make:~:text=создавать%2C%20производить,mess%20/%20a%20noise"
   },
   {
    "id": "choose-005",
@@ -90,7 +94,8 @@
     "get"
    ],
    "ru": "Во сколько ты приходишь домой?",
-   "why": "Get home — добраться домой, без to."
+   "why": "Get home — добраться домой, без to.",
+   "ref": "18.html#типичные-ошибки:~:text=How%20do%20you%20get%20home?%20—%20«Как,добраться%20до"
   },
   {
    "id": "choose-006",
@@ -105,7 +110,8 @@
     "makes"
    ],
    "ru": "Она много зарабатывает.",
-   "why": "Make money."
+   "why": "Make money.",
+   "ref": "18.html#make:~:text=зарабатывать,фунтов%20в%20месяц"
   },
   {
    "id": "choose-007",
@@ -120,7 +126,8 @@
     "do"
    ],
    "ru": "Я помою посуду.",
-   "why": "Дела по дому — do."
+   "why": "Дела по дому — do.",
+   "ref": "18.html#do:~:text=делать%20(деятельность),good%20/%20damage"
   },
   {
    "id": "choose-008",
@@ -135,7 +142,8 @@
     "get"
    ],
    "ru": "Мне надо подстричься.",
-   "why": "Get / have something done — чужими руками."
+   "why": "Get / have something done — чужими руками.",
+   "ref": "16.html#have-get-something-done:~:text=Услуга,чинят%20машину"
   },
   {
    "id": "choose-009",
@@ -150,7 +158,8 @@
     "makes"
    ],
    "ru": "Он всегда меня смешит.",
-   "why": "Make + кого + глагол без to."
+   "why": "Make + кого + глагол без to.",
+   "ref": "18.html#типичные-ошибки:~:text=It%20makes%20me%20to%20laugh.%20→%20It%20makes%20me%20laugh"
   },
   {
    "id": "become-001",
@@ -165,7 +174,8 @@
     "getting"
    ],
    "ru": "Темнеет.",
-   "why": "О постепенной перемене в речи — get."
+   "why": "О постепенной перемене в речи — get.",
+   "ref": "18.html#стать-become-get-go-turn-grow-come-fall:~:text=Стало%20ясно%2C%20что…-,get,Не%20заблудись"
   },
   {
    "id": "become-002",
@@ -180,7 +190,8 @@
     "became"
    ],
    "ru": "Она стала врачом.",
-   "why": "Профессия — become; после get существительное не ставят."
+   "why": "Профессия — become; после get существительное не ставят.",
+   "ref": "18.html#стать-become-get-go-turn-grow-come-fall:~:text=Пример%20и%20перевод-,become,Стало%20ясно%2C%20что"
   },
   {
    "id": "become-003",
@@ -195,7 +206,8 @@
     "turning"
    ],
    "ru": "Листья желтеют.",
-   "why": "Цвет — turn, go."
+   "why": "Цвет — turn, go.",
+   "ref": "18.html#стать-become-get-go-turn-grow-come-fall:~:text=обанкротиться.-,turn,превратиться%20в"
   },
   {
    "id": "become-004",
@@ -210,7 +222,8 @@
     "went"
    ],
    "ru": "Дедушка оглох.",
-   "why": "Потеря, ухудшение — go: go deaf, go mad."
+   "why": "Потеря, ухудшение — go: go deaf, go mad.",
+   "ref": "18.html#стать-become-get-go-turn-grow-come-fall:~:text=Не%20заблудись.-,go,обанкротиться"
   },
   {
    "id": "become-005",
@@ -225,7 +238,8 @@
     "gone"
    ],
    "ru": "Молоко прокисло.",
-   "why": "Go off — испортиться. [UK]"
+   "why": "Go off — испортиться. [UK]",
+   "ref": "18.html#стать-become-get-go-turn-grow-come-fall:~:text=испортиться%20(о%20еде),[UK]%20/%20go%20bad"
   },
   {
    "id": "become-006",
@@ -240,7 +254,8 @@
     "fell"
    ],
    "ru": "Он заболел в отпуске.",
-   "why": "Fall ill; также get ill."
+   "why": "Fall ill; также get ill.",
+   "ref": "18.html#стать-become-get-go-turn-grow-come-fall:~:text=развязаться.-,fall,влюбиться%20/%20замолчать"
   }
  ]
 }

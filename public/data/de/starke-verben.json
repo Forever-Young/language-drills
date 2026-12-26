@@ -34,7 +34,8 @@
     "fährt"
    ],
    "ru": "Он каждый день ездит на автобусе.",
-   "why": "Fahren: du fährst, er fährt — умлаут во 2-м и 3-м лице ед. ч."
+   "why": "Fahren: du fährst, er fährt — умлаут во 2-м и 3-м лице ед. ч.",
+   "ref": "02.html#корень-меняется-в-präsens-что-запомнить:~:text=a%20→%20ä,wachsen:%20wächst"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "liest"
    ],
    "ru": "Она любит читать романы.",
-   "why": "Lesen: e → ie: du liest, sie liest."
+   "why": "Lesen: e → ie: du liest, sie liest.",
+   "ref": "02.html#корень-меняется-в-präsens-что-запомнить:~:text=e%20→%20ie,stehlen:%20stiehlt"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "Nimmst"
    ],
    "ru": "Ты поедешь на автобусе или на метро?",
-   "why": "Nehmen: du nimmst, er nimmt."
+   "why": "Nehmen: du nimmst, er nimmt.",
+   "ref": "02.html#корень-меняется-в-präsens-что-запомнить:~:text=e%20→%20i,wirft;%20essen:%20isst"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "ging"
    ],
    "ru": "Вчера я пошёл в кино.",
-   "why": "Gehen — ging — gegangen."
+   "why": "Gehen — ging — gegangen.",
+   "ref": "02.html#частые-сильные-и-неправильные-глаголы-алфавитный-список:~:text=gehen-,ging"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "gefahren"
    ],
    "ru": "Мы поехали в Берлин.",
-   "why": "Сильный глагол: Partizip II на -en: gefahren."
+   "why": "Сильный глагол: Partizip II на -en: gefahren.",
+   "ref": "02.html#как-повторять:~:text=Учите%20глагол%20сразу%20в%20виде%20infinitiv,ist%20gefahren"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "gelesen"
    ],
    "ru": "Я прочитал книгу.",
-   "why": "Lesen — las — gelesen."
+   "why": "Lesen — las — gelesen.",
+   "ref": "02.html#частые-сильные-и-неправильные-глаголы-алфавитный-список:~:text=las-,gelesen"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "gegeben"
    ],
    "ru": "Ты дал ему деньги?",
-   "why": "Geben — gab — gegeben."
+   "why": "Geben — gab — gegeben.",
+   "ref": "02.html#частые-сильные-и-неправильные-глаголы-алфавитный-список:~:text=gab-,gegeben"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "gebracht"
    ],
    "ru": "Он принёс мне цветы.",
-   "why": "Смешанный глагол: bringen — brachte — gebracht."
+   "why": "Смешанный глагол: bringen — brachte — gebracht.",
+   "ref": "02.html#три-типа:~:text=Смешанные%20(gemischt),brachte%20—%20gebracht"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "weiß"
    ],
    "ru": "Я этого не знаю.",
-   "why": "Wissen: ich weiß, du weißt, er weiß."
+   "why": "Wissen: ich weiß, du weißt, er weiß.",
+   "ref": "02.html#глаголы-с-изменением-основы-которые-легко-перепутать:~:text=kennen%20/%20wissen%20/%20können,См.%20раздел%2013"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "schlief"
    ],
    "ru": "В детстве я много спал.",
-   "why": "Schlafen — schlief — geschlafen."
+   "why": "Schlafen — schlief — geschlafen.",
+   "ref": "02.html#частые-сильные-и-неправильные-глаголы-алфавитный-список:~:text=schlafen%20(schläft)-,schlief"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "geschlafen"
    ],
    "ru": "Мы долго спали.",
-   "why": "Partizip II: geschlafen."
+   "why": "Partizip II: geschlafen.",
+   "ref": "02.html#частые-сильные-и-неправильные-глаголы-алфавитный-список:~:text=schlief-,geschlafen"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "gegessen"
    ],
    "ru": "Ты уже поел?",
-   "why": "Essen — aß — gegessen (с -g-)."
+   "why": "Essen — aß — gegessen (с -g-).",
+   "ref": "02.html#частые-сильные-и-неправильные-глаголы-алфавитный-список:~:text=aß-,gegessen"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "geholfen"
    ],
    "ru": "Она мне не помогла.",
-   "why": "Helfen — half — geholfen."
+   "why": "Helfen — half — geholfen.",
+   "ref": "02.html#частые-сильные-и-неправильные-глаголы-алфавитный-список:~:text=half-,geholfen"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "isst"
    ],
    "ru": "Что ты там ешь?",
-   "why": "Essen: du isst, er isst."
+   "why": "Essen: du isst, er isst.",
+   "ref": "02.html#корень-меняется-в-präsens-что-запомнить:~:text=e%20→%20i,wirft;%20essen:%20isst"
   },
   {
    "id": "form-001",
@@ -239,7 +253,8 @@
     "spricht"
    ],
    "ru": "Он говорит на трёх языках.",
-   "why": "Sprechen: e → i: er spricht."
+   "why": "Sprechen: e → i: er spricht.",
+   "ref": "02.html#корень-меняется-в-präsens-что-запомнить:~:text=e%20→%20i,wirft;%20essen:%20isst"
   },
   {
    "id": "form-002",
@@ -249,7 +264,8 @@
     "siehst"
    ],
    "ru": "Ты выглядишь усталым.",
-   "why": "Sehen: du siehst."
+   "why": "Sehen: du siehst.",
+   "ref": "02.html#корень-меняется-в-präsens-что-запомнить:~:text=e%20→%20ie,stehlen:%20stiehlt"
   },
   {
    "id": "form-003",
@@ -259,7 +275,8 @@
     "verstanden"
    ],
    "ru": "Я тебя не понял.",
-   "why": "Verstehen — verstand — verstanden."
+   "why": "Verstehen — verstand — verstanden.",
+   "ref": "06.html#два-типа-приставок:~:text=без%20ge%2D:%20besucht%2C%20verstanden"
   },
   {
    "id": "form-004",
@@ -269,7 +286,8 @@
     "gewartet"
    ],
    "ru": "Мы долго ждали.",
-   "why": "Слабый глагол: ge- + основа + -t."
+   "why": "Слабый глагол: ge- + основа + -t.",
+   "ref": "02.html#три-типа:~:text=Слабые%20(schwach)%2C%20около%2090%25,kaufte%20—%20gekauft"
   },
   {
    "id": "form-005",
@@ -279,7 +297,8 @@
     "geschrieben"
    ],
    "ru": "Он написал письмо.",
-   "why": "Schreiben — schrieb — geschrieben."
+   "why": "Schreiben — schrieb — geschrieben.",
+   "ref": "02.html#частые-сильные-и-неправильные-глаголы-алфавитный-список:~:text=schrieb-,geschrieben"
   },
   {
    "id": "form-006",
@@ -289,7 +308,8 @@
     "gedacht"
    ],
    "ru": "Я думал о тебе.",
-   "why": "Смешанный: denken — dachte — gedacht."
+   "why": "Смешанный: denken — dachte — gedacht.",
+   "ref": "02.html#три-типа:~:text=Смешанные%20(gemischt),brachte%20—%20gebracht"
   },
   {
    "id": "form-007",
@@ -299,7 +319,8 @@
     "kam"
    ],
    "ru": "Она поздно пришла домой.",
-   "why": "Kommen — kam — gekommen."
+   "why": "Kommen — kam — gekommen.",
+   "ref": "02.html#частые-сильные-и-неправильные-глаголы-алфавитный-список:~:text=kam"
   },
   {
    "id": "form-008",
@@ -309,7 +330,8 @@
     "waren"
    ],
    "ru": "Мы были в отпуске.",
-   "why": "Sein — war — gewesen."
+   "why": "Sein — war — gewesen.",
+   "ref": "02.html#частые-сильные-и-неправильные-глаголы-алфавитный-список:~:text=sein%20(ist),быть"
   },
   {
    "id": "form-009",
@@ -319,7 +341,8 @@
     "hatte"
    ],
    "ru": "У него не было времени.",
-   "why": "Haben — hatte — gehabt."
+   "why": "Haben — hatte — gehabt.",
+   "ref": "02.html#три-типа:~:text=Модальные%20глаголы%20(können%20—,ведут%20себя%20похоже"
   },
   {
    "id": "form-010",
@@ -329,7 +352,8 @@
     "gefunden"
    ],
    "ru": "Я нашёл ключ.",
-   "why": "Finden — fand — gefunden."
+   "why": "Finden — fand — gefunden.",
+   "ref": "02.html#частые-сильные-и-неправильные-глаголы-алфавитный-список:~:text=fand-,gefunden"
   },
   {
    "id": "form-011",
@@ -339,7 +363,8 @@
     "geschlafen"
    ],
    "ru": "Ты хорошо спал?",
-   "why": "Schlafen — geschlafen."
+   "why": "Schlafen — geschlafen.",
+   "ref": "02.html#частые-сильные-и-неправильные-глаголы-алфавитный-список:~:text=schlief-,geschlafen"
   },
   {
    "id": "form-012",
@@ -349,7 +374,8 @@
     "geschlossen"
    ],
    "ru": "Он закрыл окно.",
-   "why": "Schließen — schloss — geschlossen."
+   "why": "Schließen — schloss — geschlossen.",
+   "ref": "02.html#частые-сильные-и-неправильные-глаголы-алфавитный-список:~:text=geschlossen"
   },
   {
    "id": "translate-001",
@@ -358,7 +384,8 @@
    "a": [
     "Ich habe dich nicht verstanden."
    ],
-   "why": "Verstehen — verstanden."
+   "why": "Verstehen — verstanden.",
+   "ref": "02.html#три-ловушки-partizip-ii:~:text=Приставки.%20У%20неотделяемых%20приставок,erzählen%20—%20erzählt"
   },
   {
    "id": "translate-002",
@@ -367,7 +394,8 @@
    "a": [
     "Er spricht Deutsch."
    ],
-   "why": "Sprechen: er spricht."
+   "why": "Sprechen: er spricht.",
+   "ref": "02.html#частые-сильные-и-неправильные-глаголы-алфавитный-список:~:text=быть%20должным-,sprechen%20(spricht),говорить"
   },
   {
    "id": "translate-003",
@@ -376,7 +404,8 @@
    "a": [
     "Was hast du gesagt?"
    ],
-   "why": "Sagen — слабый: gesagt."
+   "why": "Sagen — слабый: gesagt.",
+   "ref": "01.html#perfekt:~:text=Примеры-,Слабые%20глаголы,→%20gearbeitet"
   }
  ]
 }

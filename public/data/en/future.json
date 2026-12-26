@@ -34,7 +34,8 @@
     "'ll"
    ],
    "ru": "Телефон звонит. — Я возьму.",
-   "why": "Решение в момент речи — will."
+   "why": "Решение в момент речи — will.",
+   "ref": "06.html#will-и-going-to-разница-на-практике:~:text=Решение%20на%20месте%20→%20will.%20The,телефон.%20—%20Я%20возьму"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "'m going to"
    ],
    "ru": "В следующем году я куплю новую машину. Деньги уже отложены.",
-   "why": "Заранее принятое решение — going to."
+   "why": "Заранее принятое решение — going to.",
+   "ref": "06.html#will-и-going-to-разница-на-практике:~:text=Заранее%20принятое%20решение%20→,телефон%20(уже%20решил"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "'s going to"
    ],
    "ru": "Посмотри на тучи! Будет дождь.",
-   "why": "Признак налицо — going to."
+   "why": "Признак налицо — going to.",
+   "ref": "06.html#основной-выбор:~:text=be%20going%20to%20+%20V,тучи!%20Будет%20дождь"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "'m seeing"
    ],
    "ru": "Завтра в десять я иду к зубному.",
-   "why": "Договорённость на время — Present Continuous."
+   "why": "Договорённость на время — Present Continuous.",
+   "ref": "06.html#основной-выбор:~:text=Будет%20дождь.-,Present%20Continuous,Рим%20в%20пятницу"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "get"
    ],
    "ru": "Позвоню, когда приду домой.",
-   "why": "После when о будущем — Present Simple."
+   "why": "После when о будущем — Present Simple.",
+   "ref": "05.html#время-и-придаточные-after-before-as-soon-as-when:~:text=When%20I%20get%20home%2C%20I’ll%20call,Present%20Simple"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "rains"
    ],
    "ru": "Если завтра будет дождь, мы останемся дома.",
-   "why": "После if — Present Simple."
+   "why": "После if — Present Simple.",
+   "ref": "06.html#типичные-ошибки:~:text=If%20it%20will%20rain%2C%20I%20will%20stay.%20→%20If%20it%20rains%2C%20I’ll%20stay"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "'ll get"
    ],
    "ru": "Думаю, она получит эту работу.",
-   "why": "Мнение, прогноз — will."
+   "why": "Мнение, прогноз — will.",
+   "ref": "06.html#will-и-going-to-разница-на-практике:~:text=Предсказание%2Dмнение%2C%20предположение,сдаст%20экзамен"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "Shall"
    ],
    "ru": "Открыть окно?",
-   "why": "Предложение — shall I."
+   "why": "Предложение — shall I.",
+   "ref": "06.html#другие-способы-говорить-о-будущем:~:text=shall,go?%20—%20Пойдём"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "won't"
    ],
    "ru": "Не волнуйся, я никому не скажу.",
-   "why": "Обещание — will / won't."
+   "why": "Обещание — will / won't.",
+   "ref": "06.html#will-и-going-to-разница-на-практике:~:text=Обещание%2C%20предложение%20→%20will.,Никому%20не%20скажу"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "starts"
    ],
    "ru": "Фильм начинается в восемь вечера.",
-   "why": "Расписание — Present Simple."
+   "why": "Расписание — Present Simple.",
+   "ref": "06.html#present-simple-расписание-и-придаточные:~:text=Официальное%20расписание:%20The,в%20понедельник"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "'ll be lying"
    ],
    "ru": "Завтра в это время я буду лежать на пляже.",
-   "why": "Процесс в момент будущего — Future Continuous."
+   "why": "Процесс в момент будущего — Future Continuous.",
+   "ref": "06.html#основной-выбор:~:text=will%20be%20+%20V%2Ding,позже%20и%20скажу%20ему"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "'ll have finished"
    ],
    "ru": "К следующему году я закончу учёбу.",
-   "why": "К моменту в будущем — Future Perfect."
+   "why": "К моменту в будущем — Future Perfect.",
+   "ref": "06.html#основной-выбор:~:text=will%20have%20+%20V3,пятнице%20я%20закончу"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "'re going"
    ],
    "ru": "В июле мы едем в Италию. Билеты уже куплены.",
-   "why": "Договорённость — Present Continuous."
+   "why": "Договорённость — Present Continuous.",
+   "ref": "06.html#основной-выбор:~:text=Будет%20дождь.-,Present%20Continuous,Рим%20в%20пятницу"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "'re going to"
    ],
    "ru": "Осторожно! Упадёшь!",
-   "why": "Видно, что сейчас случится — going to."
+   "why": "Видно, что сейчас случится — going to.",
+   "ref": "06.html#will-и-going-to-разница-на-практике:~:text=Предсказание%20по%20признакам%20→,сейчас%20упадёт"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "'ll come"
    ],
    "ru": "Не уверен, но, может быть, приду позже.",
-   "why": "Неуверенный прогноз — will с maybe / probably."
+   "why": "Неуверенный прогноз — will с maybe / probably.",
+   "ref": "06.html#will-и-going-to-разница-на-практике:~:text=Предсказание%2Dмнение%2C%20предположение,сдаст%20экзамен"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "get"
    ],
    "ru": "Как только узнаю результаты, сообщу.",
-   "why": "As soon as — Present Simple."
+   "why": "As soon as — Present Simple.",
+   "ref": "06.html#present-simple-расписание-и-придаточные:~:text=После%20союзов%20времени%20и%20условия:,когда%20приеду"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "due"
    ],
    "ru": "Встреча должна начаться в девять.",
-   "why": "Be due to — по плану."
+   "why": "Be due to — по плану.",
+   "ref": "06.html#другие-способы-говорить-о-будущем:~:text=be%20due%20to%20+%20V,должен%20прибыть%20в%206"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "about"
    ],
    "ru": "Скорее, поезд вот-вот уйдёт.",
-   "why": "Be about to — вот-вот."
+   "why": "Be about to — вот-вот.",
+   "ref": "06.html#другие-способы-говорить-о-будущем:~:text=be%20about%20to%20+%20V,вот%2Dвот%20начнётся"
   },
   {
    "id": "form-001",
@@ -300,7 +318,8 @@
     "are you going to do"
    ],
    "ru": "Что ты делаешь в выходные?",
-   "why": "Планы — Continuous или going to."
+   "why": "Планы — Continuous или going to.",
+   "ref": "06.html#future-continuous-и-future-perfect:~:text=Мягче%2C%20чем%20Are%20you%20going%20to%20use"
   },
   {
    "id": "form-002",
@@ -311,7 +330,8 @@
     "will help"
    ],
    "ru": "Обещаю, я тебе помогу.",
-   "why": "Обещание — will."
+   "why": "Обещание — will.",
+   "ref": "06.html#основной-выбор:~:text=will%20+%20V,Думаю%2C%20будет%20дождь"
   },
   {
    "id": "form-003",
@@ -321,7 +341,8 @@
     "come"
    ],
    "ru": "Жди здесь, пока я не вернусь.",
-   "why": "Until — Present Simple."
+   "why": "Until — Present Simple.",
+   "ref": "06.html#present-simple-расписание-и-придаточные:~:text=Wait%20until%20he%20comes.%20—%20Подожди%2C%20пока%20он%20придёт"
   },
   {
    "id": "form-004",
@@ -332,7 +353,8 @@
     "will close"
    ],
    "ru": "Холодно. Я закрою окно.",
-   "why": "Решение сейчас — will."
+   "why": "Решение сейчас — will.",
+   "ref": "06.html#will-и-going-to-разница-на-практике:~:text=Решение%20на%20месте%20→%20will.%20The,телефон.%20—%20Я%20возьму"
   },
   {
    "id": "form-005",
@@ -345,7 +367,8 @@
     "is going to have"
    ],
    "ru": "В мае у неё родится ребёнок.",
-   "why": "Уже известно — going to или Continuous."
+   "why": "Уже известно — going to или Continuous.",
+   "ref": "06.html#will-и-going-to-разница-на-практике:~:text=Заранее%20принятое%20решение%20→,телефон%20(уже%20решил"
   },
   {
    "id": "form-006",
@@ -358,7 +381,8 @@
     "are having"
    ],
    "ru": "Не звони в семь — мы будем ужинать.",
-   "why": "Процесс в момент — Future Continuous; о договорённости можно и Present Continuous."
+   "why": "Процесс в момент — Future Continuous; о договорённости можно и Present Continuous.",
+   "ref": "06.html#future-continuous-и-future-perfect:~:text=Future%20Continuous%20(will%20be,сегодня%20вечером"
   },
   {
    "id": "translate-001",
@@ -372,7 +396,8 @@
     "I will phone you tomorrow.",
     "I'll give you a call tomorrow."
    ],
-   "why": "Обещание — will."
+   "why": "Обещание — will.",
+   "ref": "06.html#will-и-going-to-разница-на-практике:~:text=Обещание%2C%20предложение%20→%20will.,Никому%20не%20скажу"
   },
   {
    "id": "translate-002",
@@ -383,7 +408,8 @@
     "What are you going to do after work?",
     "What will you do after work?"
    ],
-   "why": "Планы — Continuous или going to."
+   "why": "Планы — Continuous или going to.",
+   "ref": "06.html#will-и-going-to-разница-на-практике:~:text=Заранее%20принятое%20решение%20→,телефон%20(уже%20решил"
   },
   {
    "id": "translate-003",
@@ -395,7 +421,8 @@
     "I'll come if I have time.",
     "I will come if I have time."
    ],
-   "why": "После if — Present Simple."
+   "why": "После if — Present Simple.",
+   "ref": "06.html#present-simple-расписание-и-придаточные:~:text=После%20союзов%20времени%20и%20условия:,когда%20приеду"
   }
  ]
 }

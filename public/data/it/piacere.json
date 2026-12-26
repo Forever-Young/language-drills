@@ -34,7 +34,8 @@
     "piace"
    ],
    "ru": "Я люблю пиццу.",
-   "why": "Подлежащее la pizza — ед. ч.: piace."
+   "why": "Подлежащее la pizza — ед. ч.: piace.",
+   "ref": "13.html#piacere:~:text=mi%20piace%20+%20ед.%20ч.%20/%20инфинитив,люблю%20читать"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "piacciono"
    ],
    "ru": "Мне нравятся итальянские фильмы.",
-   "why": "Подлежащее мн. ч. — piacciono."
+   "why": "Подлежащее мн. ч. — piacciono.",
+   "ref": "13.html#piacere:~:text=mi%20piacciono%20+%20мн.%20ч.,Я%20люблю%20кошек"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "piace"
    ],
    "ru": "Тебе нравится танцевать?",
-   "why": "С инфинитивом — всегда piace."
+   "why": "С инфинитивом — всегда piace.",
+   "ref": "13.html#piacere-с-инфинитивом-и-существительным:~:text=piace%20+%20инфинитив,Люблю%20читать"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "Ti"
    ],
    "ru": "Ты любишь кофе?",
-   "why": "Кому нравится — косвенное местоимение: ti."
+   "why": "Кому нравится — косвенное местоимение: ti.",
+   "ref": "13.html#пьячере:~:text=В%20итальянском%20Mi%20piacciono,le%2C%20ci%2C%20vi%2C%20gli"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "piace"
    ],
    "ru": "Марко нравится футбол.",
-   "why": "A Marco уже называет кому — местоимение gli не нужно."
+   "why": "A Marco уже называет кому — местоимение gli не нужно.",
+   "ref": "13.html#какие-местоимения-ставить:~:text=Gli%20piace%20il%20mare.%20—%20Ему%20нравится%20море"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "piace"
    ],
    "ru": "Марко не любит футбол.",
-   "why": "Подлежащее il calcio ед. ч.: non piace."
+   "why": "Подлежащее il calcio ед. ч.: non piace.",
+   "ref": "13.html#piacere:~:text=mi%20piace%20+%20ед.%20ч.%20/%20инфинитив,люблю%20читать"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "Le"
    ],
    "ru": "Ей нравится море.",
-   "why": "«Ей» — косвенное le."
+   "why": "«Ей» — косвенное le.",
+   "ref": "13.html#какие-местоимения-ставить:~:text=Косвенное%20дополнение:%20mi%2C%20ti%2C,ci%2C%20vi%2C%20gli%20(им"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "me"
    ],
    "ru": "Мне нравится джаз, а тебе?",
-   "why": "После a — ударное местоимение: a me."
+   "why": "После a — ударное местоимение: a me.",
+   "ref": "13.html#двойные-местоимения:~:text=Ударное%20и%20безударное%20местоимение,языке%20избыточно"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "è piaciuta"
    ],
    "ru": "Мне очень понравился праздник.",
-   "why": "Piacere — essere, согласуется с la festa."
+   "why": "Piacere — essere, согласуется с la festa.",
+   "ref": "13.html#piacere:~:text=La%20pizza%20mi%20è%20piaciuta.%20—%20Фильм%20мне%20понравился"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "sono piaciuti"
    ],
    "ru": "Нам понравились твои друзья.",
-   "why": "Согласование с подлежащим i tuoi amici."
+   "why": "Согласование с подлежащим i tuoi amici.",
+   "ref": "13.html#piacere:~:text=I%20film%20mi%20sono%20piaciuti"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "manchi"
    ],
    "ru": "Я так по тебе скучаю!",
-   "why": "Mancare: тот, по кому скучают, — подлежащее: tu manchi a me."
+   "why": "Mancare: тот, по кому скучают, — подлежащее: tu manchi a me.",
+   "ref": "13.html#ловушки:~:text=Mi%20manchi%20—%20«я%20скучаю%20по%20тебе»,кому%20скучают"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "mancano"
    ],
    "ru": "Ты скучаешь по родителям?",
-   "why": "Подлежащее i tuoi genitori → mancano."
+   "why": "Подлежащее i tuoi genitori → mancano.",
+   "ref": "13.html#больше-глаголов-типа-piacere:~:text=Mi%20mancano%20due%20euro"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "serve"
    ],
    "ru": "Мне нужна ручка.",
-   "why": "Servire «быть нужным» — как piacere: una penna serve a me."
+   "why": "Servire «быть нужным» — как piacere: una penna serve a me.",
+   "ref": "13.html#глаголы-той-же-модели:~:text=mi%20serve%20X"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "vogliono"
    ],
    "ru": "Чтобы доехать, нужно два часа.",
-   "why": "Volerci согласуется с тем, что нужно: ci vogliono due ore."
+   "why": "Volerci согласуется с тем, что нужно: ci vogliono due ore.",
+   "ref": "08.html#volere-желание-и-вежливость:~:text=Volerci%20(«требоваться»):%20Ci,См.%20раздел%2023"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "bastano"
    ],
    "ru": "Мне хватит пяти минут.",
-   "why": "Bastare согласуется с cinque minuti — мн. ч."
+   "why": "Bastare согласуется с cinque minuti — мн. ч.",
+   "ref": "13.html#глаголы-той-же-модели:~:text=нужна%20ручка.-,bastare,Мне%20хватит%20евро"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "piaci"
    ],
    "ru": "Ты мне не нравишься.",
-   "why": "Нравится «ты» — подлежащее tu: piaci."
+   "why": "Нравится «ты» — подлежащее tu: piaci.",
+   "ref": "13.html#piacere:~:text=Люблю%20человека»%20—%20Amo%20Maria,мне%20нравится"
   },
   {
    "id": "form-001",
@@ -269,7 +285,8 @@
     "piacciono"
    ],
    "ru": "Дети любят сладкое.",
-   "why": "Подлежащее i dolci — мн. ч."
+   "why": "Подлежащее i dolci — мн. ч.",
+   "ref": "13.html#piacere:~:text=mi%20piacciono%20+%20мн.%20ч.,Я%20люблю%20кошек"
   },
   {
    "id": "form-002",
@@ -279,7 +296,8 @@
     "serve"
    ],
    "ru": "Что тебе нужно?",
-   "why": "Che cosa — ед. ч.: serve."
+   "why": "Che cosa — ед. ч.: serve.",
+   "ref": "13.html#больше-глаголов-типа-piacere:~:text=хватает%20двух%20евро.-,servire,нужна%20помощь"
   },
   {
    "id": "form-003",
@@ -289,7 +307,8 @@
     "mancano"
    ],
    "ru": "Нам осталось ещё два дня.",
-   "why": "Mancare «оставаться (до чего-то)» согласуется с due giorni."
+   "why": "Mancare «оставаться (до чего-то)» согласуется с due giorni.",
+   "ref": "13.html#больше-глаголов-типа-piacere:~:text=Mi%20mancano%20due%20euro"
   },
   {
    "id": "form-004",
@@ -299,7 +318,8 @@
     "è piaciuto"
    ],
    "ru": "Вчера мне очень понравился концерт.",
-   "why": "Passato prossimo с essere, согласование с il concerto."
+   "why": "Passato prossimo с essere, согласование с il concerto.",
+   "ref": "13.html#piacere:~:text=Passato%20prossimo%20с%20essere%20(согласуется,mi%20è%20piaciuto"
   },
   {
    "id": "form-005",
@@ -310,7 +330,8 @@
     "piacciono"
    ],
    "ru": "Вам понравились фотографии?",
-   "why": "Le foto (ж. р. мн. ч.) → sono piaciute; в настоящем — piacciono."
+   "why": "Le foto (ж. р. мн. ч.) → sono piaciute; в настоящем — piacciono.",
+   "ref": "13.html#piacere-формы-и-время"
   },
   {
    "id": "form-006",
@@ -320,7 +341,8 @@
     "piacerebbe"
    ],
    "ru": "Я бы хотел поехать в Италию.",
-   "why": "Мечта — condizionale piacerebbe."
+   "why": "Мечта — condizionale piacerebbe.",
+   "ref": "13.html#piacere-формы-и-время:~:text=Мне%20понравится.-,condizionale,/%20хотелось%20бы"
   },
   {
    "id": "form-007",
@@ -330,7 +352,8 @@
     "bastano"
    ],
    "ru": "Мне не хватает денег.",
-   "why": "I soldi — мн. ч."
+   "why": "I soldi — мн. ч.",
+   "ref": "13.html#piacere:~:text=mi%20piacciono%20+%20мн.%20ч.,Я%20люблю%20кошек"
   },
   {
    "id": "translate-001",
@@ -340,7 +363,8 @@
     "Mi piace questa città.",
     "Questa città mi piace."
    ],
-   "why": "Подлежащее — город, ед. ч."
+   "why": "Подлежащее — город, ед. ч.",
+   "ref": "13.html#piacere:~:text=mi%20piace%20+%20ед.%20ч.%20/%20инфинитив,люблю%20читать"
   },
   {
    "id": "translate-002",
@@ -350,7 +374,8 @@
     "Ci piacciono i film.",
     "A noi piacciono i film."
    ],
-   "why": "Подлежащее мн. ч.: piacciono."
+   "why": "Подлежащее мн. ч.: piacciono.",
+   "ref": "13.html#piacere:~:text=mi%20piacciono%20+%20мн.%20ч.,Я%20люблю%20кошек"
   },
   {
    "id": "translate-003",
@@ -360,7 +385,8 @@
     "Mi piaci.",
     "Tu mi piaci."
    ],
-   "why": "Подлежащее tu."
+   "why": "Подлежащее tu.",
+   "ref": "13.html#piacere:~:text=Люблю%20человека»%20—%20Amo%20Maria,мне%20нравится"
   },
   {
    "id": "translate-004",
@@ -371,7 +397,8 @@
     "Mi serve del tempo.",
     "Ho bisogno di tempo."
    ],
-   "why": "Servire или avere bisogno di."
+   "why": "Servire или avere bisogno di.",
+   "ref": "13.html#глаголы-той-же-модели:~:text=хватает%20времени.-,servire,Мне%20нужна%20ручка"
   }
  ]
 }

@@ -34,7 +34,8 @@
     "Scusi"
    ],
    "ru": "Извините, вы не знаете, где вокзал?",
-   "why": "Sa — форма Lei, поэтому scusi."
+   "why": "Sa — форма Lei, поэтому scusi.",
+   "ref": "48.html#извинения-и-сожаление:~:text=Scusa.%20/%20Scusi.%20/%20Scusate.,место%20свободно"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "Mi dispiace"
    ],
    "ru": "Мне жаль, билеты кончились.",
-   "why": "Отказ и сочувствие — mi dispiace."
+   "why": "Отказ и сочувствие — mi dispiace.",
+   "ref": "48.html#извинения-и-сожаление:~:text=Mi%20dispiace.,билеты%20кончились"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "Permesso"
    ],
    "ru": "Разрешите, я выхожу.",
-   "why": "Чтобы пройти — permesso."
+   "why": "Чтобы пройти — permesso.",
+   "ref": "48.html#извинения-и-сожаление:~:text=Permesso.,Разрешите%2C%20я%20выхожу"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "per"
    ],
    "ru": "Извините за опоздание.",
-   "why": "Scusare per + существительное."
+   "why": "Scusare per + существительное.",
+   "ref": "48.html#извинения-и-сожаление:~:text=scusa%20/%20scusi%20per%20+%20существительное,за%20опоздание"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "possa"
    ],
    "ru": "Жаль, что ты не сможешь прийти.",
-   "why": "Mi dispiace che + congiuntivo."
+   "why": "Mi dispiace che + congiuntivo.",
+   "ref": "48.html#извинения-и-сожаление:~:text=mi%20dispiace%20che%20+%20congiuntivo,сможешь%20прийти"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "disturbo"
    ],
    "ru": "Извини, что беспокою.",
-   "why": "Scusa se + Indicativo."
+   "why": "Scusa se + Indicativo.",
+   "ref": "48.html#извинения-и-сожаление:~:text=scusa%20se%20+%20Indicativo,что%20беспокою"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "pentito"
    ],
    "ru": "Я пожалел, что продал его.",
-   "why": "Pentirsi di — жалеть о своём поступке."
+   "why": "Pentirsi di — жалеть о своём поступке.",
+   "ref": "48.html#извинения-и-сожаление:~:text=Mi%20sono%20pentito%20di%20averlo%20venduto.,своём%20поступке"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "Non fa niente"
    ],
    "ru": "Я тебя задел? — Ничего страшного!",
-   "why": "Ответ на извинение — non fa niente."
+   "why": "Ответ на извинение — non fa niente.",
+   "ref": "48.html#извинения-и-сожаление:~:text=Ответить%20на%20извинение:%20Non,Не%20переживай"
   },
   {
    "id": "form-001",
@@ -149,7 +157,8 @@
     "dovuto"
    ],
    "ru": "Надо было тебя послушать.",
-   "why": "Avrei dovuto + инфинитив — упрёк себе."
+   "why": "Avrei dovuto + инфинитив — упрёк себе.",
+   "ref": "48.html#извинения-и-сожаление:~:text=Avrei%20dovuto%20ascoltarti.%20—%20Надо%20было%20тебя%20послушать"
   },
   {
    "id": "form-002",
@@ -159,7 +168,8 @@
     "avessi"
    ],
    "ru": "Если бы я только знал!",
-   "why": "Se + congiuntivo trapassato: avessi saputo."
+   "why": "Se + congiuntivo trapassato: avessi saputo.",
+   "ref": "48.html#извинения-и-сожаление:~:text=Se%20solo%20l’avessi%20saputo!%20—%20Если%20бы%20я%20только%20знал"
   },
   {
    "id": "form-003",
@@ -169,7 +179,8 @@
     "di"
    ],
    "ru": "Жаль, что я тебя не предупредил.",
-   "why": "Mi dispiace di + инфинитив."
+   "why": "Mi dispiace di + инфинитив.",
+   "ref": "48.html#извинения-и-сожаление:~:text=mi%20dispiace%20di%20+%20infinito,не%20предупредил"
   },
   {
    "id": "translate-001",
@@ -181,7 +192,8 @@
     "Ti chiedo scusa per ieri.",
     "Perdonami per ieri."
    ],
-   "why": "Scusa per + существительное или наречие."
+   "why": "Scusa per + существительное или наречие.",
+   "ref": "48.html#извинения-и-сожаление:~:text=Chiedo%20scusa.,за%20вчерашнее"
   },
   {
    "id": "translate-002",
@@ -192,7 +204,8 @@
     "Mi dispiace tanto.",
     "Mi dispiace davvero."
    ],
-   "why": "Искреннее сожаление — mi dispiace."
+   "why": "Искреннее сожаление — mi dispiace.",
+   "ref": "48.html#извинения-и-сожаление:~:text=Mi%20dispiace.,билеты%20кончились"
   }
  ]
 }

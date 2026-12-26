@@ -6,6 +6,7 @@
     "dev": "wrangler dev",
     "db:local": "wrangler d1 migrations apply drills --local",
     "check": "node --check src/worker.js && node --check src/mail.js && node --check src/reports.js && node --check src/apple.js && node --check src/seo.js && node --check public/app.js && node scripts/check-data.mjs",
+    "check:refs": "node scripts/check-refs.mjs",
     "deploy": "wrangler deploy"
   },
   "devDependencies": {

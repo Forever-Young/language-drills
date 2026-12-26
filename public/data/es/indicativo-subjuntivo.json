@@ -33,7 +33,8 @@
     "tiene"
    ],
    "ru": "Думаю, Ана права.",
-   "why": "Утвердительное мнение (creo que, pienso que) — Indicativo."
+   "why": "Утвердительное мнение (creo que, pienso que) — Indicativo.",
+   "ref": "13.html#сообщаю-думаю-сомневаюсь-или-реагирую:~:text=Думаю%2C%20что%20магазин%20открыт,утверждает%20открытость"
   },
   {
    "id": "choose-002",
@@ -47,7 +48,8 @@
     "tenga"
    ],
    "ru": "Не думаю, что Ана права.",
-   "why": "Отрицание мнения — Subjuntivo."
+   "why": "Отрицание мнения — Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Отрицание%20мнения,пойдёт%20дождь"
   },
   {
    "id": "choose-003",
@@ -61,7 +63,8 @@
     "digas"
    ],
    "ru": "Я хочу, чтобы ты сказал мне правду.",
-   "why": "Желание о другом человеке (querer que) — Subjuntivo."
+   "why": "Желание о другом человеке (querer que) — Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Желание,тебе%20понравится"
   },
   {
    "id": "choose-004",
@@ -75,7 +78,8 @@
     "saber"
    ],
    "ru": "Я хочу знать правду.",
-   "why": "Если подлежащее то же (я хочу — я знаю), нужен инфинитив, без que."
+   "why": "Если подлежащее то же (я хочу — я знаю), нужен инфинитив, без que.",
+   "ref": "13.html#хочу-прошу-советую-чей-это-поступок:~:text=Сам%20хочу%20уйти%20/%20хочу%20твоего,чтобы%20ты%20ушёл"
   },
   {
    "id": "choose-005",
@@ -89,7 +93,8 @@
     "vives"
    ],
    "ru": "Я знаю, что ты живёшь в Валенсии.",
-   "why": "Знание, факт — Indicativo."
+   "why": "Знание, факт — Indicativo.",
+   "ref": "13.html#сообщаю-думаю-сомневаюсь-или-реагирую:~:text=Сообщаю%20факт%20или%20рад%20ему,задача%20разная"
   },
   {
    "id": "choose-006",
@@ -103,7 +108,8 @@
     "llegue"
    ],
    "ru": "Когда приду домой, позвоню тебе.",
-   "why": "Cuando о будущем — Subjuntivo."
+   "why": "Cuando о будущем — Subjuntivo.",
+   "ref": "13.html#когда-пока-как-только-привычка-или-ещё-ожидаемое-событие:~:text=Cuando%20llegue%20a%20casa%2C%20te%20llamo,придаточном%20времени"
   },
   {
    "id": "choose-007",
@@ -117,7 +123,8 @@
     "llego"
    ],
    "ru": "Когда я прихожу домой, я всегда принимаю душ.",
-   "why": "Cuando о привычке (всегда так бывает) — Indicativo."
+   "why": "Cuando о привычке (всегда так бывает) — Indicativo.",
+   "ref": "13.html#когда-пока-как-только-привычка-или-ещё-ожидаемое-событие:~:text=Cuando%20llego%20a%20casa%2C%20me%20ducho.,привычка%2C%20Indicativo"
   },
   {
    "id": "choose-008",
@@ -131,7 +138,8 @@
     "entiendas"
    ],
    "ru": "Объясняю, чтобы ты понял.",
-   "why": "Para que — всегда Subjuntivo."
+   "why": "Para que — всегда Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=они%20опаздывают.-,Цель,чтобы%20ты%20понял"
   },
   {
    "id": "choose-009",
@@ -145,7 +153,8 @@
     "estés"
    ],
    "ru": "Я рад, что у тебя всё хорошо.",
-   "why": "Эмоция по поводу (me alegro de que, me molesta que) — Subjuntivo, даже если это факт."
+   "why": "Эмоция по поводу (me alegro de que, me molesta que) — Subjuntivo, даже если это факт.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Эмоция%20и%20оценка,они%20опаздывают"
   },
   {
    "id": "choose-010",
@@ -159,7 +168,8 @@
     "hay"
    ],
    "ru": "Правда, что пробок много.",
-   "why": "Es verdad que, es cierto que, está claro que — утверждение факта: Indicativo."
+   "why": "Es verdad que, es cierto que, está claro que — утверждение факта: Indicativo.",
+   "ref": "13.html#сообщаю-думаю-сомневаюсь-или-реагирую:~:text=Возможность%20или%20факт,Правда%2C%20он%20дома"
   },
   {
    "id": "choose-011",
@@ -173,7 +183,8 @@
     "llueva"
    ],
    "ru": "Возможно, позже пойдёт дождь.",
-   "why": "Es posible que, puede que — Subjuntivo."
+   "why": "Es posible que, puede que — Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Сомнение%20и%20возможность,придёт%20Пабло"
   },
   {
    "id": "choose-012",
@@ -187,7 +198,8 @@
     "tenga"
    ],
    "ru": "Ищу квартиру с террасой (какую-нибудь).",
-   "why": "Неизвестный, ещё не найденный предмет — Subjuntivo."
+   "why": "Неизвестный, ещё не найденный предмет — Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Неизвестный%20или%20несуществующий,не%20знаю%20какую"
   },
   {
    "id": "choose-013",
@@ -201,7 +213,8 @@
     "tiene"
    ],
    "ru": "Я живу в квартире с террасой.",
-   "why": "Конкретный, существующий предмет — Indicativo."
+   "why": "Конкретный, существующий предмет — Indicativo.",
+   "ref": "13.html#ищу-кого-нибудь-или-говорю-о-знакомом-человеке:~:text=El%20piso%20que%20tiene%20terraza%20es,(требование%20к%20варианту"
   },
   {
    "id": "choose-014",
@@ -215,7 +228,8 @@
     "estoy"
    ],
    "ru": "Хотя я устал, я пойду.",
-   "why": "Aunque + Indicativo — факт: я действительно устал."
+   "why": "Aunque + Indicativo — факт: я действительно устал.",
+   "ref": "13.html#aunque-quizá-и-ojalá-небольшая-смена-подачи:~:text=Aunque%20está%20lloviendo%2C%20voy,сообщаю%20о%20дожде"
   },
   {
    "id": "choose-015",
@@ -229,7 +243,8 @@
     "llueva"
    ],
    "ru": "Даже если завтра будет дождь, мы пойдём на пляж.",
-   "why": "Aunque + Subjuntivo — «даже если», неизвестно, будет ли."
+   "why": "Aunque + Subjuntivo — «даже если», неизвестно, будет ли.",
+   "ref": "13.html#aunque-quizá-и-ojalá-небольшая-смена-подачи:~:text=Aunque%20llueva%2C%20voy%20a%20salir.%20—%20Даже%20если%20будет%20дождь%2C%20я%20выйду"
   },
   {
    "id": "choose-016",
@@ -243,7 +258,8 @@
     "sepa"
    ],
    "ru": "Позвоню, как только что-нибудь узнаю.",
-   "why": "En cuanto, hasta que, después de que о будущем — Subjuntivo."
+   "why": "En cuanto, hasta que, después de que о будущем — Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Ещё%20не%20наступившее%20событие,приедешь%2C%20дай%20знать"
   },
   {
    "id": "choose-017",
@@ -257,7 +273,8 @@
     "es"
    ],
    "ru": "Мне кажется, это хорошая идея.",
-   "why": "Me parece que — мнение: Indicativo."
+   "why": "Me parece que — мнение: Indicativo.",
+   "ref": "13.html#сообщаю-думаю-сомневаюсь-или-реагирую:~:text=Мнение%20и%20реакция%20собеседника,от%20конструкции"
   },
   {
    "id": "choose-018",
@@ -271,7 +288,8 @@
     "sea"
    ],
    "ru": "Не думаю, что это хорошая идея.",
-   "why": "С отрицанием — Subjuntivo."
+   "why": "С отрицанием — Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Отрицание%20мнения,пойдёт%20дождь"
   },
   {
    "id": "choose-019",
@@ -285,7 +303,8 @@
     "ayudes"
    ],
    "ru": "Мне нужно, чтобы ты мне помог.",
-   "why": "Necesitar que — Subjuntivo."
+   "why": "Necesitar que — Subjuntivo.",
+   "ref": "13.html#хочу-прошу-советую-чей-это-поступок:~:text=Мне%20нужно%20отдохнуть%20/%20нужен,ответил%20сегодня"
   },
   {
    "id": "choose-020",
@@ -299,7 +318,8 @@
     "va"
    ],
    "ru": "Я уверен, что он придёт.",
-   "why": "Уверенность — Indicativo."
+   "why": "Уверенность — Indicativo.",
+   "ref": "13.html#сообщаю-думаю-сомневаюсь-или-реагирую:~:text=Уверен%20или%20сомневаюсь%20в%20приходе,Сомневаюсь%2C%20что%20придёт"
   },
   {
    "id": "choose-021",
@@ -313,7 +333,8 @@
     "tengas"
    ],
    "ru": "Удачи тебе (пусть тебе повезёт).",
-   "why": "Ojalá — всегда Subjuntivo."
+   "why": "Ojalá — всегда Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Желание,тебе%20понравится"
   },
   {
    "id": "choose-022",
@@ -327,7 +348,8 @@
     "sea"
    ],
    "ru": "Не то чтобы он был плохой, но я предпочитаю другой.",
-   "why": "No es que — отрицание причины или оценки: Subjuntivo."
+   "why": "No es que — отрицание причины или оценки: Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Отрицание%20мнения,пойдёт%20дождь"
   },
   {
    "id": "choose-023",
@@ -341,7 +363,8 @@
     "hable"
    ],
    "ru": "Меня раздражает, что люди так громко говорят.",
-   "why": "Оценка и эмоция — Subjuntivo."
+   "why": "Оценка и эмоция — Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Эмоция%20и%20оценка,они%20опаздывают"
   },
   {
    "id": "choose-024",
@@ -355,7 +378,8 @@
     "hará"
    ],
    "ru": "Думаю, завтра будет солнечно.",
-   "why": "Утвердительное мнение о будущем — Futuro de Indicativo."
+   "why": "Утвердительное мнение о будущем — Futuro de Indicativo.",
+   "ref": "13.html#сообщаю-думаю-сомневаюсь-или-реагирую:~:text=Думаю%2C%20что%20магазин%20открыт,утверждает%20открытость"
   },
   {
    "id": "form-001",
@@ -365,7 +389,8 @@
     "vengas"
    ],
    "ru": "Нужно, чтобы ты пришёл завтра.",
-   "why": "Es necesario que — Subjuntivo: vengas."
+   "why": "Es necesario que — Subjuntivo: vengas.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Эмоция%20и%20оценка,они%20опаздывают"
   },
   {
    "id": "form-002",
@@ -375,7 +400,8 @@
     "está"
    ],
    "ru": "Думаю, она в офисе.",
-   "why": "Creo que — Indicativo."
+   "why": "Creo que — Indicativo.",
+   "ref": "13.html#сообщаю-думаю-сомневаюсь-или-реагирую:~:text=Думаю%2C%20что%20магазин%20открыт,утверждает%20открытость"
   },
   {
    "id": "form-003",
@@ -385,7 +411,8 @@
     "vuelva"
    ],
    "ru": "Жди здесь, пока я не вернусь.",
-   "why": "Hasta que о будущем — Subjuntivo."
+   "why": "Hasta que о будущем — Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Ещё%20не%20наступившее%20событие,приедешь%2C%20дай%20знать"
   },
   {
    "id": "form-004",
@@ -395,7 +422,8 @@
     "sepa"
    ],
    "ru": "Сомневаюсь, что он умеет готовить.",
-   "why": "Dudar que — Subjuntivo."
+   "why": "Dudar que — Subjuntivo.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Сомнение%20и%20возможность,придёт%20Пабло"
   },
   {
    "id": "translate-001",
@@ -406,7 +434,8 @@
     "No creo que sea cierto.",
     "No pienso que sea verdad."
    ],
-   "why": "No creo que + Subjuntivo: sea."
+   "why": "No creo que + Subjuntivo: sea.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Отрицание%20мнения,пойдёт%20дождь"
   },
   {
    "id": "translate-002",
@@ -416,7 +445,8 @@
     "Cuando estés en Madrid, llámame.",
     "Llámame cuando estés en Madrid."
    ],
-   "why": "Cuando о будущем — Subjuntivo: estés."
+   "why": "Cuando о будущем — Subjuntivo: estés.",
+   "ref": "13.html#поводы-для-subjuntivo:~:text=Ещё%20не%20наступившее%20событие,приедешь%2C%20дай%20знать"
   },
   {
    "id": "translate-003",
@@ -427,7 +457,8 @@
     "Me alegra que estés aquí.",
     "Me alegro de que estés acá."
    ],
-   "why": "Me alegro de que + Subjuntivo."
+   "why": "Me alegro de que + Subjuntivo.",
+   "ref": "13.html#два-решения-сначала-смысл-затем-форма:~:text=Событие%20при%20этом%20может%20быть,действительно%20здесь"
   },
   {
    "id": "choose-025",
@@ -442,7 +473,8 @@
     "haga"
    ],
    "ru": "Пока солнечно, будем есть на улице.",
-   "why": "Mientras о сроке в будущем — Subjuntivo."
+   "why": "Mientras о сроке в будущем — Subjuntivo.",
+   "ref": "13.html#когда-пока-как-только-привычка-или-ещё-ожидаемое-событие:~:text=Mientras%20estés%20aquí%2C%20puedes,будущий%20период"
   },
   {
    "id": "choose-026",
@@ -457,7 +489,8 @@
     "conduces"
    ],
    "ru": "Пока ты ведёшь машину, я смотрю карту.",
-   "why": "Два действия идут одновременно — Indicativo."
+   "why": "Два действия идут одновременно — Indicativo.",
+   "ref": "13.html#когда-пока-как-только-привычка-или-ещё-ожидаемое-событие:~:text=Mientras%20cocinas%2C%20pongo%20la,происходящее"
   },
   {
    "id": "choose-027",
@@ -472,7 +505,8 @@
     "llueva"
    ],
    "ru": "Пойдём пешком, если только не будет дождя.",
-   "why": "После a menos que — всегда Subjuntivo."
+   "why": "После a menos que — всегда Subjuntivo.",
+   "ref": "62.html#шпаргалка-subjuntivo:~:text=antes%20de%20que%2C%20sin%20que%2C%20a%20menos,не%20пошёл%20дождь"
   }
  ]
 }

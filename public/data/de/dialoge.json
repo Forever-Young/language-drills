@@ -37,7 +37,8 @@
     "Ich hätte gern einen Cappuccino."
    ],
    "ru": "Официантка: Что будете?",
-   "why": "Ich hätte gern — обычная формула заказа."
+   "why": "Ich hätte gern — обычная формула заказа.",
+   "ref": "44.html#в-кафе-и-ресторане:~:text=Заказ,воды%2C%20пожалуйста"
   },
   {
    "id": "cafe-002",
@@ -52,7 +53,8 @@
     "Nein danke, das wär's."
    ],
    "ru": "Продавец: Что-нибудь ещё?",
-   "why": "Das wär's — «это всё». Es reicht mir jetzt! — «с меня хватит!»."
+   "why": "Das wär's — «это всё». Es reicht mir jetzt! — «с меня хватит!».",
+   "ref": "44.html#в-кафе-и-ресторане"
   },
   {
    "id": "cafe-003",
@@ -66,7 +68,8 @@
    "a": [
     "Zahlen, bitte!"
    ],
-   "why": "Zahlen, bitte или Die Rechnung, bitte. Konto — счёт в банке."
+   "why": "Zahlen, bitte или Die Rechnung, bitte. Konto — счёт в банке.",
+   "ref": "44.html#в-кафе-и-ресторане:~:text=Счёт,Сдачи%20не%20надо"
   },
   {
    "id": "cafe-004",
@@ -81,7 +84,8 @@
     "Getrennt, bitte."
    ],
    "ru": "Официант: Вместе или раздельно?",
-   "why": "Getrennt — раздельно."
+   "why": "Getrennt — раздельно.",
+   "ref": "44.html#в-кафе-и-ресторане:~:text=Счёт,Сдачи%20не%20надо"
   },
   {
    "id": "cafe-005",
@@ -95,7 +99,8 @@
    "a": [
     "Haben Sie das eine Nummer größer?"
    ],
-   "why": "Eine Nummer größer — «на размер больше»."
+   "why": "Eine Nummer größer — «на размер больше».",
+   "ref": "44.html#одежда-размер-примерка-возврат:~:text=Haben%20Sie%20das%20eine%20Nummer%20größer,больше%20/%20меньше"
   },
   {
    "id": "arzt-001",
@@ -110,7 +115,8 @@
     "Ich habe seit gestern Halsschmerzen."
    ],
    "ru": "Врач: Что вас беспокоит?",
-   "why": "Was fehlt Ihnen? — вопрос врача, буквально «чего вам не хватает»."
+   "why": "Was fehlt Ihnen? — вопрос врача, буквально «чего вам не хватает».",
+   "ref": "44.html#у-врача-и-в-аптеке:~:text=Ich%20habe%20Kopfschmerzen%20/%20Bauchschmerzen,живот%20/%20горло"
   },
   {
    "id": "arzt-002",
@@ -125,7 +131,8 @@
     "Ja, gegen Penizillin."
    ],
    "ru": "Врач: У вас есть на что-нибудь аллергия?",
-   "why": "Allergisch gegen + Akkusativ."
+   "why": "Allergisch gegen + Akkusativ.",
+   "ref": "44.html#у-врача-и-в-аптеке:~:text=Ich%20bin%20allergisch%20gegen%20…%20—%20У%20меня%20аллергия%20на"
   },
   {
    "id": "arzt-003",
@@ -140,7 +147,8 @@
     "Ja, um halb elf."
    ],
    "ru": "Служащая: Вы записаны?",
-   "why": "Halb elf — 10:30, то есть «половина одиннадцатого»."
+   "why": "Halb elf — 10:30, то есть «половина одиннадцатого».",
+   "ref": "44.html#у-врача-и-в-аптеке:~:text=Ich%20habe%20einen%20Termin%20um%20zehn%20Uhr.%20—%20У%20меня%20запись%20на%20десять"
   },
   {
    "id": "arzt-004",
@@ -155,7 +163,8 @@
     "Ja, die Heizung funktioniert nicht."
    ],
    "ru": "Хозяин: Проблема с квартирой?",
-   "why": "О технике — funktionieren."
+   "why": "О технике — funktionieren.",
+   "ref": "44.html#жильё:~:text=Die%20Heizung%20funktioniert%20nicht.%20—%20Не%20работает%20отопление"
   },
   {
    "id": "freunde-001",
@@ -170,7 +179,8 @@
     "Guten Tag, hier ist Pawel Orlow. Ist Jana da?"
    ],
    "ru": "Леман слушает?",
-   "why": "В Германии отвечают фамилией; представляются: hier ist…"
+   "why": "В Германии отвечают фамилией; представляются: hier ist…",
+   "ref": "44.html#по-телефону:~:text=Представиться,Mein%20Name%20ist"
   },
   {
    "id": "freunde-002",
@@ -185,7 +195,8 @@
     "Samstag geht's leider nicht. Passt dir Sonntag?"
    ],
    "ru": "Увидимся в субботу?",
-   "why": "Passt dir…? — «тебе подходит?»."
+   "why": "Passt dir…? — «тебе подходит?».",
+   "ref": "11.html#перевёртыши-кто-подлежащее-у-gefallen-fehlen-schmecken:~:text=Мне%20подходит%20в%20пятницу."
   },
   {
    "id": "freunde-003",
@@ -200,7 +211,8 @@
     "Ja, gern! Um wie viel Uhr?"
    ],
    "ru": "Не хочешь сходить в кино?",
-   "why": "Lust haben — хотеть; lustig — весёлый."
+   "why": "Lust haben — хотеть; lustig — весёлый.",
+   "ref": "44.html#приглашения-предложения:~:text=Hast%20du%20Lust%2C%20ins%20Kino%20zu%20gehen?%20—%20Хочешь%20пойти%20в%20кино"
   },
   {
    "id": "freunde-004",
@@ -215,7 +227,8 @@
     "Doch, ich komme!"
    ],
    "ru": "Ты сегодня не придёшь?",
-   "why": "Возразить на отрицание — doch."
+   "why": "Возразить на отрицание — doch.",
+   "ref": "57.html#ошибки-предлоги:~:text=Dativ:%20раздел%C2%A034.-,48,doch:%20раздел%C2%A018"
   },
   {
    "id": "freunde-005",
@@ -230,7 +243,8 @@
     "Gern geschehen!"
    ],
    "ru": "Большое спасибо за всё!",
-   "why": "Gern geschehen — «не за что»."
+   "why": "Gern geschehen — «не за что».",
+   "ref": "37.html#просьба-благодарность-извинение:~:text=Ответ,Nichts%20zu%20danken"
   }
  ]
 }

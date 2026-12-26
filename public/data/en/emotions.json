@@ -31,7 +31,8 @@
     "bored"
    ],
    "ru": "Мне скучно. Давай чем-нибудь займёмся.",
-   "why": "Чувство — -ed, причина — -ing."
+   "why": "Чувство — -ed, причина — -ing.",
+   "ref": "60.html#злость:~:text=Прилагательные%20на%20%2Ded%20говорят,Это%20раздражает"
   },
   {
    "id": "choose-002",
@@ -46,7 +47,8 @@
     "boring"
    ],
    "ru": "Фильм был очень скучный.",
-   "why": "То, что вызывает скуку, — boring."
+   "why": "То, что вызывает скуку, — boring.",
+   "ref": "15.html#причастие-как-определение:~:text=(испытывающий)-,boring,bored"
   },
   {
    "id": "choose-003",
@@ -61,7 +63,8 @@
     "seeing"
    ],
    "ru": "Жду встречи с тобой.",
-   "why": "Look forward to + -ing."
+   "why": "Look forward to + -ing.",
+   "ref": "60.html#радость:~:text=После%20look%20forward%20to%20стоит,встречи%20с%20тобой"
   },
   {
    "id": "choose-004",
@@ -76,7 +79,8 @@
     "of"
    ],
    "ru": "Мне надоело ждать.",
-   "why": "Tired of."
+   "why": "Tired of.",
+   "ref": "60.html#надоело:~:text=I’m%20tired%20of%20waiting.%20—%20Мне%20надоело%20ждать"
   },
   {
    "id": "choose-005",
@@ -91,7 +95,8 @@
     "with"
    ],
    "ru": "Мне надоела эта погода.",
-   "why": "Fed up with."
+   "why": "Fed up with.",
+   "ref": "60.html#надоело:~:text=I’m%20fed%20up%20with%20him.%20—%20Он%20мне%20надоел"
   },
   {
    "id": "choose-006",
@@ -106,7 +111,8 @@
     "of"
    ],
    "ru": "Я тобой горжусь.",
-   "why": "Proud of."
+   "why": "Proud of.",
+   "ref": "60.html#облегчение:~:text=I’m%20proud%20of%20you.%20—%20Я%20тобой%20горжусь"
   },
   {
    "id": "choose-007",
@@ -121,7 +127,8 @@
     "of"
    ],
    "ru": "Я боюсь собак.",
-   "why": "Scared of, afraid of."
+   "why": "Scared of, afraid of.",
+   "ref": "60.html#страх:~:text=I’m%20scared%20of%20dogs.%20—%20Я%20боюсь%20собак"
   },
   {
    "id": "choose-008",
@@ -136,7 +143,8 @@
     "nerves"
    ],
    "ru": "Он действует мне на нервы.",
-   "why": "Get on someone's nerves."
+   "why": "Get on someone's nerves.",
+   "ref": "60.html#злость:~:text=He%20gets%20on%20my%20nerves.%20—%20Он%20действует%20мне%20на%20нервы"
   },
   {
    "id": "reply-001",
@@ -150,7 +158,8 @@
    "a": [
     "That's great, I'm so happy for you!"
    ],
-   "why": "What a shame — «как жаль»."
+   "why": "What a shame — «как жаль».",
+   "ref": "60.html#радость"
   },
   {
    "id": "reply-002",
@@ -164,7 +173,8 @@
    "a": [
     "What a relief!"
    ],
-   "why": "«Какое облегчение!» How dare you — «как ты смеешь»."
+   "why": "«Какое облегчение!» How dare you — «как ты смеешь».",
+   "ref": "60.html#облегчение:~:text=What%20a%20relief!%20—%20Какое%20облегчение"
   },
   {
    "id": "reply-003",
@@ -178,7 +188,8 @@
    "a": [
     "What's wrong?"
    ],
-   "why": "С with you вопрос звучит как упрёк."
+   "why": "С with you вопрос звучит как упрёк.",
+   "ref": "60.html#о-настроении:~:text=What’s%20wrong%20with%20you?%20звучит,без%20with%20you"
   }
  ]
 }

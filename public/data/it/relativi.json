@@ -34,7 +34,8 @@
     "che"
    ],
    "ru": "Книга, которую я читаю, интересная.",
-   "why": "Прямое дополнение без предлога — che."
+   "why": "Прямое дополнение без предлога — che.",
+   "ref": "25.html#выбор-che-или-cui:~:text=Прямое%20дополнение-,che"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "che"
    ],
    "ru": "Девушка, которая говорит, — моя сестра.",
-   "why": "Подлежащее — che."
+   "why": "Подлежащее — che.",
+   "ref": "25.html#che:~:text=La%20ragazza%20che%20parla%20è%20mia,—%20моя%20сестра"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "cui"
    ],
    "ru": "Девушка, с которой я говорю, — моя сестра.",
-   "why": "После предлога — cui."
+   "why": "После предлога — cui.",
+   "ref": "25.html#сравнение-с-русским:~:text=Главное%20правило:%20после%20предлога,говорю)%2C%20не%20con%20che"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "cui"
    ],
    "ru": "Город, в котором я живу, маленький.",
-   "why": "После предлога — cui (или dove: la città dove vivo)."
+   "why": "После предлога — cui (или dove: la città dove vivo).",
+   "ref": "25.html#относительные-в-живой-речи:~:text=Разговор-,La%20città%20in%20cui%20abito.%20—%20Город%2C%20в%20котором%20я%20живу.,città%20dove%20abito"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "di cui"
    ],
    "ru": "Это друг, которому я доверяю.",
-   "why": "Fidarsi di → di cui."
+   "why": "Fidarsi di → di cui.",
+   "ref": "25.html#cui:~:text=Cui%20—%20«которому%2C%20о%20котором»%2C,con%2C%20per%2C%20in%2C%20su"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "cui"
    ],
    "ru": "Причина, по которой я тебе звоню, проста.",
-   "why": "Per cui."
+   "why": "Per cui.",
+   "ref": "25.html#выбор-che-или-cui:~:text=per%20cui"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "cui"
    ],
    "ru": "Человек, которому я написал, не ответил.",
-   "why": "Scrivere a → a cui."
+   "why": "Scrivere a → a cui.",
+   "ref": "25.html#относительные-в-живой-речи:~:text=La%20persona%20a%20cui%20ho%20scritto.,письме%20—%20ошибка"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "Chi"
    ],
    "ru": "Кто ищет, тот найдёт.",
-   "why": "Chi — «тот, кто», без существительного."
+   "why": "Chi — «тот, кто», без существительного.",
+   "ref": "25.html#chi-quanto-quello-che:~:text=Пример-,chi,тот%20ошибается"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "quello che"
    ],
    "ru": "Я не понимаю, что ты говоришь.",
-   "why": "«То, что» — quello che (ciò che)."
+   "why": "«То, что» — quello che (ciò che).",
+   "ref": "25.html#chi-quanto-quello-che:~:text=quello%20che%20/%20ciò%20che,говоришь%2C%20правда"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "quello che"
    ],
    "ru": "Это то, что я хотел тебе сказать.",
-   "why": "«То, что» — quello che."
+   "why": "«То, что» — quello che.",
+   "ref": "25.html#chi-quanto-quello-che:~:text=quello%20che%20/%20ciò%20che,говоришь%2C%20правда"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "il cui"
    ],
    "ru": "Вот синьора, сын которой учится со мной.",
-   "why": "«Чей» — il cui; артикль согласуется с figlio."
+   "why": "«Чей» — il cui; артикль согласуется с figlio.",
+   "ref": "25.html#cui:~:text=Артикль%20+%20cui%20=%20«чей»:%20La%20ragazza,существительным%20после"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "i cui"
    ],
    "ru": "Вот писатель, чьи книги я читал.",
-   "why": "Артикль согласуется с libri: i cui."
+   "why": "Артикль согласуется с libri: i cui.",
+   "ref": "25.html#cui:~:text=Артикль%20+%20cui%20=%20«чей»:%20La%20ragazza,существительным%20после"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "la quale"
    ],
    "ru": "Я встретил сестру Марко, которая живёт в Риме.",
-   "why": "Il quale согласуется в роде и снимает двусмысленность: la quale — сестра."
+   "why": "Il quale согласуется в роде и снимает двусмысленность: la quale — сестра.",
+   "ref": "25.html#il-quale-когда-нужен:~:text=Ho%20parlato%20con%20il%20fratello%20di%20Anna%2C%20la%20quale%20abita,Риме%20живёт%20Анна"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "cui"
    ],
    "ru": "В день, когда мы познакомились, шёл дождь.",
-   "why": "In cui (в разговоре и che: il giorno che)."
+   "why": "In cui (в разговоре и che: il giorno che).",
+   "ref": "25.html#выбор-che-или-cui:~:text=in%20cui%2C%20che"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "nessuno che"
    ],
    "ru": "Нет никого, кто мог бы тебе помочь.",
-   "why": "Nessuno che + congiuntivo."
+   "why": "Nessuno che + congiuntivo.",
+   "ref": "09.html#congiuntivo-после-относительных-конструкций:~:text=Non%20c’è%20nessuno%20che%20mi%20capisca.,меня%20понимал"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "cui"
    ],
    "ru": "Это вещи, о которых я не хочу говорить.",
-   "why": "Parlare di → di cui."
+   "why": "Parlare di → di cui.",
+   "ref": "25.html#cui:~:text=La%20persona%20di%20cui%20parlo.%20—%20Человек%2C%20о%20котором%20я%20говорю"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "quale"
    ],
    "ru": "Причина, по которой я здесь, проста.",
-   "why": "Per la quale — то же, что per cui, книжнее."
+   "why": "Per la quale — то же, что per cui, книжнее.",
+   "ref": "25.html#выбор-che-или-cui:~:text=Почему»,которой%20я%20здесь"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "quello che"
    ],
    "ru": "Всё, что ты сказал, правда.",
-   "why": "Tutto quello che (tutto ciò che)."
+   "why": "Tutto quello che (tutto ciò che).",
+   "ref": "25.html#chi-quanto-quello-che:~:text=quello%20che%20/%20ciò%20che,говоришь%2C%20правда"
   },
   {
    "id": "form-001",
@@ -299,7 +317,8 @@
     "che"
    ],
    "ru": "Фильм, который мы посмотрели, был хороший.",
-   "why": "Прямое дополнение — che."
+   "why": "Прямое дополнение — che.",
+   "ref": "25.html#выбор-che-или-cui:~:text=Прямое%20дополнение-,che"
   },
   {
    "id": "form-002",
@@ -310,7 +329,8 @@
     "con il quale"
    ],
    "ru": "Друг, с которым я еду в отпуск, приятный.",
-   "why": "Con cui / con il quale."
+   "why": "Con cui / con il quale.",
+   "ref": "25.html#cui:~:text=L’amico%20con%20cui%20esco.%20—%20Друг%2C%20с%20которым%20я%20встречаюсь"
   },
   {
    "id": "form-003",
@@ -322,7 +342,8 @@
     "nella quale"
    ],
    "ru": "Дом, в котором я живу, старый.",
-   "why": "In cui, dove или nella quale."
+   "why": "In cui, dove или nella quale.",
+   "ref": "25.html#относительные-в-живой-речи:~:text=Разговор-,La%20città%20in%20cui%20abito.%20—%20Город%2C%20в%20котором%20я%20живу.,città%20dove%20abito"
   },
   {
    "id": "form-004",
@@ -332,7 +353,8 @@
     "Chi"
    ],
    "ru": "Кто спит, тот рыбы не поймает.",
-   "why": "Chi — «тот, кто»."
+   "why": "Chi — «тот, кто».",
+   "ref": "25.html#chi:~:text=Chi%20dorme%20non%20piglia%20pesci.%20—%20Кто%20спит%2C%20тот%20рыбы%20не%20поймает"
   },
   {
    "id": "form-005",
@@ -344,7 +366,8 @@
     "quel che"
    ],
    "ru": "Делай что хочешь.",
-   "why": "Quello che / ciò che."
+   "why": "Quello che / ciò che.",
+   "ref": "25.html#chi-quanto-quello-che:~:text=quello%20che%20/%20ciò%20che,говоришь%2C%20правда"
   },
   {
    "id": "form-006",
@@ -354,7 +377,8 @@
     "il cui"
    ],
    "ru": "Это девушка, имени которой я не помню.",
-   "why": "Il cui nome."
+   "why": "Il cui nome.",
+   "ref": "25.html#cui:~:text=Артикль%20+%20cui%20=%20«чей»:%20La%20ragazza,существительным%20после"
   },
   {
    "id": "translate-001",
@@ -364,7 +388,8 @@
     "La persona che aspetto è in ritardo.",
     "La persona che sto aspettando è in ritardo."
    ],
-   "why": "Прямое дополнение — che."
+   "why": "Прямое дополнение — che.",
+   "ref": "25.html#выбор-che-или-cui:~:text=которая%20говорит.-,Прямое%20дополнение,которую%20я%20читаю"
   },
   {
    "id": "translate-002",
@@ -376,7 +401,8 @@
     "È quello di cui ho bisogno.",
     "È ciò di cui ho bisogno."
    ],
-   "why": "Quello che / quello di cui."
+   "why": "Quello che / quello di cui.",
+   "ref": "25.html#chi-quanto-quello-che:~:text=quello%20che%20/%20ciò%20che,говоришь%2C%20правда"
   },
   {
    "id": "translate-003",
@@ -386,7 +412,8 @@
     "L'amico di cui ti ho parlato.",
     "L'amico del quale ti ho parlato."
    ],
-   "why": "Parlare di → di cui."
+   "why": "Parlare di → di cui.",
+   "ref": "25.html#che-в-разговоре:~:text=La%20ragazza%20che%20ti%20ho%20parlato,вместо%20di%20cui"
   }
  ]
 }

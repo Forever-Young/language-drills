@@ -34,7 +34,8 @@
     "abbia"
    ],
    "ru": "Думаю, что Марко прав.",
-   "why": "Pensare che + congiuntivo presente: abbia."
+   "why": "Pensare che + congiuntivo presente: abbia.",
+   "ref": "03.html#congiuntivo-presente:~:text=sia-,abbia"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "stia"
    ],
    "ru": "Надеюсь, у тебя всё хорошо.",
-   "why": "Stare: che io/tu/lui stia."
+   "why": "Stare: che io/tu/lui stia.",
+   "ref": "03.html#congiuntivo-presente:~:text=io/tu/lui,sappia"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "arriviate"
    ],
    "ru": "Важно, чтобы вы пришли вовремя.",
-   "why": "У «вы» в congiuntivo presente — -iate: arriviate."
+   "why": "У «вы» в congiuntivo presente — -iate: arriviate.",
+   "ref": "03.html#congiuntivo-presente:~:text=che%20voi,finiate"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "sappiano"
    ],
    "ru": "Я хочу, чтобы они знали правду.",
-   "why": "Sapere: che io sappia, che loro sappiano."
+   "why": "Sapere: che io sappia, che loro sappiano.",
+   "ref": "03.html#congiuntivo-presente:~:text=sappiano"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "siano"
    ],
    "ru": "Думаю, они уже уехали.",
-   "why": "Congiuntivo passato: siano partiti — действие раньше главного."
+   "why": "Congiuntivo passato: siano partiti — действие раньше главного.",
+   "ref": "03.html#congiuntivo-presente:~:text=siano"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "fossi"
    ],
    "ru": "Если бы я был богат, купил бы лодку.",
-   "why": "Нереальное условие: se + congiuntivo imperfetto fossi."
+   "why": "Нереальное условие: se + congiuntivo imperfetto fossi.",
+   "ref": "03.html#congiuntivo-imperfetto:~:text=fossi"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "avessi"
    ],
    "ru": "Если бы у меня было время, я бы пришёл.",
-   "why": "Avere в imperfetto congiuntivo — avessi."
+   "why": "Avere в imperfetto congiuntivo — avessi.",
+   "ref": "03.html#congiuntivo-trapassato:~:text=Avere%20/%20essere%20в%20congiuntivo,поговорил%2C%20пошёл"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "fossi"
    ],
    "ru": "Я думал, что ты дома.",
-   "why": "Главное в прошедшем → congiuntivo imperfetto."
+   "why": "Главное в прошедшем → congiuntivo imperfetto.",
+   "ref": "03.html#congiuntivo-imperfetto:~:text=dicessi-,che%20tu,dicessi"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "fosse"
    ],
    "ru": "Если бы это было правдой!",
-   "why": "Magari + imperfetto congiuntivo — несбыточное желание."
+   "why": "Magari + imperfetto congiuntivo — несбыточное желание.",
+   "ref": "03.html#congiuntivo-в-самостоятельных-предложениях:~:text=Magari%20fosse%20vero"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "parta"
    ],
    "ru": "Тебе нужно уехать сразу.",
-   "why": "Глаголы на -ere и -ire: che io/tu/lui parta."
+   "why": "Глаголы на -ere и -ire: che io/tu/lui parta.",
+   "ref": "03.html#congiuntivo-presente:~:text=che%20tu,finisca"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "abbia mangiato"
    ],
    "ru": "Думаю, Анна уже поела.",
-   "why": "Действие раньше момента речи: congiuntivo passato."
+   "why": "Действие раньше момента речи: congiuntivo passato.",
+   "ref": "03.html#congiuntivo-passato:~:text=Essere%20/%20avere%20в%20congiuntivo,говорил%2C%20он%20ушёл"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "fosse"
    ],
    "ru": "Я не думал, что так поздно.",
-   "why": "Главное в прошедшем → fosse."
+   "why": "Главное в прошедшем → fosse.",
+   "ref": "03.html#основная-схема-употребления:~:text=Марко%20придёт.-,Passato,пришёл%20(раньше"
   },
   {
    "id": "form-001",
@@ -209,7 +221,8 @@
     "sia"
    ],
    "ru": "Думаю, он устал.",
-   "why": "Essere: sia, sia, sia, siamo, siate, siano."
+   "why": "Essere: sia, sia, sia, siamo, siate, siano.",
+   "ref": "03.html#congiuntivo-presente:~:text=sia"
   },
   {
    "id": "form-002",
@@ -219,7 +232,8 @@
     "veniate"
    ],
    "ru": "Надеюсь, вы придёте на праздник.",
-   "why": "Venire: venga, venga, venga, veniamo, veniate, vengano."
+   "why": "Venire: venga, venga, venga, veniamo, veniate, vengano.",
+   "ref": "03.html#congiuntivo-presente:~:text=veniate"
   },
   {
    "id": "form-003",
@@ -229,7 +243,8 @@
     "faccia"
    ],
    "ru": "Я хочу, чтобы ты был внимателен.",
-   "why": "Fare: che io/tu/lui faccia."
+   "why": "Fare: che io/tu/lui faccia.",
+   "ref": "03.html#congiuntivo-presente:~:text=faccia"
   },
   {
    "id": "form-004",
@@ -239,7 +254,8 @@
     "vada"
    ],
    "ru": "Мне лучше уйти.",
-   "why": "Andare: vada, vada, vada, andiamo, andiate, vadano."
+   "why": "Andare: vada, vada, vada, andiamo, andiate, vadano.",
+   "ref": "03.html#congiuntivo-presente:~:text=vada"
   },
   {
    "id": "form-005",
@@ -249,7 +265,8 @@
     "possa"
    ],
    "ru": "Сомневаюсь, что он сможет прийти.",
-   "why": "Potere: possa."
+   "why": "Potere: possa.",
+   "ref": "03.html#congiuntivo-presente:~:text=possa"
   },
   {
    "id": "form-006",
@@ -259,7 +276,8 @@
     "capiscano"
    ],
    "ru": "Не думаю, что они понимают.",
-   "why": "-isc- сохраняется: capisca, capiscano."
+   "why": "-isc- сохраняется: capisca, capiscano.",
+   "ref": "03.html#congiuntivo-presente:~:text=che%20loro,finiscano"
   },
   {
    "id": "form-007",
@@ -269,7 +287,8 @@
     "diciamo"
    ],
    "ru": "Нам нужно сказать правду.",
-   "why": "Форма «мы» совпадает с presente: diciamo."
+   "why": "Форма «мы» совпадает с presente: diciamo.",
+   "ref": "03.html#congiuntivo-presente:~:text=diciamo"
   },
   {
    "id": "form-008",
@@ -279,7 +298,8 @@
     "sapessi"
    ],
    "ru": "Если бы я знал ответ, я бы тебе сказал.",
-   "why": "Imperfetto congiuntivo: sapessi."
+   "why": "Imperfetto congiuntivo: sapessi.",
+   "ref": "03.html#congiuntivo-imperfetto:~:text=Основа%20неправильных%20глаголов,porre%20—%20ponessi"
   },
   {
    "id": "form-009",
@@ -289,7 +309,8 @@
     "venissi"
    ],
    "ru": "Я хотел, чтобы ты пошёл со мной.",
-   "why": "Главное в прошлом → imperfetto: venissi."
+   "why": "Главное в прошлом → imperfetto: venissi.",
+   "ref": "03.html#основная-схема-употребления:~:text=Passato%20(imperfetto%2C%20passato,Марко%20придёт"
   },
   {
    "id": "form-010",
@@ -299,7 +320,8 @@
     "facesse"
    ],
    "ru": "Если бы была хорошая погода, мы бы пошли гулять.",
-   "why": "Fare: facessi, facesse — от основы fac-."
+   "why": "Fare: facessi, facesse — от основы fac-.",
+   "ref": "03.html#congiuntivo-imperfetto:~:text=facesse"
   },
   {
    "id": "form-011",
@@ -309,7 +331,8 @@
     "dessero"
    ],
    "ru": "Если бы они помогли, мы бы закончили раньше.",
-   "why": "Dare: dessi, desse, dessero."
+   "why": "Dare: dessi, desse, dessero.",
+   "ref": "03.html#congiuntivo-imperfetto:~:text=Основа%20неправильных%20глаголов,porre%20—%20ponessi"
   },
   {
    "id": "form-012",
@@ -319,7 +342,8 @@
     "piovesse"
    ],
    "ru": "Хотя шёл дождь, мы вышли.",
-   "why": "Benché всегда с congiuntivo; главное в прошлом → piovesse."
+   "why": "Benché всегда с congiuntivo; главное в прошлом → piovesse.",
+   "ref": "09.html#союзы-требующие-congiuntivo:~:text=Benché%20sia%20stanco%2C%20lavora.%20—%20Хотя%20он%20устал%2C%20он%20работает"
   },
   {
    "id": "form-013",
@@ -329,7 +353,8 @@
     "stia"
    ],
    "ru": "Надеюсь, тебе лучше.",
-   "why": "Stare: che tu stia."
+   "why": "Stare: che tu stia.",
+   "ref": "03.html#congiuntivo-presente:~:text=io/tu/lui,sappia"
   },
   {
    "id": "translate-001",
@@ -341,7 +366,8 @@
     "Penso che lui abbia ragione.",
     "Credo che lui abbia ragione."
    ],
-   "why": "Мнение (pensare, credere) → congiuntivo."
+   "why": "Мнение (pensare, credere) → congiuntivo.",
+   "ref": "03.html#группы-глаголов-и-выражений-после-которых-нужно-congiuntivo:~:text=Мнение%20(без%20уверенности),Полагаю%2C%20он%20устал"
   },
   {
    "id": "translate-002",
@@ -352,7 +378,8 @@
     "Se io fossi in te…",
     "Se fossi te…"
    ],
-   "why": "Нереальное: se fossi. Устойчиво — se fossi in te."
+   "why": "Нереальное: se fossi. Устойчиво — se fossi in te.",
+   "ref": "49.html#посоветовать:~:text=se%20fossi%20in%20te%20+%20condizionale,не%20подписывал"
   },
   {
    "id": "translate-003",
@@ -363,7 +390,8 @@
     "Spero che verrai.",
     "Spero che tu verrai."
    ],
-   "why": "После sperare che — congiuntivo, в разговоре допустимо и futuro."
+   "why": "После sperare che — congiuntivo, в разговоре допустимо и futuro.",
+   "ref": "09.html#глаголы-с-двумя-конструкциями:~:text=sperare,spero%20che%20viene"
   }
  ]
 }

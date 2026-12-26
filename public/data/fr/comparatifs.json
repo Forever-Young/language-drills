@@ -34,7 +34,8 @@
     "que"
    ],
    "ru": "Поль выше меня.",
-   "why": "Сравнение — que."
+   "why": "Сравнение — que.",
+   "ref": "30.html#сравнительная-степень:~:text=plus%20+%20прил.%20/%20нареч.%20+%20que"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "aussi"
    ],
    "ru": "Он такой же высокий, как брат.",
-   "why": "Равенство с прилагательным — aussi … que."
+   "why": "Равенство с прилагательным — aussi … que.",
+   "ref": "30.html#сравнительная-степень:~:text=aussi%20+%20прил.%20+%20que"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "autant"
    ],
    "ru": "У меня столько же книг, сколько у тебя.",
-   "why": "С существительным — autant de."
+   "why": "С существительным — autant de.",
+   "ref": "30.html#сравнительная-степень:~:text=autant%20de%20+%20сущ.%20+%20que"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "meilleur"
    ],
    "ru": "Этот ресторан лучше того.",
-   "why": "Прилагательное bon → meilleur."
+   "why": "Прилагательное bon → meilleur.",
+   "ref": "30.html#исключения-bon-bien-mauvais-mal:~:text=bon%20(хороший),—%20не%20plus%20bon"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "mieux"
    ],
    "ru": "Она поёт лучше меня.",
-   "why": "Наречие bien → mieux."
+   "why": "Наречие bien → mieux.",
+   "ref": "30.html#исключения-bon-bien-mauvais-mal:~:text=Il%20chante%20mieux.%20Il%20va%20mieux"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "mieux"
    ],
    "ru": "Сегодня я чувствую себя лучше.",
-   "why": "При глаголе — mieux."
+   "why": "При глаголе — mieux.",
+   "ref": "30.html#исключения-bon-bien-mauvais-mal:~:text=bien%20(хорошо),не%20plus%20bien"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "meilleur"
    ],
    "ru": "Это лучший фильм года.",
-   "why": "Превосходная — le meilleur."
+   "why": "Превосходная — le meilleur.",
+   "ref": "30.html#исключения-bon-bien-mauvais-mal:~:text=bon%20(хороший),—%20не%20plus%20bon"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "du"
    ],
    "ru": "Это самый красивый город в мире.",
-   "why": "После превосходной — de: du monde."
+   "why": "После превосходной — de: du monde.",
+   "ref": "30.html#превосходная-степень:~:text=Лучший%20из%20всех.%20De%20вводит%20группу:,мире%2C%20в%20городе"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "pire"
    ],
    "ru": "Ситуация хуже, чем вчера.",
-   "why": "Mauvais → pire (или plus mauvais)."
+   "why": "Mauvais → pire (или plus mauvais).",
+   "ref": "30.html#исключения-bon-bien-mauvais-mal:~:text=не%20plus%20bien-,mauvais,mauvais%20/%20pire"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "plus"
    ],
    "ru": "Здесь больше ста человек.",
-   "why": "Перед числом — plus de."
+   "why": "Перед числом — plus de.",
+   "ref": "30.html#сравнительная-степень:~:text=plus%20de%20/%20moins%20de%20+%20число"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "plus"
    ],
    "ru": "Он работает больше меня.",
-   "why": "С глаголом — plus que."
+   "why": "С глаголом — plus que.",
+   "ref": "30.html#сравнительная-степень:~:text=plus%20+%20прил.%20/%20нареч.%20+%20que"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "moins"
    ],
    "ru": "У него меньше денег, чем у меня.",
-   "why": "С существительным — moins de … que."
+   "why": "С существительным — moins de … que.",
+   "ref": "30.html#сравнительная-степень:~:text=plus%20de%20/%20moins%20de%20+%20сущ"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "moins"
    ],
    "ru": "Эта книга менее интересна, чем фильм.",
-   "why": "Moins + прилагательное + que."
+   "why": "Moins + прилагательное + que.",
+   "ref": "30.html#сравнительная-степень:~:text=moins%20+%20прил.%20+%20que"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "très"
    ],
    "ru": "Это очень вкусно!",
-   "why": "С прилагательным — très, не beaucoup."
+   "why": "С прилагательным — très, не beaucoup.",
+   "ref": "31.html#très-beaucoup-bien-trop-assez:~:text=Пример-,très,très%20beaucoup"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "plus"
    ],
    "ru": "Сегодня жарче, чем вчера.",
-   "why": "Plus + прилагательное."
+   "why": "Plus + прилагательное.",
+   "ref": "30.html#сравнительная-степень:~:text=plus%20+%20прил.%20/%20нареч.%20+%20que"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "plus"
    ],
    "ru": "Это дороже, чем я думал.",
-   "why": "Plus … que + придаточное."
+   "why": "Plus … que + придаточное.",
+   "ref": "30.html#сравнительная-степень:~:text=plus%20+%20прил.%20/%20нареч.%20+%20que"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "plus"
    ],
    "ru": "Она самая умная в классе.",
-   "why": "Превосходная: la plus + прилагательное."
+   "why": "Превосходная: la plus + прилагательное.",
+   "ref": "30.html#превосходная-степень:~:text=le%20/%20la%20/%20les%20plus%20/%20moins%20+%20прил.:%20C’est%20le%20plus%20grand"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "plus âgé"
    ],
    "ru": "Мой брат старше меня.",
-   "why": "Plus âgé que (aîné — «старший», без que)."
+   "why": "Plus âgé que (aîné — «старший», без que).",
+   "ref": "30.html#сравнительная-степень:~:text=больше,Он%20выше%20меня"
   },
   {
    "id": "form-001",
@@ -299,7 +317,8 @@
     "meilleur"
    ],
    "ru": "Этот торт лучше другого.",
-   "why": "Bon → meilleur."
+   "why": "Bon → meilleur.",
+   "ref": "30.html#исключения-bon-bien-mauvais-mal:~:text=bon%20(хороший),—%20не%20plus%20bon"
   },
   {
    "id": "form-002",
@@ -309,7 +328,8 @@
     "mieux"
    ],
    "ru": "Ты говоришь по-французски лучше меня.",
-   "why": "Bien → mieux."
+   "why": "Bien → mieux.",
+   "ref": "30.html#исключения-bon-bien-mauvais-mal:~:text=bien%20(хорошо),не%20plus%20bien"
   },
   {
    "id": "form-003",
@@ -319,7 +339,8 @@
     "la plus grande"
    ],
    "ru": "Париж — самый большой город Франции.",
-   "why": "Ville — женского рода: la plus grande."
+   "why": "Ville — женского рода: la plus grande.",
+   "ref": "30.html#превосходная-степень:~:text=Лучший%20из%20всех.%20De%20вводит%20группу:,мире%2C%20в%20городе"
   },
   {
    "id": "form-004",
@@ -329,7 +350,8 @@
     "autant"
    ],
    "ru": "У него столько же друзей, сколько у меня.",
-   "why": "Autant de + существительное."
+   "why": "Autant de + существительное.",
+   "ref": "30.html#сравнительная-степень:~:text=autant%20de%20+%20сущ.%20+%20que"
   },
   {
    "id": "form-005",
@@ -340,7 +362,8 @@
     "aussi"
    ],
    "ru": "Это не так просто.",
-   "why": "В отрицании можно si или aussi."
+   "why": "В отрицании можно si или aussi.",
+   "ref": "30.html#сравнительная-степень:~:text=aussi%20+%20прил.%20+%20que"
   },
   {
    "id": "form-006",
@@ -351,7 +374,8 @@
     "plus mauvais"
    ],
    "ru": "Это худший день в моей жизни.",
-   "why": "Le pire."
+   "why": "Le pire.",
+   "ref": "30.html#исключения-bon-bien-mauvais-mal:~:text=не%20plus%20bien-,mauvais,mauvais%20/%20pire"
   },
   {
    "id": "translate-001",
@@ -361,7 +385,8 @@
     "Tu es meilleur que moi.",
     "Tu es meilleure que moi."
    ],
-   "why": "Bon → meilleur."
+   "why": "Bon → meilleur.",
+   "ref": "30.html#исключения-bon-bien-mauvais-mal:~:text=bon%20(хороший),—%20не%20plus%20bon"
   },
   {
    "id": "translate-002",
@@ -372,7 +397,8 @@
     "Je vais mieux.",
     "Ça va mieux."
    ],
-   "why": "При глаголе — mieux."
+   "why": "При глаголе — mieux.",
+   "ref": "30.html#исключения-bon-bien-mauvais-mal:~:text=bien%20(хорошо),не%20plus%20bien"
   }
  ]
 }

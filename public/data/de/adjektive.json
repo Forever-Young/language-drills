@@ -34,7 +34,8 @@
     "neue"
    ],
    "ru": "Новый стол дорогой.",
-   "why": "После der в Nominativ — -e."
+   "why": "После der в Nominativ — -e.",
+   "ref": "25.html#слабое-склонение-после-der-die-das:~:text=Мн.%20число-,Nom.,die%20guten%20Leute"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "neuer"
    ],
    "ru": "Новый стол дорогой.",
-   "why": "После ein окончание показывает род: -er (м. р.)."
+   "why": "После ein окончание показывает род: -er (м. р.).",
+   "ref": "25.html#смешанное-склонение-после-ein-kein-mein:~:text=число%20(kein%2D)-,Nom.,keine%20guten%20Leute"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "neuen"
    ],
    "ru": "Я покупаю новый стол.",
-   "why": "Akkusativ м. р. — -en."
+   "why": "Akkusativ м. р. — -en.",
+   "ref": "25.html#смешанное-склонение-после-ein-kein-mein:~:text=keine%20guten%20Leute-,Akk.,keine%20guten%20Leute"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "schönes"
    ],
    "ru": "Это красивая машина.",
-   "why": "После ein в среднем роде — -es."
+   "why": "После ein в среднем роде — -es.",
+   "ref": "25.html#смешанное-склонение-после-ein-kein-mein:~:text=число%20(kein%2D)-,Nom.,keine%20guten%20Leute"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "rote"
    ],
    "ru": "Красная машина моя.",
-   "why": "После das — -e."
+   "why": "После das — -e.",
+   "ref": "25.html#слабое-склонение-после-der-die-das:~:text=Мн.%20число-,Nom.,die%20guten%20Leute"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "roten"
    ],
    "ru": "Я еду на красной машине.",
-   "why": "Dativ после артикля — -en."
+   "why": "Dativ после артикля — -en.",
+   "ref": "25.html#слабое-склонение-после-der-die-das:~:text=Dat.,guten%20Leuten"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "blaue"
    ],
    "ru": "Она в синей куртке.",
-   "why": "Akkusativ ж. р. после eine — -e."
+   "why": "Akkusativ ж. р. после eine — -e.",
+   "ref": "25.html#смешанное-склонение-после-ein-kein-mein:~:text=keine%20guten%20Leute-,Akk.,keine%20guten%20Leute"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "schwarzen"
    ],
    "ru": "Я пью чёрный кофе.",
-   "why": "Без артикля прилагательное берёт окончание артикля: den → schwarzen."
+   "why": "Без артикля прилагательное берёт окончание артикля: den → schwarzen.",
+   "ref": "25.html#сильное-склонение-без-артикля:~:text=gute%20Freunde-,Akk.,gute%20Freunde"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "Guten"
    ],
    "ru": "Доброе утро!",
-   "why": "Akkusativ без артикля: (ich wünsche) guten Morgen."
+   "why": "Akkusativ без артикля: (ich wünsche) guten Morgen.",
+   "ref": "25.html#сильное-склонение-без-артикля:~:text=guten%20Wein"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "freundlichen"
    ],
    "ru": "С дружеским приветом",
-   "why": "Dativ мн. ч. без артикля — -en."
+   "why": "Dativ мн. ч. без артикля — -en.",
+   "ref": "25.html#сильное-склонение-без-артикля:~:text=gute%20Freunde-,Dat.,guten%20Freunden"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "schönes"
    ],
    "ru": "Я люблю хорошую погоду.",
-   "why": "Без артикля, ср. р., Akkusativ — -es."
+   "why": "Без артикля, ср. р., Akkusativ — -es.",
+   "ref": "25.html#сильное-склонение-без-артикля:~:text=gute%20Freunde-,Akk.,gute%20Freunde"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "kleinen"
    ],
    "ru": "Маленькие дети играют.",
-   "why": "После die во мн. ч. — -en."
+   "why": "После die во мн. ч. — -en.",
+   "ref": "25.html#слабое-склонение-после-der-die-das:~:text=Мн.%20число-,Nom.,die%20guten%20Leute"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "Kleine"
    ],
    "ru": "Маленькие дети играют на улице.",
-   "why": "Мн. ч. без артикля — -e."
+   "why": "Мн. ч. без артикля — -e.",
+   "ref": "25.html#сильное-склонение-без-артикля:~:text=guter%20Wein,gute%20Freunde"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "bester"
    ],
    "ru": "Это мой лучший друг.",
-   "why": "Mein как ein: м. р. Nominativ — -er."
+   "why": "Mein как ein: м. р. Nominativ — -er.",
+   "ref": "25.html#смешанное-склонение-после-ein-kein-mein:~:text=число%20(kein%2D)-,Nom.,keine%20guten%20Leute"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "alten"
    ],
    "ru": "Я живу в старом доме.",
-   "why": "Dativ после einem — -en."
+   "why": "Dativ после einem — -en.",
+   "ref": "25.html#смешанное-склонение-после-ein-kein-mein:~:text=keine%20guten%20Leute-,Dat.,guten%20Leuten"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "älteren"
    ],
    "ru": "Это машина моего старшего брата.",
-   "why": "Genitiv — -en."
+   "why": "Genitiv — -en.",
+   "ref": "25.html#смешанное-склонение-после-ein-kein-mein:~:text=keinen%20guten%20Leuten-,Gen.,keiner%20guten%20Leute"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "schlechtem"
    ],
    "ru": "В плохую погоду мы сидим дома.",
-   "why": "Dativ без артикля, ср. р. — -em."
+   "why": "Dativ без артикля, ср. р. — -em.",
+   "ref": "25.html#сильное-склонение-без-артикля:~:text=gute%20Freunde-,Dat.,guten%20Freunden"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "günstige"
    ],
    "ru": "Я ищу недорогую квартиру.",
-   "why": "Akkusativ ж. р. — -e."
+   "why": "Akkusativ ж. р. — -e.",
+   "ref": "25.html#смешанное-склонение-после-ein-kein-mein:~:text=keine%20guten%20Leute-,Akk.,keine%20guten%20Leute"
   },
   {
    "id": "choose-019",
@@ -304,7 +322,8 @@
     "blaue"
    ],
    "ru": "У него голубые глаза.",
-   "why": "Мн. ч. без артикля, Akkusativ — -e."
+   "why": "Мн. ч. без артикля, Akkusativ — -e.",
+   "ref": "25.html#сильное-склонение-без-артикля:~:text=gute%20Freunde-,Akk.,gute%20Freunde"
   },
   {
    "id": "choose-020",
@@ -319,7 +338,8 @@
     "heiß"
    ],
    "ru": "Кофе горячий.",
-   "why": "После sein (сказуемое) прилагательное не склоняется."
+   "why": "После sein (сказуемое) прилагательное не склоняется.",
+   "ref": "25.html#когда-прилагательное-не-склоняется:~:text=Предикативное%20(после%20sein%2C,без%20окончания"
   },
   {
    "id": "form-001",
@@ -329,7 +349,8 @@
     "interessantes"
    ],
    "ru": "Это интересная книга.",
-   "why": "Ein + ср. р. — -es."
+   "why": "Ein + ср. р. — -es.",
+   "ref": "25.html#смешанное-склонение-после-ein-kein-mein:~:text=число%20(kein%2D)-,Nom.,keine%20guten%20Leute"
   },
   {
    "id": "form-002",
@@ -339,7 +360,8 @@
     "neuen"
    ],
    "ru": "Мы живём в новой квартире.",
-   "why": "Dativ после der — -en."
+   "why": "Dativ после der — -en.",
+   "ref": "25.html#типичные-ошибки:~:text=in%20dem%20neue%20Haus%20→%20in%20dem%20neuen%20Haus.%20(Dativ:%20%2Den"
   },
   {
    "id": "form-003",
@@ -349,7 +371,8 @@
     "großen"
    ],
    "ru": "У меня большая собака.",
-   "why": "Akkusativ м. р. — -en."
+   "why": "Akkusativ м. р. — -en.",
+   "ref": "25.html#смешанное-склонение-после-ein-kein-mein:~:text=keine%20guten%20Leute-,Akk.,keine%20guten%20Leute"
   },
   {
    "id": "form-004",
@@ -359,7 +382,8 @@
     "lange"
    ],
    "ru": "У неё длинные волосы.",
-   "why": "Мн. ч. без артикля — -e."
+   "why": "Мн. ч. без артикля — -e.",
+   "ref": "25.html#сильное-склонение-без-артикля:~:text=gute%20Freunde-,Akk.,gute%20Freunde"
   },
   {
    "id": "form-005",
@@ -369,7 +393,8 @@
     "kaltes"
    ],
    "ru": "Я люблю холодное пиво.",
-   "why": "Ср. р. без артикля — -es."
+   "why": "Ср. р. без артикля — -es.",
+   "ref": "25.html#сильное-склонение-без-артикля:~:text=gute%20Freunde-,Akk.,gute%20Freunde"
   },
   {
    "id": "form-006",
@@ -379,7 +404,8 @@
     "alte"
    ],
    "ru": "Это старая церковь.",
-   "why": "После die — -e."
+   "why": "После die — -e.",
+   "ref": "25.html#слабое-склонение-после-der-die-das:~:text=Мн.%20число-,Nom.,die%20guten%20Leute"
   },
   {
    "id": "translate-001",
@@ -391,7 +417,8 @@
     "Schönen Tag noch!",
     "Einen schönen Tag noch!"
    ],
-   "why": "Akkusativ м. р.: schönen."
+   "why": "Akkusativ м. р.: schönen.",
+   "ref": "25.html#сильное-склонение-без-артикля:~:text=gute%20Freunde-,Akk.,gute%20Freunde"
   },
   {
    "id": "translate-002",
@@ -400,7 +427,8 @@
    "a": [
     "Ich habe ein neues Auto."
    ],
-   "why": "Ein + ср. р. — -es."
+   "why": "Ein + ср. р. — -es.",
+   "ref": "25.html#типичные-ошибки:~:text=ich%20habe%20ein%20neue%20Auto%20→%20ein%20neues%20Auto%20(Akk.%20ср.%20—%20%2Des"
   }
  ]
 }

@@ -23,7 +23,8 @@
     "Ich arbeite heute nicht."
    ],
    "ru": "Сегодня я не работаю.",
-   "why": "Глагол — на втором месте."
+   "why": "Глагол — на втором месте.",
+   "ref": "57.html#ошибки-порядок:~:text=Почему-,18,месте:%20раздел%C2%A014"
   },
   {
    "id": "error-002",
@@ -33,7 +34,8 @@
     "Ich glaube, dass er krank ist."
    ],
    "ru": "Думаю, он болен.",
-   "why": "После dass глагол в конце."
+   "why": "После dass глагол в конце.",
+   "ref": "57.html#ошибки-порядок:~:text=месте:%20раздел%C2%A014.-,19,конце:%20раздел%C2%A014"
   },
   {
    "id": "error-003",
@@ -43,7 +45,8 @@
     "Ich bin nach Hause gegangen."
    ],
    "ru": "Я пошёл домой.",
-   "why": "Движение — sein."
+   "why": "Движение — sein.",
+   "ref": "57.html#ошибки-глагол:~:text=нельзя:%20раздел%C2%A01.-,2,sein:%20раздел%C2%A08"
   },
   {
    "id": "error-004",
@@ -53,7 +56,8 @@
     "Ich helfe dir gern."
    ],
    "ru": "Я охотно тебе помогу.",
-   "why": "Helfen + Dativ."
+   "why": "Helfen + Dativ.",
+   "ref": "57.html#ошибки-артикли:~:text=den:%20раздел%C2%A023.-,29,Dativ:%20раздел%C2%A011"
   },
   {
    "id": "error-005",
@@ -63,7 +67,8 @@
     "Ich habe kein Auto."
    ],
    "ru": "У меня нет машины.",
-   "why": "Nicht ein → kein."
+   "why": "Nicht ein → kein.",
+   "ref": "57.html#ошибки-артикли:~:text=артикль:%20раздел%C2%A024.-,26,kein:%20раздел%C2%A018"
   },
   {
    "id": "error-006",
@@ -74,7 +79,8 @@
     "Ich wohne seit fünf Jahren hier und will nicht umziehen."
    ],
    "ru": "Живу здесь пять лет и не хочу переезжать.",
-   "why": "Продолжается — seit."
+   "why": "Продолжается — seit.",
+   "ref": "57.html#ошибки-предлоги:~:text=an:%20раздел%C2%A011.-,42,seit:%20раздел%C2%A033"
   },
   {
    "id": "error-007",
@@ -84,7 +90,8 @@
     "Als ich klein war, wohnten wir in Kassel."
    ],
    "ru": "Когда я был маленьким, мы жили в Касселе.",
-   "why": "Один период в прошлом — als."
+   "why": "Один период в прошлом — als.",
+   "ref": "57.html#ошибки-глагол:~:text=прошлом:%20раздел%C2%A015.-,14,als:%20раздел%C2%A015"
   },
   {
    "id": "error-008",
@@ -94,7 +101,8 @@
     "Er ist größer als ich."
    ],
    "ru": "Он выше меня.",
-   "why": "После сравнительной степени — als."
+   "why": "После сравнительной степени — als.",
+   "ref": "57.html#ошибки-предлоги:~:text=in:%20раздел%C2%A042.-,45,als:%20раздел%C2%A026"
   },
   {
    "id": "error-009",
@@ -105,7 +113,8 @@
     "Ich warte am Bahnhof auf dich."
    ],
    "ru": "Жду тебя на вокзале.",
-   "why": "Warten auf + Akkusativ."
+   "why": "Warten auf + Akkusativ.",
+   "ref": "57.html#ошибки-предлоги:~:text=Hause:%20раздел%C2%A029.-,40,Akkusativ:%20раздел%C2%A011"
   },
   {
    "id": "error-010",
@@ -115,7 +124,8 @@
     "Ich will schlafen."
    ],
    "ru": "Я хочу спать.",
-   "why": "После модальных нет zu."
+   "why": "После модальных нет zu.",
+   "ref": "57.html#ошибки-глагол:~:text=конец:%20раздел%C2%A05.-,8,zu:%20раздел%C2%A05"
   },
   {
    "id": "error-011",
@@ -125,7 +135,8 @@
     "Ich stehe um sieben auf."
    ],
    "ru": "Я встаю в семь.",
-   "why": "Приставка отделяется."
+   "why": "Приставка отделяется.",
+   "ref": "57.html#ошибки-глагол:~:text=be%2D:%20раздел%C2%A06.-,6,отделяется:%20раздел%C2%A06"
   },
   {
    "id": "error-012",
@@ -135,7 +146,8 @@
     "Wissen Sie, wo der Bahnhof ist?"
    ],
    "ru": "Вы не знаете, где вокзал?",
-   "why": "Косвенный вопрос: глагол в конце."
+   "why": "Косвенный вопрос: глагол в конце.",
+   "ref": "57.html#ошибки-порядок:~:text=глагола:%20раздел%C2%A018.-,23,конце:%20раздел%C2%A017"
   },
   {
    "id": "error-013",
@@ -145,7 +157,8 @@
     "Ich bleibe zu Hause, weil ich müde bin."
    ],
    "ru": "Останусь дома, потому что устал.",
-   "why": "После weil глагол в конце."
+   "why": "После weil глагол в конце.",
+   "ref": "57.html#ошибки-порядок:~:text=конце:%20раздел%C2%A014.-,20,конце:%20раздел%C2%A015"
   },
   {
    "id": "error-014",
@@ -155,7 +168,8 @@
     "Ich weiß nicht, wo er wohnt."
    ],
    "ru": "Не знаю, где он живёт.",
-   "why": "Факт, придаточное — wissen."
+   "why": "Факт, придаточное — wissen.",
+   "ref": "13.html#знать-wissen-kennen-können:~:text=Пример-,wissen,nicht.%20—%20Не%20знаю"
   },
   {
    "id": "error-015",
@@ -165,7 +179,8 @@
     "Wir treffen uns um acht vor dem Kino."
    ],
    "ru": "Встречаемся в восемь у кино.",
-   "why": "Sich treffen."
+   "why": "Sich treffen.",
+   "ref": "57.html#ошибки-глагол:~:text=обязательно:%20раздел%C2%A07.-,11,treffen:%20раздел%C2%A07"
   },
   {
    "id": "error-016",
@@ -175,7 +190,8 @@
     "Ich gehe nach Hause, es ist spät."
    ],
    "ru": "Иду домой, уже поздно.",
-   "why": "Куда — nach Hause."
+   "why": "Куда — nach Hause.",
+   "ref": "57.html#ошибки-предлоги:~:text=zu:%20раздел%C2%A029.-,39,Hause:%20раздел%C2%A029"
   },
   {
    "id": "error-017",
@@ -185,7 +201,8 @@
     "Ich sehe den Mann am Fenster."
    ],
    "ru": "Вижу мужчину у окна.",
-   "why": "Akkusativ мужского рода — den."
+   "why": "Akkusativ мужского рода — den.",
+   "ref": "57.html#ошибки-артикли:~:text=артикля:%20раздел%C2%A024.-,28,den:%20раздел%C2%A023"
   },
   {
    "id": "error-018",
@@ -196,7 +213,8 @@
     "Ich spiele mit meinem Bruder Schach."
    ],
    "ru": "С братом я играю в шахматы.",
-   "why": "Mit + Dativ."
+   "why": "Mit + Dativ.",
+   "ref": "57.html#ошибки-артикли:~:text=Akkusativ:%20раздел%C2%A011.-,31,Dativ:%20раздел%C2%A029"
   },
   {
    "id": "error-019",
@@ -206,7 +224,8 @@
     "Mir ist kalt, mach bitte das Fenster zu."
    ],
    "ru": "Мне холодно, закрой, пожалуйста, окно.",
-   "why": "Ощущение — Dativ: mir ist kalt."
+   "why": "Ощущение — Dativ: mir ist kalt.",
+   "ref": "57.html#ошибки-предлоги:~:text=%2Der:%20раздел%C2%A026.-,47,Dativ:%20раздел%C2%A034"
   }
  ]
 }

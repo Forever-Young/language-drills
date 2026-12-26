@@ -34,7 +34,8 @@
     "Kion"
    ],
    "ru": "Что ты делаешь?",
-   "why": "Объект — kion."
+   "why": "Объект — kion.",
+   "ref": "07.html#correlatives:~:text=o%20вещь%2C%20факт,nenio%20—%20ничто"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "Kio"
    ],
    "ru": "Что это?",
-   "why": "Подлежащее — kio."
+   "why": "Подлежащее — kio.",
+   "ref": "07.html#как-выбрать-форму:~:text=Kio%20estas%20tio?%20—%20Что%20это?%20Название%20предмета%20пока%20неизвестно"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "Kio"
    ],
    "ru": "Как тебя зовут?",
-   "why": "Kio estas via nomo."
+   "why": "Kio estas via nomo.",
+   "ref": "07.html#correlatives:~:text=kio%20—%20что"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "Kie"
    ],
    "ru": "Где ты живёшь?",
-   "why": "Место — kie."
+   "why": "Место — kie.",
+   "ref": "07.html#correlatives:~:text=kie%20—%20где"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "Kien"
    ],
    "ru": "Куда ты идёшь?",
-   "why": "Направление — kien."
+   "why": "Направление — kien.",
+   "ref": "07.html#как-выбрать-форму:~:text=Kie%20vi%20estas?%20—%20Где%20вы?%20Kien,venas?%20—%20Откуда%20вы"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "Kiam"
    ],
    "ru": "Когда ты придёшь?",
-   "why": "Время — kiam."
+   "why": "Время — kiam.",
+   "ref": "07.html#correlatives:~:text=kiam%20—%20когда"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "Kiel"
    ],
    "ru": "Как дела?",
-   "why": "Способ, состояние — kiel."
+   "why": "Способ, состояние — kiel.",
+   "ref": "07.html#correlatives:~:text=kiel%20—%20как"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "Kia"
    ],
    "ru": "Какая погода?",
-   "why": "Качество — kia."
+   "why": "Качество — kia.",
+   "ref": "07.html#correlatives:~:text=kia%20—%20какой"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "Kiom"
    ],
    "ru": "Сколько это стоит?",
-   "why": "Количество — kiom."
+   "why": "Количество — kiom.",
+   "ref": "07.html#correlatives:~:text=kiom%20—%20сколько"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "Kial"
    ],
    "ru": "Почему ты не пришёл?",
-   "why": "Причина — kial."
+   "why": "Причина — kial.",
+   "ref": "07.html#correlatives:~:text=kial%20—%20почему"
   },
   {
    "id": "choose-011",
@@ -184,7 +194,8 @@
     "Kies"
    ],
    "ru": "Чья это сумка?",
-   "why": "Принадлежность — kies."
+   "why": "Принадлежность — kies.",
+   "ref": "07.html#как-выбрать-форму:~:text=Kies%20estas%20ĉi%20tiu%20sako?%20—%20Чья,sako%20—%20эта%20сумка"
   },
   {
    "id": "choose-012",
@@ -199,7 +210,8 @@
     "Kiu"
    ],
    "ru": "Кто из вас придёт?",
-   "why": "Выбор из лиц — kiu."
+   "why": "Выбор из лиц — kiu.",
+   "ref": "07.html#correlatives:~:text=kiu%20—%20кто%2C%20который"
   },
   {
    "id": "choose-013",
@@ -214,7 +226,8 @@
     "neniun"
    ],
    "ru": "Я никого там не видел.",
-   "why": "Объект «никого» — neniun."
+   "why": "Объект «никого» — neniun.",
+   "ref": "43.html#ошибки-местоимения:~:text=Mi%20ne%20vidis%20neniun"
   },
   {
    "id": "choose-014",
@@ -229,7 +242,8 @@
     "Neniu"
    ],
    "ru": "Никто не пришёл.",
-   "why": "Подлежащее «никто» — neniu."
+   "why": "Подлежащее «никто» — neniu.",
+   "ref": "07.html#correlatives:~:text=neniu%20—%20никто%2C%20ни%20один"
   },
   {
    "id": "choose-015",
@@ -244,7 +258,8 @@
     "nenion"
    ],
    "ru": "Я ничего не слышал.",
-   "why": "«Ничего» — nenion."
+   "why": "«Ничего» — nenion.",
+   "ref": "07.html#correlatives:~:text=o%20вещь%2C%20факт,nenio%20—%20ничто"
   },
   {
    "id": "choose-016",
@@ -259,7 +274,8 @@
     "Ĉio"
    ],
    "ru": "Всё хорошо.",
-   "why": "«Всё» — ĉio."
+   "why": "«Всё» — ĉio.",
+   "ref": "07.html#correlatives:~:text=ĉio%20—%20всё"
   },
   {
    "id": "choose-017",
@@ -274,7 +290,8 @@
     "Ĉiuj"
    ],
    "ru": "Все это знают.",
-   "why": "«Все» (люди) — ĉiuj."
+   "why": "«Все» (люди) — ĉiuj.",
+   "ref": "07.html#как-выбрать-форму:~:text=Mi%20vidis%20ĉiujn%20fotojn.%20—%20Я,—%20Я%20видел%20всё"
   },
   {
    "id": "choose-018",
@@ -289,7 +306,8 @@
     "ĉie"
    ],
    "ru": "Я искал везде.",
-   "why": "«Везде» — ĉie."
+   "why": "«Везде» — ĉie.",
+   "ref": "07.html#correlatives:~:text=ĉie%20—%20везде"
   },
   {
    "id": "choose-019",
@@ -304,7 +322,8 @@
     "ĉiam"
    ],
    "ru": "Он всегда опаздывает.",
-   "why": "«Всегда» — ĉiam."
+   "why": "«Всегда» — ĉiam.",
+   "ref": "07.html#correlatives:~:text=ĉiam%20—%20всегда"
   },
   {
    "id": "choose-020",
@@ -319,7 +338,8 @@
     "iam"
    ],
    "ru": "Ты когда-нибудь был в Японии?",
-   "why": "«Когда-нибудь» — iam."
+   "why": "«Когда-нибудь» — iam.",
+   "ref": "07.html#correlatives:~:text=iam%20—%20когда%2Dто%2C%20когда%2Dнибудь"
   },
   {
    "id": "choose-021",
@@ -334,7 +354,8 @@
     "Iu"
    ],
    "ru": "Тебе кто-то звонил.",
-   "why": "«Кто-то» — iu."
+   "why": "«Кто-то» — iu.",
+   "ref": "07.html#correlatives:~:text=iu%20—%20кто%2Dто%2C%20какой%2Dто"
   },
   {
    "id": "choose-022",
@@ -349,7 +370,8 @@
     "ion"
    ],
    "ru": "Я хочу что-нибудь выпить.",
-   "why": "«Что-то» (объект) — ion."
+   "why": "«Что-то» (объект) — ion.",
+   "ref": "07.html#correlatives:~:text=o%20вещь%2C%20факт,nenio%20—%20ничто"
   },
   {
    "id": "choose-023",
@@ -364,7 +386,8 @@
     "tian"
    ],
    "ru": "Я никогда не видел такого красивого города.",
-   "why": "«Такой» — tia, с -n."
+   "why": "«Такой» — tia, с -n.",
+   "ref": "07.html#correlatives:~:text=a%20качество%2C%20вид,nenia%20—%20никакой"
   },
   {
    "id": "choose-024",
@@ -379,7 +402,8 @@
     "tiel"
    ],
    "ru": "Не говори так громко!",
-   "why": "«Так» — tiel."
+   "why": "«Так» — tiel.",
+   "ref": "07.html#correlatives:~:text=tiel%20—%20так"
   },
   {
    "id": "choose-025",
@@ -394,7 +418,8 @@
     "tiom"
    ],
    "ru": "У меня нет столько времени.",
-   "why": "«Столько» — tiom."
+   "why": "«Столько» — tiom.",
+   "ref": "07.html#correlatives:~:text=tiom%20—%20столько"
   },
   {
    "id": "choose-026",
@@ -409,7 +434,8 @@
     "kie"
    ],
    "ru": "Не знаю, где он живёт.",
-   "why": "Kie — где."
+   "why": "Kie — где.",
+   "ref": "07.html#как-выбрать-форму:~:text=Kie%20vi%20estas?%20—%20Где%20вы?%20Kien,venas?%20—%20Откуда%20вы"
   },
   {
    "id": "form-001",
@@ -419,7 +445,8 @@
     "Kiu"
    ],
    "ru": "Кто этот мужчина?",
-   "why": "Kiu."
+   "why": "Kiu.",
+   "ref": "07.html#correlatives:~:text=kiu%20—%20кто%2C%20который"
   },
   {
    "id": "form-002",
@@ -429,7 +456,8 @@
     "tien"
    ],
    "ru": "Я пойду туда завтра.",
-   "why": "Направление — tien."
+   "why": "Направление — tien.",
+   "ref": "07.html#как-выбрать-форму:~:text=Kie%20vi%20estas?%20—%20Где%20вы?%20Kien,venas?%20—%20Откуда%20вы"
   },
   {
    "id": "form-003",
@@ -439,7 +467,8 @@
     "neniam"
    ],
    "ru": "Я никогда не курил.",
-   "why": "Neniam."
+   "why": "Neniam.",
+   "ref": "07.html#correlatives:~:text=neniam%20—%20никогда"
   },
   {
    "id": "form-004",
@@ -449,7 +478,8 @@
     "Kial"
    ],
    "ru": "Почему ты смеёшься?",
-   "why": "Kial."
+   "why": "Kial.",
+   "ref": "07.html#correlatives:~:text=kial%20—%20почему"
   },
   {
    "id": "translate-001",
@@ -459,7 +489,8 @@
     "Kiom da jaroj vi havas?",
     "Kiom aĝa vi estas?"
    ],
-   "why": "Kiom."
+   "why": "Kiom.",
+   "ref": "07.html#correlatives:~:text=om%20количество,neniom%20—%20нисколько"
   },
   {
    "id": "translate-002",
@@ -470,7 +501,8 @@
     "Mi nenion scias.",
     "Mi ne scias ion."
    ],
-   "why": "Nenion — одно отрицание."
+   "why": "Nenion — одно отрицание.",
+   "ref": "43.html#ошибки-местоимения:~:text=«всё»:%20раздел%C2%A07.-,21,отрицание:%20раздел%C2%A012"
   }
  ]
 }

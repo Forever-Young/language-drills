@@ -18,6 +18,9 @@ const TERM_PARTS = new Set(`presente futuro passato prossimo remoto indicativo i
   de du del der i ii`.split(/\s+/));
 const LATIN = /[¿¡]?[-~]?\p{Script=Latin}[\p{Script=Latin}\p{M}\d]*(?:['’\-]+[\p{Script=Latin}\p{M}\d]+)*['’\-]?(?: \p{Script=Latin}[\p{Script=Latin}\p{M}\d]*(?:['’\-]+[\p{Script=Latin}\p{M}\d]+)*['’\-]?)*[?!…]*/gu;
 
+// The exact place of the rule; `ref` is relative to the reference of the language.
+const ruleUrl = (item) => (item.ref ? new URL(item.ref, item.topic.ref.url).href : item.topic.ref.url);
+
 function mark(text) {
   const src = String(text);
   const letters = (w) => w.replace(/[^\p{L}]/gu, "");
@@ -935,7 +938,7 @@ function answer(value, button) {
     html += `<p class="muted">${kind === "gap" ? "Также подходит" : "Другие варианты"}: ${esc(rest)}</p>`;
   }
   if (isAudio(item) && item.ru) html += `<p class="muted">${mark(item.ru)}</p>`;
-  html += `<p>${mark(item.why)} <a href="${esc(item.topic.ref.url)}" target="_blank" rel="noopener">Правило&nbsp;→</a></p>
+  html += `<p>${mark(item.why)} <a href="${esc(ruleUrl(item))}" target="_blank" rel="noopener">Правило&nbsp;→</a></p>
     <p class="report"><button type="button" class="link" id="q-report">Сообщить об ошибке</button></p>`;
   const fb = $("q-feedback");
   fb.innerHTML = html;

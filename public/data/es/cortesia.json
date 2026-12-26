@@ -30,7 +30,8 @@
     "puedo"
    ],
    "ru": "Добрый день, сеньора. Чем я могу вам помочь?",
-   "why": "Помогаю я — puedo; ayudarla — форма usted для женщины."
+   "why": "Помогаю я — puedo; ayudarla — форма usted для женщины.",
+   "ref": "38.html#tú-usted-vosotros-ustedes:~:text=Местоимение:%20La%20llamo%20mañana%2C,это%20отправлю"
   },
   {
    "id": "choose-002",
@@ -45,7 +46,8 @@
     "la"
    ],
    "ru": "Сеньора Видаль, я позвоню вам завтра.",
-   "why": "К usted относятся lo и la: la llamo."
+   "why": "К usted относятся lo и la: la llamo.",
+   "ref": "38.html#tú-usted-vosotros-ustedes:~:text=Местоимение:%20La%20llamo%20mañana%2C,это%20отправлю"
   },
   {
    "id": "choose-003",
@@ -60,7 +62,8 @@
     "suyo"
    ],
    "ru": "Сеньор Руис, это ваш зонт?",
-   "why": "К usted относится suyo."
+   "why": "К usted относится suyo.",
+   "ref": "22.html#притяжательные-форма-зависит-от-того-что-принадлежит:~:text=suyo%2C%20suya%2C%20suyos%2C%20suyas"
   },
   {
    "id": "choose-004",
@@ -75,7 +78,8 @@
     "Perdone"
    ],
    "ru": "Извините, вы не знаете, где метро?",
-   "why": "Дальше стоит sabe — форма usted, поэтому perdone."
+   "why": "Дальше стоит sabe — форма usted, поэтому perdone.",
+   "ref": "38.html#формулы-вежливости:~:text=Извинения:%20perdón%20(если%20задел%2C,(искренне%20жаль"
   },
   {
    "id": "choose-005",
@@ -90,7 +94,8 @@
     "queréis"
    ],
    "ru": "Ребята, хотите что-нибудь попить? (Испания)",
-   "why": "В Испании к нескольким друзьям — vosotros."
+   "why": "В Испании к нескольким друзьям — vosotros.",
+   "ref": "38.html#tú-usted-vosotros-ustedes:~:text=Друзья%2C%20ровесники%2C%20коллеги,vos)%20/%20ustedes"
   },
   {
    "id": "choose-006",
@@ -105,7 +110,8 @@
     "Estimada"
    ],
    "ru": "Уважаемая сеньора Лопес! (Начало официального письма)",
-   "why": "Официальное письмо начинают с Estimado / Estimada; querida — для близких."
+   "why": "Официальное письмо начинают с Estimado / Estimada; querida — для близких.",
+   "ref": "38.html#письма-и-сообщения:~:text=Официальное%20письмо,cordial%20saludo"
   },
   {
    "id": "choose-007",
@@ -120,7 +126,8 @@
     "Atentamente"
    ],
    "ru": "С уважением, Ирина Соколова. (Конец официального письма)",
-   "why": "Atentamente — официальная подпись."
+   "why": "Atentamente — официальная подпись.",
+   "ref": "38.html#письма-и-сообщения:~:text=Официальное%20письмо,cordial%20saludo"
   },
   {
    "id": "choose-008",
@@ -135,7 +142,8 @@
     "importa"
    ],
    "ru": "Вы не против, если я открою окно?",
-   "why": "¿Le importa que…? + Subjuntivo — вежливый вопрос о разрешении."
+   "why": "¿Le importa que…? + Subjuntivo — вежливый вопрос о разрешении.",
+   "ref": "38.html#формулы-вежливости:~:text=Le%20importaría%20abrir%20la%20ventana?,открыть%20окно"
   },
   {
    "id": "form-001",
@@ -145,7 +153,8 @@
     "Pase"
    ],
    "ru": "Проходите и садитесь, пожалуйста.",
-   "why": "Императив usted от pasar — pase."
+   "why": "Императив usted от pasar — pase.",
+   "ref": "04.html#главные-исключения-для-tú:~:text=Usted%2C%20nosotros%2C%20ustedes%20строятся,traduzco%20→%20traduzca"
   },
   {
    "id": "form-002",
@@ -155,7 +164,8 @@
     "podría"
    ],
    "ru": "Вы не могли бы это повторить?",
-   "why": "Condicional смягчает просьбу; форма usted — podría."
+   "why": "Condicional смягчает просьбу; форма usted — podría.",
+   "ref": "38.html#формулы-вежливости:~:text=Просьба:%20¿Podría%20ayudarme?%20—%20Не%20могли%20бы%20вы%20мне%20помочь"
   },
   {
    "id": "form-003",
@@ -165,7 +175,8 @@
     "desea"
    ],
    "ru": "Что желаете?",
-   "why": "Usted берёт формы третьего лица: desea."
+   "why": "Usted берёт формы третьего лица: desea.",
+   "ref": "38.html#tú-usted-vosotros-ustedes:~:text=Глагол%20с%20usted%20и%20ustedes%20стоит,—%20Хотите%20кофе"
   },
   {
    "id": "form-004",
@@ -175,7 +186,8 @@
     "preocupe"
    ],
    "ru": "Не беспокойтесь.",
-   "why": "Запрет на usted — Subjuntivo: preocupe."
+   "why": "Запрет на usted — Subjuntivo: preocupe.",
+   "ref": "04.html#imperativo-negativo-отрицательный-императив:~:text=Правило%20образования:%20в%20отрицательных,перед%20глаголом"
   },
   {
    "id": "form-005",
@@ -185,7 +197,8 @@
     "viven"
    ],
    "ru": "Где вы живёте?",
-   "why": "Ustedes берёт формы третьего лица множественного числа."
+   "why": "Ustedes берёт формы третьего лица множественного числа.",
+   "ref": "38.html#tú-usted-vosotros-ustedes:~:text=Глагол%20с%20usted%20и%20ustedes%20стоит,—%20Хотите%20кофе"
   }
  ]
 }

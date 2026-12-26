@@ -34,7 +34,8 @@
     "Entschuldigung"
    ],
    "ru": "Извините, где вокзал?",
-   "why": "Обращение к незнакомому — Entschuldigung."
+   "why": "Обращение к незнакомому — Entschuldigung.",
+   "ref": "45.html#извинения-и-сожаление:~:text=Entschuldigung.,здесь%20свободно"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "Tut mir leid"
    ],
    "ru": "Мне жаль, билетов больше нет.",
-   "why": "Отказ и сочувствие — tut mir leid."
+   "why": "Отказ и сочувствие — tut mir leid.",
+   "ref": "45.html#извинения-и-сожаление:~:text=тебя%20не%20заметил.-,Tut%20mir%20leid.,билетов%20больше%20нет"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "für"
    ],
    "ru": "Извините за опоздание.",
-   "why": "Entschuldigung für + Akkusativ."
+   "why": "Entschuldigung für + Akkusativ.",
+   "ref": "45.html#извинения-и-сожаление:~:text=Entschuldigung%20für%20+%20Akkusativ,за%20опоздание"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "dass"
    ],
    "ru": "Жаль, что ты не можешь прийти.",
-   "why": "Es tut mir leid, dass…"
+   "why": "Es tut mir leid, dass…",
+   "ref": "45.html#извинения-и-сожаление:~:text=es%20tut%20mir%20leid%2C%20dass%20…,можешь%20прийти"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "bereue"
    ],
    "ru": "Я жалею, что продал это.",
-   "why": "Bereuen — жалеть о сделанном."
+   "why": "Bereuen — жалеть о сделанном.",
+   "ref": "45.html#извинения-и-сожаление:~:text=Ich%20bereue%2C%20dass%20ich%20es%20verkauft,что%20продал%20это"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "Macht nichts"
    ],
    "ru": "Извините! — Ничего страшного.",
-   "why": "Gern geschehen — ответ на спасибо."
+   "why": "Gern geschehen — ответ на спасибо.",
+   "ref": "45.html#извинения-и-сожаление:~:text=Ответить%20на%20извинение:%20Kein,—%20Не%20страшно"
   },
   {
    "id": "form-001",
@@ -119,7 +125,8 @@
     "hätte"
    ],
    "ru": "Надо было тебя послушать.",
-   "why": "Hätte … sollen — упрёк себе."
+   "why": "Hätte … sollen — упрёк себе.",
+   "ref": "45.html#извинения-и-сожаление:~:text=Ich%20hätte%20auf%20dich%20hören%20sollen.%20—%20Надо%20было%20тебя%20послушать"
   },
   {
    "id": "form-002",
@@ -129,7 +136,8 @@
     "Hätte"
    ],
    "ru": "Если бы я только знал!",
-   "why": "Без wenn глагол выходит на первое место."
+   "why": "Без wenn глагол выходит на первое место.",
+   "ref": "45.html#извинения-и-сожаление:~:text=Hätte%20ich%20das%20nur%20gewusst!%20—%20Если%20бы%20я%20только%20знал"
   },
   {
    "id": "form-003",
@@ -139,7 +147,8 @@
     "mir"
    ],
    "ru": "Мне правда жаль.",
-   "why": "Leidtun + Dativ."
+   "why": "Leidtun + Dativ.",
+   "ref": "45.html#извинения-и-сожаление:~:text=тебя%20не%20заметил.-,Tut%20mir%20leid.,билетов%20больше%20нет"
   },
   {
    "id": "translate-001",
@@ -154,7 +163,8 @@
     "Sorry wegen gestern.",
     "Verzeih mir wegen gestern."
    ],
-   "why": "Wegen gestern — «по поводу вчерашнего»."
+   "why": "Wegen gestern — «по поводу вчерашнего».",
+   "ref": "45.html#извинения-и-сожаление:~:text=Entschuldige.%20/%20Entschuldigen,тебя%20не%20заметил"
   },
   {
    "id": "translate-002",
@@ -169,7 +179,8 @@
     "Das tut mir wirklich leid.",
     "Tut mir wirklich leid."
    ],
-   "why": "Leidtun + Dativ."
+   "why": "Leidtun + Dativ.",
+   "ref": "45.html#извинения-и-сожаление:~:text=тебя%20не%20заметил.-,Tut%20mir%20leid.,билетов%20больше%20нет"
   }
  ]
 }

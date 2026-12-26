@@ -22,7 +22,8 @@
     "I have lost my keys."
    ],
    "ru": "Я потерял ключи.",
-   "why": "I've — с апострофом; lost, не last."
+   "why": "I've — с апострофом; lost, не last.",
+   "ref": "03.html#главный-критерий:~:text=Результат%20важен%20сейчас,не%20могу%20войти"
   },
   {
    "id": "dictation-002",
@@ -32,7 +33,8 @@
     "They are waiting for their friends."
    ],
    "ru": "Они ждут своих друзей.",
-   "why": "They're = they are, their — «их», there — «там»."
+   "why": "They're = they are, their — «их», there — «там».",
+   "ref": "50.html#самые-частые-пары:~:text=Пример%20и%20перевод-,their%20/%20there%20/%20they’re,Они%20опаздывают"
   },
   {
    "id": "dictation-003",
@@ -41,7 +43,8 @@
     "Whose bag is this?"
    ],
    "ru": "Чья это сумка?",
-   "why": "Whose — «чей», who's — who is."
+   "why": "Whose — «чей», who's — who is.",
+   "ref": "50.html#самые-частые-пары:~:text=whose%20/%20who’s,книга?%20Who’s%20there"
   },
   {
    "id": "dictation-004",
@@ -51,7 +54,8 @@
     "I do not know where he lives."
    ],
    "ru": "Не знаю, где он живёт.",
-   "why": "Know — немая k; where — с h."
+   "why": "Know — немая k; where — с h.",
+   "ref": "47.html#немые-буквы:~:text=knife%2C%20knee%2C%20know%2C%20write%2C%20wrong%2C,comfortable%20(/ˈkʌmftəbl"
   },
   {
    "id": "dictation-005",
@@ -61,7 +65,8 @@
     "It is too hot today."
    ],
    "ru": "Сегодня слишком жарко.",
-   "why": "Too — «слишком», to — предлог, two — «два»."
+   "why": "Too — «слишком», to — предлог, two — «два».",
+   "ref": "50.html#самые-частые-пары:~:text=to%20/%20too%20/%20two,поздно.%20Две%20собаки"
   },
   {
    "id": "dictation-006",
@@ -70,7 +75,8 @@
     "Could you write it down, please?"
    ],
    "ru": "Запишите, пожалуйста.",
-   "why": "Could — немая l; write — немая w."
+   "why": "Could — немая l; write — немая w.",
+   "ref": "22.html#down:~:text=write%20down,—%20Запиши%20это"
   },
   {
    "id": "dictation-007",
@@ -79,7 +85,8 @@
     "We bought a beautiful house."
    ],
    "ru": "Мы купили красивый дом.",
-   "why": "Bought — немое gh; beautiful — eau."
+   "why": "Bought — немое gh; beautiful — eau.",
+   "ref": "47.html#согласные-чтение-букв:~:text=gh,laugh%2C%20cough"
   },
   {
    "id": "dictation-008",
@@ -88,7 +95,8 @@
     "She has two daughters."
    ],
    "ru": "У неё две дочери.",
-   "why": "Daughters — немое gh."
+   "why": "Daughters — немое gh.",
+   "ref": "47.html#согласные-чтение-букв:~:text=gh,laugh%2C%20cough"
   },
   {
    "id": "dictation-009",
@@ -97,7 +105,8 @@
     "The weather was quite nice."
    ],
    "ru": "Погода была довольно хорошая.",
-   "why": "Weather — погода, whether — «ли»; quite — «довольно», quiet — «тихий»."
+   "why": "Weather — погода, whether — «ли»; quite — «довольно», quiet — «тихий».",
+   "ref": "50.html#самые-частые-пары:~:text=weather%20/%20whether,whether%20or%20not"
   },
   {
    "id": "dictation-010",
@@ -107,7 +116,8 @@
     "I'd like a piece of cake."
    ],
    "ru": "Я хотел бы кусочек торта.",
-   "why": "Piece — кусок, peace — мир; would — немая l."
+   "why": "Piece — кусок, peace — мир; would — немая l.",
+   "ref": "47.html#немые-буквы:~:text=knife%2C%20knee%2C%20know%2C%20write%2C%20wrong%2C,comfortable%20(/ˈkʌmftəbl"
   },
   {
    "id": "dictation-011",
@@ -116,7 +126,8 @@
     "He answered the phone immediately."
    ],
    "ru": "Он сразу ответил на звонок.",
-   "why": "Answered — немая w; immediately — две m."
+   "why": "Answered — немая w; immediately — две m.",
+   "ref": "47.html#немые-буквы:~:text=knife%2C%20knee%2C%20know%2C%20write%2C%20wrong%2C,comfortable%20(/ˈkʌmftəbl"
   },
   {
    "id": "dictation-012",
@@ -125,7 +136,8 @@
     "Listen to me for a minute."
    ],
    "ru": "Послушай меня минутку.",
-   "why": "Listen — немая t; minute — u."
+   "why": "Listen — немая t; minute — u.",
+   "ref": "47.html#немые-буквы:~:text=knife%2C%20knee%2C%20know%2C%20write%2C%20wrong%2C,comfortable%20(/ˈkʌmftəbl"
   },
   {
    "id": "dictation-013",
@@ -135,7 +147,8 @@
     "You are right, I should have asked."
    ],
    "ru": "Ты прав, надо было спросить.",
-   "why": "You're — ты есть, your — твой; should have, не should of."
+   "why": "You're — ты есть, your — твой; should have, не should of.",
+   "ref": "50.html#самые-частые-пары:~:text=—%20Идёт%20дождь.-,your%20/%20you’re,right.%20—%20Ты%20прав"
   },
   {
    "id": "dictation-014",
@@ -144,7 +157,8 @@
     "My brother works in a foreign company."
    ],
    "ru": "Мой брат работает в иностранной компании.",
-   "why": "Foreign — немая g, e перед i."
+   "why": "Foreign — немая g, e перед i.",
+   "ref": "47.html#немые-буквы:~:text=knife%2C%20knee%2C%20know%2C%20write%2C%20wrong%2C,comfortable%20(/ˈkʌmftəbl"
   },
   {
    "id": "dictation-015",
@@ -153,7 +167,8 @@
     "How much does it weigh?"
    ],
    "ru": "Сколько это весит?",
-   "why": "Weigh — весить, way — путь."
+   "why": "Weigh — весить, way — путь.",
+   "ref": "47.html#согласные-чтение-букв:~:text=gh,laugh%2C%20cough"
   }
  ]
 }

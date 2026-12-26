@@ -34,7 +34,8 @@
     "lavoro"
    ],
    "ru": "Я работаю в офисе.",
-   "why": "Глагол на -are: форма «я» оканчивается на -o."
+   "why": "Глагол на -are: форма «я» оканчивается на -o.",
+   "ref": "01.html#presente:~:text=io,finisco"
   },
   {
    "id": "choose-002",
@@ -49,7 +50,8 @@
     "parli"
    ],
    "ru": "Ты слишком много говоришь.",
-   "why": "Форма «ты» у всех спряжений оканчивается на -i."
+   "why": "Форма «ты» у всех спряжений оканчивается на -i.",
+   "ref": "01.html#presente:~:text=parli"
   },
   {
    "id": "choose-003",
@@ -64,7 +66,8 @@
     "guardiamo"
    ],
    "ru": "Мы смотрим телевизор по вечерам.",
-   "why": "Форма «мы» у всех глаголов — на -iamo."
+   "why": "Форма «мы» у всех глаголов — на -iamo.",
+   "ref": "01.html#presente:~:text=noi,finiamo"
   },
   {
    "id": "choose-004",
@@ -79,7 +82,8 @@
     "abitano"
    ],
    "ru": "Они живут в центре.",
-   "why": "Форма «они» у глаголов на -are — -ano, ударение на основе: àbitano."
+   "why": "Форма «они» у глаголов на -are — -ano, ударение на основе: àbitano.",
+   "ref": "01.html#presente:~:text=loro,finiscono"
   },
   {
    "id": "choose-005",
@@ -94,7 +98,8 @@
     "finisco"
    ],
    "ru": "Я заканчиваю в восемь.",
-   "why": "Finire спрягается с -isc-: finisco, finisci, finisce, finiamo, finite, finiscono."
+   "why": "Finire спрягается с -isc-: finisco, finisci, finisce, finiamo, finite, finiscono.",
+   "ref": "01.html#presente:~:text=finisco"
   },
   {
    "id": "choose-006",
@@ -109,7 +114,8 @@
     "capite"
    ],
    "ru": "Вы сразу понимаете?",
-   "why": "У глаголов на -isc- вставки нет в формах «мы» и «вы»: capiamo, capite."
+   "why": "У глаголов на -isc- вставки нет в формах «мы» и «вы»: capiamo, capite.",
+   "ref": "01.html#presente:~:text=voi,finite"
   },
   {
    "id": "choose-007",
@@ -124,7 +130,8 @@
     "vado"
    ],
    "ru": "Завтра я еду на море.",
-   "why": "Andare неправильный: vado, vai, va, andiamo, andate, vanno."
+   "why": "Andare неправильный: vado, vai, va, andiamo, andate, vanno.",
+   "ref": "05.html#чередование-основы-в-presente-и-congiuntivo:~:text=Особая%20основа,esce%2C%20usciamo"
   },
   {
    "id": "choose-008",
@@ -139,7 +146,8 @@
     "fai"
    ],
    "ru": "Что ты делаешь сегодня вечером?",
-   "why": "Fare: faccio, fai, fa, facciamo, fate, fanno."
+   "why": "Fare: faccio, fai, fa, facciamo, fate, fanno.",
+   "ref": "01.html#presente:~:text=fai"
   },
   {
    "id": "choose-009",
@@ -154,7 +162,8 @@
     "abbiamo mangiato"
    ],
    "ru": "Вчера мы съели пиццу.",
-   "why": "Mangiare берёт avere; причастие с avere не согласуется с подлежащим."
+   "why": "Mangiare берёт avere; причастие с avere не согласуется с подлежащим.",
+   "ref": "01.html#passato-prossimo:~:text=основа%20+%20%2Dato,parlato%2C%20mangiato"
   },
   {
    "id": "choose-010",
@@ -169,7 +178,8 @@
     "è arrivata"
    ],
    "ru": "Мария приехала в шесть.",
-   "why": "Arrivare берёт essere, причастие согласуется: Maria è arrivata."
+   "why": "Arrivare берёт essere, причастие согласуется: Maria è arrivata.",
+   "ref": "01.html#passato-prossimo:~:text=Согласование.%20С%20essere%20причастие,ушла%2C%20ребята%20ушли"
   },
   {
    "id": "form-001",
@@ -179,7 +189,8 @@
     "parte"
    ],
    "ru": "Поезд отправляется в девять.",
-   "why": "Partire — без -isc-: parto, parti, parte."
+   "why": "Partire — без -isc-: parto, parti, parte.",
+   "ref": "01.html#presente:~:text=lui%20/%20lei%20/%20Lei,finisce"
   },
   {
    "id": "form-002",
@@ -189,7 +200,8 @@
     "so"
    ],
    "ru": "Я не знаю ответа.",
-   "why": "Sapere: so, sai, sa, sappiamo, sapete, sanno."
+   "why": "Sapere: so, sai, sa, sappiamo, sapete, sanno.",
+   "ref": "01.html#presente:~:text=so"
   },
   {
    "id": "form-003",
@@ -199,7 +211,8 @@
     "vuoi"
    ],
    "ru": "Чего ты хочешь?",
-   "why": "Volere: voglio, vuoi, vuole, vogliamo, volete, vogliono."
+   "why": "Volere: voglio, vuoi, vuole, vogliamo, volete, vogliono.",
+   "ref": "01.html#presente:~:text=vuoi"
   },
   {
    "id": "form-004",
@@ -209,7 +222,8 @@
     "veniamo"
    ],
    "ru": "Мы идём с вами.",
-   "why": "Venire: vengo, vieni, viene, veniamo, venite, vengono."
+   "why": "Venire: vengo, vieni, viene, veniamo, venite, vengono.",
+   "ref": "01.html#presente:~:text=veniamo"
   },
   {
    "id": "form-005",
@@ -219,7 +233,8 @@
     "dicono"
    ],
    "ru": "Они всегда говорят правду.",
-   "why": "Dire: dico, dici, dice, diciamo, dite, dicono."
+   "why": "Dire: dico, dici, dice, diciamo, dite, dicono.",
+   "ref": "01.html#presente:~:text=dicono"
   },
   {
    "id": "form-006",
@@ -229,7 +244,8 @@
     "esco"
    ],
    "ru": "Я иду гулять с друзьями.",
-   "why": "Uscire: esco, esci, esce, usciamo, uscite, escono — у «мы» и «вы» снова u-."
+   "why": "Uscire: esco, esci, esce, usciamo, uscite, escono — у «мы» и «вы» снова u-.",
+   "ref": "05.html#чередование-основы-в-presente-и-congiuntivo:~:text=Особая%20основа,esce%2C%20usciamo"
   },
   {
    "id": "form-007",
@@ -239,7 +255,8 @@
     "cerchi"
    ],
    "ru": "Ты ищешь ключи?",
-   "why": "Перед -i добавляется h, чтобы сохранить звук «к»: cerchi, cerchiamo."
+   "why": "Перед -i добавляется h, чтобы сохранить звук «к»: cerchi, cerchiamo.",
+   "ref": "01.html#presente:~:text=Глаголы%20на%20%2Dcare%20/%20%2Dgare%20сохраняют,(добавляется%20h"
   },
   {
    "id": "form-008",
@@ -249,7 +266,8 @@
     "bevo"
    ],
    "ru": "Я пью только воду.",
-   "why": "Bere спрягается от старой основы bev-: bevo, bevi, beve."
+   "why": "Bere спрягается от старой основы bev-: bevo, bevi, beve.",
+   "ref": "01.html#presente:~:text=bevo"
   },
   {
    "id": "form-009",
@@ -259,7 +277,8 @@
     "fatto"
    ],
    "ru": "Я уже сделал уроки.",
-   "why": "Fare → fatto: неправильное причастие."
+   "why": "Fare → fatto: неправильное причастие.",
+   "ref": "05.html#сильные-participi-passati:~:text=fatto"
   },
   {
    "id": "form-010",
@@ -269,7 +288,8 @@
     "aperto"
    ],
    "ru": "Кто открыл окно?",
-   "why": "Aprire → aperto."
+   "why": "Aprire → aperto.",
+   "ref": "05.html#сильные-participi-passati:~:text=aperto"
   },
   {
    "id": "form-011",
@@ -280,7 +300,8 @@
     "veduto"
    ],
    "ru": "Мы не видели фильм.",
-   "why": "Обычная форма — visto; veduto звучит книжно."
+   "why": "Обычная форма — visto; veduto звучит книжно.",
+   "ref": "05.html#сильные-participi-passati:~:text=visto%20/%20veduto"
   },
   {
    "id": "form-012",
@@ -290,7 +311,8 @@
     "detto"
    ],
    "ru": "Мне всё рассказали.",
-   "why": "Dire → detto."
+   "why": "Dire → detto.",
+   "ref": "05.html#сильные-participi-passati:~:text=detto"
   },
   {
    "id": "form-013",
@@ -300,7 +322,8 @@
     "letto"
    ],
    "ru": "Ты прочитал книгу?",
-   "why": "Leggere → letto."
+   "why": "Leggere → letto.",
+   "ref": "05.html#правила-ориентиры-для-угадывания:~:text=ggere,correggere%20→%20corretto"
   },
   {
    "id": "form-014",
@@ -310,7 +333,8 @@
     "venute"
    ],
    "ru": "Девушки пришли пешком.",
-   "why": "Venire → venuto; с essere согласуется: venute."
+   "why": "Venire → venuto; с essere согласуется: venute.",
+   "ref": "05.html#сильные-participi-passati:~:text=vedere,прийти"
   },
   {
    "id": "form-015",
@@ -320,7 +344,8 @@
     "preso"
    ],
    "ru": "Я поехал на поезде.",
-   "why": "Prendere → preso."
+   "why": "Prendere → preso.",
+   "ref": "05.html#неправильные-participi-passati-ещё:~:text=accendere,preso"
   },
   {
    "id": "form-016",
@@ -330,7 +355,8 @@
     "scritto"
    ],
    "ru": "Мы написали письмо.",
-   "why": "Scrivere → scritto."
+   "why": "Scrivere → scritto.",
+   "ref": "05.html#сильные-participi-passati:~:text=scritto"
   },
   {
    "id": "translate-001",
@@ -340,7 +366,8 @@
     "Non capisco.",
     "Io non capisco."
    ],
-   "why": "Capire с -isc-: capisco."
+   "why": "Capire с -isc-: capisco.",
+   "ref": "01.html#presente:~:text=Глаголы%20на%20%2Dire%20делятся%20на,aprire%2C%20servire"
   },
   {
    "id": "translate-002",
@@ -350,7 +377,8 @@
     "Andiamo al cinema.",
     "Noi andiamo al cinema."
    ],
-   "why": "Andare: andiamo; «в кино» — al cinema."
+   "why": "Andare: andiamo; «в кино» — al cinema.",
+   "ref": "01.html#presente:~:text=sta-,noi,stiamo"
   },
   {
    "id": "translate-003",
@@ -361,7 +389,8 @@
     "Cosa hai detto?",
     "Che hai detto?"
    ],
-   "why": "Dire → detto, с avere."
+   "why": "Dire → detto, с avere.",
+   "ref": "05.html#сильные-participi-passati:~:text=dire,ответить"
   },
   {
    "id": "translate-004",
@@ -373,7 +402,8 @@
     "È già andata via.",
     "Se n'è già andata."
    ],
-   "why": "Uscire и andare берут essere; причастие на -a."
+   "why": "Uscire и andare берут essere; причастие на -a.",
+   "ref": "01.html#trapassato-prossimo:~:text=Quando%20sono%20arrivato%2C%20Anna,Анна%20уже%20ушла"
   }
  ]
 }
